@@ -1,8 +1,8 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-28T10:26:33+00:00",
+  "generated_at": "2026-11-28T18:57:11+00:00",
   "source_count": 126,
-  "item_count": 2543,
+  "item_count": 2544,
   "items": [
     {
       "id": "1d4d7b61da5278f1",
@@ -238,7 +238,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://hromadske.ua/shi/275145-spetsposlanets-rf-dmytriyev-zaiavyv-shcho-v-perehovorakh-yomu-dopomahaye-shi-zokrema-radytsia-z-nym-iak-krashche-vidobrazyty-rosiysku-pozytsiiu",
-      "title": "Спецпосланцю рф Дмитрієву в підготовці до переговорів допомагає ШІ. Зокрема, радиться з ним, як краще «відобразити російську позицію»",
+      "title": "Спецпосланцю рф Дмитрієву в підготовці до переговорів допомагає ШІ. Зокрема, радить йому, як краще «відобразити російську позицію»",
       "published_at": "2026-11-27T21:48:00+00:00",
       "published_raw": "2026-11-27T23:48:00+02:00",
       "fetched_at": "2026-11-28T01:59:20+00:00",
@@ -808,7 +808,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://hromadske.ua/rehiony/275144-rosiiany-vdaryly-po-dvokh-zakladakh-osvity-u-tsentri-kremenchuka-postrazdaly-try-dytyny",
-      "title": "росіяни вдарили по двох закладах освіти у центрі Кременчука — постраждали три дитини",
+      "title": "росіяни вдарили по двох закладах освіти в центрі Кременчука — постраждали три дитини",
       "published_at": "2026-11-27T21:16:00+00:00",
       "published_raw": "2026-11-27T23:16:00+02:00",
       "fetched_at": "2026-11-28T01:59:20+00:00",
@@ -5051,6 +5051,25 @@
       "published_at": "2026-11-27T18:56:03+00:00",
       "published_raw": "Fri, 27 Nov 2026 20:56:03 +0200",
       "fetched_at": "2026-11-28T01:59:20+00:00",
+      "description": "Тривалість обмежень залежить від підчерги.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bb8d16b88bb12045",
+      "source_id": "map-593",
+      "source": "Є",
+      "geography": "regional",
+      "source_region": "khmelnytskyi",
+      "url": "https://ye.ua/syspilstvo/81259_Grafik_vidklyichen_elektroenergiyi_u_Hmelnickiy_oblasti_na_28_listopada_(ONOVLENO).html",
+      "title": "Графік відключень електроенергії у Хмельницькій області на 28 листопада (ОНОВЛЕНО)",
+      "published_at": "2026-11-27T18:56:03+00:00",
+      "published_raw": "Fri, 27 Nov 2026 20:56:03 +0200",
+      "fetched_at": "2026-11-28T18:57:11+00:00",
       "description": "Тривалість обмежень залежить від підчерги.",
       "categories": [
         "Суспільство"
@@ -17156,7 +17175,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://texty.org.ua/fragments/118793/yak-poyasnyty-psyxosomatychni-zaxvoryuvannya-chomu-emociyi-sprychynyayut-realni-fizychni-symptomy-the-guardian",
-      "title": "Як пояснити психосоматичні розлади: клінічний психолог надав пояснення, — The Guardian",
+      "title": "Як пояснити психосоматичні розлади, — The Guardian",
       "published_at": "2026-11-27T15:20:00+00:00",
       "published_raw": "Fri, 27 Nov 2026 15:20:00 +0000",
       "fetched_at": "2026-11-27T18:58:55+00:00",
@@ -32601,9 +32620,9 @@
       "description": "Протягом 26 листопада 2026 року росіяни били по території Донецької області понад 1 300 разів. Під вогнем опинилися населені пункти щонайменше двох громад, в одній із них були жертви серед цивільних.",
       "categories": [
         "Новини",
-        "Новини Олександрівської громади",
         "Новини Андріївської громади",
-        "Новини Слов’янської громади"
+        "Новини Слов’янської громади",
+        "Новини Олександрівської громади"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -49324,6 +49343,12 @@
       "fetched": 1242,
       "added": 3,
       "errors": 2
+    },
+    {
+      "at": "2026-11-28T18:57:11+00:00",
+      "fetched": 783,
+      "added": 1,
+      "errors": 12
     }
   ]
 }
