@@ -1,0 +1,643 @@
+{
+  "date": "2026-11-30",
+  "variant": "daily",
+  "audio": "demo/2026-11-30-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 139.07,
+  "asr_mean_cer": 0.028,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 4. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "dbaefafd5d00c63dba8032db5527846709270b6208bd258da16973519f57a04d",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-11-30-daily/intro.mp3",
+      "duration_sec": 14.2,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок понеділка тридцятого листопада: пошкодження Керченського мосту, наслідки російських ударів по містах і державна допомога малому бізнесу на енергообладнання."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "audio": "demo/2026-11-30-daily/story-1.mp3",
+      "duration_sec": 26.65,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "crimea",
+        "dnipropetrovsk",
+        "kyiv"
+      ],
+      "text": [
+        "Міністерство оборони Великої Британії оприлюднило супутникові знімки пошкодженого Керченського мосту.",
+        "На знімках видно зруйновану секцію автомобільного мосту, пошкодження залізничної частини і російські комплекси ППО поблизу переправи.",
+        "Міноборони України нагадало, що Росія атакувала українські мости щонайменше 109 разів ще до операції проти Керченського мосту.",
+        "Цей міст Росія незаконно збудувала після окупації Криму."
+      ],
+      "sources": [
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/u-minoboroni-britaniyi-pokazali-znimki-poskodzenogo-krimskogo-mostu-ta-pozicii-ppo-bilia-nyogo"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-planoviy-teror-a-ne-pomsta-v-minoboroni-nagadali-shcho-rf-bila-po-ukrainskikh-mostakh-109-raziv-do-operatsii-proti-kerchenskogo-mosta"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784684_rosiya_atakuvala_ukrayinski.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4189841-comu-udari-rosii-ne-e-pomstou-za-kercenskij-mist-vidpovid-minoboroni.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312869-do-operaciyi-proti-kerchenskogo-mostu-rf-zdijsnila-109-atak-na-ukrayinski-mosti-minoboroni"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-atakuvala-ukrayinski-mosty-109-raziv-do-operatsiyi-proty-kerchenskogo-mostu"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kerchenskyy-mist-minoborony-rosiya/33907975.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120097-rosiia-atakuvala-ukrayinski-mosti-109-raziv-shhe-do-udariv-po-krimskomu-mostu-minoboroni"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/11/29/zelenskyj-ochikuye-vid-posadovtsiv-dopovidi-pro-terminy-postachannya-raket-perehoplyuvachiv-dlya-ppo"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/zruchna-shirma-dlja-teroru-minoboroni-rozjasnilo-shcho-rosija-bila-po-mostakh-zadovho-do-udaru-po-kerchenskomu.html"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Атаки за тиждень",
+      "audio": "demo/2026-11-30-daily/story-2.mp3",
+      "duration_sec": 21.62,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "kharkiv",
+        "kirovohrad",
+        "odesa",
+        "rivne",
+        "vinnytsia"
+      ],
+      "text": [
+        "За даними президента Володимира Зеленського, за тиждень Росія випустила по Україні понад 1960 ударних дронів, понад 1600 керованих авіабомб і 8 ракет.",
+        "Росіяни били по підстанціях на Вінниччині, Кіровоградщині, Рівненщині, Харківщині та Одещині."
+      ],
+      "sources": [
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120038-rosiia-za-tizden-vipustila-po-ukrayini-ponad-1960-udarnix-droniv-i-1600-kerovanix-aviabomb"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784594_rosiya_tizhden_vipustila.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1458917-za-cej-tizden-rf-vipustila-po-ukraini-ponad-1960-udarnih-droniv-i-visim-raket-zelenskij"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-pidstantsiyi-ataky-rf-enerhetyka-zelenskyy/33907859.html"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/za-tizhden-rosiya-vipustila-po-ukrayini-majzhe-dvi-tisyachi-droniv"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/maizhe-2-tysiachi-droniv-vypustyla-rosiia-po-ukraini-za-tyzhden-zelenskyi"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/29/zelenskyy-rozpoviv-skilky-droniv-ta-raket-zastosuvala-rf-proty-ukrainy-za-tyzhden"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/11/29/majzhe-2-tysyachi-droniv-ponad-1600-aviabomb-i-8-raket-rosiya-masovano-atakuvala-ukrayinu-protyagom-tyzhnya"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-11-30-daily/story-3.mp3",
+      "duration_sec": 30.01,
+      "topics": [
+        "Війна та безпека",
+        "Суспільство",
+        "Міжнародне",
+        "Економіка",
+        "Медіа"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "kharkiv",
+        "vinnytsia",
+        "zaporizhzhia",
+        "odesa",
+        "rivne"
+      ],
+      "text": [
+        "Унаслідок російських ударів за добу в Україні загинули щонайменше 4 людини, ще щонайменше 29 людей поранено.",
+        "Найбільше постраждалих на Вінниччині та Рівненщині.",
+        "У Дніпрі внаслідок російського удару по багатоповерхівці в центрі міста 29 листопада загинула людина.",
+        "На Вінниччині внаслідок російської атаки 29 листопада загинули чоловік і жінка.",
+        "Війська РФ за добу завдали 605 ударів по Запорізькій області, одна людина загинула і 20 поранені."
+      ],
+      "sources": [
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/rosiyany-vdaryly-po-bagatopoverhivtsi-u-dnipri"
+        },
+        {
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/atakuvaly-dnipro-29-lystopada"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1458597-vijska-rf-atakuvali-dnipro-pozeza-u-bagatopoverhivci"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/unaslidok-udaru-po-bagatopoverhivtsi-u-dnipri-poranenyj-6-richnyj-hlopchyk"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/11/29/u-dnipri-vnaslidok-ataky-na-bahatopoverkhivku-poraneno-6-richnoho-khlopchyka"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189843-vorog-vluciv-u-bagatopoverhivku-v-centri-dnipra-vinikla-pozeza.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/11/29/rosiyany-vdaryly-po-bagatoperhivtsi-v-dnipri"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-vdaryly-po-dnipri-poranena-dytyna"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244071.html"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-rf-unochi-atakuvala-odesu-ta-zaporizhzhya-dvi-lyudini-zaginuli-sered-postrazhdalikh-ditina"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rosijani-v-tsentri-dnipra-vluchili-dronom-u-bahatopoverkhivku-spalakhnula-pozhezha-postrazhdala-ditina.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/11/29/rosiiany-vdaryly-po-bahatopoverkhivtsi-v-dnipri-i-medzakladu-v"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/11/29/rosijska-armiya-vdaryla-po-dnipru-poshkodzheno-bagatopoverhivku-poraneno-6-richnogo-hlopchyka"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/33907971.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120095-armiia-rf-vlucila-po-bagatopoverxivci-u-dnipri-poranenii-6-ricnii-xlopcik"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784690_rosiyani_vdarili_dnipri_poranena.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/29/novyna/suspilstvo/vijska-rf-vdaryly-po-bahatopoverxivczi-dnipri-sered-postrazhdalyx-dytyna"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189860-udar-po-bagatopoverhivci-v-dnipri-kilkist-postrazdalih-zrosla-do-dvoh.html"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/unaslidok-rosijskogo-udaru-po-bagatopoverhivtsi-u-tsentri-dnipra-zagynula-lyudyna"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784690_rosiyani_vdarili_dnipri_zaginula.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-dnipro-okupanti-vdarili-po-bagatopoverhivci-vinikla-pozhezha-poranena-ditina-50663575.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275218-cherez-rosiyskyy-udar-po-bahatopoverkhivtsi-u-dnipri-odna-liudyna-zahynula-a-6-richnyy-khlopchyk-poranenyy"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244091.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-dnipro-ataka-hanzha-rosiya/33907994.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/11/29/8065240"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132125-rosiyani-vkotre-atakuvali-ukrajinu-ye-zagibli-na-vinnichini-a-takozh-postrazhdali-u-dnipri-y-harkovi"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1458882-golovni-novini-dnipra-ta-oblasti-29-listopada-2"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/33907983.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244054.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189825-na-vinniccini-cerez-obstril-rf-zaginuli-dvoe-ludej.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275207-dvoye-liudey-zahynuly-pislia-rosiyskoho-udaru-po-vinnychchyni-u-kharkovi-9-poranenykh-pislia-ataky-na-poshtovyy-terminal"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/cherez-obstril-rf-zagynuly-dvoye-lyudej-na-vinnychchyni"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/11/29/rosijski-vijska-atakuvaly-harkiv-i-vinnychchynu-ye-postrazhdali-ta-zagybli"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/11/29/vorog-atakuvav-vinnychchynu-zagynuly-dvoye-lyudej"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/11/29/rosiiski-viiska-atakuvaly-hromady-pid-vinnytseiu-dvoie-zahyblykh"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/11/29/rosiiany-vdaryly-po-vinnychchyni-i-vbyly-dvokh-liudej"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132125-rosiyani-vkotre-atakuvali-ukrajinu-ye-zagibli-na-vinnichini-a-takozh-postrazhdali-u-dnipri-y-harkovi"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784675_unaslidok_rosiyskih_atak.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120070-rosiiani-atakuvali-vinniccinu-zaginuli-2-liudei-shhe-odna-poranena"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/11/29/rosiyany-obstrilyaly-zaporizhzhya-aviabombamy-ye-zagybla-ta-poraneni-foto"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/11/29/407916_dytynu-distaly-z-pid-zavaliv-naslidky-nichnoyi-ataky-po-zaporizhzhyu-foto"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-zaporizhzhi-cherez-rashystskyj-aviaudar-zagynula-zhinka-yiyi-14-richnu-donku-distaly-z-pid-zavaliv-i574474"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/rf-atakuvala-odeshhynu-i-zaporizhzhya-ye-zagybli-sered-postrazhdalyh-dytyna"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vnochi-vorog-atakuvav-zaporizhzhya-vse-shho-vidomo-pro-naslidky-vorozhogo-udaru-foto-video"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/29/u-zaporizhzhi-vnaslidok-aviaudaru-rf-zahynula-liudyna-shche-3-poraneni"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784572_zaporizhzhi_vnaslidok_aviaudaru.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244004.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/11/29/rosiiany-zavdaly-aviaudariv-po-zaporizhzhiu-zahynula-zhinka-chetvero"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189722-aviaudar-po-zaporizzu-kilkist-poranenih-zrosla-do-cotiroh-odna-zagibla.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/palav-budynok-ta-mashyny-vnaslidok-rosijskyh-udariv-po-zaporizhzhyu"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/vorog-atakuvav-ukrayinu-140-udarnymy-dronamy-ppo-zbyla-ta-podavyla-101-bezpilotnyk"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/30/784723_rosiyani_vnochi_vdarili.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189906-vijska-rf-za-dobu-zavdali-605-udariv-po-zaporizkij-oblasti-odna-ludina-zaginula-i-20-poraneni.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/rivne/1459022-13-ludej-poraneni-v-sarnenskomu-rajoni-na-rivnensini-ova"
+        },
+        {
+          "name": "Полісся News",
+          "url": "https://polissia.news/13-poranenyh-pyatero-u-vazhkomu-stani-vorog-atakuye-rivnenshhynu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/11/29/8065229"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244065.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/11/29/rosiiany-protiahom-dnia-atakuvaly-rivnenshchynu-vidomo-pro-13"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189838-na-rivnensini-vprodovz-dna-cerez-udari-rf-poraneni-13-ludej.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/29/rosiiany-uprodovzh-dnia-atakuiut-rivnenshchynu-13-liudey-poraneni"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/29/novyna/bezpeka/armiya-rosiyi-zavdala-udariv-po-rivnenshhyni-postrazhdaly-13-lyudej"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/shakhedi-ves-den-atakujut-rivnensku-oblast-13-poranenikh-.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784692_rivnenschini_vnaslidok_ataki.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-rivnenshchinu-29-listopada-rosiyani-atakuvali-udarnimi-bezpilotnikami-sarnenskiy-rayon-50663580.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/u-kharkovi-pislja-udaru-drona-rf-horili-poshta-j-avto-postrazhdali-devjatero-ljudej-sered-nikh-dvoje-ditej.html"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/raketnyi-udar-po-terminalu-novoi-poshty-kharkiv"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1458980-vzagali-ne-rozumila-akim-cinom-a-cila-ocevidci-rozpovili-pro-udar-po-novij-posti-u-harkovi"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosiyani-raketoyu-atakuvali-viddilennya-poshti-u-harkovi-foto"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1459050-dumav-vlucilo-v-masinu-ale-bacu-so-zivij-podrobici-udaru-po-viddilennu-posti-u-harkovi-video"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189819-vijska-rf-znovu-vdarili-po-harkovu-e-postrazdali.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132125-rosiyani-vkotre-atakuvali-ukrajinu-ye-zagibli-na-vinnichini-a-takozh-postrazhdali-u-dnipri-y-harkovi"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rf-z-ranku-b-ye-po-harkivshhyni-poraneno-9-lyudej-pid-udar-potrapyv-poshtovyj-terminal-i574514"
+        }
+      ],
+      "digest": {
+        "killed": 4,
+        "injured": 29,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Суспільне Новини",
+            "url": "https://suspilne.media/dnipro/1458597-vijska-rf-atakuvali-dnipro-pozeza-u-bagatopoverhivci"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "поранені",
+            "n": 2,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/11/29/novyna/suspilstvo/vijska-rf-vdaryly-po-bahatopoverxivczi-dnipri-sered-postrazhdalyx-dytyna"
+          },
+          {
+            "place": "на Вінниччині",
+            "kind": "загиблі",
+            "n": 2,
+            "source": "Інтерфакс-Україна",
+            "url": "https://interfax.com.ua/news/general/1244054.html"
+          },
+          {
+            "place": "на Вінниччині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Букви",
+            "url": "https://bukvy.org/cherez-obstril-rf-zagynuly-dvoye-lyudej-na-vinnychchyni"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "ПІК",
+            "url": "https://pik.net.ua/2026/11/29/rosiyany-obstrilyaly-zaporizhzhya-aviabombamy-ye-zagybla-ta-poraneni-foto"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 2,
+            "source": "Inform.zp",
+            "url": "https://inform.zp.ua/uk/2026/11/29/407916_dytynu-distaly-z-pid-zavaliv-naslidky-nichnoyi-ataky-po-zaporizhzhyu-foto"
+          },
+          {
+            "place": "на Рівненщині",
+            "kind": "поранені",
+            "n": 13,
+            "source": "Полісся News",
+            "url": "https://polissia.news/13-poranenyh-pyatero-u-vazhkomu-stani-vorog-atakuye-rivnenshhynu"
+          },
+          {
+            "place": "на Харківщині",
+            "kind": "поранені",
+            "n": 11,
+            "source": "ZN.UA",
+            "url": "https://zn.ua/ukr/war/u-kharkovi-pislja-udaru-drona-rf-horili-poshta-j-avto-postrazhdali-devjatero-ljudej-sered-nikh-dvoje-ditej.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога бізнесу",
+      "audio": "demo/2026-11-30-daily/story-4.mp3",
+      "duration_sec": 33.63,
+      "topics": [
+        "Економіка",
+        "Політика"
+      ],
+      "regions": [
+        "kharkiv"
+      ],
+      "text": [
+        "Малі підприємці можуть отримати через «Дію» від 15 до 30 тисяч гривень на енергообладнання, повідомив прем'єр-міністр Сергій Корецький.",
+        "Гроші можна витратити на генератори, павербанки, інвертори, акумулятори, стабілізатори напруги та їх встановлення.",
+        "Допомогу можуть отримати ФОПи і ТОВ, зареєстровані до 1 квітня 2026 року, які мають не більше 10 працівників і не мають боргу зі сплати ЄСВ."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/economic/1244044.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/29/784662_mali_pidpriiemtsi_mozhut.html"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/do-30-tysiach-hryven-na-enerhoobladnannia-malyy-biznes-v-ukraini-mozhe-otrymaty-derzhavnu-dopomohu"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4189801-mali-pidpriemci-zmozut-otrimati-derzavnu-dopomogu-do-30-tisac-na-energoobladnanna-koreckij.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1458985-malij-biznes-zmoze-otrimati-do-30-tisac-griven-na-energoobladnanna-cerez-diu-koreckij"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/ekonomika-mali-pidpriemtsi-zmozhut-otrimati-do-30-tis-grn-dopomogi-na-energoobladnannya"
+        },
+        {
+          "name": "Шпальта",
+          "url": "https://shpalta.media/2026/11/29/fopam-i-malomu-biznesu-nadavatimut-do-30-tisyach-griven-na-energostijkist-yak-otrimati-dopomogu"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/29/novyna/ekonomika/dopomoha-biznesu-vidklyuchen-xto-mozhe-otrymaty-30-tysyach-hrn-yak-podaty-zayavku"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312864-cherez-diyu-malij-biznes-zmozhe-otrimati-do-30-tis-grn-na-pridbannya-energoobladnannya-koreckij"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132121-maliy-biznes-v-ukrajini-zmozhe-otrimati-cherez-diyu-do-30-tisyach-griven-na-energoobladnannya"
+        },
+        {
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/mali-pidpriemci-zmozhut-otrimati-do-30-tisyach-griven-dopomogi-vid-derzhavi-na-energoobladnannya"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/pidprijemci-mozut-otrimati-kosti-na-energoobladnannia"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-koretskyy-biznes-dopomoha/33907945.html"
+        },
+        {
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/chernivtsi_news/367405-pidpryiemci-zmozhut-otrymaty-do-30-tysiach-gryven-cherez-diu-na-shcho-dadut-groshi.html"
+        },
+        {
+          "name": "Нове життя",
+          "url": "https://novezittya.com.ua/dopomoha-biznesu-enerhoobladnannia-diia"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/news/suspilstvo/malij-biznes-na-harkivsini-zmoze-otrimati-do-30-tisac-griven-cerez-diu-na-energoobladnanna.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/malyj-biznes-zmozhe-otrymaty-do-30-000-grn-na-energoobladnannya-koretskyj"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/327126-malyi-biznes-zmozhe-otrymaty-diiu-30-tys-zakupivliu-heneratoriv"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-11-30-daily/outro.mp3",
+      "duration_sec": 6.75,
+      "text": [
+        "Це був BRIEF станом на ранок понеділка тридцятого листопада. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
