@@ -1,0 +1,4506 @@
+{
+  "date": "2026-12-01",
+  "status": "approved",
+  "generated_at": "2026-12-01T05:58:18+00:00",
+  "window_end": "2026-12-01T05:58:18+00:00",
+  "config_status": "TEST CONFIGURATION — weights and thresholds are not yet approved by the editorial team",
+  "approval_mode": "auto",
+  "pipeline": "brief 0.2 extractive",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "template",
+          "text": "Це BRIEF — добірка новин з перевірених медіа, яким можна довіряти.",
+          "original_text": "Це BRIEF — добірка новин з перевірених медіа, яким можна довіряти.",
+          "speech_text": "Це Бріф — добірка новин з перевірених медіа, яким можна довіряти.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        },
+        {
+          "id": "intro-s2",
+          "kind": "template",
+          "text": "Повний список джерел доступний на сайті BRIEF.",
+          "original_text": "Повний список джерел доступний на сайті BRIEF.",
+          "speech_text": "Повний список джерел доступний на сайті Бріф.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        },
+        {
+          "id": "intro-s3",
+          "kind": "template",
+          "text": "Випуск за перше грудня.",
+          "original_text": "Випуск за перше грудня.",
+          "speech_text": "Випуск за перше грудня.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ]
+    },
+    {
+      "id": "national-heading",
+      "kind": "heading",
+      "block": "national",
+      "sentences": [
+        {
+          "id": "national-heading-s1",
+          "kind": "template",
+          "text": "Новини України.",
+          "original_text": "Новини України.",
+          "speech_text": "Новини України.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ]
+    },
+    {
+      "id": "national-c-0138f800ae71639c",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 1,
+      "cluster_id": "c-0138f800ae71639c",
+      "title": "Окупанти вдарили по багатоповерхівці у Запоріжжі, є жертва та поранені",
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "zaporizhzhia"
+      ],
+      "score": 0.7979,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 1.0,
+        "casualties": 0.473,
+        "confirmations": 0.902,
+        "public_significance": 1.0,
+        "reach": 0.4,
+        "recency": 0.978,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 9,
+      "coverage": 24,
+      "must_include": true,
+      "sentences": [
+        {
+          "id": "c-0138f800ae71639c-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі.",
+          "text": "Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі.",
+          "original_text": "Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі.",
+          "speech_text": "Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі.",
+          "speech_warnings": [],
+          "from_item": "3660aa52734838d9",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "3660aa52734838d9",
+                "c36ff84fdf71aa45"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Запоріжжі",
+              "found_in": [
+                "21aea4dd83399a5a",
+                "7c809a997f593f9d",
+                "856e32d4b494bbae",
+                "73b20e579bc86bd7",
+                "201fd6e08055e805",
+                "9d0f9cbb7e0f5d57",
+                "3660aa52734838d9",
+                "0138f800ae71639c",
+                "c36ff84fdf71aa45",
+                "2e489cd88ef6f661"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "3660aa52734838d9",
+                "c36ff84fdf71aa45"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-0138f800ae71639c-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Внаслідок атаки загинув чоловік, ще двоє жінок отримали поранення.",
+          "text": "Внаслідок атаки загинув чоловік, ще двоє жінок отримали поранення.",
+          "original_text": "Внаслідок атаки загинув чоловік, ще двоє жінок отримали поранення.",
+          "speech_text": "Внаслідок атаки загинув чоловік, ще двоє жінок отримали поранення.",
+          "speech_warnings": [],
+          "from_item": "3660aa52734838d9",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [
+            "загин",
+            "поранен",
+            "атак"
+          ],
+          "reasons": [
+            "чутлива тема (загин, поранен, атак); незалежних джерел: 9"
+          ],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "21aea4dd83399a5a",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244822.html",
+          "title": "Російський удар по Запоріжжю вбив чоловіка, ще дві жінки поранені – ОВА",
+          "published_at": "2026-12-01T03:43:21+00:00"
+        },
+        {
+          "item_id": "7c809a997f593f9d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4190253-rosiani-vdarili-po-budinku-v-zaporizzi-zaginuv-colovik-dvi-zinki-poraneni.html",
+          "title": "Росіяни вдарили по будинку в Запоріжжі: загинув чоловік, дві жінки поранені",
+          "published_at": "2026-12-01T03:45:00+00:00"
+        },
+        {
+          "item_id": "856e32d4b494bbae",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/01/784953_rosiyani_vdarili_budinku.html",
+          "title": "Росіяни вдарили по будинку в Запоріжжі. Загинула людина, двоє поранені",
+          "published_at": "2026-12-01T03:55:00+00:00"
+        },
+        {
+          "item_id": "73b20e579bc86bd7",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/01/8065438",
+          "title": "Армія РФ атакувала будинок у Запоріжжі: загинув чоловік, дві жінки поранені",
+          "published_at": "2026-12-01T04:07:00+00:00"
+        },
+        {
+          "item_id": "201fd6e08055e805",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rf-urantsi-atakuvala-budinok-u-zaporizhzhi-zahinuv-cholovik-odna-z-poranenikh-u-tjazhkomu-stani.html",
+          "title": "РФ уранці атакувала будинок у Запоріжжі: загинув чоловік, одна з поранених у тяжкому стані",
+          "published_at": "2026-12-01T04:16:00+00:00"
+        },
+        {
+          "item_id": "9d0f9cbb7e0f5d57",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhya-odesa-ataka-rf/33908929.html",
+          "title": "Сили РФ атакували Одесу і Запоріжжі, є загиблий та поранені – влада",
+          "published_at": "2026-12-01T04:23:52+00:00"
+        },
+        {
+          "item_id": "3660aa52734838d9",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/01/novyna/suspilstvo/okupanty-vdaryly-po-bahatopoverxivczi-zaporizhzhi-ye-zhertva-ta-poraneni",
+          "title": "Окупанти вдарили по багатоповерхівці у Запоріжжі, є жертва та поранені",
+          "published_at": "2026-12-01T04:38:26+00:00"
+        },
+        {
+          "item_id": "0138f800ae71639c",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/01/u-zaporizhzhi-rosijskyj-udar-zrujnuvav-chastynu-trypoverhivky-foto",
+          "title": "У Запоріжжі російський удар зруйнував частину триповерхівки (ФОТО)",
+          "published_at": "2026-12-01T05:30:14+00:00"
+        },
+        {
+          "item_id": "c36ff84fdf71aa45",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-u-voznesenivskomu-rayoni-zruynovano-budinok-ye-zagibliy-ta-poraneni-50663971.html",
+          "title": "Росіяни вдарили КАБом по триповерхівці у Запоріжжі: будинок зруйновано, загинув чоловік, є поранені",
+          "published_at": "2026-12-01T05:39:00+00:00"
+        },
+        {
+          "item_id": "41188d6c84fef331",
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/atakuvaly-shist-raioniv-dniprovshchyny-30-lystopada",
+          "title": "Шестеро поранених, серед них діти: російські війська атакували шість районів Дніпровщини",
+          "published_at": "2026-11-30T16:41:04+00:00",
+          "related": true
+        },
+        {
+          "item_id": "2e489cd88ef6f661",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/30/na-zaporizhzhi-rosiyskyy-dron-atakuvav-selo-bilenke",
+          "title": "На Запоріжжі російський дрон атакував село Біленьке",
+          "published_at": "2026-11-30T19:43:21+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-03cb1c68cf8815d0",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 2,
+      "cluster_id": "c-03cb1c68cf8815d0",
+      "title": "Війська РФ вдарили дроном на межі Салтівського і Київського районів Харкова: 5 постраждалих",
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kharkiv",
+        "kyiv"
+      ],
+      "score": 0.7964,
+      "score_breakdown": {
+        "impact": 0.895,
+        "rarity": 0.5,
+        "casualties": 0.506,
+        "confirmations": 0.881,
+        "public_significance": 1.0,
+        "reach": 0.7,
+        "recency": 0.517,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 9,
+      "coverage": 18,
+      "must_include": true,
+      "sentences": [
+        {
+          "id": "c-03cb1c68cf8815d0-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Війська РФ завдали чергового удару дроном на межі Салтівського і Київського районів Харкова, відомо про п’ятьох постраждалих.",
+          "text": "Війська РФ завдали чергового удару дроном на межі Салтівського і Київського районів Харкова, відомо про п’ятьох постраждалих.",
+          "original_text": "Війська РФ завдали чергового удару дроном на межі Салтівського і Київського районів Харкова, відомо про п’ятьох постраждалих.",
+          "speech_text": "Війська ер-еф завдали чергового удару дроном на межі Салтівського і Київського районів Харкова, відомо про п’ятьох постраждалих.",
+          "speech_warnings": [],
+          "from_item": "0cce7287c5f5763b",
+          "claims": [
+            {
+              "type": "name",
+              "value": "РФ",
+              "found_in": [
+                "424549cf0e2eea36",
+                "060beaf7f81848b0",
+                "0cce7287c5f5763b"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Салтівського",
+              "found_in": [
+                "d9c6048499737310",
+                "aa7eff7e112af426",
+                "424549cf0e2eea36",
+                "060beaf7f81848b0",
+                "5d4dfee0084cdcb2",
+                "0cce7287c5f5763b",
+                "5af648901c48fc1f",
+                "03cb1c68cf8815d0",
+                "57bf977767ea592b"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Київського",
+              "found_in": [
+                "d9c6048499737310",
+                "060beaf7f81848b0",
+                "5d4dfee0084cdcb2",
+                "0cce7287c5f5763b",
+                "5af648901c48fc1f",
+                "57bf977767ea592b"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Харкова",
+              "found_in": [
+                "d9c6048499737310",
+                "aa7eff7e112af426",
+                "424549cf0e2eea36",
+                "7ba92be2e06f2763",
+                "060beaf7f81848b0",
+                "f89e12fc9a2deae1",
+                "5d4dfee0084cdcb2",
+                "0cce7287c5f5763b",
+                "5af648901c48fc1f",
+                "03cb1c68cf8815d0",
+                "57bf977767ea592b"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [
+            "постражд",
+            "удар"
+          ],
+          "reasons": [
+            "чутлива тема (постражд, удар); незалежних джерел: 9"
+          ],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "d9c6048499737310",
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosijskij-dron-vdariv-po-parkovczi-supermarketu-v-saltivskomu-rajoni-harkova-ye-postrazhdala",
+          "title": "Росія вдарила по Салтівському та Київському районах Харкова FPV-дронами: постраждав чоловік",
+          "published_at": "2026-11-30T10:22:48+00:00"
+        },
+        {
+          "item_id": "aa7eff7e112af426",
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/povtornij-udar-po-harkovu-30-listopada-pozeza-avtomobiliv.html",
+          "title": "Росіяни повторно атакували Харків: загорілися два автомобілі (оновлено)",
+          "published_at": "2026-11-30T11:22:00+00:00"
+        },
+        {
+          "item_id": "424549cf0e2eea36",
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/dron-rf-vdaryv-po-parkovtsi-u-saltivskomu-rayoni-kharkova-ie-postrazhdalyy",
+          "title": "Дрон рф вдарив по парковці у Салтівському районі Харкова: є постраждалі",
+          "published_at": "2026-11-30T12:17:34+00:00"
+        },
+        {
+          "item_id": "7ba92be2e06f2763",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rf-atakuvala-v-kharkovi-supermarkety-y-zupynku",
+          "title": "За три години росіяни атакували в Харкові два супермаркети й зупинку",
+          "published_at": "2026-11-30T12:44:05+00:00"
+        },
+        {
+          "item_id": "060beaf7f81848b0",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kharkiv-balakliya-ataky-rf-postrazhdali/33908492.html",
+          "title": "Армія РФ вдарила по Балаклії і продовжує атаки по Харкову, є постраждалі – влада",
+          "published_at": "2026-11-30T12:57:35+00:00"
+        },
+        {
+          "item_id": "f89e12fc9a2deae1",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/30/784840_rosiyani_atakuvali_tri_rayoni.html",
+          "title": "Росіяни атакували три райони Харкова, є постраждалі (оновлено)",
+          "published_at": "2026-11-30T13:26:00+00:00"
+        },
+        {
+          "item_id": "5d4dfee0084cdcb2",
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosiyani-prodovzhuyut-atakuvati-harkiv-dronami-postrazhdali-shonajmenshe-shist-lyudej",
+          "title": "Росіяни продовжують атакувати Харків дронами: постраждали щонайменше шість людей",
+          "published_at": "2026-11-30T13:51:00+00:00"
+        },
+        {
+          "item_id": "0cce7287c5f5763b",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/30/viyska-rf-vdaryly-dronom-na-mezhi-saltivskoho-i-kyivskoho-rayoniv-kharkova-5-postrazhdalykh",
+          "title": "Війська РФ вдарили дроном на межі Салтівського і Київського районів Харкова: 5 постраждалих",
+          "published_at": "2026-11-30T15:55:35+00:00"
+        },
+        {
+          "item_id": "5af648901c48fc1f",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/13-raziv-rosiiany-atakuvaly-kharkiv-za-den-naslidky",
+          "title": "13 разів росіяни атакували Харків за день: наслідки",
+          "published_at": "2026-11-30T17:33:29+00:00"
+        },
+        {
+          "item_id": "03cb1c68cf8815d0",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4190198-rosiani-pocilili-dronom-u-devatipoverhivku-v-saltivskomu-rajoni-harkova.html",
+          "title": "Росіяни поцілили дроном у девʼятиповерхівку в Салтівському районі Харкова",
+          "published_at": "2026-11-30T19:02:00+00:00"
+        },
+        {
+          "item_id": "0daaad7d96b80ca2",
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosijskij-udar-po-civilnomu-pidpriyemstvu-v-chuguyevi-zaginuv-63-richnij-cholovik-ye-poraneni",
+          "title": "Російський удар по цивільному підприємству в Чугуєві: загинув 63-річний чоловік, є поранені",
+          "published_at": "2026-11-30T20:28:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "57bf977767ea592b",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/11/30/minimum-13-udariv-7-postrazhdalih-sinyegubov-pro-ataki-na-harkiv-30-listopada",
+          "title": "Мінімум 13 ударів, 7 постраждалих: Синєгубов про атаки на Харків 30 листопада",
+          "published_at": "2026-11-30T18:05:14+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-00f42992355f8595",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 3,
+      "cluster_id": "c-00f42992355f8595",
+      "title": "На Львівщині 19 людей застрягли на гірськолижному підйомнику через відключення світла",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "lviv"
+      ],
+      "score": 0.7469,
+      "score_breakdown": {
+        "impact": 0.888,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.632,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.969,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 4,
+      "coverage": 6,
+      "must_include": true,
+      "sentences": [
+        {
+          "id": "c-00f42992355f8595-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "На гірськолижному курорті «Плай» на Львівщині через відключення електроенергії зупинилася канатна дорога.",
+          "text": "На гірськолижному курорті «Плай» на Львівщині через відключення електроенергії зупинилася канатна дорога.",
+          "original_text": "На гірськолижному курорті «Плай» на Львівщині через відключення електроенергії зупинилася канатна дорога.",
+          "speech_text": "На гірськолижному курорті «Плай» на Львівщині через відключення електроенергії зупинилася канатна дорога.",
+          "speech_warnings": [],
+          "from_item": "a4df28e1c6ef8bdb",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Плай",
+              "found_in": [
+                "a4df28e1c6ef8bdb",
+                "6fa6ebdcc04eda09",
+                "00f42992355f8595"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Львівщині",
+              "found_in": [
+                "056e24d7cf31bbb1",
+                "a4df28e1c6ef8bdb",
+                "6fa6ebdcc04eda09",
+                "00f42992355f8595",
+                "f68a2db4caa8cecf"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-00f42992355f8595-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "З підйомника евакуювали 19 людей, ніхто не постраждав.",
+          "text": "З підйомника евакуювали 19 людей, ніхто не постраждав.",
+          "original_text": "З підйомника евакуювали 19 людей, ніхто не постраждав.",
+          "speech_text": "З підйомника евакуювали 19 людей, ніхто не постраждав.",
+          "speech_warnings": [],
+          "from_item": "a4df28e1c6ef8bdb",
+          "claims": [
+            {
+              "type": "number",
+              "value": "19",
+              "found_in": [
+                "056e24d7cf31bbb1",
+                "a4df28e1c6ef8bdb",
+                "6fa6ebdcc04eda09",
+                "00f42992355f8595"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [
+            "постражд"
+          ],
+          "reasons": [
+            "чутлива тема (постражд); незалежних джерел: 4"
+          ],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "056e24d7cf31bbb1",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/30/784797_ryatuvalniki_evakuyuvali_19.html",
+          "title": "Рятувальники евакуювали 19 людей із крісельного підйомника на Львівщині",
+          "published_at": "2026-11-30T10:12:00+00:00"
+        },
+        {
+          "item_id": "a4df28e1c6ef8bdb",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/30/novyna/suspilstvo/lvivshhyni-19-lyudej-zastryahly-hirskolyzhnomu-pidjomnyku-cherez-vidklyuchennya-svitla",
+          "title": "На Львівщині 19 людей застрягли на гірськолижному підйомнику через відключення світла",
+          "published_at": "2026-11-30T10:41:44+00:00"
+        },
+        {
+          "item_id": "6fa6ebdcc04eda09",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14369-u-karpatakh-cherez-vidklyuchennya-elektroenerhiyi-zupynyvsya-pidyomnyk-iz-lyudmy",
+          "title": "Підйомник з людьми зупинився через відключення світла на курорті на Львівщині",
+          "published_at": "2026-11-30T10:54:27+00:00"
+        },
+        {
+          "item_id": "00f42992355f8595",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/incidents/327182-lvivshchyni-19-liudei-zastriahly-pidiomnyku-evakuiuvaly-riatuvalnyky",
+          "title": "На Львівщині 19 людей застрягли на підйомнику — їх евакуювали рятувальники",
+          "published_at": "2026-11-30T17:36:00+00:00"
+        },
+        {
+          "item_id": "f5bc9ad75bb5b545",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14415-hrafik-vidklyuchennya-svitla-u-lvovi-ta-oblasti-na-sohodni",
+          "title": "Графік відключення світла у Львові та області на сьогодні",
+          "published_at": "2026-12-01T05:31:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f68a2db4caa8cecf",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14362-mayzhe-10-tysyach-lyudey-zakhvorily-na-hryp-ta-hrvi-na-lvivshchyni--yaki-vaktsyny-dostupni-ta-skilky-vony-koshtuyut",
+          "title": "Майже 10 тисяч людей захворіли на грип та ГРВІ на Львівщині : які вакцини доступні та скільки вони коштують",
+          "published_at": "2026-11-30T09:33:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-6a2d831736fc2f79",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 4,
+      "cluster_id": "c-6a2d831736fc2f79",
+      "title": "Армія РФ минулої доби вбила одного жителя Донеччини",
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "donetsk"
+      ],
+      "score": 0.7259,
+      "score_breakdown": {
+        "impact": 0.968,
+        "rarity": 0.5,
+        "casualties": 0.337,
+        "confirmations": 0.526,
+        "public_significance": 0.7,
+        "reach": 1.0,
+        "recency": 0.501,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 2,
+      "coverage": 5,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-6a2d831736fc2f79-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Російська армія минулої доби, 29 листопада, вбила одного жителя Донецької області.",
+          "text": "Російська армія минулої доби, 29 листопада, вбила одного жителя Донецької області.",
+          "original_text": "Російська армія минулої доби, 29 листопада, вбила одного жителя Донецької області.",
+          "speech_text": "Російська армія минулої доби, 29 листопада, вбила одного жителя Донецької області.",
+          "speech_warnings": [],
+          "from_item": "6a2d831736fc2f79",
+          "claims": [
+            {
+              "type": "number",
+              "value": "29",
+              "found_in": [
+                "6a2d831736fc2f79"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Донецької",
+              "found_in": [
+                "6a2d831736fc2f79",
+                "dc9576b5212f802a"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "6a2d831736fc2f79",
+                "dc9576b5212f802a",
+                "1a0cdc43f194a0f5",
+                "598bbf00d5001603"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "6a2d831736fc2f79",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4189910-armia-rf-minuloi-dobi-vbila-odnogo-zitela-doneccini.html",
+          "title": "Армія РФ минулої доби вбила одного жителя Донеччини",
+          "published_at": "2026-11-30T06:11:00+00:00"
+        },
+        {
+          "item_id": "dc9576b5212f802a",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/409894-armiya-rf-vdaryla-po-energetychnij-infrastrukturi-na-donechchyni-chastyna-zhyteliv-zalyshylas-bez-svitla",
+          "title": "Армія РФ вдарила по енергетичній інфраструктурі на Донеччині: частина жителів залишилась без світла",
+          "published_at": "2026-11-30T14:25:51+00:00"
+        },
+        {
+          "item_id": "1a0cdc43f194a0f5",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/na-okupovanii-chastini-doniechchini-zagharbniki-popieriedili-pro-pierieboyi-z-vodopostachanniam",
+          "title": "На окупованій частині Донеччини загарбники попередили про перебої з водопостачанням",
+          "published_at": "2026-11-30T13:20:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "4a5c9e03cede5c19",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/odin-zaghiblii-i-dvoie-postrazhdalikh-na-doniechchini-za-dobu-vnaslidok-obstriliv-armiyi-rf",
+          "title": "Один загиблий і двоє постраждалих на Донеччині за добу внаслідок обстрілів армії РФ",
+          "published_at": "2026-11-30T09:54:12+00:00",
+          "related": true
+        },
+        {
+          "item_id": "598bbf00d5001603",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/409935-ukrayinska-armiya-prosunulasya-pid-mistom-bilyczke-na-donechchyni-isw",
+          "title": "Українська армія просунулася під містом Білицьке на Донеччині – ISW",
+          "published_at": "2026-11-30T19:59:19+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-ce6a07ab05706014",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 5,
+      "cluster_id": "c-ce6a07ab05706014",
+      "title": "російський ставленик у Каховці зазнав поранень унаслідок дронової атаки",
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kherson"
+      ],
+      "score": 0.657,
+      "score_breakdown": {
+        "impact": 0.741,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.786,
+        "public_significance": 1.0,
+        "reach": 0.4,
+        "recency": 0.49,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 2,
+      "coverage": 12,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-ce6a07ab05706014-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Російський ставленик у Каховці зазнав поранень унаслідок дронової атаки.",
+          "text": "Російський ставленик у Каховці зазнав поранень унаслідок дронової атаки.",
+          "original_text": "Російський ставленик у Каховці зазнав поранень унаслідок дронової атаки.",
+          "speech_text": "Російський ставленик у Каховці зазнав поранень унаслідок дронової атаки.",
+          "speech_warnings": [],
+          "from_item": "e3cfeabe7ef0333d",
+          "claims": [
+            {
+              "type": "name",
+              "value": "Каховці",
+              "found_in": [
+                "e3cfeabe7ef0333d",
+                "ce6a07ab05706014",
+                "0b6eb8c0b0d2f79f"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [
+            "поранен",
+            "атак"
+          ],
+          "reasons": [
+            "чутлива тема (поранен, атак); незалежних джерел: 2"
+          ],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "e3cfeabe7ef0333d",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275280-okupatsiynyy-holova-holova-kakhovky-zaznav-poranen-unaslidok-drotovoyi-ataky",
+          "title": "російський ставленик у Каховці зазнав поранень унаслідок дронової атаки",
+          "published_at": "2026-11-30T17:33:00+00:00"
+        },
+        {
+          "item_id": "ce6a07ab05706014",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/dronova-ataka-v-okupovanii-kakhovtsi-ghauliaitier-mista-pavlo-filipchuk-zaznav-tiazhkikh-poranien-i-pieriebuvaie-v-rieanimatsiyi",
+          "title": "Дронова атака в окупованій Каховці: гауляйтер міста Павло Філіпчук зазнав тяжких поранень і перебуває в реанімації",
+          "published_at": "2026-11-30T18:47:03+00:00"
+        },
+        {
+          "item_id": "0b6eb8c0b0d2f79f",
+          "name": "Інтент",
+          "url": "https://intent.press/news/society/2026/kolaborant-filipchuk-distav-tiazhki-poranennia-v-okupovanii-kakhovtsi",
+          "title": "Гауляйтер Каховки Філіпчук потрапив до реанімації після атаки дрона",
+          "published_at": "2026-11-30T19:41:42+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-bfe8869f553adad0",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 6,
+      "cluster_id": "c-bfe8869f553adad0",
+      "title": "Після ударів по кораблях у порту Лівії від Росії пішли «певні сигнали» - керівник ОП",
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [],
+      "score": 0.6511,
+      "score_breakdown": {
+        "impact": 0.547,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.575,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.986,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 7,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-bfe8869f553adad0-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Керівник Офісу Президента Кирило Буданов заявив, що Росія не змінила свою позицію стосовно енергетичного перемир’я після ударів по її кораблях у порту Лівії, але з боку росіян «є певні сигнали».",
+          "text": "Керівник Офісу Президента Кирило Буданов заявив, що Росія не змінила свою позицію стосовно енергетичного перемир’я після ударів по її кораблях у порту Лівії, але з боку росіян «є певні сигнали».",
+          "original_text": "Керівник Офісу Президента Кирило Буданов заявив, що Росія не змінила свою позицію стосовно енергетичного перемир’я після ударів по її кораблях у порту Лівії, але з боку росіян «є певні сигнали».",
+          "speech_text": "Керівник Офісу Президента Кирило Буданов заявив, що Росія не змінила свою позицію стосовно енергетичного перемир’я після ударів по її кораблях у порту Лівії, але з боку росіян «є певні сигнали».",
+          "speech_warnings": [],
+          "from_item": "bfe8869f553adad0",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "є певні сигнали",
+              "found_in": [
+                "bfe8869f553adad0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Офісу",
+              "found_in": [
+                "bfe8869f553adad0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Президента",
+              "found_in": [
+                "bfe8869f553adad0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Кирило",
+              "found_in": [
+                "bfe8869f553adad0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Буданов",
+              "found_in": [
+                "bfe8869f553adad0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Росія",
+              "found_in": [
+                "bfe8869f553adad0",
+                "b9cb5003b41893b2",
+                "b0f32135de2c5777"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Лівії",
+              "found_in": [
+                "bfe8869f553adad0",
+                "b0f32135de2c5777"
+              ]
+            }
+          ],
+          "status": "needs_review",
+          "sensitive": [
+            "удар"
+          ],
+          "reasons": [
+            "чутлива тема (удар); незалежних джерел: 1"
+          ],
+          "editor_confirmed": true,
+          "confirmed_by": "auto"
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "bfe8869f553adad0",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4190209-pisla-udariv-po-korablah-u-portu-livii-vid-rosii-pisli-pevni-signali-kerivnik-op.html",
+          "title": "Після ударів по кораблях у порту Лівії від Росії пішли «певні сигнали» - керівник ОП",
+          "published_at": "2026-11-30T19:51:00+00:00"
+        },
+        {
+          "item_id": "b9cb5003b41893b2",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/WORLD/rosijske-pidsanktsijne-vantazhne-sudno-mohlo-zatonuti-bilja-berehiv-jehiptu-reuters.html",
+          "title": "Російське підсанкційне вантажне судно могло затонути біля берегів Єгипту — Reuters",
+          "published_at": "2026-12-01T05:46:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "b0f32135de2c5777",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4190214-ukraina-povazae-suverenitet-livii-ale-korabli-rf-zi-zbroeu-e-zakonnimi-cilami-zelenskij.html",
+          "title": "Україна поважає суверенітет Лівії, але кораблі РФ зі зброєю є законними цілями - Зеленський",
+          "published_at": "2026-11-30T20:17:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-31e2eaa51acd90a8",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 7,
+      "cluster_id": "c-31e2eaa51acd90a8",
+      "title": "«Океан Ельзи», УП, книгарня «Є»: Мінкульт скасував статус критичності для 19 організацій",
+      "topics": [
+        "Бізнес",
+        "Культура"
+      ],
+      "regions": [
+        "cherkasy"
+      ],
+      "score": 0.6281,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 1.0,
+        "casualties": 0.0,
+        "confirmations": 0.97,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.682,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 10,
+      "coverage": 19,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-31e2eaa51acd90a8-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій.",
+          "text": "Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій.",
+          "original_text": "Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій.",
+          "speech_text": "Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій.",
+          "speech_warnings": [],
+          "from_item": "9adbc5d235a885c2",
+          "claims": [
+            {
+              "type": "number",
+              "value": "19",
+              "found_in": [
+                "9adbc5d235a885c2",
+                "8070b9a403be1218",
+                "656c71406b858e27",
+                "a3434f82a1d31675",
+                "b5574f20b5f8935c",
+                "31e2eaa51acd90a8"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-31e2eaa51acd90a8-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап».",
+          "text": "Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап».",
+          "original_text": "Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап».",
+          "speech_text": "Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап».",
+          "speech_warnings": [],
+          "from_item": "9adbc5d235a885c2",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Океан Ельзи",
+              "found_in": [
+                "51337b06ccdaa26e",
+                "9adbc5d235a885c2",
+                "a3434f82a1d31675",
+                "31e2eaa51acd90a8",
+                "fd7cda6d78f0c495",
+                "3724901bab04acdd"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "Бумбокс",
+              "found_in": [
+                "51337b06ccdaa26e",
+                "9adbc5d235a885c2",
+                "656c71406b858e27",
+                "a3434f82a1d31675",
+                "b5574f20b5f8935c",
+                "71a25b191c771120",
+                "31e2eaa51acd90a8"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "Українська правда",
+              "found_in": [
+                "51337b06ccdaa26e",
+                "9adbc5d235a885c2",
+                "8070b9a403be1218",
+                "a3434f82a1d31675",
+                "b5574f20b5f8935c"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "Підпільний стендап",
+              "found_in": [
+                "9adbc5d235a885c2",
+                "a3434f82a1d31675"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Ельзи",
+              "found_in": [
+                "51337b06ccdaa26e",
+                "9adbc5d235a885c2",
+                "a3434f82a1d31675",
+                "31e2eaa51acd90a8",
+                "fd7cda6d78f0c495",
+                "3724901bab04acdd"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Українська",
+              "found_in": [
+                "51337b06ccdaa26e",
+                "9adbc5d235a885c2",
+                "8070b9a403be1218",
+                "656c71406b858e27",
+                "a3434f82a1d31675",
+                "b5574f20b5f8935c",
+                "71a25b191c771120"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "серед",
+              "found_in": [
+                "9adbc5d235a885c2",
+                "8070b9a403be1218",
+                "a3434f82a1d31675",
+                "b5574f20b5f8935c",
+                "31e2eaa51acd90a8",
+                "fd7cda6d78f0c495"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "51337b06ccdaa26e",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/275231-u-spysku-ukrayinska-pravda-nv-bumboks-ta-okean-elzy-minkult-skasuvav-status-krytychnosti-dlia-19-pidpryyemstv",
+          "title": "Мінкульт скасував статус критичності для «Української правди», NV та юросіб, пов’язаних із гуртами «Бумбокс» та «Океан Ельзи»",
+          "published_at": "2026-11-30T08:50:00+00:00"
+        },
+        {
+          "item_id": "9adbc5d235a885c2",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/30/novyna/polityka/okean-elzy-up-knyharnya-ye-minkult-skasuvav-status-krytychnosti-19-orhanizaczij",
+          "title": "«Океан Ельзи», УП, книгарня «Є»: Мінкульт скасував статус критичності для 19 організацій",
+          "published_at": "2026-11-30T09:22:47+00:00"
+        },
+        {
+          "item_id": "8070b9a403be1218",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132133-minkult-pozbaviv-statusu-kritichno-vazhlivih-19-pidpriyemstv-i-organizaciy-sered-nih-ukrajinska-pravda-nv-ta-knigarnya-ye",
+          "title": "Мінкультури позбавило статусу критично важливих 19 підприємств і організацій. Серед них — «Українська правда», NV та «Книгарня “Є ”»",
+          "published_at": "2026-11-30T09:42:18+00:00"
+        },
+        {
+          "item_id": "656c71406b858e27",
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/gurtu-cherkashhanina-andriya-xlivnyuka-bumboks-skasuvali-status-kritichnosti",
+          "title": "Гурту черкащанина Андрія Хливнюка «Бумбокс» скасували статус критичності",
+          "published_at": "2026-11-30T09:48:52+00:00"
+        },
+        {
+          "item_id": "a3434f82a1d31675",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14365-minkult-skasuvav-status-krytychnosti-ukrayinskiy-pravdi-nv-ta-hurtam-okean-elzy-i-bumboks",
+          "title": "Мінкульт скасував статус критичності \"Українській правді\", NV та гуртам \"Океан Ельзи\" і \"Бумбокс\"",
+          "published_at": "2026-11-30T09:50:00+00:00"
+        },
+        {
+          "item_id": "b5574f20b5f8935c",
+          "name": "AIN.UA",
+          "url": "https://ain.ua/2026/11/30/up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu",
+          "title": "УП, NV, гурти «Бумбокс» і «Друга Ріка», втратили статус критично важливих: чому",
+          "published_at": "2026-11-30T12:06:25+00:00"
+        },
+        {
+          "item_id": "71a25b191c771120",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/minkultury-skasuvalo-status-krytychnosti-dlia-up-nv-i-hurtiv-bezobmezhen-bumboks-ta-inshykh",
+          "title": "Мінкультури скасувало статус критичності для «УП», «NV» і гуртів «Безобмежень», «Бумбокс» та інших",
+          "published_at": "2026-11-30T13:30:49+00:00"
+        },
+        {
+          "item_id": "31e2eaa51acd90a8",
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/minkult-pozbavyv-broniuvannia-19-media-ta-kulturnykh-orhanizatsiy-sered-nykh-okean-elzy-y-bumboks",
+          "title": "Мінкульт позбавив бронювання 19 медіа та культурних організацій: серед них «Океан Ельзи» й «Бумбокс»",
+          "published_at": "2026-11-30T13:33:54+00:00"
+        },
+        {
+          "item_id": "fd7cda6d78f0c495",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-culture/4190204-minkult-povernuv-status-kriticnosti-gurtu-okean-elzi-ta-se-sesti-pidpriemstvam-berezna.html",
+          "title": "Мінкульт повернув статус критичності гурту «Океан Ельзи» та ще шести підприємствам - Бережна",
+          "published_at": "2026-11-30T19:27:31+00:00"
+        },
+        {
+          "item_id": "3724901bab04acdd",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/okeanu-elzi-pohodili-povernennja-statusu-kritichnosti-shcho-vidomo-pro-inshi-hurti-ta-media.html",
+          "title": "«Океану Ельзи» погодили повернення статусу критичності: що відомо про інші гурти та медіа",
+          "published_at": "2026-12-01T00:27:00+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "national-c-0704fe221ecd589c",
+      "kind": "story",
+      "block": "national",
+      "region": null,
+      "rank": 8,
+      "cluster_id": "c-0704fe221ecd589c",
+      "title": "Генштаб підтвердив удар по аеродрому «Єйськ»",
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "score": 0.5528,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 1.0,
+        "casualties": 0.0,
+        "confirmations": 0.977,
+        "public_significance": 0.7,
+        "reach": 0.4,
+        "recency": 0.947,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 11,
+      "coverage": 19,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-0704fe221ecd589c-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "29-го та в ніч на 30 листопада Сили оборони вдарили по аеродрому «Єйськ» у Краснодарському краї рф.",
+          "text": "29-го та в ніч на 30 листопада Сили оборони вдарили по аеродрому «Єйськ» у Краснодарському краї рф.",
+          "original_text": "29-го та в ніч на 30 листопада Сили оборони вдарили по аеродрому «Єйськ» у Краснодарському краї рф.",
+          "speech_text": "29-го та в ніч на 30 листопада Сили оборони вдарили по аеродрому «Єйськ» у Краснодарському краї рф.",
+          "speech_warnings": [],
+          "from_item": "8872402b622d2ff0",
+          "claims": [
+            {
+              "type": "number",
+              "value": "29",
+              "found_in": [
+                "a5e07143aab7531c",
+                "8872402b622d2ff0",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            },
+            {
+              "type": "number",
+              "value": "30",
+              "found_in": [
+                "a5e07143aab7531c",
+                "8872402b622d2ff0",
+                "f4361dab58bb4606",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "Єйськ",
+              "found_in": [
+                "a5e07143aab7531c",
+                "6536a5dc6b7428b3",
+                "2ff380dbca25d34a",
+                "cc03a647f4263f92",
+                "57d604704fb455cd",
+                "0704fe221ecd589c",
+                "8872402b622d2ff0",
+                "f4361dab58bb4606",
+                "1d1012171715e86c",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Сили",
+              "found_in": [
+                "a5e07143aab7531c",
+                "6536a5dc6b7428b3",
+                "2ff380dbca25d34a",
+                "57d604704fb455cd",
+                "0704fe221ecd589c",
+                "8872402b622d2ff0",
+                "f4361dab58bb4606",
+                "1d1012171715e86c",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Краснодарському",
+              "found_in": [
+                "a5e07143aab7531c",
+                "0704fe221ecd589c",
+                "8872402b622d2ff0",
+                "f4361dab58bb4606",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "a5e07143aab7531c",
+                "8872402b622d2ff0",
+                "f4361dab58bb4606",
+                "8be312b78563978a",
+                "436c7a8e973e01d0"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-0704fe221ecd589c-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Зафіксовано влучання у ангари та резервуари з пальним.",
+          "text": "Зафіксовано влучання у ангари та резервуари з пальним.",
+          "original_text": "Зафіксовано влучання у ангари та резервуари з пальним.",
+          "speech_text": "Зафіксовано влучання у ангари та резервуари з пальним.",
+          "speech_warnings": [],
+          "from_item": "8872402b622d2ff0",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "a5e07143aab7531c",
+          "name": "Zaholovok.com.ua (Закарпаття. Про головне)",
+          "url": "https://zaholovok.com.ua/cyly-oborony-urazyly-aerodrom-yeysk-henshtab-zsu",
+          "title": "Cили оборони уразили аеродром «Єйськ» – Генштаб ЗСУ",
+          "published_at": "2026-11-30T10:54:10+00:00"
+        },
+        {
+          "item_id": "6536a5dc6b7428b3",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/30/784809_sili_oboroni_urazili_aerodrom.html",
+          "title": "Сили оборони уразили аеродром «Єйськ»",
+          "published_at": "2026-11-30T10:58:00+00:00"
+        },
+        {
+          "item_id": "2ff380dbca25d34a",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132135-sili-oboroni-atakuvali-aerodrom-yeysk-u-rosiji-vluchili-v-angari-rezervuar-iz-palnim-i-zrk-osa",
+          "title": "Сили оборони атакували аеродром «Єйськ» у Росії — влучили в ангари, резервуар із пальним і ЗРК «Оса»",
+          "published_at": "2026-11-30T10:59:38+00:00"
+        },
+        {
+          "item_id": "cc03a647f4263f92",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-viyskovyy-aerodrom-udar-krasnodarskyy-kray-rf-/33908427.html",
+          "title": "Генштаб ЗСУ заявив про ураження аеродрому «Єйськ», який РФ використовує для ударів по Україні",
+          "published_at": "2026-11-30T11:22:18+00:00"
+        },
+        {
+          "item_id": "57d604704fb455cd",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120253-ukrayinski-oboronci-atakuvali-aerodrom-jeisk-u-krasnodarskomu-krayi",
+          "title": "Сили оборони уразили аеродром «Єйськ» у Росії",
+          "published_at": "2026-11-30T11:23:00+00:00"
+        },
+        {
+          "item_id": "0704fe221ecd589c",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/zsu-atakuvali-viiskovii-aierodrom-u-krasnodarskomu-krayi-ta-prikurili-komplieks-ppo-iakii-iogho-okhoroniav",
+          "title": "ЗСУ атакували військовий аеродром у Краснодарському краї та \"прикурили\" комплекс ППО, який його охороняв",
+          "published_at": "2026-11-30T11:50:02+00:00"
+        },
+        {
+          "item_id": "8872402b622d2ff0",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/30/novyna/bezpeka/henshtab-pidtverdyv-udar-po-aerodromu-yejsk",
+          "title": "Генштаб підтвердив удар по аеродрому «Єйськ»",
+          "published_at": "2026-11-30T11:53:07+00:00"
+        },
+        {
+          "item_id": "f4361dab58bb4606",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/syly-oborony-urazyly-angary-rezervuar-iz-palnym-na-aerodromi-okupantiv",
+          "title": "Сили оборони уразили ангари, резервуар із пальним на аеродромі окупантів",
+          "published_at": "2026-11-30T12:35:17+00:00"
+        },
+        {
+          "item_id": "1d1012171715e86c",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275248-syly-oborony-urazyly-aerodrom-yeysk-u-rosiyi-pid-udarom-buly-anhary-palne-ta-zrk",
+          "title": "Сили оборони уразили аеродром «Єйськ» у росії. Під ударом були ангари, пальне та ЗРК",
+          "published_at": "2026-11-30T13:00:00+00:00"
+        },
+        {
+          "item_id": "8be312b78563978a",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/30/u-krasnodarskomu-krai-rf-syly-oborony-atakuvaly-aerodrom-yeysk",
+          "title": "У Краснодарському краї РФ Сили оборони атакували аеродром «Єйськ»",
+          "published_at": "2026-11-30T13:33:26+00:00"
+        },
+        {
+          "item_id": "436c7a8e973e01d0",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/409911-zsu-urazyly-aerodrom-yejsk-ta-systemu-ppo-osa-u-krasnodarskomu-krayi",
+          "title": "ЗСУ уразили аеродром «Єйськ» та систему ППО «Оса» у Краснодарському краї",
+          "published_at": "2026-11-30T15:41:21+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "reminder",
+      "kind": "reminder",
+      "block": "reminder",
+      "sentences": [
+        {
+          "id": "reminder-s1",
+          "kind": "template",
+          "text": "Нагадуємо: ви слухаєте BRIEF — новини з перевірених медіа.",
+          "original_text": "Нагадуємо: ви слухаєте BRIEF — новини з перевірених медіа.",
+          "speech_text": "Нагадуємо: ви слухаєте Бріф — новини з перевірених медіа.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        },
+        {
+          "id": "reminder-s2",
+          "kind": "template",
+          "text": "Посилання на всі джерела — на сайті BRIEF.",
+          "original_text": "Посилання на всі джерела — на сайті BRIEF.",
+          "speech_text": "Посилання на всі джерела — на сайті Бріф.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        },
+        {
+          "id": "reminder-s3",
+          "kind": "template",
+          "text": "Там само можна обрати теми й регіон — і випуск підлаштується під вас.",
+          "original_text": "Там само можна обрати теми й регіон — і випуск підлаштується під вас.",
+          "speech_text": "Там само можна обрати теми й регіон — і випуск підлаштується під вас.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "kind": "transition",
+      "block": "transition",
+      "sentences": [],
+      "sound": "bumper"
+    },
+    {
+      "id": "regional-heading",
+      "kind": "heading",
+      "block": "regional",
+      "sentences": [
+        {
+          "id": "regional-heading-s1",
+          "kind": "template",
+          "text": "А тепер — новини регіонів.",
+          "original_text": "А тепер — новини регіонів.",
+          "speech_text": "А тепер — новини регіонів.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ]
+    },
+    {
+      "id": "regional-c-b44bf0a573292eef",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 1,
+      "cluster_id": "c-b44bf0a573292eef",
+      "title": "Відключення світла охопили низку районів окупованого Криму, а у Севастополі будинки отримують електроенергію лише на годину",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "crimea"
+      ],
+      "score": 0.71,
+      "score_breakdown": {
+        "impact": 0.882,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.734,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.453,
+        "geographic_relevance": 0.4,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 12,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-b44bf0a573292eef-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "На території тимчасово окупованого Кримського півострова 30 листопада знову запровадили обмеження електропостачання.",
+          "text": "На території тимчасово окупованого Кримського півострова 30 листопада знову запровадили обмеження електропостачання.",
+          "original_text": "На території тимчасово окупованого Кримського півострова 30 листопада знову запровадили обмеження електропостачання.",
+          "speech_text": "На території тимчасово окупованого Кримського півострова 30 листопада знову запровадили обмеження електропостачання.",
+          "speech_warnings": [],
+          "from_item": "b44bf0a573292eef",
+          "claims": [
+            {
+              "type": "number",
+              "value": "30",
+              "found_in": [
+                "b44bf0a573292eef"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Кримського",
+              "found_in": [
+                "b44bf0a573292eef",
+                "d8b1cd57abe780b2"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "b44bf0a573292eef"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-b44bf0a573292eef-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Згідно з даними окупаційного «Крименерго», відключення охопили населені пункти низки районів та 10 міст півострова.",
+          "text": "Згідно з даними окупаційного «Крименерго», відключення охопили населені пункти низки районів та 10 міст півострова.",
+          "original_text": "Згідно з даними окупаційного «Крименерго», відключення охопили населені пункти низки районів та 10 міст півострова.",
+          "speech_text": "Згідно з даними окупаційного «Крименерго», відключення охопили населені пункти низки районів та 10 міст півострова.",
+          "speech_warnings": [],
+          "from_item": "b44bf0a573292eef",
+          "claims": [
+            {
+              "type": "number",
+              "value": "10",
+              "found_in": [
+                "b44bf0a573292eef"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "Крименерго",
+              "found_in": [
+                "b44bf0a573292eef"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "b44bf0a573292eef",
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/2a087e14-99f4-4a1f-a532-eba5a82135a1",
+          "title": "Відключення світла охопили низку районів окупованого Криму, а у Севастополі будинки отримують електроенергію лише на годину",
+          "published_at": "2026-11-30T18:32:00+00:00"
+        },
+        {
+          "item_id": "eb9d87221d4c3722",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-rosia-vyvezennia-ukrainskykh-ditei/33908567.html",
+          "title": "До РФ й окупованого Криму вивезли понад 38 тисяч українських дітей – дослідження",
+          "published_at": "2026-11-30T14:46:38+00:00",
+          "related": true
+        },
+        {
+          "item_id": "d8b1cd57abe780b2",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/11/30/dylyaver-bekirov",
+          "title": "В окупованому Криму помер музикант Дилявер Бекіров, який відроджував кримськотатарську культуру",
+          "published_at": "2026-11-30T17:46:16+00:00",
+          "related": true
+        },
+        {
+          "item_id": "47f3a9b3a56b5d79",
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/284a2cdd-443a-469f-8230-b2bf9e3af620",
+          "title": "В окупованому Криму за копійки віддають столітні особняки",
+          "published_at": "2026-11-30T11:44:23+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "regional-c-e6ff18c710f2767f",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 2,
+      "cluster_id": "c-e6ff18c710f2767f",
+      "title": "Перший день зими на Харківщині розпочався із погодинних відключень світла",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kharkiv"
+      ],
+      "score": 0.6869,
+      "score_breakdown": {
+        "impact": 0.895,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.475,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.963,
+        "geographic_relevance": 0.4,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 5,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-e6ff18c710f2767f-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Через складну ситуацію в Об’єднаній енергосистемі, що склалася внаслідок російських обстрілів, вранці 1 грудня на...",
+          "text": "Через складну ситуацію в Об’єднаній енергосистемі, що склалася внаслідок російських обстрілів, вранці 1 грудня на...",
+          "original_text": "Через складну ситуацію в Об’єднаній енергосистемі, що склалася внаслідок російських обстрілів, вранці 1 грудня на...",
+          "speech_text": "Через складну ситуацію в Об’єднаній енергосистемі, що склалася внаслідок російських обстрілів, вранці 1 грудня на...",
+          "speech_warnings": [],
+          "from_item": "e6ff18c710f2767f",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "e6ff18c710f2767f",
+                "017fa6e5a185c21c"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Об’єднаній",
+              "found_in": [
+                "e6ff18c710f2767f"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "e6ff18c710f2767f",
+                "017fa6e5a185c21c"
+              ]
+            }
+          ],
+          "status": "needs_review",
+          "sensitive": [
+            "обстріл"
+          ],
+          "reasons": [
+            "чутлива тема (обстріл); незалежних джерел: 1"
+          ],
+          "editor_confirmed": true,
+          "confirmed_by": "auto"
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "e6ff18c710f2767f",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/01/pershij-den-zimi-na-harkivshhini-rozpochavsya-iz-pogodinnih-vidklyuchen-svitla",
+          "title": "Перший день зими на Харківщині розпочався із погодинних відключень світла",
+          "published_at": "2026-12-01T05:25:25+00:00"
+        },
+        {
+          "item_id": "eabbf6da455dca62",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/11/30/avarijni-vidklyuchennya-svitla-rozpochalisya-na-harkivshhini-shho-vidomo-3",
+          "title": "Аварійні відключення світла розпочалися на Харківщині – що відомо",
+          "published_at": "2026-11-30T08:08:03+00:00",
+          "related": true
+        },
+        {
+          "item_id": "017fa6e5a185c21c",
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/yakoyu-bude-pogoda-na-harkivshhini-u-pershij-den-zimi",
+          "title": "Якою буде погода на Харківщині у перший день зими",
+          "published_at": "2026-12-01T03:01:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "147c995a31f6540c",
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/news/suspilstvo/vidklucenna-svitla-u-harkovi-ta-oblasti-30-listopada-grafik-za-cergami.html",
+          "title": "На Харківщині 30 листопада графіки відключення світла діятимуть цілодобово",
+          "published_at": "2026-11-30T06:45:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "regional-c-663145b3cf90e106",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 3,
+      "cluster_id": "c-663145b3cf90e106",
+      "title": "Окупована частина Херсонщини залишилася без світла через “аварію в енергосистемі”",
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "kherson"
+      ],
+      "score": 0.6358,
+      "score_breakdown": {
+        "impact": 0.741,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.68,
+        "public_significance": 0.7,
+        "reach": 1.0,
+        "recency": 0.49,
+        "geographic_relevance": 0.4,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 10,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-663145b3cf90e106-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Окупована частина Херсонщини вчергове залишилася без електропостачання.",
+          "text": "Окупована частина Херсонщини вчергове залишилася без електропостачання.",
+          "original_text": "Окупована частина Херсонщини вчергове залишилася без електропостачання.",
+          "speech_text": "Окупована частина Херсонщини вчергове залишилася без електропостачання.",
+          "speech_warnings": [],
+          "from_item": "663145b3cf90e106",
+          "claims": [
+            {
+              "type": "name",
+              "value": "Херсонщини",
+              "found_in": [
+                "663145b3cf90e106",
+                "0b6eb8c0b0d2f79f",
+                "db7141c0561dbadf"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "663145b3cf90e106",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/okupovana-chastina-hersonschini-zalishilasja-bez-svitla-cherez-avariju-v-energosistemi",
+          "title": "Окупована частина Херсонщини залишилася без світла через “аварію в енергосистемі”",
+          "published_at": "2026-11-30T07:46:19+00:00"
+        },
+        {
+          "item_id": "0b6eb8c0b0d2f79f",
+          "name": "Інтент",
+          "url": "https://intent.press/news/society/2026/kolaborant-filipchuk-distav-tiazhki-poranennia-v-okupovanii-kakhovtsi",
+          "title": "Гауляйтер Каховки Філіпчук потрапив до реанімації після атаки дрона",
+          "published_at": "2026-11-30T19:41:42+00:00",
+          "related": true
+        },
+        {
+          "item_id": "db7141c0561dbadf",
+          "name": "Інтент",
+          "url": "https://intent.press/news/society/2026/okupovana-khersonshchyna-rosiiany-zabyraiut-zhytlo-bez-sudu",
+          "title": "На окупованій Херсонщині росіяни забирають житло без суду",
+          "published_at": "2026-11-30T18:20:23+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "regional-c-506e0e035abab7e9",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 4,
+      "cluster_id": "c-506e0e035abab7e9",
+      "title": "Погодинні вимкнення світла в Запорізькій області: графік на 1 грудня",
+      "topics": [
+        "Економіка",
+        "Суспільство"
+      ],
+      "regions": [
+        "zaporizhzhia"
+      ],
+      "score": 0.6272,
+      "score_breakdown": {
+        "impact": 0.411,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.626,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.986,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 2,
+      "coverage": 7,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-506e0e035abab7e9-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "У Запоріжжі та області 1 грудня світло вимикатимуть за графіками протягом усієї доби: обмеження електропостачання стосуватимуться всіх 12 підчерг.",
+          "text": "У Запоріжжі та області 1 грудня світло вимикатимуть за графіками протягом усієї доби: обмеження електропостачання стосуватимуться всіх 12 підчерг.",
+          "original_text": "У Запоріжжі та області 1 грудня світло вимикатимуть за графіками протягом усієї доби: обмеження електропостачання стосуватимуться всіх 12 підчерг.",
+          "speech_text": "У Запоріжжі та області 1 грудня світло вимикатимуть за графіками протягом усієї доби: обмеження електропостачання стосуватимуться всіх 12 підчерг.",
+          "speech_warnings": [],
+          "from_item": "506e0e035abab7e9",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "506e0e035abab7e9"
+              ]
+            },
+            {
+              "type": "number",
+              "value": "12",
+              "found_in": [
+                "ce79188c9545cb38",
+                "506e0e035abab7e9"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Запоріжжі",
+              "found_in": [
+                "ce79188c9545cb38",
+                "506e0e035abab7e9",
+                "d886dbc3693d8b1d",
+                "35137a1dd215c48f",
+                "58c9b0097fc4d70a"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "506e0e035abab7e9"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "ce79188c9545cb38",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/11/30/408014_u-zaporizhzhi-zminyly-grafiky-vidklyuchen-novi-chergy",
+          "title": "У Запоріжжі змінили графіки відключень: нові черги",
+          "published_at": "2026-11-30T06:00:00+00:00"
+        },
+        {
+          "item_id": "506e0e035abab7e9",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1459540-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-1-grudna-2",
+          "title": "Погодинні вимкнення світла в Запорізькій області: графік на 1 грудня",
+          "published_at": "2026-11-30T18:29:42+00:00"
+        },
+        {
+          "item_id": "d886dbc3693d8b1d",
+          "name": "Відбудова.Запоріжжя",
+          "url": "https://vidbudova.zp.ua/u-kosmichnomu-raioni-zaporizhzhia-vidbuduiut-dvi-bahatopoverkhivky-pislia-udariv-fpv-droniv",
+          "title": "У Космічному районі Запоріжжя відбудують дві багатоповерхівки після ударів FPV-дронів",
+          "published_at": "2026-11-30T12:55:51+00:00",
+          "related": true
+        },
+        {
+          "item_id": "35137a1dd215c48f",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1428935-13-rokiv-za-dopomogu-zsu-okupanti-zasudili-skilnogo-zavgospa-z-tokmackogo-rajonu-zaporizkoi-oblasti",
+          "title": "13 років за допомогу ЗСУ: окупанти засудили шкільного завгоспа з Токмацького району Запорізької області",
+          "published_at": "2026-11-30T16:44:46+00:00",
+          "related": true
+        },
+        {
+          "item_id": "58c9b0097fc4d70a",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/11/30/408121_studenty-zhurnalisty-znu-i-zntu-diznalysya-yak-praczyuye-rosijska-propaganda-na-okupovanij-chastyni-zaporizkoyi-oblasti",
+          "title": "Студенти-журналісти ЗНУ і НУ «Запорізька політехніка» дізналися, як працює російська пропаганда на окупованій частині Запорізької області",
+          "published_at": "2026-11-30T16:13:44+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "regional-c-0f605b59e5843950",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 5,
+      "cluster_id": "c-0f605b59e5843950",
+      "title": "Графіки погодинних вимкнень на Прикарпатті 1 грудня",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "ivano-frankivsk"
+      ],
+      "score": 0.6118,
+      "score_breakdown": {
+        "impact": 0.395,
+        "rarity": 1.0,
+        "casualties": 0.0,
+        "confirmations": 0.594,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.484,
+        "geographic_relevance": 0.4,
+        "novelty": 1.0
+      },
+      "independent_sources": 5,
+      "coverage": 5,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-0f605b59e5843950-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "1 грудня на Прикарпатті будуть застосовуватися графіки погодинних вимкнень для побутових споживачів та графіки обмежень потужності для бізнесу, пише КУРС з посиланням на Прикарпаттяобленерго.",
+          "text": "1 грудня на Прикарпатті будуть застосовуватися графіки погодинних вимкнень для побутових споживачів та графіки обмежень потужності для бізнесу, пише КУРС з посиланням на Прикарпаттяобленерго.",
+          "original_text": "1 грудня на Прикарпатті будуть застосовуватися графіки погодинних вимкнень для побутових споживачів та графіки обмежень потужності для бізнесу, пише КУРС з посиланням на Прикарпаттяобленерго.",
+          "speech_text": "1 грудня на Прикарпатті будуть застосовуватися графіки погодинних вимкнень для побутових споживачів та графіки обмежень потужності для бізнесу, пише КУРС з посиланням на Прикарпаттяобленерго.",
+          "speech_warnings": [
+            "абревіатури: КУРС"
+          ],
+          "from_item": "16fe56747634f800",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "b9d22012474d503c",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Прикарпатті",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "b9d22012474d503c",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "КУРС",
+              "found_in": [
+                "16fe56747634f800"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Прикарпаттяобленерго",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "b9d22012474d503c",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "b9d22012474d503c",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-0f605b59e5843950-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Про актуальний графік на Прикарпатті станом на зараз та можливі зміни у ГПВ дізнавайтеся на сайті https://svitlo.oe.if.ua – кнопка «Графіки вимкнень».",
+          "text": "Про актуальний графік на Прикарпатті станом на зараз та можливі зміни у ГПВ дізнавайтеся на сайті https://svitlo.oe.if.ua – кнопка «Графіки вимкнень».",
+          "original_text": "Про актуальний графік на Прикарпатті станом на зараз та можливі зміни у ГПВ дізнавайтеся на сайті https://svitlo.oe.if.ua – кнопка «Графіки вимкнень».",
+          "speech_text": "Про актуальний графік на Прикарпатті станом на зараз та можливі зміни у ГПВ дізнавайтеся на сайті https://svitlo.oe.if.ua – кнопка «Графіки вимкнень».",
+          "speech_warnings": [
+            "латиниця: https, svitlo.oe.if.ua — додайте до словника вимови",
+            "абревіатури: ГПВ"
+          ],
+          "from_item": "16fe56747634f800",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Графіки вимкнень",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Прикарпатті",
+              "found_in": [
+                "16fe56747634f800",
+                "834fcaa0107b9bb3",
+                "b9d22012474d503c",
+                "0f605b59e5843950",
+                "5307dfff2d71a907"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "ГПВ",
+              "found_in": [
+                "16fe56747634f800",
+                "0f605b59e5843950"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "16fe56747634f800",
+          "name": "Курс",
+          "url": "https://kurs.if.ua/na-prykarpatti-vvely-grafiky-pogodynnyh-vymknen",
+          "title": "Графіки погодинних вимкнень на Прикарпатті 1 грудня",
+          "published_at": "2026-11-30T19:17:00+00:00"
+        },
+        {
+          "item_id": "834fcaa0107b9bb3",
+          "name": "Інформатор Коломия",
+          "url": "https://kl.informator.ua/uk/grafiki-pogodinnih-vimknen-na-1-grudnya-dlya-prikarpattya-onovlyuyetsya",
+          "title": "Графіки погодинних вимкнень на 1 грудня для Прикарпаття. ОНОВЛЮЄТЬСЯ",
+          "published_at": "2026-11-30T19:17:56+00:00"
+        },
+        {
+          "item_id": "b9d22012474d503c",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/11/30/grafiky-pogodynnyh-vidklyuchen-svitla-na-prykarpatti-na-pershe-grudnya",
+          "title": "Графіки погодинних відключень світла на Прикарпатті 1 грудня",
+          "published_at": "2026-11-30T19:19:34+00:00"
+        },
+        {
+          "item_id": "0f605b59e5843950",
+          "name": "Репортер",
+          "url": "https://report.if.ua/socium/na-prykarpatti-1-grudnya-diyatymut-grafiky-vymknen-elektryky",
+          "title": "На Прикарпатті 1 грудня діятимуть графіки вимкнень електрики",
+          "published_at": "2026-11-30T19:23:13+00:00"
+        },
+        {
+          "item_id": "5307dfff2d71a907",
+          "name": "Галка",
+          "url": "https://galka.if.ua/do-9-hodyn-bez-svitla-hrafiky-vidkliuchen-na-prykarpatti-na-1-hrudnia",
+          "title": "До 9 годин без світла: графіки відключень на Прикарпатті на 1 грудня",
+          "published_at": "2026-11-30T19:29:35+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "regional-c-3c7ed67d388b5f52",
+      "kind": "story",
+      "block": "regional",
+      "region": null,
+      "rank": 6,
+      "cluster_id": "c-3c7ed67d388b5f52",
+      "title": "Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції",
+      "topics": [
+        "Суспільство"
+      ],
+      "regions": [
+        "rivne"
+      ],
+      "score": 0.6073,
+      "score_breakdown": {
+        "impact": 0.605,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.41,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.481,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 3,
+      "coverage": 11,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-3c7ed67d388b5f52-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "original_text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "speech_text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "speech_warnings": [],
+          "from_item": "87e066e3ec38b32c",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-3c7ed67d388b5f52-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "original_text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "speech_text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "speech_warnings": [],
+          "from_item": "87e066e3ec38b32c",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Святому Миколаю",
+              "found_in": [
+                "87e066e3ec38b32c",
+                "dd6697a1b2be7aae",
+                "3c7ed67d388b5f52"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Миколаю",
+              "found_in": [
+                "87e066e3ec38b32c",
+                "dd6697a1b2be7aae",
+                "3c7ed67d388b5f52",
+                "754a876e8acbc489",
+                "878e4b6d0f7902b3"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "87e066e3ec38b32c",
+          "name": "Вість",
+          "url": "https://vestgazeta.com.ua/znadobytsya/chas-pysaty-mykolayu-ukrposhta-vidkryla-rizdvyani-poshtovi-rezydencziyi",
+          "title": "Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції",
+          "published_at": "2026-11-30T08:23:16+00:00"
+        },
+        {
+          "item_id": "dd6697a1b2be7aae",
+          "name": "Перша електронна газета",
+          "url": "https://persha.kr.ua/news/life/290303-ukrposhta-pryjmaye-lysty-do-svyatogo-mykolaya-kudy-nadsylaty",
+          "title": "Укрпошта приймає листи до Святого Миколая. Куди надсилати?",
+          "published_at": "2026-11-30T13:09:24+00:00"
+        },
+        {
+          "item_id": "3c7ed67d388b5f52",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/rivne/1459274-rezidencii-svatogo-mikolaa-de-voni-pracuvatimut-u-rivnomu-ta-oblasti",
+          "title": "Резиденції Святого Миколая: де вони працюватимуть у Рівному та області",
+          "published_at": "2026-11-30T14:02:30+00:00"
+        },
+        {
+          "item_id": "754a876e8acbc489",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/327193-mykolaivshchyni-1-hrudnia-deiaki-meshkantsi-budut-svitla-ponad-9-hodyn",
+          "title": "На Миколаївщині 1 грудня деякі жителі будуть без світла понад 9 годин",
+          "published_at": "2026-11-30T19:25:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "878e4b6d0f7902b3",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/327169-mykolaievi-zminyly-rukh-tramvaiv-troleibusiv-vidkliuchennia-svitla",
+          "title": "У Миколаєві змінили рух трамваїв і тролейбусів через відключення світла",
+          "published_at": "2026-11-30T13:42:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-volyn-heading",
+      "kind": "heading",
+      "block": "local:volyn",
+      "sentences": [
+        {
+          "id": "local-volyn-heading-s1",
+          "kind": "template",
+          "text": "А тепер — Волинь.",
+          "original_text": "А тепер — Волинь.",
+          "speech_text": "А тепер — Волинь.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ],
+      "region": "volyn"
+    },
+    {
+      "id": "local-volyn-c-190b5a46f294db99",
+      "kind": "story",
+      "block": "local:volyn",
+      "region": "volyn",
+      "rank": 1,
+      "cluster_id": "c-190b5a46f294db99",
+      "title": "Як вимикатимуть світло на Волині 1 грудня: актуальні графіки",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "volyn"
+      ],
+      "score": 0.5827,
+      "score_breakdown": {
+        "impact": 0.371,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.578,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.488,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 4,
+      "coverage": 5,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-190b5a46f294db99-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "На Волині та в місті Луцьку 1 грудня будуть діяти графіки погодинного відключення світла для побутових споживачів.",
+          "text": "На Волині та в місті Луцьку 1 грудня будуть діяти графіки погодинного відключення світла для побутових споживачів.",
+          "original_text": "На Волині та в місті Луцьку 1 грудня будуть діяти графіки погодинного відключення світла для побутових споживачів.",
+          "speech_text": "На Волині та в місті Луцьку 1 грудня будуть діяти графіки погодинного відключення світла для побутових споживачів.",
+          "speech_warnings": [],
+          "from_item": "190b5a46f294db99",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "c92bb49347ad9623",
+                "190b5a46f294db99",
+                "fe531e75184d9bbf",
+                "78a3cab99d807dcf"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Волині",
+              "found_in": [
+                "976d2ddfb93554fe",
+                "190b5a46f294db99",
+                "fe531e75184d9bbf",
+                "6985093dea9b1c91"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Луцьку",
+              "found_in": [
+                "190b5a46f294db99"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "c92bb49347ad9623",
+                "190b5a46f294db99",
+                "fe531e75184d9bbf",
+                "78a3cab99d807dcf"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-190b5a46f294db99-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Світло вимикатимуть для частини черг.",
+          "text": "Світло вимикатимуть для частини черг.",
+          "original_text": "Світло вимикатимуть для частини черг.",
+          "speech_text": "Світло вимикатимуть для частини черг.",
+          "speech_warnings": [],
+          "from_item": "190b5a46f294db99",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "a22082a52968e066",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4189849-grafiki-vidklucenna-svitla-u-ponedilok-cilodobovo-diatimut-u-castini-oblastej.html",
+          "title": "Графіки відключення світла у понеділок цілодобово діятимуть у частині областей",
+          "published_at": "2026-11-30T06:12:00+00:00"
+        },
+        {
+          "item_id": "976d2ddfb93554fe",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120195-na-volini-30-listopada-diiut-grafiki-vidliucennia-elektroenergiyi",
+          "title": "На Волині 30 листопада діятимуть графіки відключень",
+          "published_at": "2026-11-30T16:48:00+00:00"
+        },
+        {
+          "item_id": "c92bb49347ad9623",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1459522-1-grudna-v-castini-oblastej-ukraini-vimikatimut-svitlo-za-grafikami",
+          "title": "1 грудня в частині областей України вимикатимуть світло за графіками",
+          "published_at": "2026-11-30T17:20:22+00:00"
+        },
+        {
+          "item_id": "190b5a46f294db99",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/lutsk/1459361-ak-vimikatimut-svitlo-na-volini-1-grudna-aktualni-grafiki",
+          "title": "Як вимикатимуть світло на Волині 1 грудня: актуальні графіки",
+          "published_at": "2026-11-30T19:00:42+00:00"
+        },
+        {
+          "item_id": "fe531e75184d9bbf",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120422-na-volini-1-grudnia-diiatimut-grafiki-pogodinnix-vidkliucen-svitla-koli-ne-bude-elektroenergiyi",
+          "title": "На Волині 1 грудня діятимуть графіки погодинних відключень світла: коли не буде електроенергії",
+          "published_at": "2026-11-30T19:36:00+00:00"
+        },
+        {
+          "item_id": "78a3cab99d807dcf",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312919-u-vivtorok-1-grudnya-u-chastini-oblastej-grafiki-vidklyuchen-svitla-diyatimut-cilodobovo",
+          "title": "У вівторок, 1 грудня, у частині областей графіки відключень світла діятимуть цілодобово",
+          "published_at": "2026-11-30T19:37:00+00:00"
+        },
+        {
+          "item_id": "6985093dea9b1c91",
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/zavtra-na-volyni-diyatymut-grafiky-pogodynnogo-vidklyuchennya-elektroenergiyi-28",
+          "title": "Завтра на Волині діятимуть графіки погодинного відключення електроенергії",
+          "published_at": "2026-11-30T08:16:54+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-volyn-c-325b5cf0f02f5a45",
+      "kind": "story",
+      "block": "local:volyn",
+      "region": "volyn",
+      "rank": 2,
+      "cluster_id": "c-325b5cf0f02f5a45",
+      "title": "У Нововолинському міському палаці культури відбулася вистава «Сватання на Гончарівці»",
+      "topics": [
+        "Культура"
+      ],
+      "regions": [
+        "volyn"
+      ],
+      "score": 0.3311,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.0,
+        "public_significance": 1.0,
+        "reach": 0.7,
+        "recency": 0.222,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 1,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-325b5cf0f02f5a45-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "29 листопада на сцені міського палацу культури нововолинський аматорський театр «НІВРОКУ» представив глядачам постановку за мотивами безсмертної класики Григорія Квітки-Основ’яненка.",
+          "text": "29 листопада на сцені міського палацу культури нововолинський аматорський театр «НІВРОКУ» представив глядачам постановку за мотивами безсмертної класики Григорія Квітки-Основ’яненка.",
+          "original_text": "29 листопада на сцені міського палацу культури нововолинський аматорський театр «НІВРОКУ» представив глядачам постановку за мотивами безсмертної класики Григорія Квітки-Основ’яненка.",
+          "speech_text": "29 листопада на сцені міського палацу культури нововолинський аматорський театр «НІВРОКУ» представив глядачам постановку за мотивами безсмертної класики Григорія Квітки-Основ’яненка.",
+          "speech_warnings": [
+            "абревіатури: НІВРОКУ"
+          ],
+          "from_item": "325b5cf0f02f5a45",
+          "claims": [
+            {
+              "type": "number",
+              "value": "29",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            },
+            {
+              "type": "quote",
+              "value": "НІВРОКУ",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Григорія",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Квітки-Основ’яненка",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "квіт",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "325b5cf0f02f5a45"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-325b5cf0f02f5a45-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Живий гумор, колоритні образи та щирі емоції створили в залі по-справжньому теплу й святкову атмосферу.",
+          "text": "Живий гумор, колоритні образи та щирі емоції створили в залі по-справжньому теплу й святкову атмосферу.",
+          "original_text": "Живий гумор, колоритні образи та щирі емоції створили в залі по-справжньому теплу й святкову атмосферу.",
+          "speech_text": "Живий гумор, колоритні образи та щирі емоції створили в залі по-справжньому теплу й святкову атмосферу.",
+          "speech_warnings": [],
+          "from_item": "325b5cf0f02f5a45",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "325b5cf0f02f5a45",
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/u-novovolynskomu-miskomu-palaczi-kultury-vidbulasya-vystava-svatannya-na-goncharivczi",
+          "title": "У Нововолинському міському палаці культури відбулася вистава «Сватання на Гончарівці»",
+          "published_at": "2026-11-30T08:16:54+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-volyn-c-23661d4b5fb07f4f",
+      "kind": "story",
+      "block": "local:volyn",
+      "region": "volyn",
+      "rank": 3,
+      "cluster_id": "c-23661d4b5fb07f4f",
+      "title": "На війні загинув воїн з Рожищенської міськради",
+      "topics": [
+        "Війна та безпека"
+      ],
+      "regions": [
+        "volyn"
+      ],
+      "score": 0.3011,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.0,
+        "public_significance": 1.0,
+        "reach": 0.4,
+        "recency": 0.222,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 1,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-23661d4b5fb07f4f-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Рожищенська громада отримала трагічну звістку про загибель захисника України – сержанта Сергія Миколайовича Гордіюка, 1978 року народження.",
+          "text": "Рожищенська громада отримала трагічну звістку про загибель захисника України – сержанта Сергія Миколайовича Гордіюка, 1978 року народження.",
+          "original_text": "Рожищенська громада отримала трагічну звістку про загибель захисника України – сержанта Сергія Миколайовича Гордіюка, 1978 року народження.",
+          "speech_text": "Рожищенська громада отримала трагічну звістку про загибель захисника України – сержанта Сергія Миколайовича Гордіюка, 1978 року народження.",
+          "speech_warnings": [],
+          "from_item": "23661d4b5fb07f4f",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1978",
+              "found_in": [
+                "23661d4b5fb07f4f"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "України",
+              "found_in": [
+                "23661d4b5fb07f4f"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Сергія",
+              "found_in": [
+                "23661d4b5fb07f4f"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Миколайовича",
+              "found_in": [
+                "23661d4b5fb07f4f"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Гордіюка",
+              "found_in": [
+                "23661d4b5fb07f4f"
+              ]
+            }
+          ],
+          "status": "needs_review",
+          "sensitive": [],
+          "reasons": [
+            "згадано минулі роки (1978) — перевірте, чи це нова подія"
+          ],
+          "editor_confirmed": true,
+          "confirmed_by": "auto"
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "23661d4b5fb07f4f",
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/na-vijni-zagynuv-voyin-z-rozhyshhenskoyi-miskrady",
+          "title": "На війні загинув воїн з Рожищенської міськради",
+          "published_at": "2026-11-30T08:16:54+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-khmelnytskyi-heading",
+      "kind": "heading",
+      "block": "local:khmelnytskyi",
+      "sentences": [
+        {
+          "id": "local-khmelnytskyi-heading-s1",
+          "kind": "template",
+          "text": "Далі — новини регіону: Хмельниччина.",
+          "original_text": "Далі — новини регіону: Хмельниччина.",
+          "speech_text": "Далі — новини регіону: Хмельниччина.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ],
+      "region": "khmelnytskyi"
+    },
+    {
+      "id": "local-khmelnytskyi-c-7d41b89b9e3b63d0",
+      "kind": "story",
+      "block": "local:khmelnytskyi",
+      "region": "khmelnytskyi",
+      "rank": 1,
+      "cluster_id": "c-7d41b89b9e3b63d0",
+      "title": "Графік погодинних відключень світла на Хмельниччині 1 грудня",
+      "topics": [
+        "Економіка",
+        "Суспільство"
+      ],
+      "regions": [
+        "khmelnytskyi"
+      ],
+      "score": 0.4631,
+      "score_breakdown": {
+        "impact": 0.155,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.256,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.463,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 2,
+      "coverage": 2,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-7d41b89b9e3b63d0-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Завтра, 1 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.",
+          "text": "Завтра, 1 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.",
+          "original_text": "Завтра, 1 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.",
+          "speech_text": "Завтра, 1 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.",
+          "speech_warnings": [],
+          "from_item": "7d41b89b9e3b63d0",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "7d41b89b9e3b63d0",
+                "f986703355d270f2",
+                "a5ef042dad9a0cfa",
+                "da6b30db33d6b0dc"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Хмельниччині",
+              "found_in": [
+                "7d41b89b9e3b63d0",
+                "f986703355d270f2",
+                "a5ef042dad9a0cfa",
+                "da6b30db33d6b0dc"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "7d41b89b9e3b63d0",
+                "f986703355d270f2",
+                "a5ef042dad9a0cfa",
+                "da6b30db33d6b0dc"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-7d41b89b9e3b63d0-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.",
+          "text": "Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.",
+          "original_text": "Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.",
+          "speech_text": "Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.",
+          "speech_warnings": [],
+          "from_item": "7d41b89b9e3b63d0",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "7d41b89b9e3b63d0",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/khmelnytskiy/1459223-grafik-pogodinnih-vidklucen-svitla-na-hmelniccini-1-grudna",
+          "title": "Графік погодинних відключень світла на Хмельниччині 1 грудня",
+          "published_at": "2026-11-30T18:43:58+00:00"
+        },
+        {
+          "item_id": "f986703355d270f2",
+          "name": "Є",
+          "url": "https://ye.ua/syspilstvo/81289_Hmelnickoblenergo_oprilyidnilo_grafik_pogodinnih_vidklyichen_elektroenergiyi_na_1_grudnya.html",
+          "title": "Хмельницькобленерго оприлюднило графік погодинних відключень електроенергії на 1 грудня",
+          "published_at": "2026-11-30T18:52:23+00:00"
+        },
+        {
+          "item_id": "a5ef042dad9a0cfa",
+          "name": "Є",
+          "url": "https://ye.ua/syspilstvo/81285_De_u_Hmelnickomu_planovo_vimikatimut_svitlo_1_grudnya__adresi.html",
+          "title": "Де у Хмельницькому планово вимикатимуть світло 1 грудня: адреси",
+          "published_at": "2026-11-30T15:41:05+00:00",
+          "related": true
+        },
+        {
+          "item_id": "da6b30db33d6b0dc",
+          "name": "Є",
+          "url": "https://ye.ua/syspilstvo/81282_Z_1_grudnya_na_Hmelnichchini_zaboronyat_loviti_rakiv.html",
+          "title": "З 1 грудня на Хмельниччині заборонять ловити раків",
+          "published_at": "2026-11-30T10:55:38+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-khmelnytskyi-c-f7e7b1733a465e84",
+      "kind": "story",
+      "block": "local:khmelnytskyi",
+      "region": "khmelnytskyi",
+      "rank": 2,
+      "cluster_id": "c-f7e7b1733a465e84",
+      "title": "На станцію ближче: метро Києва з 1 грудня доїде до «Славутича»",
+      "topics": [
+        "Суспільство"
+      ],
+      "regions": [
+        "khmelnytskyi"
+      ],
+      "score": 0.3286,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.758,
+        "public_significance": 0.0,
+        "reach": 0.0,
+        "recency": 0.54,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 13,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-f7e7b1733a465e84-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Лівобережна гілка подовжиться, але змінювати поїзд доведеться на «Осокорках».",
+          "text": "Лівобережна гілка подовжиться, але змінювати поїзд доведеться на «Осокорках».",
+          "original_text": "Лівобережна гілка подовжиться, але змінювати поїзд доведеться на «Осокорках».",
+          "speech_text": "Лівобережна гілка подовжиться, але змінювати поїзд доведеться на «Осокорках».",
+          "speech_warnings": [],
+          "from_item": "f7e7b1733a465e84",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Осокорках",
+              "found_in": [
+                "f7e7b1733a465e84"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "f7e7b1733a465e84",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/na-stantsiju-blizhche-metro-kijeva-z-1-hrudnja-dojide-do-slavuticha.html",
+          "title": "На станцію ближче: метро Києва з 1 грудня доїде до «Славутича»",
+          "published_at": "2026-11-30T16:15:42+00:00"
+        },
+        {
+          "item_id": "889b20b7b7452e25",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/11/30/8065371",
+          "title": "У Києві рух поїздів \"зеленої\" лінії метро продовжать до станції \"Славутич\"",
+          "published_at": "2026-11-30T15:37:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-khmelnytskyi-c-c911659b6fd14b62",
+      "kind": "story",
+      "block": "local:khmelnytskyi",
+      "region": "khmelnytskyi",
+      "rank": 3,
+      "cluster_id": "c-c911659b6fd14b62",
+      "title": "Двоє рибалок провалилися під кригу на Хмельниччині: один загинув, іншого врятували",
+      "topics": [
+        "Суспільство"
+      ],
+      "regions": [
+        "khmelnytskyi"
+      ],
+      "score": 0.3047,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 0.337,
+        "confirmations": 0.0,
+        "public_significance": 1.0,
+        "reach": 0.0,
+        "recency": 0.419,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 1,
+      "coverage": 1,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-c911659b6fd14b62-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Сьогодні, 30 листопада, у річці Плоска поблизу села Шаровечка Хмельницького району двоє рибалок провалилися під кригу.",
+          "text": "Сьогодні, 30 листопада, у річці Плоска поблизу села Шаровечка Хмельницького району двоє рибалок провалилися під кригу.",
+          "original_text": "Сьогодні, 30 листопада, у річці Плоска поблизу села Шаровечка Хмельницького району двоє рибалок провалилися під кригу.",
+          "speech_text": "Сьогодні, 30 листопада, у річці Плоска поблизу села Шаровечка Хмельницького району двоє рибалок провалилися під кригу.",
+          "speech_warnings": [],
+          "from_item": "c911659b6fd14b62",
+          "claims": [
+            {
+              "type": "number",
+              "value": "30",
+              "found_in": [
+                "c911659b6fd14b62"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Плоска",
+              "found_in": [
+                "c911659b6fd14b62"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Шаровечка",
+              "found_in": [
+                "c911659b6fd14b62"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Хмельницького",
+              "found_in": [
+                "c911659b6fd14b62"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "c911659b6fd14b62"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-c911659b6fd14b62-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Один із них загинув, іншого — врятували.",
+          "text": "Один із них загинув, іншого — врятували.",
+          "original_text": "Один із них загинув, іншого — врятували.",
+          "speech_text": "Один із них загинув, іншого — врятували.",
+          "speech_warnings": [],
+          "from_item": "c911659b6fd14b62",
+          "claims": [],
+          "status": "needs_review",
+          "sensitive": [
+            "загин"
+          ],
+          "reasons": [
+            "чутлива тема (загин); незалежних джерел: 1"
+          ],
+          "editor_confirmed": true,
+          "confirmed_by": "auto"
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "c911659b6fd14b62",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/khmelnytskiy/1459523-dvoe-ribalok-provalilisa-pid-krigu-na-hmelniccini-odin-zaginuv-insogo-vratuvali",
+          "title": "Двоє рибалок провалилися під кригу на Хмельниччині: один загинув, іншого врятували",
+          "published_at": "2026-11-30T17:25:36+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-zakarpattia-heading",
+      "kind": "heading",
+      "block": "local:zakarpattia",
+      "sentences": [
+        {
+          "id": "local-zakarpattia-heading-s1",
+          "kind": "template",
+          "text": "Закарпаття: головне за добу.",
+          "original_text": "Закарпаття: головне за добу.",
+          "speech_text": "Закарпаття: головне за добу.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ],
+      "region": "zakarpattia"
+    },
+    {
+      "id": "local-zakarpattia-c-45497aeadf03fe94",
+      "kind": "story",
+      "block": "local:zakarpattia",
+      "region": "zakarpattia",
+      "rank": 1,
+      "cluster_id": "c-45497aeadf03fe94",
+      "title": "На Закарпатті 1 грудня діятимуть графіки погодинних відключень електроенергії",
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "zakarpattia"
+      ],
+      "score": 0.6045,
+      "score_breakdown": {
+        "impact": 0.388,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.662,
+        "public_significance": 1.0,
+        "reach": 1.0,
+        "recency": 0.501,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 6,
+      "coverage": 6,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-45497aeadf03fe94-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "На Закарпатті 1 грудня запроваджують графіки погодинних відключень електроенергії.",
+          "text": "На Закарпатті 1 грудня запроваджують графіки погодинних відключень електроенергії.",
+          "original_text": "На Закарпатті 1 грудня запроваджують графіки погодинних відключень електроенергії.",
+          "speech_text": "На Закарпатті 1 грудня запроваджують графіки погодинних відключень електроенергії.",
+          "speech_warnings": [],
+          "from_item": "6791bc313ddfd406",
+          "claims": [
+            {
+              "type": "number",
+              "value": "1",
+              "found_in": [
+                "57902184de813160",
+                "6791bc313ddfd406",
+                "45497aeadf03fe94",
+                "ada6f02cd00d761a",
+                "9896d24d31be4c3a"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Закарпатті",
+              "found_in": [
+                "6791bc313ddfd406",
+                "ada6f02cd00d761a",
+                "9896d24d31be4c3a"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "груд",
+              "found_in": [
+                "57902184de813160",
+                "6791bc313ddfd406",
+                "45497aeadf03fe94",
+                "ada6f02cd00d761a",
+                "9896d24d31be4c3a"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "defe893e5c8360a5",
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/11/30/784897_ukrenergo_zavtra_chastini.html",
+          "title": "Укренерго: Завтра у частині областей цілодобово діятимуть планові відключення світла",
+          "published_at": "2026-11-30T17:44:00+00:00"
+        },
+        {
+          "item_id": "57902184de813160",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/409923-vidklyuchennya-svitla-yak-diyatymut-grafiky-u-pershyj-den-zymy-v-ukrayini",
+          "title": "Відключення світла. Як діятимуть графіки у перший день зими в Україні",
+          "published_at": "2026-11-30T18:09:29+00:00"
+        },
+        {
+          "item_id": "6791bc313ddfd406",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/uzhhorod/1459519-na-zakarpatti-1-grudna-diatimut-grafiki-pogodinnih-vidklucen-elektroenergii",
+          "title": "На Закарпатті 1 грудня діятимуть графіки погодинних відключень електроенергії",
+          "published_at": "2026-11-30T18:37:01+00:00"
+        },
+        {
+          "item_id": "45497aeadf03fe94",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/30/novyna/suspilstvo/ukrenerho-sprohnozuvaly-yak-vidklyuchatymut-svitlo-pershyj-den-zymy",
+          "title": "В Укренерго спрогнозували, як відключатимуть світло в перший день зими",
+          "published_at": "2026-11-30T18:47:10+00:00"
+        },
+        {
+          "item_id": "ada6f02cd00d761a",
+          "name": "PMG.ua",
+          "url": "https://pmg.ua/life/144651-hrafik-vidkliuchen-svitla-na-1-hrudnia-iakoiu-bude-sytuatsiia-v-pershyy-den-zymy",
+          "title": "Графік відключень світла на 1 грудня: якою буде ситуація в перший день зими",
+          "published_at": "2026-11-30T18:55:31+00:00"
+        },
+        {
+          "item_id": "9896d24d31be4c3a",
+          "name": "Varosh",
+          "url": "https://varosh.com.ua/noviny/hrafiky-vidkliuchennia-elektroenerhiyi-na-zakarpatti-1-hrudnia",
+          "title": "Графіки відключення електроенергії на Закарпатті 1 грудня",
+          "published_at": "2026-11-30T20:00:00+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-zakarpattia-c-563f9890ef970bd5",
+      "kind": "story",
+      "block": "local:zakarpattia",
+      "region": "zakarpattia",
+      "rank": 2,
+      "cluster_id": "c-563f9890ef970bd5",
+      "title": "Майже рік вважався зниклим безвісти: на Закарпатті попрощалися з прикордонником Василем Гегедошем",
+      "topics": [
+        "Війна та безпека"
+      ],
+      "regions": [
+        "zakarpattia",
+        "donetsk",
+        "luhansk"
+      ],
+      "score": 0.4168,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 1.0,
+        "confirmations": 0.256,
+        "public_significance": 1.0,
+        "reach": 0.0,
+        "recency": 0.313,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 2,
+      "coverage": 2,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-563f9890ef970bd5-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "На Закарпатті попрощалися з прикордонником Василем Гегедошем.",
+          "text": "На Закарпатті попрощалися з прикордонником Василем Гегедошем.",
+          "original_text": "На Закарпатті попрощалися з прикордонником Василем Гегедошем.",
+          "speech_text": "На Закарпатті попрощалися з прикордонником Василем Гегедошем.",
+          "speech_warnings": [],
+          "from_item": "563f9890ef970bd5",
+          "claims": [
+            {
+              "type": "name",
+              "value": "Закарпатті",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Василем",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Гегедошем",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-563f9890ef970bd5-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Він загинув 29 листопада 2025 року на Донеччині, майже рік вважався зниклим безвісти.",
+          "text": "Він загинув 29 листопада 2025 року на Донеччині, майже рік вважався зниклим безвісти.",
+          "original_text": "Він загинув 29 листопада 2025 року на Донеччині, майже рік вважався зниклим безвісти.",
+          "speech_text": "Він загинув 29 листопада 2025 року на Донеччині, майже рік вважався зниклим безвісти.",
+          "speech_warnings": [],
+          "from_item": "563f9890ef970bd5",
+          "claims": [
+            {
+              "type": "number",
+              "value": "29",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            },
+            {
+              "type": "number",
+              "value": "2025",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Донеччині",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            },
+            {
+              "type": "date",
+              "value": "листопад",
+              "found_in": [
+                "563f9890ef970bd5",
+                "b7989787f5bc57f1"
+              ]
+            }
+          ],
+          "status": "needs_review",
+          "sensitive": [
+            "загин"
+          ],
+          "reasons": [
+            "згадано минулі роки (2025) — перевірте, чи це нова подія",
+            "чутлива тема (загин); незалежних джерел: 2"
+          ],
+          "editor_confirmed": true,
+          "confirmed_by": "auto"
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "563f9890ef970bd5",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/uzhhorod/1459142-majze-rik-vvazavsa-zniklim-bezvisti-na-zakarpatti-poprosalisa-z-prikordonnikom-vasilem-gegedosem",
+          "title": "Майже рік вважався зниклим безвісти: на Закарпатті попрощалися з прикордонником Василем Гегедошем",
+          "published_at": "2026-11-30T07:40:26+00:00"
+        },
+        {
+          "item_id": "b7989787f5bc57f1",
+          "name": "Zaholovok.com.ua (Закарпаття. Про головне)",
+          "url": "https://zaholovok.com.ua/na-zakarpatti-poproshchalysya-z-polehlym-na-viyni-prykordonnykom",
+          "title": "На Закарпатті попрощалися з полеглим на війні прикордонником",
+          "published_at": "2026-11-30T13:13:14+00:00"
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "local-zakarpattia-c-3c7ed67d388b5f52",
+      "kind": "story",
+      "block": "local:zakarpattia",
+      "region": "zakarpattia",
+      "rank": 3,
+      "cluster_id": "c-3c7ed67d388b5f52",
+      "title": "Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції",
+      "topics": [
+        "Суспільство"
+      ],
+      "regions": [
+        "rivne"
+      ],
+      "score": 0.4037,
+      "score_breakdown": {
+        "impact": 0.0,
+        "rarity": 0.5,
+        "casualties": 0.0,
+        "confirmations": 0.68,
+        "public_significance": 0.0,
+        "reach": 1.0,
+        "recency": 0.354,
+        "geographic_relevance": 1.0,
+        "novelty": 1.0
+      },
+      "independent_sources": 3,
+      "coverage": 11,
+      "must_include": false,
+      "sentences": [
+        {
+          "id": "c-3c7ed67d388b5f52-s1",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "original_text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "speech_text": "Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання.",
+          "speech_warnings": [],
+          "from_item": "87e066e3ec38b32c",
+          "claims": [],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        },
+        {
+          "id": "c-3c7ed67d388b5f52-s2",
+          "kind": "fact",
+          "attribution": null,
+          "attribution_text": "",
+          "attribution_position": null,
+          "body": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "original_text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "speech_text": "Особливо якщо на конверті написано: «Святому Миколаю».",
+          "speech_warnings": [],
+          "from_item": "87e066e3ec38b32c",
+          "claims": [
+            {
+              "type": "quote",
+              "value": "Святому Миколаю",
+              "found_in": [
+                "87e066e3ec38b32c",
+                "dd6697a1b2be7aae",
+                "3c7ed67d388b5f52",
+                "1ded802252094fb2"
+              ]
+            },
+            {
+              "type": "name",
+              "value": "Миколаю",
+              "found_in": [
+                "87e066e3ec38b32c",
+                "dd6697a1b2be7aae",
+                "3c7ed67d388b5f52",
+                "1ded802252094fb2"
+              ]
+            }
+          ],
+          "status": "verified",
+          "sensitive": [],
+          "reasons": [],
+          "editor_confirmed": false
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "87e066e3ec38b32c",
+          "name": "Вість",
+          "url": "https://vestgazeta.com.ua/znadobytsya/chas-pysaty-mykolayu-ukrposhta-vidkryla-rizdvyani-poshtovi-rezydencziyi",
+          "title": "Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції",
+          "published_at": "2026-11-30T08:23:16+00:00"
+        },
+        {
+          "item_id": "dd6697a1b2be7aae",
+          "name": "Перша електронна газета",
+          "url": "https://persha.kr.ua/news/life/290303-ukrposhta-pryjmaye-lysty-do-svyatogo-mykolaya-kudy-nadsylaty",
+          "title": "Укрпошта приймає листи до Святого Миколая. Куди надсилати?",
+          "published_at": "2026-11-30T13:09:24+00:00"
+        },
+        {
+          "item_id": "3c7ed67d388b5f52",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/rivne/1459274-rezidencii-svatogo-mikolaa-de-voni-pracuvatimut-u-rivnomu-ta-oblasti",
+          "title": "Резиденції Святого Миколая: де вони працюватимуть у Рівному та області",
+          "published_at": "2026-11-30T14:02:30+00:00"
+        },
+        {
+          "item_id": "4084356ca996e2f0",
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/11/30/u-poltavi-poproshhalysya-iz-serzhantom-ivanom-stelnikom",
+          "title": "У Полтаві попрощалися із сержантом Іваном Стельніком",
+          "published_at": "2026-11-30T09:23:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "1ded802252094fb2",
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/11/30/knyzhky-dlya-ditej-den-svyatogo-mykolaya",
+          "title": "Що подарувати дитині на День святого Миколая: добірка книжок для різного віку",
+          "published_at": "2026-11-30T12:05:00+00:00",
+          "related": true
+        }
+      ],
+      "include": true
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "template",
+          "text": "Це були новини BRIEF за перше грудня.",
+          "original_text": "Це були новини BRIEF за перше грудня.",
+          "speech_text": "Це були новини Бріф за перше грудня.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        },
+        {
+          "id": "outro-s2",
+          "kind": "template",
+          "text": "Посилання на першоджерела — на сайті BRIEF.",
+          "original_text": "Посилання на першоджерела — на сайті BRIEF.",
+          "speech_text": "Посилання на першоджерела — на сайті Бріф.",
+          "status": "verified",
+          "claims": [],
+          "reasons": [],
+          "sensitive": [],
+          "editor_confirmed": false,
+          "speech_warnings": []
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "21aea4dd83399a5a": "Російський удар по Запоріжжю вбив чоловіка, ще дві жінки поранені – ОВА. Чоловік загинув, а ще дві жінки дістали поранення внаслідок російського удару по триповерховому житловому будинку у Вознесенівському районі Запоріжжя близько 05:00, повідомив начальник Запорізької обласної військової адміністрації Михайло Семікін у вівторок уранці.",
+    "7c809a997f593f9d": "Росіяни вдарили по будинку в Запоріжжі: загинув чоловік, дві жінки поранені. У Запоріжжі внаслідок удару військ РФ частково зруйновано триповерховий житловий будинок, загинув чоловік, дві жінки зазнали поранень.",
+    "856e32d4b494bbae": "Росіяни вдарили по будинку в Запоріжжі. Загинула людина, двоє поранені. Ворог атакував багатоквартирний будинок у Вознесенівському районі.",
+    "73b20e579bc86bd7": "Армія РФ атакувала будинок у Запоріжжі: загинув чоловік, дві жінки поранені. Російські війська зруйнували будинок у Запоріжжі, загинув чоловік, дві жінки поранені. Одна потерпіла у важкому стані.",
+    "201fd6e08055e805": "РФ уранці атакувала будинок у Запоріжжі: загинув чоловік, одна з поранених у тяжкому стані. Інформація щодо наслідків атаки уточнюється.",
+    "9d0f9cbb7e0f5d57": "Сили РФ атакували Одесу і Запоріжжі, є загиблий та поранені – влада. За попередньою інформацією, у Запоріжжі загинув чоловік, ще дві жінки зазнали поранень, одна з них перебуває у тяжкому стані",
+    "3660aa52734838d9": "Окупанти вдарили по багатоповерхівці у Запоріжжі, є жертва та поранені. Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі. Внаслідок атаки загинув чоловік, ще двоє жінок отримали поранення.",
+    "0138f800ae71639c": "У Запоріжжі російський удар зруйнував частину триповерхівки (ФОТО). Внаслідок атаки загинув чоловік, ще дві жінки отримали поранення.",
+    "c36ff84fdf71aa45": "Росіяни вдарили КАБом по триповерхівці у Запоріжжі: будинок зруйновано, загинув чоловік, є поранені. Вранці вівторка, 1 грудня, російські війська вдарили по триповерховому житловому будинку у Вознесенівському районі Запоріжжя. Будівля частково зруйнована. Внаслідок атаки загинув чоловік, ще дві жінки дістали поранення.",
+    "41188d6c84fef331": "Шестеро поранених, серед них діти: російські війська атакували шість районів Дніпровщини. The post Шестеро поранених, серед них діти: російські війська атакували шість районів Дніпровщини appeared first on Місто і річка .",
+    "2e489cd88ef6f661": "На Запоріжжі російський дрон атакував село Біленьке. У селі Біленьке Запорізької області внаслідок удару російського безпілотника загинув чоловік. Про це повідомив виконувач обов’язків начальника Запорізької ОВА Михайло Семікін. «Ворог атакував Біленьке FPV-дроном. Внаслідок ворожої атаки загинув чоловік», — зазначив Семікін. Нагадаємо, що російські військові протягом дня понад 30 разів атакували шість районів Дніпропетровщини, шестеро людей дістали поранень, зокрема двоє дітей. Запис На Запоріжжі російський дрон атакував село Біленьке спершу з'явиться на Громадське радіо .",
+    "d9c6048499737310": "Росія вдарила по Салтівському та Київському районах Харкова FPV-дронами: постраждав чоловік. 30 листопада російські військові тричі атакували Харків FPV-дронами. Внаслідок одного з ударів по парковці в Салтівському районі постраждав 33-річний чоловік. Про це повідомили в Харківській обласній прокуратурі. За даними слідства, близько 10:15 російський FPV-дрон влучив у дах супермаркету в Салтівському районі. Орієнтовно о 12:00 безпілотник атакував трамвайну зупинку в Київському районі. Внаслідок удару пошкоджені скління зупинки та станції метро. Близько 13:00 російські військові вдарили FPV-дроном по парковці біля супермаркету в Салтівському районі.",
+    "aa7eff7e112af426": "Росіяни повторно атакували Харків: загорілися два автомобілі (оновлено). Удень 30 листопада російські військові двічі вдарили по Харкову. За попередніми даними, один з ударів припав на парковку супермаркету в Салтівському районі. На місці атаки загорівся автомобіль. Інформацію про постраждалих перевіряють.",
+    "424549cf0e2eea36": "Дрон рф вдарив по парковці у Салтівському районі Харкова: є постраждалі. Російський дрон 30 листопада атакував парковку супермаркету у Салтівському районі Харкова. Станом на 13:54 постраждала одна людина, повідомив начальник Харківської обласної військової адміністрації Олег Синєгубов. Російські військові вдарили по автомобілях біля супермаркету неподалік метро Академіка",
+    "7ba92be2e06f2763": "За три години росіяни атакували в Харкові два супермаркети й зупинку. Від ранку росіяни тричі вдарили по Харкову FPV-дронами. Влучання зафіксували в двох районах. Постраждала людина, повідомила облпрокуратура. Приблизно…",
+    "060beaf7f81848b0": "Армія РФ вдарила по Балаклії і продовжує атаки по Харкову, є постраждалі – влада. Відомо про нові удари по Основ'янському, Київському та Салтівському районах Харкова",
+    "f89e12fc9a2deae1": "Росіяни атакували три райони Харкова, є постраждалі (оновлено). Окупанти цілили у супермаркети міста.",
+    "5d4dfee0084cdcb2": "Росіяни продовжують атакувати Харків дронами: постраждали щонайменше шість людей. 30 листопада російські військові протягом дня атакували Харків ударними безпілотниками. Зафіксовано влучання у Салтівському, Київському та Основ’янському районах міста. Є постраждалі, пошкоджені автомобілі та об’єкти міської інфраструктури",
+    "0cce7287c5f5763b": "Війська РФ вдарили дроном на межі Салтівського і Київського районів Харкова: 5 постраждалих. Війська РФ завдали чергового удару дроном на межі Салтівського і Київського районів Харкова, відомо про п’ятьох постраждалих. Про це повідомив начальник Харківської ОВА Олег Синєгубов. Спершу було відомо про двох постраждалих, згодом – про п’ятьох. Серед них – 15-річний хлопець. Близько 16:00 росіяни завдали ще одного удару по Салтівському району, а невдовзі били по Шевченківському.... Запис Війська РФ вдарили дроном на межі Салтівського і Київського районів Харкова: 5 постраждалих спершу з'явиться на Громадське радіо .",
+    "5af648901c48fc1f": "13 разів росіяни атакували Харків за день: наслідки. Щонайменше 13 разів російські дрони атакували Харків 30 листопада. Влучання зафіксували в чотирьох районах: Салтівському, Київському, Основ’янському і…",
+    "03cb1c68cf8815d0": "Росіяни поцілили дроном у девʼятиповерхівку в Салтівському районі Харкова. У Салтівському районі Харкова росіяни влучили дроном у девʼятиповерхівку.",
+    "0daaad7d96b80ca2": "Російський удар по цивільному підприємству в Чугуєві: загинув 63-річний чоловік, є поранені. Ще один чорний день для Чугуївської громади. Ворог знову поцілив у мирне життя — по території цивільного підприємства в місті, де працювали звичайні люди. Біль втрати, розбиті стіни та людські долі, які в одну мить обірвав жорстокий удар.",
+    "57bf977767ea592b": "Мінімум 13 ударів, 7 постраждалих: Синєгубов про атаки на Харків 30 листопада. Під ударами були Салтівський, Київський, Основ’янський, Шевченківський райони. Постраждали 7 людей, у тому числі двоє...",
+    "056e24d7cf31bbb1": "Рятувальники евакуювали 19 людей із крісельного підйомника на Львівщині. Аварійна зупинка сталася ввечері 29 листопада.",
+    "a4df28e1c6ef8bdb": "На Львівщині 19 людей застрягли на гірськолижному підйомнику через відключення світла. На гірськолижному курорті «Плай» на Львівщині через відключення електроенергії зупинилася канатна дорога. З підйомника евакуювали 19 людей, ніхто не постраждав.",
+    "6fa6ebdcc04eda09": "Підйомник з людьми зупинився через відключення світла на курорті на Львівщині. У селі Плав’я на Львівщині рятувальники зняли з крісел 19 туристів.",
+    "00f42992355f8595": "На Львівщині 19 людей застрягли на підйомнику — їх евакуювали рятувальники. У селі Плав’я на Львівщині через аварійну зупинку крісельного підйомника 19 людей не змогли самостійно спуститися. Їх евакуювали рятувальники.",
+    "f5bc9ad75bb5b545": "Графік відключення світла у Львові та області на сьогодні. Світла не буде по 3-4,5 години.",
+    "f68a2db4caa8cecf": "Майже 10 тисяч людей захворіли на грип та ГРВІ на Львівщині : які вакцини доступні та скільки вони коштують. За тиждень кількість хворих дещо зменшилася, однак в області вже циркулює вірус грипу А. Медики прогнозують можливе зростання захворюваності наприкінці грудня або в січні та закликають вакцинуватися.",
+    "6a2d831736fc2f79": "Армія РФ минулої доби вбила одного жителя Донеччини. Російська армія минулої доби, 29 листопада, вбила одного жителя Донецької області.",
+    "dc9576b5212f802a": "Армія РФ вдарила по енергетичній інфраструктурі на Донеччині: частина жителів залишилась без світла. Російські війська атакували об’єкти енергетичної інфраструктури Донецької області. Про це повідомили у пресслужбі «Укренерго». Внаслідок обстрілу є знеструмлені споживачі у регіоні. Нагадаємо, що 24 листопада російські війська вбили рятувальника у Краматорську.",
+    "1a0cdc43f194a0f5": "На окупованій частині Донеччини загарбники попередили про перебої з водопостачанням. У понеділок, 30 листопада, можливі перебої з водопостачанням",
+    "4a5c9e03cede5c19": "Один загиблий і двоє постраждалих на Донеччині за добу внаслідок обстрілів армії РФ. Армія країни-агресора РФ обстріляла п’ять населених пунк",
+    "598bbf00d5001603": "Українська армія просунулася під містом Білицьке на Донеччині – ISW. ЗСУ нещодавно просунулися на Покровському напрямку. Про це повідомили в американському Інституті вивчення війни. Згідно з геолокаційними кадрами, опублікованими 28 листопада, українські війська просунулися на північний захід від міста Білицьке. За даними Генерального штабу ЗСУ, на Покровському напрямку за минулу добу Сили оборони України відбили 21 атаку. Нагадаємо, що ЗСУ уразили аеродром «Єйськ» та систему […]",
+    "e3cfeabe7ef0333d": "російський ставленик у Каховці зазнав поранень унаслідок дронової атаки. ",
+    "ce6a07ab05706014": "Дронова атака в окупованій Каховці: гауляйтер міста Павло Філіпчук зазнав тяжких поранень і перебуває в реанімації. У тимчасово окупованій Каховці на Херсонщині внаслідок ат",
+    "0b6eb8c0b0d2f79f": "Гауляйтер Каховки Філіпчук потрапив до реанімації після атаки дрона. Незаконний голова окупованої частини Херсонщини Володимир Сальдо заявив про поранення гауляйтера Каховки Павла Філіпчука внаслідок атаки безпілотника.",
+    "bfe8869f553adad0": "Після ударів по кораблях у порту Лівії від Росії пішли «певні сигнали» - керівник ОП. Керівник Офісу Президента Кирило Буданов заявив, що Росія не змінила свою позицію стосовно енергетичного перемир’я після ударів по її кораблях у порту Лівії, але з боку росіян «є певні сигнали».",
+    "b9cb5003b41893b2": "Російське підсанкційне вантажне судно могло затонути біля берегів Єгипту — Reuters. Reuters не вдалося незалежно встановити, що саме сталося з кораблем.",
+    "b0f32135de2c5777": "Україна поважає суверенітет Лівії, але кораблі РФ зі зброєю є законними цілями - Зеленський. Володимир Зеленський заявив, що Україна поважає суверенітет Лівії, але російські військові кораблі, які перевозять зброю, є законними цілями для українських військ.",
+    "51337b06ccdaa26e": "Мінкульт скасував статус критичності для «Української правди», NV та юросіб, пов’язаних із гуртами «Бумбокс» та «Океан Ельзи». ",
+    "9adbc5d235a885c2": "«Океан Ельзи», УП, книгарня «Є»: Мінкульт скасував статус критичності для 19 організацій. Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій. Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап».",
+    "8070b9a403be1218": "Мінкультури позбавило статусу критично важливих 19 підприємств і організацій. Серед них — «Українська правда», NV та «Книгарня “Є ”». ",
+    "656c71406b858e27": "Гурту черкащанина Андрія Хливнюка «Бумбокс» скасували статус критичності. Міністерство культури України скасувало статус критичної важливості для гурту «Бумбокс», фронтменом якого є уродженець Черкас Андрій Хливнюк. Відповідний указ оприлюднили на сайті Мінкульту. Міністерство культури України скасувало статус критично важливих для функціонування економіки та забезпечення життєдіяльності населення в особливий період для 19 підприємств, установ і організацій.",
+    "a3434f82a1d31675": "Мінкульт скасував статус критичності \"Українській правді\", NV та гуртам \"Океан Ельзи\" і \"Бумбокс\". Міністерство культури позбавило статусу критично важливих 19 підприємств, установ та організацій. Серед них — медіа, музичні гурти, книгарня \"Є\" та \"Підпільний стендап\".",
+    "b5574f20b5f8935c": "УП, NV, гурти «Бумбокс» і «Друга Ріка», втратили статус критично важливих: чому. Мінкульт скасував статус критично важливих для 19 організацій, серед яких медіа, видавництва, культурні установи та компанії українських музикантів. Рішення ухвалили після зміни урядових правил бронювання та перегляду критеріїв для сфери культури й медіа.",
+    "71a25b191c771120": "Мінкультури скасувало статус критичності для «УП», «NV» і гуртів «Безобмежень», «Бумбокс» та інших. Ірта-fax - Інформаційний портал Міністерство культури України скасувало статус критично важливих для низки підприємств, установ та організацій. Рішення оформлені наказами №1727 і №1728 від 28 листопада 2026 року. Денис Молотов",
+    "31e2eaa51acd90a8": "Мінкульт позбавив бронювання 19 медіа та культурних організацій: серед них «Океан Ельзи» й «Бумбокс». The post Мінкульт позбавив бронювання 19 медіа та культурних організацій: серед них «Океан Ельзи» й «Бумбокс» appeared first on Точка Сходу .",
+    "fd7cda6d78f0c495": "Мінкульт повернув статус критичності гурту «Океан Ельзи» та ще шести підприємствам - Бережна. Міністерство культури погодило повернення статусу критично важливого семи підприємствам, серед них - ТОВ «Суперсиметрія», пов’язане з діяльністю гурту «Океан Ельзи».",
+    "3724901bab04acdd": "«Океану Ельзи» погодили повернення статусу критичності: що відомо про інші гурти та медіа. Сім підприємств отримали погодження на повернення статусу критичності.",
+    "a5e07143aab7531c": "Cили оборони уразили аеродром «Єйськ» – Генштаб ЗСУ. Gabriella Rudenko пн, 30/11/2026 - 12:54 29-го та в ніч на 30 листопада Сили оборони України уразили аеродром «Єйськ» у Краснодарському краї рф. На аеродромі уражено ангари для зберігання авіаційної техніки та резервуар з пальним. Також в районі Єйська зафіксовано влучання в зенітний ракетний комплекс «Оса», яким противник прикривав аеродром від ударів з повітря. Масштаби завданих збитків уточнюються. Робота по ключових військових цілях ворога триватиме, доки росія повністю не припинить збройну агресію проти України.",
+    "6536a5dc6b7428b3": "Сили оборони уразили аеродром «Єйськ». На аеродромі уражено ангари для зберігання авіаційної техніки та резервуар з пальним.",
+    "2ff380dbca25d34a": "Сили оборони атакували аеродром «Єйськ» у Росії — влучили в ангари, резервуар із пальним і ЗРК «Оса». ",
+    "cc03a647f4263f92": "Генштаб ЗСУ заявив про ураження аеродрому «Єйськ», який РФ використовує для ударів по Україні. Минулого тижня Генштаб повідомляв про ураження ще двох російських військових аеродромів",
+    "57d604704fb455cd": "Сили оборони уразили аеродром «Єйськ» у Росії. Удари в глиб Росії.",
+    "0704fe221ecd589c": "ЗСУ атакували військовий аеродром у Краснодарському краї та \"прикурили\" комплекс ППО, який його охороняв. Збройні сили України атакували військовий аеродром \"Єйсь",
+    "8872402b622d2ff0": "Генштаб підтвердив удар по аеродрому «Єйськ». 29-го та в ніч на 30 листопада Сили оборони вдарили по аеродрому «Єйськ» у Краснодарському краї рф. Зафіксовано влучання у ангари та резервуари з пальним.",
+    "f4361dab58bb4606": "Сили оборони уразили ангари, резервуар із пальним на аеродромі окупантів. У ніч на 30 листопада українські військові завдали удару по аеродрому «єйськ» у краснодарському краї рф. Підрозділи Сил оборони змогли уразити інфраструктуру аеродрому та засіб протиповітряної оборони. Про це повідомили у Генеральному штабі Збройних Сил України. За інформацією, на аеродромі українські військові уразили ангари для зберігання авіаційної техніки та резервуар із пальним. Крім того, в Запис Сили оборони уразили ангари, резервуар із пальним на аеродромі окупантів спершу з'явиться на Антикризовий медіа-центр .",
+    "1d1012171715e86c": "Сили оборони уразили аеродром «Єйськ» у росії. Під ударом були ангари, пальне та ЗРК. ",
+    "8be312b78563978a": "У Краснодарському краї РФ Сили оборони атакували аеродром «Єйськ». Сили оборони України уразили аеродром «Єйськ» у Краснодарському краї РФ. Про це повідомляє Генеральний штаб Збройних сил України. «29-го та в ніч на 30 листопада Сили оборони України уразили аеродром «Єйськ» у Краснодарському краї РФ», — ідеться в повідомленні. На аеродромі уражені ангари для зберігання авіаційної техніки та резервуар з пальним. Також в районі Єйська... Запис У Краснодарському краї РФ Сили оборони атакували аеродром «Єйськ» спершу з'явиться на Громадське радіо .",
+    "436c7a8e973e01d0": "ЗСУ уразили аеродром «Єйськ» та систему ППО «Оса» у Краснодарському краї. 29 та у ніч на 30 листопада Сили оборони України уразили аеродром «Єйськ» у Краснодарському краї. Про це повідомили у пресслужбі Генерального штабу ЗСУ. На аеродромі уражені ангари для зберігання авіаційної техніки та резервуар з пальним. Також в районі Єйська зафіксоване влучання в зенітно-ракетний комплекс «Оса», яким росіяни прикривали аеродром від ударів з повітря. Масштаби […]",
+    "b44bf0a573292eef": "Відключення світла охопили низку районів окупованого Криму, а у Севастополі будинки отримують електроенергію лише на годину. На території тимчасово окупованого Кримського півострова 30 листопада знову запровадили обмеження електропостачання. Згідно з даними окупаційного «Крименерго», відключення охопили населені пункти низки районів та 10 міст півострова. За повідомленнями окупаційних кримських медіа, тривалість відключень становлять від трьох до дев’яти годин. Водночас у тимчасово окупованому Севастополі мешканці окремих будинків отримують електроенергію лише на одну-дві години на добу. Про це під час засідання окупаційного «уряду» міста повідомив так званий губернатор міста Міхаіл Развожаєв.",
+    "eb9d87221d4c3722": "До РФ й окупованого Криму вивезли понад 38 тисяч українських дітей – дослідження. Дослідники зазначають, що реальна кількість вивезених дітей може бути «значно вищою, ніж задокументовано у цьому звіті»",
+    "d8b1cd57abe780b2": "В окупованому Криму помер музикант Дилявер Бекіров, який відроджував кримськотатарську культуру. У тимчасово окупованому Криму на 71-му році життя пішов у засвіти кримськотатарський музикант і скрипаль Дилявер Бекіров. Музикант присвятив життя відродженню національного мистецтва. Про це повідомив голова Меджлісу кримськотатарського народу Рефат Чубаров, пише Рубрика. Як зазначив він, після повернення кримських татар на історичну батьківщину Бекіров долучився до відродження культурного життя народу та збереження його багатовікових […] The post В окупованому Криму помер музикант Дилявер Бекіров, який відроджував кримськотатарську культуру appeared first on Рубрика .",
+    "47f3a9b3a56b5d79": "В окупованому Криму за копійки віддають столітні особняки. В окупованій Євпаторії виставили на продаж рештки особняка, побудованого в 1905-1907 рр. на дачній ділянці кропивницького міщанина Олексія Жолноренка, за стартовою ціною в 1 рубль (53 копійки); такою ж є ціна оренди землі на рік. При цьому зазначається, що нежитлова будівля площею в 482,7 кв. м зі статусом об'єкта культурної спадщини регіонального значення перебуває в незадовільному стані.",
+    "e6ff18c710f2767f": "Перший день зими на Харківщині розпочався із погодинних відключень світла. Через складну ситуацію в Об’єднаній енергосистемі, що склалася внаслідок російських обстрілів, вранці 1 грудня на...",
+    "eabbf6da455dca62": "Аварійні відключення світла розпочалися на Харківщині – що відомо. Вранці 30 листопада в АТ “Харківобленерго” повідомили, що в Харкові та області ввели графіки аварійних...",
+    "017fa6e5a185c21c": "Якою буде погода на Харківщині у перший день зими. 1 грудня у Харкові очікується мінлива хмарність, без опадів. Вдень температура знизиться до чотирьох градусів морозу. Про це повідомили у Харківському регіональному гідрометеоцентрі. В області температура повітря становитиме від нуля до п’яти градусів морозу. Вітер північно-західний, 5 – 10 м/с. Водночас на дорогах можлива ожеледиця. Нагадаємо, Міністерство культури України скасувало статус критично важливих для 19 організацій у сфері медіа та культури, зокрема для «Ґвара Медіа». Це позбавляє зазначені структури права на бронювання військовозобов’язаних працівників на підставі цього статусу.",
+    "147c995a31f6540c": "На Харківщині 30 листопада графіки відключення світла діятимуть цілодобово. У понеділок, 30 листопада, у Харківській області протягом усієї доби діятимуть графіки погодинних відключень електроенергії для всіх черг.",
+    "663145b3cf90e106": "Окупована частина Херсонщини залишилася без світла через “аварію в енергосистемі”. Окупована частина Херсонщини вчергове залишилася без електропостачання. Про це повідомили в окупаційному підприємстві “Херсоненерго”. За словами окупантів, регіон аварійно відключили від електропостачання через “технологічне порушення в енергосистемі”. Що саме сталося, окупанти не уточнюють. Вони запевняють, що фахівці працюють над відновленням електропостачання. Масштабні знеструмлення на лівобережжі Херсонщини трапляються регулярно.",
+    "db7141c0561dbadf": "На окупованій Херсонщині росіяни забирають житло без суду. Російська окупаційна влада продовжує привласнювати житло українців на захоплених територіях, зокрема на Херсонщині.",
+    "ce79188c9545cb38": "У Запоріжжі змінили графіки відключень: нові черги. Сьогодні, 30 листопада, у Запоріжжі та Запорізькій області діятимуть графіки погодинних відключень електроенергії. Світло вимикатимуть у всіх 12 підчергах. Сообщение У Запоріжжі змінили графіки відключень: нові черги появились сначала на inform.zp.ua .",
+    "506e0e035abab7e9": "Погодинні вимкнення світла в Запорізькій області: графік на 1 грудня. У Запоріжжі та області 1 грудня світло вимикатимуть за графіками протягом усієї доби: обмеження електропостачання стосуватимуться всіх 12 підчерг",
+    "d886dbc3693d8b1d": "У Космічному районі Запоріжжя відбудують дві багатоповерхівки після ударів FPV-дронів. У Космічному районі Запоріжжя планують відновити дві багатоповерхівки, пошкоджені внаслідок ударів FPV-дронів. На розробку проєктів і авторський нагляд спрямували 911 тис. грн. Про це повідомляє «Відбудова. Запоріжжя» з посиланням на Prozorro. Запис У Космічному районі Запоріжжя відбудують дві багатоповерхівки після ударів FPV-дронів спершу з'явиться на Відбудова. Запоріжжя .",
+    "35137a1dd215c48f": "13 років за допомогу ЗСУ: окупанти засудили шкільного завгоспа з Токмацького району Запорізької області. Російські окупанти в Запорізькій області засудили завгоспа однієї зі шкіл Токмацького району до 13 років колонії за нібито шпигунство та передачу координат ЗСУ",
+    "58c9b0097fc4d70a": "Студенти-журналісти ЗНУ і НУ «Запорізька політехніка» дізналися, як працює російська пропаганда на окупованій частині Запорізької області. 30 листопада для першокурсників факультету журналістики Запорізького національного університету за участі студентів-журналіств ЗНТУ відбулася лекція «Російська дезінформація на ТОТ Запорізької області». Сообщение Студенти-журналісти ЗНУ і НУ «Запорізька політехніка» дізналися, як працює російська пропаганда на окупованій частині Запорізької області появились сначала на inform.zp.ua .",
+    "16fe56747634f800": "Графіки погодинних вимкнень на Прикарпатті 1 грудня. 1 грудня на Прикарпатті будуть застосовуватися графіки погодинних вимкнень для побутових споживачів та графіки обмежень потужності для бізнесу, пише КУРС з посиланням на Прикарпаттяобленерго. Про актуальний графік на Прикарпатті станом на зараз та можливі зміни у ГПВ дізнавайтеся на сайті https://svitlo.oe.if.ua – кнопка «Графіки вимкнень». Нагадаємо, 20 листопада через наслідки ворожих атак на Прикарпатті запровадили графіки […]",
+    "834fcaa0107b9bb3": "Графіки погодинних вимкнень на 1 грудня для Прикарпаття. ОНОВЛЮЄТЬСЯ. Новини ☝️ Графіки погодинних вимкнень на 1 грудня для Прикарпаття. ОНОВЛЮЄТЬСЯ. ✅ Інформатор Коломия.",
+    "b9d22012474d503c": "Графіки погодинних відключень світла на Прикарпатті 1 грудня. Також буде діяти обмеження потужності для бізнесу.",
+    "0f605b59e5843950": "На Прикарпатті 1 грудня діятимуть графіки вимкнень електрики. У вівторок, 1 грудня, на Франківщині діятимуть графіки погодинних вимкнень (ГПВ). Їх запроваджують за вказівкою диспетчера НЕК «Укренерго» The post На Прикарпатті 1 грудня діятимуть графіки вимкнень електрики appeared first on \"Репортер\" .",
+    "5307dfff2d71a907": "До 9 годин без світла: графіки відключень на Прикарпатті на 1 грудня. У вівторок, 1 грудня, на Івано-Франківщині діятимуть графіки погодинних вимкнень електроенергії. Найдовші періоди без світла для окремих підчерг становитимуть до 9 годин. Про це пише “Галка” з посиланням на Прикарпаттяобленерго.... The post До 9 годин без світла: графіки відключень на Прикарпатті на 1 грудня appeared first on Galka.if.ua .",
+    "87e066e3ec38b32c": "Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції. Є щось магічне в тому, щоб написати листа від руки, дбайливо скласти його, покласти в конверт і довірити пошті своє найзаповітніше бажання. Особливо якщо на конверті написано: «Святому Миколаю». Напередодні зимових свят Укрпошта відкрила різдвяні поштові резиденції в центральних поштамтах усіх обласних центрів України. Головна з них традиційно запрацювала в самому серці столиці — на […] Запис Час писати Миколаю: Укрпошта відкрила різдвяні поштові резиденції спершу з'явиться на Газета «Вість» .",
+    "dd6697a1b2be7aae": "Укрпошта приймає листи до Святого Миколая. Куди надсилати?. Напередодні зимових свят Укрпошта відкрила різдвяні поштові резиденції в центральних поштамтах усіх обласних центрів України. Головна з них традиційно запрацювала в самому серці столиці — на Хрещатику, 22. Тут же приймають листи від усіх українців [далі...] The post Укрпошта приймає листи до Святого Миколая. Куди надсилати? first appeared on Перша електронна газета .",
+    "3c7ed67d388b5f52": "Резиденції Святого Миколая: де вони працюватимуть у Рівному та області. Стало відомо де працюватимуть резиденції Святого Миколая у 2026 році на Рівненщині. За новоюліанським календарем в Україні це свято відзначатимуть 6 грудня",
+    "754a876e8acbc489": "На Миколаївщині 1 грудня деякі жителі будуть без світла понад 9 годин. У Миколаєві та області у вівторок, 1 грудня, діятимуть погодинні графіки відключень електроенергії.",
+    "878e4b6d0f7902b3": "У Миколаєві змінили рух трамваїв і тролейбусів через відключення світла. У Миколаєві через аварійні відключення електроенергії змінили рух електротранспорту на окремих ділянках.",
+    "a22082a52968e066": "Графіки відключення світла у понеділок цілодобово діятимуть у частині областей. У частині областей України у понеділок, 30 листопада, цілодобово діятимуть планові відключення електроенергії.",
+    "976d2ddfb93554fe": "На Волині 30 листопада діятимуть графіки відключень. Графіки відключення світла на Волині.",
+    "c92bb49347ad9623": "1 грудня в частині областей України вимикатимуть світло за графіками. Графіки погодинних відключень для всіх категорій споживачів (обсягом від 1 до 3,5 черг), а також для промиловості діятимуть цілодобово",
+    "190b5a46f294db99": "Як вимикатимуть світло на Волині 1 грудня: актуальні графіки. На Волині та в місті Луцьку 1 грудня будуть діяти графіки погодинного відключення світла для побутових споживачів. Світло вимикатимуть для частини черг",
+    "fe531e75184d9bbf": "На Волині 1 грудня діятимуть графіки погодинних відключень світла: коли не буде електроенергії. У понеділок, 1 грудня, на території Волинської області застосовуватимуть графіки погодинного відключення електроенергії. Обмеження запроваджують через наслідки російських атак на енергетичну систему.",
+    "78a3cab99d807dcf": "У вівторок, 1 грудня, у частині областей графіки відключень світла діятимуть цілодобово. Для всіх категорій споживачів обсяг обмежень становитиме від 1 до 3,5 черги",
+    "6985093dea9b1c91": "Завтра на Волині діятимуть графіки погодинного відключення електроенергії. Через складну ситуацію в енергосистемі завтра, 30 листопада, на території Волинської області будуть застосовуватися заходи обмеження споживання. Про це повідомили на сторінці ПрАТ «Волиньобленерго» у «Фейсбук». Графіки погодинного відключення діють в такому обсязі: підчерга 1.1: 18:30-21:00 підчерга 1.2: 18:30-21:00 підчерга 2.1: 18:30-21:00 підчерга 2.2: 15:00-18:30 підчерга 3.1: 15:00-18:30 підчерга 3.2: 15:00-18:30 підчерга 4.1: 08:00-11:30 підчерга […] The post Завтра на Волині діятимуть графіки погодинного відключення електроенергії appeared first on Волинь Online .",
+    "325b5cf0f02f5a45": "У Нововолинському міському палаці культури відбулася вистава «Сватання на Гончарівці». 29 листопада на сцені міського палацу культури нововолинський аматорський театр «НІВРОКУ» представив глядачам постановку за мотивами безсмертної класики Григорія Квітки-Основ’яненка. Живий гумор, колоритні образи та щирі емоції створили в залі по-справжньому теплу й святкову атмосферу. Про це повідомили на сторінці Нововолинської міськради у «Фейсбук». Над втіленням вистави працювала велика творча команда: режисерка Олександра Удод, звукооператор […] The post У Нововолинському міському палаці культури відбулася вистава «Сватання на Гончарівці» appeared first on Волинь Online .",
+    "23661d4b5fb07f4f": "На війні загинув воїн з Рожищенської міськради. Рожищенська громада отримала трагічну звістку про загибель захисника України – сержанта Сергія Миколайовича Гордіюка, 1978 року народження. Про це повідомили на сторінці громади у «Фейсбук». Сергій Гордіюк народився 2 січня 1978 року. Проживав у селі Луків Рожищенської громади. Військову службу проходив у 501-му окремому батальйоні морської піхоти. Мав звання сержанта, обіймав посаду стрільця-зенітника 3-го зенітно-ракетного […] The post На війні загинув воїн з Рожищенської міськради appeared first on Волинь Online .",
+    "7d41b89b9e3b63d0": "Графік погодинних відключень світла на Хмельниччині 1 грудня. Завтра, 1 грудня, на Хмельниччині буде діяти графік погодинних відключень світла. Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності",
+    "f986703355d270f2": "Хмельницькобленерго оприлюднило графік погодинних відключень електроенергії на 1 грудня. Попередньо, тривалість обмежень становитиме від 5 до 9 годин, залежно від підчерги.",
+    "a5ef042dad9a0cfa": "Де у Хмельницькому планово вимикатимуть світло 1 грудня: адреси. Близько пів сотні вулиць частково залишаться без електроенергії з 9:00 до 17:00.",
+    "da6b30db33d6b0dc": "З 1 грудня на Хмельниччині заборонять ловити раків. Порушникам загрожують штрафи та компенсація за кожного впійманого рака.",
+    "f7e7b1733a465e84": "На станцію ближче: метро Києва з 1 грудня доїде до «Славутича». Лівобережна гілка подовжиться, але змінювати поїзд доведеться на «Осокорках».",
+    "889b20b7b7452e25": "У Києві рух поїздів \"зеленої\" лінії метро продовжать до станції \"Славутич\". Із 1 грудня рух поїздів на лівобережній ділянці \"зеленої\" лінії метро продовжать до станції \"Славутич\".",
+    "c911659b6fd14b62": "Двоє рибалок провалилися під кригу на Хмельниччині: один загинув, іншого врятували. Сьогодні, 30 листопада, у річці Плоска поблизу села Шаровечка Хмельницького району двоє рибалок провалилися під кригу. Один із них загинув, іншого — врятували",
+    "defe893e5c8360a5": "Укренерго: Завтра у частині областей цілодобово діятимуть планові відключення світла. Для промисловості запровадять графіки обмеження потужності, а для всіх категорій споживачів — графіки погодинних відключень.",
+    "57902184de813160": "Відключення світла. Як діятимуть графіки у перший день зими в Україні. 1 грудня цілодобово діятимуть планові відключення електроенергії у частині областей України. Про це повідомили у пресслужбі «Укренерго». Для всіх категорій споживачів діятимуть графіки погодинних відключень від 1 до 3,5 черги. Причина – наслідки російських атак на енергосистему. «Актуальні графіки відключень перевіряйте на офіційних сторінках вашого оператора системи розподілу», – зазначили у компанії. Нагадаємо, що армія […]",
+    "6791bc313ddfd406": "На Закарпатті 1 грудня діятимуть графіки погодинних відключень електроенергії. На Закарпатті 1 грудня запроваджують графіки погодинних відключень електроенергії. Про це повідомили у Закарпаттяобленерго. Графіки застосували для всіх черг",
+    "45497aeadf03fe94": "В Укренерго спрогнозували, як відключатимуть світло в перший день зими. У понеділок, 1 грудня, в частині областей України протягом усієї доби діятимуть графіки погодинних відключень електроенергії.",
+    "ada6f02cd00d761a": "Графік відключень світла на 1 грудня: якою буде ситуація в перший день зими. Графіки відключень світла для Закарпаття можуть змінюватися залежно від ситуації в енергосистемі.",
+    "9896d24d31be4c3a": "Графіки відключення електроенергії на Закарпатті 1 грудня. «Закарпаттяобленерго» оприлюднило графіки погодинних відключень електроенергії на 1 грудня.",
+    "563f9890ef970bd5": "Майже рік вважався зниклим безвісти: на Закарпатті попрощалися з прикордонником Василем Гегедошем. На Закарпатті попрощалися з прикордонником Василем Гегедошем. Він загинув 29 листопада 2025 року на Донеччині, майже рік вважався зниклим безвісти.",
+    "b7989787f5bc57f1": "На Закарпатті попрощалися з полеглим на війні прикордонником. Gabriella Rudenko пн, 30/11/2026 - 15:13 На Закарпатті провели в останню путь прикордонника Василя Гегедоша, який віддав життя, захищаючи Україну. Василь народився 6 вересня 1980 року в селі Лалово. З початком повномасштабного вторгнення долучився до лав Мукачівського прикордонного загону, згодом продовжив службу в Луганському прикордонному загоні на посаді інспектора прикордонної служби. Виконував бойові завдання на Донеччині, де 29 листопада 2025 року загинув. Майже рік захисник вважався зниклим безвісти. Рідні згадують Василя працьовитим, щирим і прямолінійним.",
+    "4084356ca996e2f0": "У Полтаві попрощалися із сержантом Іваном Стельніком. 27 листопада у Полтаві у Свято-Успенському кафедральному соборі Православної Церкви України відбулося прощання з полеглим захисником Іваном Стельніком. Про це повідомили у Полтавській міській раді. Сержант Іван Іванович Стельнік народився 7 червня 1971 року у селі Шевченки Зіньківського району Полтавської області. Навчався у Кирило-Ганнівській восьмирічній школі, продовжив навчання в Бориспільській середній школі №7. Згодом – [...] Запис У Полтаві попрощалися із сержантом Іваном Стельніком спершу з'явиться на У Полтаві .",
+    "1ded802252094fb2": "Що подарувати дитині на День святого Миколая: добірка книжок для різного віку. День святого Миколая — ще одна нагода потішити дитину подарунком, який не лише стане сюрпризом, але й заохотить до читання. Напередодні свята ІА Дивись.info зібрала добірку дитячих видань для різного віку: від інтерактивних книжок для найменших до різдвяної класики та сучасної прози для підлітків."
+  },
+  "log": {
+    "items_in_window": 2325,
+    "excluded": [
+      {
+        "id": "dcc4fae72678230c",
+        "title": "Головне за понеділок, 30 листопада: понад 90 боєзіткнень, авіаудар по Ізюму, атаки на Краматорськ",
+        "reason": "title pattern: (^|[:—–-]\\s*)(головне|ключове|найважливіше) (за|на|станом)\\b"
+      },
+      {
+        "id": "9bdee58a2f00a20a",
+        "title": "Маникюрный столик для работы дома: как выбрать модель, которая не мешает квартире",
+        "reason": "url marker: /promo/"
+      },
+      {
+        "id": "0578570d200ad1e2",
+        "title": "Для мозку, судин і захисту від інфекцій. Сім корисних ягід, які варто їсти взимку",
+        "reason": "url marker: /blogs/"
+      },
+      {
+        "id": "e9c383d9a12adac1",
+        "title": "Зеленський готовий на дуже великий компроміс",
+        "reason": "url marker: /opinion/"
+      },
+      {
+        "id": "565371b0cc58fb38",
+        "title": "Гороскоп на 1 грудня: Овнам - кмітливість для справ, Рибам - важливий вибір",
+        "reason": "title marker: гороскоп"
+      },
+      {
+        "id": "751d800c89bffec1",
+        "title": "Низці медіа та гуртів скасували статус критичності, Мудрій частково зняли арешт майна — головне за 30 листопада",
+        "reason": "title pattern: (^|[:—–-]\\s*)(головне|ключове|найважливіше) (за|на|станом)\\b"
+      },
+      {
+        "id": "115d17bba9c94b19",
+        "title": "Зробіть паузу. Як закріпити в пам’яті нову інформацію",
+        "reason": "url marker: /blogs/"
+      },
+      {
+        "id": "2cd107b832f1cdf4",
+        "title": "Новини Харкова 30 листопада 2026 року – головне за день",
+        "reason": "title pattern: (^|[:—–-]\\s*)(головне|ключове|найважливіше) (за|на|станом)\\b"
+      },
+      {
+        "id": "7c2303cef381a3a6",
+        "title": "«Доки горить ватра» – Суспільне Чернівці покаже документальний спецпроєкт про вівчарство у Карпатах",
+        "reason": "title marker: спецпроєкт"
+      },
+      {
+        "id": "6699d1fe421dbdec",
+        "title": "Ментальне здоров’я під час війни — як ми почуваємося та де отримати допомогу? Досвід ініціативи Mondo на платформі DocuMental",
+        "reason": "url marker: /partner"
+      },
+      {
+        "id": "481d0b28eb1d5b3e",
+        "title": "Газ, індукція чи комбінована: яку варильну поверхню вибрати з огляду на відключення світла (Реклама)",
+        "reason": "title marker: реклама"
+      },
+      {
+        "id": "011cab47f239d0aa",
+        "title": "«Я справжня українка»: як війна змінила погляди Оксани Галицької з Введенки",
+        "reason": "title marker: погляд"
+      },
+      {
+        "id": "e4668c8ffe0fe21e",
+        "title": "Українці підтримують захист персональних даних, але не довіряють державі — опитування",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "e842cdcf9d934b88",
+        "title": "«З армії немає способу з пошаною вийти»: Павло Казарін про відсутність термінів служби",
+        "reason": "url marker: /podcast"
+      },
+      {
+        "id": "b12f92f632405fa8",
+        "title": "Фарбування брів хною: як отримати ефект пудрового напилення без татуажу (Реклама)",
+        "reason": "title marker: реклама"
+      },
+      {
+        "id": "4339b9a21aa40d92",
+        "title": "У Харкові громада проголосувала проти власної демократії: думка політологині",
+        "reason": "title marker: думка"
+      },
+      {
+        "id": "c8a2489d3ebc265a",
+        "title": "Очолив управління ЖКГ в окупаційній адміністрації: ексдепутата Херсонської райради засудили до дев'яти років ув'язнення",
+        "reason": "title pattern: (призначи|призначен|очолив|відставк)[^.]*(окупа\\w*|гауляйтер|колаборант|незаконн\\w* очільник)"
+      },
+      {
+        "id": "0df7a9ff1430ba0a",
+        "title": "Енергетична спільнота: як не рятуватися від блекаутів поодинці",
+        "reason": "url marker: /podcast"
+      },
+      {
+        "id": "1b088780016648f2",
+        "title": "72% українців переконані, що питання територіальних поступок має вирішуватися на референдумі. Опитування",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "56e40b52c3fadd01",
+        "title": "Опитування: 72% українців вважають, що питання територіальних поступок Росії має вирішувати народ на референдумі",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "59d00f3a24074871",
+        "title": "Половина українців вважає мир важливішим за будь-яку перемогу — опитування",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "99ed7760e87ba9f4",
+        "title": "Скільки українців підтримують вступ до ЄС і які ризики бачать у членстві: результати опитування",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "e08d48dd170ee546",
+        "title": "Опитування: більшість українців сприймають співгромадян в окупації як заручників",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "5fb4d7621696f0a0",
+        "title": "Опитування: більшість українців підтримують вступ до ЄС і готові до непопулярних реформ",
+        "reason": "title marker: опитування"
+      },
+      {
+        "id": "ec39f71c31bcfa3b",
+        "title": "Головне за ніч та ранок понеділка, 30 листопада: 145 боєзіткнень, удар по Запоріжжю, ураження аеродрому «Єйськ»",
+        "reason": "title pattern: (^|[:—–-]\\s*)(головне|ключове|найважливіше) (за|на|станом)\\b"
+      },
+      {
+        "id": "84cc1fa1b1140b81",
+        "title": "Ставка на втілення «китайської мрії». Цікаві факти про Шеньчжень, де побували Трамп і Путін",
+        "reason": "url marker: /opinion/"
+      },
+      {
+        "id": "e6caa4b9312d0e39",
+        "title": "Від учасника до судді. Інтерв'ю з Максимом Оробцем — про повернення Танцюють всі, суперечки між суддями та свою кар'єру після шоу",
+        "reason": "title marker: інтерв'ю"
+      },
+      {
+        "id": "afa5efec41c9d2b9",
+        "title": "\"Компанії, які стабільно виконують договори, повинні мати переваги\": Олена Велика про нові підходи до управління ризиками на ринку деревини",
+        "reason": "url marker: /promo/"
+      },
+      {
+        "id": "6a96d86f5230caad",
+        "title": "Заміна вікон узимку: чи можна ставити пластикові вікна в мороз і чи вигідніша ціна в несезон",
+        "reason": "url marker: /press-release"
+      },
+      {
+        "id": "3e2ef4276ea69a94",
+        "title": "5 корисних аксесуарів, які розкривають потенціал смартфона на 128 ГБ",
+        "reason": "url marker: /promo/"
+      },
+      {
+        "id": "6439cc48b5240b2a",
+        "title": "Стоматологія на Позняках: чому професійна чистка зубів залишається важливою частиною догляду за здоров'ям? (на правах реклами)",
+        "reason": "title marker: на правах реклами"
+      },
+      {
+        "id": "b1912aeb8b33702f",
+        "title": "«Пустився берега». Закони, переговори і думка Зеленського залежать від нього: як хочуть вберегти Арахамію від НАБУ та САП — інтерв'ю з Каленюк",
+        "reason": "title marker: думка"
+      },
+      {
+        "id": "d67ecdf1340c1519",
+        "title": "Колонка JBL Charge 5 чи колонка JBL Flip 7: яку обрати (на правах реклами)",
+        "reason": "title marker: на правах реклами"
+      },
+      {
+        "id": "5bc9e7dcb37ca035",
+        "title": "1741-й день війни. Хроніка подій в Одесі та на Одещині",
+        "reason": "title pattern: \\b\\d{3,4}[-‑]?(й|ий)? (день|доба) (війни|повномасштабн)"
+      },
+      {
+        "id": "5530fec9d847e560",
+        "title": "Новини Харкова 1 грудня 2026 року – головне за день",
+        "reason": "title pattern: (^|[:—–-]\\s*)(головне|ключове|найважливіше) (за|на|станом)\\b"
+      },
+      {
+        "id": "c7d6700261598d61",
+        "title": "Процес уже запущений. На Росію чекає неминучий крах — ось ознаки",
+        "reason": "url marker: /opinion/"
+      },
+      {
+        "id": "8ac5a75e7934e1dd",
+        "title": "Гороскоп на 1 грудня 2026 року для всіх знаків зодіаку",
+        "reason": "title marker: гороскоп"
+      },
+      {
+        "id": "84a4edca52c40bb6",
+        "title": "Росія програла вибори в Гагаузії. Що це означає",
+        "reason": "url marker: /opinion/"
+      },
+      {
+        "id": "5d7583b64a753fe5",
+        "title": "«Диригент» у небі. Як літак-радар Saab 340 змінює роботу української ППО — інтерв'ю з Романенком",
+        "reason": "title marker: інтерв'ю"
+      },
+      {
+        "id": "7ce98d4462995c50",
+        "title": "«Реклама з ШІ» вкрала обличчя у відомої чернігівської моделі",
+        "reason": "title marker: реклама"
+      }
+    ],
+    "deduplicated": [
+      {
+        "id": "a03b39fc543f105d",
+        "reason": "same-source-duplicate",
+        "kept": "812f3a56e07a4dab"
+      },
+      {
+        "id": "3453047f83242002",
+        "reason": "same-source-duplicate",
+        "kept": "2edaba94b3a8ac58"
+      },
+      {
+        "id": "f3149f9acb238e4d",
+        "reason": "same-source-duplicate",
+        "kept": "d1f4b9b944874d1d"
+      }
+    ],
+    "clusters": 1576,
+    "multi_source_clusters": 298,
+    "skipped": [
+      {
+        "cluster": "c-1ffe93f75315c535",
+        "block": "national",
+        "reason": "same event, told by c-0138f800ae71639c"
+      },
+      {
+        "cluster": "c-0138f800ae71639c",
+        "block": "national",
+        "reason": "possible duplicate of c-0138f800ae71639c"
+      },
+      {
+        "cluster": "c-0138f800ae71639c",
+        "block": "regional",
+        "reason": "possible duplicate of c-0138f800ae71639c"
+      },
+      {
+        "cluster": "c-03cb1c68cf8815d0",
+        "block": "regional",
+        "reason": "possible duplicate of c-03cb1c68cf8815d0"
+      },
+      {
+        "cluster": "c-4f9e076abe7a25a9",
+        "block": "regional",
+        "reason": "possible duplicate of c-03cb1c68cf8815d0"
+      },
+      {
+        "cluster": "c-040e1577fa154705",
+        "block": "regional",
+        "reason": "possible duplicate of c-03cb1c68cf8815d0"
+      },
+      {
+        "cluster": "c-16d9c5dd0c0ae6f5",
+        "block": "regional",
+        "reason": "possible duplicate of c-03cb1c68cf8815d0"
+      },
+      {
+        "cluster": "c-12f558e0829acd7a",
+        "block": "regional",
+        "reason": "possible duplicate of c-00f42992355f8595"
+      },
+      {
+        "cluster": "c-a4762e513f7eac6c",
+        "block": "regional",
+        "reason": "possible duplicate of c-6a2d831736fc2f79"
+      },
+      {
+        "cluster": "c-1ffe93f75315c535",
+        "block": "regional",
+        "reason": "possible duplicate of c-0138f800ae71639c"
+      },
+      {
+        "cluster": "c-0b6eb8c0b0d2f79f",
+        "block": "regional",
+        "reason": "possible duplicate of c-ce6a07ab05706014"
+      },
+      {
+        "cluster": "c-190b5a46f294db99",
+        "block": "local:volyn",
+        "reason": "possible duplicate of c-190b5a46f294db99"
+      },
+      {
+        "cluster": "c-9d197550c2108508",
+        "block": "local:volyn",
+        "reason": "possible duplicate of c-190b5a46f294db99"
+      }
+    ],
+    "candidates": [
+      {
+        "cluster": "c-1cd97a248b268db6",
+        "score": 0.7979,
+        "sources": [
+          "Відбудова.Запоріжжя",
+          "Перший Запорізький",
+          "Рубрика"
+        ],
+        "regions": [
+          "zaporizhzhia",
+          "kherson",
+          "lviv"
+        ],
+        "title": "У Запоріжжі 10 поранених, у Херсоні пошкоджені житлові та медичні заклади, а на Львівщині – чотири будинки: наслідки атак рф"
+      },
+      {
+        "cluster": "c-51c542644d61016a",
+        "score": 0.7964,
+        "sources": [
+          "Гвара Медіа",
+          "Слобідський край",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "Росіяни завдали по Харкову щонайменше 13 ударів безпілотниками: двоє дітей постраждали"
+      },
+      {
+        "cluster": "c-00f42992355f8595",
+        "score": 0.7469,
+        "sources": [
+          "LB.ua",
+          "МикВісті",
+          "Слово і Діло",
+          "Твоє місто"
+        ],
+        "regions": [
+          "lviv"
+        ],
+        "title": "Рятувальники евакуювали 19 людей із крісельного підйомника на Львівщині"
+      },
+      {
+        "cluster": "c-6a2d831736fc2f79",
+        "score": 0.7259,
+        "sources": [
+          "Новини Донбасу",
+          "Укрінформ"
+        ],
+        "regions": [
+          "donetsk"
+        ],
+        "title": "Армія РФ минулої доби вбила одного жителя Донеччини"
+      },
+      {
+        "cluster": "c-b44bf0a573292eef",
+        "score": 0.71,
+        "sources": [
+          "Голос Криму"
+        ],
+        "regions": [
+          "crimea"
+        ],
+        "title": "Відключення світла охопили низку районів окупованого Криму, а у Севастополі будинки отримують електроенергію лише на годину"
+      },
+      {
+        "cluster": "c-e6ff18c710f2767f",
+        "score": 0.6869,
+        "sources": [
+          "Об'єктив Новини"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "Перший день зими на Харківщині розпочався із погодинних відключень світла"
+      },
+      {
+        "cluster": "c-ce6a07ab05706014",
+        "score": 0.657,
+        "sources": [
+          "hromadske",
+          "Реальна газета"
+        ],
+        "regions": [
+          "kherson"
+        ],
+        "title": "російський ставленик у Каховці зазнав поранень унаслідок дронової атаки"
+      },
+      {
+        "cluster": "c-bfe8869f553adad0",
+        "score": 0.6511,
+        "sources": [
+          "Укрінформ"
+        ],
+        "regions": [],
+        "title": "Після ударів по кораблях у порту Лівії від Росії пішли «певні сигнали» - керівник ОП"
+      },
+      {
+        "cluster": "c-3110c03df604e60a",
+        "score": 0.6488,
+        "sources": [
+          "Об'єктив Новини",
+          "ОстроВ",
+          "Радіо Свобода",
+          "Слово і Діло",
+          "Суспільне Новини"
+        ],
+        "regions": [],
+        "title": "ГУР здобуло внутрішні документи, які свідчать, що РФ готує подальші удари по мостах та логістиці України — Зеленський"
+      },
+      {
+        "cluster": "c-4f9e076abe7a25a9",
+        "score": 0.6393,
+        "sources": [
+          "Накипіло",
+          "Об'єктив Новини"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "На Харківщині сьогодні діють аварійні й планові відключення світла"
+      },
+      {
+        "cluster": "c-920a8d12d2541d4b",
+        "score": 0.6359,
+        "sources": [
+          "Накипіло"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "Майже 2 000 споживачів залишилися без світла в Балаклійській громаді через обстріли"
+      },
+      {
+        "cluster": "c-663145b3cf90e106",
+        "score": 0.6358,
+        "sources": [
+          "МОСТ"
+        ],
+        "regions": [
+          "kherson"
+        ],
+        "title": "Окупована частина Херсонщини залишилася без світла через “аварію в енергосистемі”"
+      },
+      {
+        "cluster": "c-16d9c5dd0c0ae6f5",
+        "score": 0.6321,
+        "sources": [
+          "LB.ua",
+          "NV",
+          "hromadske",
+          "Інтерфакс-Україна",
+          "Букви",
+          "Об'єктив Новини",
+          "ОстроВ",
+          "ПІК",
+          "Слово і Діло",
+          "Суспільне Новини",
+          "Українська правда",
+          "Укрінформ",
+          "Харків Times"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "Десятеро людей, у тому числі 9-річна дівчинка, постраждали через масований авіаудар по Ізюму – ОВА"
+      },
+      {
+        "cluster": "c-12f558e0829acd7a",
+        "score": 0.6317,
+        "sources": [
+          "Дивись.info",
+          "Суспільне Новини",
+          "Твоє місто"
+        ],
+        "regions": [
+          "lviv"
+        ],
+        "title": "Як вимикатимуть світло на Львівщині 1 грудня"
+      },
+      {
+        "cluster": "c-31e2eaa51acd90a8",
+        "score": 0.6281,
+        "sources": [
+          "18000",
+          "AIN.UA",
+          "ZN.UA",
+          "hromadske",
+          "Ірта-fax",
+          "Бабель",
+          "Слово і Діло",
+          "Твоє місто",
+          "Точка Сходу",
+          "Укрінформ"
+        ],
+        "regions": [
+          "cherkasy"
+        ],
+        "title": "Мінкульт скасував статус критичності для «Української правди», NV та юросіб, пов’язаних із гуртами «Бумбокс» та «Океан Ельзи»"
+      },
+      {
+        "cluster": "c-506e0e035abab7e9",
+        "score": 0.6272,
+        "sources": [
+          "Inform.zp",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "zaporizhzhia"
+        ],
+        "title": "У Запоріжжі змінили графіки відключень: нові черги"
+      },
+      {
+        "cluster": "c-a4762e513f7eac6c",
+        "score": 0.6226,
+        "sources": [
+          "Новини Донбасу"
+        ],
+        "regions": [
+          "donetsk"
+        ],
+        "title": "На окупованій Донеччині знову пошкоджено об’єкти енергетики: де зникло світло"
+      },
+      {
+        "cluster": "c-1ffe93f75315c535",
+        "score": 0.6166,
+        "sources": [
+          "LB.ua",
+          "Інтерфакс-Україна",
+          "Громадське радіо",
+          "Укрінформ"
+        ],
+        "regions": [
+          "zaporizhzhia",
+          "dnipropetrovsk"
+        ],
+        "title": "На Запоріжжі внаслідок ворожої атаки загинув чоловік"
+      },
+      {
+        "cluster": "c-0f605b59e5843950",
+        "score": 0.6118,
+        "sources": [
+          "Інформатор Коломия",
+          "Галка",
+          "Курс",
+          "ПІК",
+          "Репортер"
+        ],
+        "regions": [
+          "ivano-frankivsk"
+        ],
+        "title": "Графіки погодинних вимкнень на Прикарпатті 1 грудня"
+      },
+      {
+        "cluster": "c-0b6eb8c0b0d2f79f",
+        "score": 0.6107,
+        "sources": [
+          "IPC-Південь",
+          "Інтент",
+          "Бабель",
+          "Вгору",
+          "Гривна",
+          "Львівський портал",
+          "МОСТ",
+          "Новини Донбасу",
+          "Рубрика",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "kherson",
+          "crimea"
+        ],
+        "title": "Внаслідок удару дрона поранений окупаційний очільник Каховки Павло Філіпчук"
+      },
+      {
+        "cluster": "c-7dfa15aa58443234",
+        "score": 0.6073,
+        "sources": [
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "mykolaiv"
+        ],
+        "title": "У Миколаєві та області 1 грудня частина вулиць буде планово без світла"
+      },
+      {
+        "cluster": "c-45497aeadf03fe94",
+        "score": 0.6045,
+        "sources": [
+          "LB.ua",
+          "PMG.ua",
+          "Varosh",
+          "Новини Донбасу",
+          "Слово і Діло",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "zakarpattia"
+        ],
+        "title": "Укренерго: Завтра у частині областей цілодобово діятимуть планові відключення світла"
+      },
+      {
+        "cluster": "c-2332828e2c70efef",
+        "score": 0.5995,
+        "sources": [
+          "LB.ua",
+          "Без Купюр"
+        ],
+        "regions": [
+          "kirovohrad",
+          "dnipropetrovsk",
+          "kharkiv",
+          "mykolaiv",
+          "poltava",
+          "zaporizhzhia"
+        ],
+        "title": "У девʼяти областях є знеструмлення через російські обстріли"
+      },
+      {
+        "cluster": "c-125b38f1a6a92698",
+        "score": 0.5956,
+        "sources": [
+          "LB.ua",
+          "Інтерфакс-Україна",
+          "Громадське радіо",
+          "ОстроВ",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "dnipropetrovsk",
+          "sumy"
+        ],
+        "title": "Дніпропетровщина перебувала під ударами російських дронів понад 30 разів: поранено шестеро людей"
+      },
+      {
+        "cluster": "c-040e1577fa154705",
+        "score": 0.5914,
+        "sources": [
+          "LB.ua",
+          "Інтерфакс-Україна",
+          "Ірта-fax",
+          "Гвара Медіа",
+          "Об'єктив Новини",
+          "Слово і Діло"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "Росіяни вдарили по Балаклії: є постраждалі"
+      },
+      {
+        "cluster": "c-10668a145f2b9cbc",
+        "score": 0.5912,
+        "sources": [
+          "KHARKIV Today",
+          "Інтерфакс-Україна",
+          "Об'єктив Новини",
+          "Слобідський край",
+          "Укрінформ",
+          "Харків Times"
+        ],
+        "regions": [
+          "kharkiv",
+          "kyiv"
+        ],
+        "title": "Чотирнадцять постраждалих внаслідок обстрілів Харкова протягом доби"
+      },
+      {
+        "cluster": "c-03cb1c68cf8815d0",
+        "score": 0.5898,
+        "sources": [
+          "LB.ua",
+          "MediaPort",
+          "Гвара Медіа",
+          "Громада. Груп",
+          "Громадське радіо",
+          "Накипіло",
+          "Радіо Свобода",
+          "Слобідський край",
+          "Укрінформ"
+        ],
+        "regions": [
+          "kharkiv",
+          "kyiv"
+        ],
+        "title": "Росія вдарила по Салтівському та Київському районах Харкова FPV-дронами: постраждав чоловік"
+      },
+      {
+        "cluster": "c-1fa5be2351581867",
+        "score": 0.5864,
+        "sources": [
+          "Інтерфакс-Україна",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "zaporizhzhia"
+        ],
+        "title": "На Запоріжжі армія РФ завдала 605 ударів по території 51 населеного пункту: є загибла та поранені"
+      },
+      {
+        "cluster": "c-147c995a31f6540c",
+        "score": 0.5859,
+        "sources": [
+          "Слобідський край"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "На Харківщині 30 листопада графіки відключення світла діятимуть цілодобово"
+      },
+      {
+        "cluster": "c-0e8ed61f58c1a72e",
+        "score": 0.5857,
+        "sources": [
+          "Інтерфакс-Україна",
+          "Курс",
+          "Місто і річка",
+          "Новинарня",
+          "Слово і Діло",
+          "Укрінформ"
+        ],
+        "regions": [
+          "zaporizhzhia"
+        ],
+        "title": "У Запоріжжі від російського удару постраждали десятеро людей, серед них - діти"
+      },
+      {
+        "cluster": "c-190b5a46f294db99",
+        "score": 0.5827,
+        "sources": [
+          "Mind.ua",
+          "Район.in.ua",
+          "Суспільне Новини",
+          "Укрінформ"
+        ],
+        "regions": [
+          "volyn"
+        ],
+        "title": "Графіки відключення світла у понеділок цілодобово діятимуть у частині областей"
+      },
+      {
+        "cluster": "c-2903ec38355bebdf",
+        "score": 0.5825,
+        "sources": [
+          "Бабель",
+          "Громадське радіо",
+          "ПІК"
+        ],
+        "regions": [
+          "zaporizhzhia"
+        ],
+        "title": "Уночі Україну атакували 139 ворожих безпілотників: скільки збила ППО"
+      },
+      {
+        "cluster": "c-055bfd5b07efa78c",
+        "score": 0.581,
+        "sources": [
+          "CBN",
+          "Перша електронна газета",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "kirovohrad"
+        ],
+        "title": "Із 1 грудня на Кіровоградщині діятиме заборона на вилов раків"
+      },
+      {
+        "cluster": "c-06019205491adb13",
+        "score": 0.5809,
+        "sources": [
+          "LB.ua",
+          "NV",
+          "ZAXID.NET",
+          "ZN.UA",
+          "hromadske",
+          "Інтерфакс-Україна",
+          "Ірта-fax",
+          "Бабель",
+          "Букви",
+          "Громадське радіо",
+          "Новинарня",
+          "ПІК",
+          "Рубрика",
+          "Слово і Діло",
+          "Твоє місто",
+          "Український тиждень"
+        ],
+        "regions": [],
+        "title": "На парламентських виборах в Іспанії перемогли консерватори, прем'єр Санчес визнав поразку"
+      },
+      {
+        "cluster": "c-61305dc025d1bb76",
+        "score": 0.5775,
+        "sources": [
+          "LB.ua",
+          "hromadske",
+          "Радіо Свобода",
+          "Суспільне Новини"
+        ],
+        "regions": [],
+        "title": "Сили оборони відбили механізований штурм росіян на Гуляйпільському напрямку"
+      },
+      {
+        "cluster": "c-313a41553e9f008e",
+        "score": 0.5748,
+        "sources": [
+          "LB.ua",
+          "hromadske",
+          "Антикризовий медіа-центр",
+          "Вчасно",
+          "Вільне радіо",
+          "Громадське радіо",
+          "Новини Донбасу",
+          "Радіо Свобода",
+          "Слово і Діло",
+          "Точка Сходу",
+          "Українська правда"
+        ],
+        "regions": [
+          "donetsk"
+        ],
+        "title": "Загарбники вдарили дроном по авто в Краматорській громаді — загинули троє цивільних"
+      },
+      {
+        "cluster": "c-cb8165a0e31161c4",
+        "score": 0.5743,
+        "sources": [
+          "Твоє місто"
+        ],
+        "regions": [
+          "dnipropetrovsk",
+          "kyiv",
+          "odesa"
+        ],
+        "title": "У Києві діють обмеження на мостах через Дніпро: де дозволений проїзд"
+      },
+      {
+        "cluster": "c-14bd63ee08fcd40d",
+        "score": 0.5741,
+        "sources": [
+          "Вільне радіо",
+          "Новини Донбасу",
+          "ОстроВ",
+          "Суспільне Новини"
+        ],
+        "regions": [
+          "donetsk"
+        ],
+        "title": "Російські FPV-дрони контролюють майже весь Краматорськ, пересуватись можна тільки пішки — Філашкін"
+      },
+      {
+        "cluster": "c-060ea88f5469a049",
+        "score": 0.5732,
+        "sources": [
+          "LB.ua",
+          "NV",
+          "ZN.UA",
+          "hromadske",
+          "Інтерфакс-Україна",
+          "Бабель",
+          "Букви",
+          "ОстроВ",
+          "Радіо Свобода",
+          "Слово і Діло",
+          "Суспільне Новини",
+          "Твоє місто",
+          "Українська правда"
+        ],
+        "regions": [
+          "dnipropetrovsk",
+          "kherson",
+          "kyiv"
+        ],
+        "title": "Зеленський анонсував програму комунального транспорту для Сум, Херсона, Павлограда, Києва та інших міст"
+      },
+      {
+        "cluster": "c-02ba7ec05d10a0cd",
+        "score": 0.5722,
+        "sources": [
+          "Гвара Медіа",
+          "Об'єктив Новини",
+          "Харків Times"
+        ],
+        "regions": [
+          "kharkiv"
+        ],
+        "title": "На Харківщині за тиждень через обстріли РФ загинули шестеро осіб, ще 101 людина постраждала"
+      }
+    ]
+  },
+  "stats": {
+    "stories": 23,
+    "sentences": 49,
+    "needs_review": 5,
+    "unsupported": 0,
+    "excluded": 40,
+    "characters": 4158
+  },
+  "script_sha256": "d1545fb3d9756039c225e832531751916e27279dba615525aae82a057a06a609",
+  "last_checked_at": "2026-12-01T06:00:10+00:00"
+}

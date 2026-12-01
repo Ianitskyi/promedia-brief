@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-01",
+  "variant": "daily",
+  "audio": "demo/2026-12-01-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 55.58,
+  "asr_mean_cer": 0.044,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "618f28e83ab62509416f1aa1cc9bc4314a08c6fdbfdd33a120193676a175986f",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-01-daily/intro.mp3",
+      "duration_sec": 5.43,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок вівторка першого грудня."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-01-daily/story-1.mp3",
+      "duration_sec": 20.83,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "zaporizhzhia",
+        "kharkiv",
+        "kyiv"
+      ],
+      "text": [
+        "Унаслідок російських ударів за добу в Україні загинули щонайменше 2 людини, ще щонайменше 3 людини поранено.",
+        "Найбільше постраждалих на Запоріжжі та Харківщині.",
+        "Вночі 1 грудня російська армія вдарила по триповерховому житловому будинку в Запоріжжі.",
+        "Російські дрони атакували Харків щонайменше 13 разів 30 листопада."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244822.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4190253-rosiani-vdarili-po-budinku-v-zaporizzi-zaginuv-colovik-dvi-zinki-poraneni.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/01/784953_rosiyani_vdarili_budinku.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/01/8065438"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rf-urantsi-atakuvala-budinok-u-zaporizhzhi-zahinuv-cholovik-odna-z-poranenikh-u-tjazhkomu-stani.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhya-odesa-ataka-rf/33908929.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/01/novyna/suspilstvo/okupanty-vdaryly-po-bahatopoverxivczi-zaporizhzhi-ye-zhertva-ta-poraneni"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/01/u-zaporizhzhi-rosijskyj-udar-zrujnuvav-chastynu-trypoverhivky-foto"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-u-voznesenivskomu-rayoni-zruynovano-budinok-ye-zagibliy-ta-poraneni-50663971.html"
+        },
+        {
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/atakuvaly-shist-raioniv-dniprovshchyny-30-lystopada"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/30/na-zaporizhzhi-rosiyskyy-dron-atakuvav-selo-bilenke"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosijskij-dron-vdariv-po-parkovczi-supermarketu-v-saltivskomu-rajoni-harkova-ye-postrazhdala"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/povtornij-udar-po-harkovu-30-listopada-pozeza-avtomobiliv.html"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/dron-rf-vdaryv-po-parkovtsi-u-saltivskomu-rayoni-kharkova-ie-postrazhdalyy"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rf-atakuvala-v-kharkovi-supermarkety-y-zupynku"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kharkiv-balakliya-ataky-rf-postrazhdali/33908492.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/11/30/784840_rosiyani_atakuvali_tri_rayoni.html"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosiyani-prodovzhuyut-atakuvati-harkiv-dronami-postrazhdali-shonajmenshe-shist-lyudej"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/11/30/viyska-rf-vdaryly-dronom-na-mezhi-saltivskoho-i-kyivskoho-rayoniv-kharkova-5-postrazhdalykh"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/13-raziv-rosiiany-atakuvaly-kharkiv-za-den-naslidky"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4190198-rosiani-pocilili-dronom-u-devatipoverhivku-v-saltivskomu-rajoni-harkova.html"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosijskij-udar-po-civilnomu-pidpriyemstvu-v-chuguyevi-zaginuv-63-richnij-cholovik-ye-poraneni"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/11/30/minimum-13-udariv-7-postrazhdalih-sinyegubov-pro-ataki-na-harkiv-30-listopada"
+        }
+      ],
+      "digest": {
+        "killed": 2,
+        "injured": 3,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Інтерфакс-Україна",
+            "url": "https://interfax.com.ua/news/general/1244822.html"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 2,
+            "source": "Інтерфакс-Україна",
+            "url": "https://interfax.com.ua/news/general/1244822.html"
+          },
+          {
+            "place": "на Харківщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Громада. Груп",
+            "url": "https://gromada.group/news/all/rosijskij-udar-po-civilnomu-pidpriyemstvu-v-chuguyevi-zaginuv-63-richnij-cholovik-ye-poraneni"
+          },
+          {
+            "place": "на Харківщині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Накипіло",
+            "url": "https://nakypilo.ua/novyny/rf-atakuvala-v-kharkovi-supermarkety-y-zupynku"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "«Океан Ельзи», УП, книгарня «Є»: Мінкульт скасував статус критичності для 19 організацій",
+      "audio": "demo/2026-12-01-daily/story-2.mp3",
+      "duration_sec": 16.81,
+      "topics": [
+        "Бізнес",
+        "Культура"
+      ],
+      "regions": [
+        "cherkasy"
+      ],
+      "text": [
+        "Міністерство культури позбавило статусу критично важливих 19 підприємств та організацій.",
+        "Серед них – компанії гуртів «Океан Ельзи» та «Бумбокс», «Українська правда», книгарня «Є» та «Підпільний стендап»."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/275231-u-spysku-ukrayinska-pravda-nv-bumboks-ta-okean-elzy-minkult-skasuvav-status-krytychnosti-dlia-19-pidpryyemstv"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/11/30/novyna/polityka/okean-elzy-up-knyharnya-ye-minkult-skasuvav-status-krytychnosti-19-orhanizaczij"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132133-minkult-pozbaviv-statusu-kritichno-vazhlivih-19-pidpriyemstv-i-organizaciy-sered-nih-ukrajinska-pravda-nv-ta-knigarnya-ye"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/gurtu-cherkashhanina-andriya-xlivnyuka-bumboks-skasuvali-status-kritichnosti"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14365-minkult-skasuvav-status-krytychnosti-ukrayinskiy-pravdi-nv-ta-hurtam-okean-elzy-i-bumboks"
+        },
+        {
+          "name": "AIN.UA",
+          "url": "https://ain.ua/2026/11/30/up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/minkultury-skasuvalo-status-krytychnosti-dlia-up-nv-i-hurtiv-bezobmezhen-bumboks-ta-inshykh"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/minkult-pozbavyv-broniuvannia-19-media-ta-kulturnykh-orhanizatsiy-sered-nykh-okean-elzy-y-bumboks"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-culture/4190204-minkult-povernuv-status-kriticnosti-gurtu-okean-elzi-ta-se-sesti-pidpriemstvam-berezna.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/okeanu-elzi-pohodili-povernennja-statusu-kritichnosti-shcho-vidomo-pro-inshi-hurti-ta-media.html"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-01-daily/outro.mp3",
+      "duration_sec": 6.31,
+      "text": [
+        "Це був BRIEF станом на ранок вівторка першого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
