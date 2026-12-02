@@ -7,6 +7,8 @@
     "national_stories": 8,
     "regional_roundup_stories": 6,
     "regional_roundup_max_per_region": 2,
+    "_regional_strike_reports_comment": "Owner, 2026-12-02: one strike report for every other region Russia struck (the Odesa attack was missed); folded into the strike summary.",
+    "regional_strike_reports": 14,
     "local_stories_per_region": 3,
     "pilot_regions": [
       "volyn",
@@ -14,6 +16,9 @@
       "zakarpattia"
     ],
     "must_include_national": 3,
+    "_national_other_comment": "Owner, 2026-12-02: the edition is not only about the war. Besides the war stories, the most widely reported story of each of these subjects is always a candidate (brief/edition.py); Claude picks and orders.",
+    "national_other_topics": ["Політика", "Економіка", "Бізнес", "Міжнародне", "Технології та AI", "Суспільство", "Культура"],
+    "national_other_min_sources": 3,
     "max_sentences_per_story": 2,
     "max_words_per_story": 60,
     "story_opening": "lead",

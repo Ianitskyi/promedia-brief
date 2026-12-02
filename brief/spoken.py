@@ -25,7 +25,7 @@ import json
 import os
 import re
 
-from . import strikes, tts
+from . import morning, strikes, tts
 from .edition import EDITIONS, script_hash, script_text
 from .factcheck import extract_claims, _found
 from .review import load_approved
@@ -69,7 +69,15 @@ SYSTEM = """Ти — редактор українського аудіовип�
 понад довідку й джерела. Оцінок і намірів сторін від себе не додавай — лише якщо так пишуть джерела, \
 з посиланням на того, хто це сказав.
 
-Повідомлення про наслідки російських ударів (загиблі, поранені) у різних областях переказуй окремими сюжетами, а не одним: перше речення — де стався удар і що сталося. Програма сама складе з них одне зведення й порахує перевірену суму.
+Випуск — не лише про війну (головний редактор, 2.12.2026: «невже нічого важливішого не сталося? \
+ніяких регулювань державних, призначень, перемовин, бізнес-новин?»). Після найважливіших подій доби \
+дай щонайменше два сюжети з інших сфер, якщо вони є серед кандидатів: рішення влади (закони, постанови \
+уряду, призначення і звільнення), перемовини й міжнародні рішення щодо України, економіка й бізнес, \
+суспільство. Графіки відключень, підготовка до атак, «Зеленський попередив», доставка продуктів \
+і подібна рутина — лише якщо лишається місце.
+
+Удари доби: найбільшу атаку (загиблі у великому місті, удар по мостах, світлу, теплу) подай першим \
+сюжетом і назви всі міста, де є загиблі. Повідомлення про наслідки російських ударів (загиблі, поранені) у різних областях переказуй окремими сюжетами, а не одним: перше речення — де стався удар і що сталося. Програма сама складе з них одне зведення й порахує перевірену суму.
 
 Стиль: 2–4 речення на сюжет. Сюжети в масиві stories — у порядку важливості, найважливіший перший.
 
@@ -79,12 +87,20 @@ SYSTEM = """Ти — редактор українського аудіовип�
 
 Також напиши teaser: перелік двох-трьох головних тем випуску через кому, без чисел і подробиць, \
 з малої літери, наприклад: «наслідки російських обстрілів, рішення Нацбанку щодо облікової ставки \
-та графіки відключень світла». Для кожного сюжету дай короткий заголовок з 1–3 слів."""
+та графіки відключень світла». Те саме дай у teaser_parts: кожна тема окремо, з номером сюжету \
+(0 — перший у масиві stories), про який вона: якщо сюжет не влізе у випуск, програма прибере його тему \
+з анонсу. Для кожного сюжету дай короткий заголовок з 1–3 слів."""
 
 SCHEMA = {
     "type": "object",
     "properties": {
         "teaser": {"type": "string"},
+        "teaser_parts": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"story": {"type": "integer"}, "text": {"type": "string"}},
+            "required": ["story", "text"],
+            "additionalProperties": False,
+        }},
         "stories": {"type": "array", "items": {
             "type": "object",
             "properties": {
@@ -96,7 +112,7 @@ SCHEMA = {
             "additionalProperties": False,
         }},
     },
-    "required": ["teaser", "stories"],
+    "required": ["teaser", "teaser_parts", "stories"],
     "additionalProperties": False,
 }
 
@@ -278,8 +294,12 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         log["llm_error"] = "no ANTHROPIC_API_KEY" if use_llm else "disabled"
 
     used, editor_place = set(), {}
-    teaser = None
+    teaser, teaser_parts = None, []
     if answer:
+        for k, part in enumerate(answer.get("teaser_parts") or []):
+            sts = answer["stories"]
+            if 0 <= part.get("story", -1) < len(sts) and part.get("text", "").strip(" ."):
+                teaser_parts.append((set(sts[part["story"]]["story_ids"]), part["text"].strip(" .")))
         for st in answer["stories"]:
             ids = [i for i in st["story_ids"] if i in by_id and i not in used]
             if not ids or len(ids) != len(st["story_ids"]):
@@ -334,6 +354,10 @@ def build(date, use_llm=True, budget=None, provider_name=None):
     outro_line = cfg.get("outro", "Це був BRIEF станом на ранок {weekday_gen} {date_words_gen}. Посилання на першоджерела — на сайті BRIEF.") \
         .format(date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date))
 
+    # BRIEF_MORNING=1 in the daily workflow (tests and manual drafts stay offline)
+    closing, closing_sources, log["morning"] = morning.lines(date, now_utc(), cfg.get("cutoff", "08:00")) \
+        if os.environ.get("BRIEF_MORNING") == "1" else ([], [], "disabled")
+
     def assemble(items, teaser):
         intro_line = cfg.get("intro", "Це BRIEF. Головне за {date_words}").format(
             date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date)) + (f": {teaser}." if teaser else ".")
@@ -344,6 +368,8 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             segs[-1]["from_stories"] = r["ids"]
             if r.get("digest"):
                 segs[-1]["digest"] = r["digest"]
+        if closing:  # weather in Kyiv and the NBU rate, from the primary sources (owner, 2026-12-02)
+            segs.append(_segment("morning", "morning", "outro", closing, title="Погода і курс", sources=closing_sources))
         segs.append(_segment("outro", "outro", "outro", [outro_line]))
         return segs
 
@@ -363,6 +389,16 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         items.pop()
         segs = assemble(items, teaser)
     log["cut_for_budget"] = [r["ids"] for r in retold[len(items):]]
+    # The teaser must not promise what was cut (owner, 2026-12-02: «перебої зі світлом, теплом і водою
+    # в Києві» were announced, then cut for the budget): keep only the topics of stories still on air.
+    if log["cut_for_budget"] and teaser:
+        on_air = {i for r in items for i in r["ids"]}
+        parts = [t for ids, t in teaser_parts if ids & on_air]
+        new = ", ".join(parts[:-1]) + (" та " if len(parts) > 1 else "") + parts[-1] if parts else None
+        if new != teaser:
+            log["teaser_trimmed"] = teaser
+            teaser = apply_terms(new)
+            segs = assemble(items, teaser)
     # The teaser may only name what the edition really contains (after the cut).
     in_edition = {}
     for r in items:
