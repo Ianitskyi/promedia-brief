@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-02",
+  "variant": "daily",
+  "audio": "demo/2026-12-02-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 49.81,
+  "asr_mean_cer": 0.028,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "41c7640da04edf5d7b7cc7efdb807c2dff51d546942f3d4125ebc453c7bce0d6",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-02-daily/intro.mp3",
+      "duration_sec": 11.33,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок середи другого грудня: удар по мосту в Черкасах, перебої зі світлом, теплом і водою в Києві та наслідки російських атак."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Міст у Черкасах",
+      "audio": "demo/2026-12-02-daily/story-1.mp3",
+      "duration_sec": 13.18,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "cherkasy",
+        "dnipropetrovsk",
+        "kirovohrad"
+      ],
+      "text": [
+        "1 грудня російська ракета влучила в один із мостових переходів у Черкасах.",
+        "Рух дамбою через Дніпро на трасі Н-16 тимчасово перекрили.",
+        "Водіям пропонують об'їзд через Канів та Світловодськ."
+      ],
+      "sources": [
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/u-cherkasax-timchasovo-perekrili-rux-damboyu-cherez-dnipro"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/na-cherkashhini-pidvishhena-raketna-nebezpeka-taburec"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/na-cherkashhini-perekrili-odin-iz-viyizdiv-do-cherkas-cherez-bilozirya"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/na-dambi-cherez-dnipro-timchasovo-perekrili-rux-yak-obyixati"
+        },
+        {
+          "name": "ЗMI.ck.ua",
+          "url": "https://zmi.ck.ua/cherkassy/na-cherkasky-damb-timchasovo-perekrili-ruh-transportu-vodyam-proponuyut-ob-zd.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/01/8065494"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/cherkasi-pid-atakoyu-droniv-1-grudnya-vibuhi-pozhezhi-y-zagroza-dlya-mostiv-mista-50663981.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/u-cherkasakh-zakrili-rukh-po-dambi-cherez-dnipro.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132162-u-cherkasah-rosiyska-raketa-vluchila-v-odin-iz-mostovih-perehodiv-ruh-damboyu-timchasovo-perekrili"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/01/na-cherkashhyni-cherez-rosijsku-ataku-perekryly-ruh-damboyu-ye-vluchannya-v-mostovyj-perehid"
+        },
+        {
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118808/masovana-ataka-na-cherkasy-rf-poshkodylya-mist-cherez-dnipro-rux-damboyu-perekryly"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/01/novyna/suspilstvo/cherkasax-pislya-ataky-perekryto-rux-transportu-damboyu-policziyi-pokazaly-sxemy-obyizdu"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/rukh-cherkaskoiu-damboiu-perekryly-pislia-rosijskoi-ataky"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/bezoplatnyj-proizd-iz-15-hrudnia-zaprovadiat-u-dev-iaty-mistakh-ukrainy"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/01/rosiiany-vdaryly-po-mostovomu-perekhodu-v-cherkasakh"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/01/novyna/bezpeka/rf-vden-atakuvala-ukrayinu-40-raketamy-ta-sotneyu-droniv-mozhlyvi-povtorni-udary-zelenskyj"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по Запоріжжю",
+      "audio": "demo/2026-12-02-daily/story-2.mp3",
+      "duration_sec": 12.64,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "zaporizhzhia"
+      ],
+      "text": [
+        "У Запоріжжі 1 грудня російська авіабомба частково зруйнувала триповерховий житловий будинок.",
+        "Загинув чоловік, кількість поранених зросла до 5."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1244822.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4190253-rosiani-vdarili-po-budinku-v-zaporizzi-zaginuv-colovik-dvi-zinki-poraneni.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/01/8065438"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rf-urantsi-atakuvala-budinok-u-zaporizhzhi-zahinuv-cholovik-odna-z-poranenikh-u-tjazhkomu-stani.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhya-odesa-ataka-rf/33908929.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/01/novyna/suspilstvo/okupanty-vdaryly-po-bahatopoverxivczi-zaporizhzhi-ye-zhertva-ta-poraneni"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/01/u-zaporizhzhi-rosijskyj-udar-zrujnuvav-chastynu-trypoverhivky-foto"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-u-voznesenivskomu-rayoni-zruynovano-budinok-ye-zagibliy-ta-poraneni-50663971.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/01/rosiiany-atakuvaly-kabom-zhytlovyy-budynok-u-zaporizhzhi-foto-video"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1459609-vibigli-na-vulicu-i-pobacili-strasnu-kartinu-pidizdu-nemae-sklalisa-tri-poverhi-ocevidci-pro-udar-po-zaporizzu"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/u-zaporizhzhi-vnaslidok-rosijskogo-udaru-zagynuv-cholovik-ye-poraneni"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/01/408208_u-zaporizhzhi-aviabomba-zrujnuvala-chastynu-zhytlovogo-budynku-ye-zagyblyj-onovlyuyetsya-foto-video"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vorog-skynuv-aviabombu-na-zaporizku-trypoverhivku-zagynuv-cholovik-zhinku-distaly-z-pid-zavaliv-foto-video"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/01/784953_rosiyani_vdarili_budinku.html"
+        },
+        {
+          "name": "Відбудова.Запоріжжя",
+          "url": "https://vidbudova.zp.ua/u-tsentri-zaporizhzhia-kab-vluchyv-u-budynok-zruinovano-try-poverkhy-foto"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/socium/ataka-na-budinok-u-zaporizhzhi-1-grudnya-zagiblim-ye-viyskoviy-u-yakogo-zalishilasya-vagitna-druzhina-50664119.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/u-zaporizhzhi-pogodyly-shhe-91-zayavu-na-zhytlovu-dopomogu-dlya-vnutrishno-peremishhenyh-osib"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-02-daily/outro.mp3",
+      "duration_sec": 6.46,
+      "text": [
+        "Це був BRIEF станом на ранок середи другого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
