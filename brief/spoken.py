@@ -146,7 +146,8 @@ def day_budget(date, cfg=None, usage=None):
     credits = cfg.get("monthly_credits", 30000) * (1 - cfg.get("reserve", 0.1))
     left = credits / cfg.get("credits_per_char", 1.0) - used
     days_left = calendar.monthrange(y, m)[1] - d + 1
-    return max(0, int(left / days_left))
+    # owner, 2026-12-02: «випуск від 2 до 5 хв» — never more than max_characters (≈5 min) a day
+    return max(0, min(int(left / days_left), cfg.get("max_characters", 10 ** 9)))
 
 
 def record_usage(date, characters, provider):
@@ -227,7 +228,8 @@ def context_for(seg, ev):
 
 def request_text(date, stories, evidence, budget):
     lines = [f"Дата випуску: {date}. Обсяг усіх сюжетів разом — не більше {budget} символів; "
-             "якщо всі не вміщаються, залиш найважливіші.", ""]
+             "якщо всі не вміщаються, залиш найважливіші. Використай цей обсяг якомога повніше: "
+             "краще більше коротких сюжетів, ніж кілька довгих.", ""]
     for seg in stories:
         lines.append(f"### Сюжет {seg['id']} (блок {seg['block']}; про цю подію писали медіа: "
                      f"{seg.get('coverage') or seg.get('independent_sources', 1)})")
@@ -417,6 +419,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         "segments": segs,
         "evidence": evidence,
         "budget_characters": budget,
+        "below_target": budget < cfg.get("target_min_characters", 0),
         "characters": characters(segs),
         "stories": len(items),
         "retold": sum(1 for r in items if r["retold"]),
