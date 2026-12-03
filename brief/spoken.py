@@ -159,6 +159,24 @@ def apply_terms(text, terms=None):
     return text
 
 
+def add_glosses(items, glosses=None):
+    """One explaining sentence after the first line that names a thing listeners may not know
+    (config/context.json → glosses; owner, 03.12.2026: «бандероль» без пояснення). Only once per edition,
+    and not when the story already explains it. Returns the ids of the glosses added."""
+    added = []
+    for g in (config("context.json").get("glosses", []) if glosses is None else glosses):
+        for r in items:
+            k = next((n for n, t in enumerate(r["lines"]) if re.search(g["match"], t, re.I)), None)
+            if k is None:
+                continue
+            near = " ".join(r["lines"][k:k + 2])  # the line itself and the next: already explained there?
+            if not (g.get("skip_if") and re.search(g["skip_if"], near, re.I)) and g["text"] not in r["lines"]:
+                r["lines"] = r["lines"][:k + 1] + [g["text"]] + r["lines"][k + 1:]
+                added.append(g["id"])
+            break
+    return added
+
+
 def _with_terms(evidence):
     """Evidence texts plus the same texts in our wording, so either name passes the check."""
     evs = list(evidence.values())
@@ -255,6 +273,17 @@ def _segment(seg_id, kind, block, lines, title=None, sources=None):
             "sources": sources or []}
 
 
+def service_block(date):
+    """Weather and exchange-rate lines (brief/morning.py). BRIEF_SERVICE_LINES=0 turns them off (tests)."""
+    if os.environ.get("BRIEF_SERVICE_LINES", "1") == "0":
+        return [], [], {"off": True}
+    from functools import partial
+
+    from . import morning
+    from .http import fetch
+    return morning.lines(date, get=partial(fetch, retries=1, timeout=15))
+
+
 def build(date, use_llm=True, budget=None, provider_name=None):
     cfg = settings()
     approved = load_approved(date)
@@ -327,12 +356,15 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         r["lines"] = [apply_terms(t) for t in r["lines"]]
         r["title"] = apply_terms(r.get("title"))
     teaser = apply_terms(teaser)
+    log["glosses"] = add_glosses(retold)
 
     words = date_words(date)
     # Owner, 27.11.2026: intro and outro name the weekday too («станом на ранок п'ятниці 27 листопада»).
     # Owner, 18.11.2026: the outro repeats the intro's "as of the morning", not just the date.
     outro_line = cfg.get("outro", "Це був BRIEF станом на ранок {weekday_gen} {date_words_gen}. Посилання на першоджерела — на сайті BRIEF.") \
         .format(date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date))
+
+    service_lines, service_sources, log["service"] = service_block(date)
 
     def assemble(items, teaser):
         intro_line = cfg.get("intro", "Це BRIEF. Головне за {date_words}").format(
@@ -344,7 +376,8 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             segs[-1]["from_stories"] = r["ids"]
             if r.get("digest"):
                 segs[-1]["digest"] = r["digest"]
-        segs.append(_segment("outro", "outro", "outro", [outro_line]))
+        # Kyiv weather and the NBU rate close every edition, before the sign-off (owner, 02.12.2026)
+        segs.append(_segment("outro", "outro", "outro", service_lines + [outro_line], sources=service_sources))
         return segs
 
     # Fit the day's budget, measured the way the paid voice will be charged (numbers spelled out).

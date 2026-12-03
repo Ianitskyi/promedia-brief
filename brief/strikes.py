@@ -192,7 +192,10 @@ def pick(figures):
     sources = {}
     for f in figures:
         sources.setdefault(f["n"], set()).add(f["item_id"])
-    confirmed = [n for n, s in sources.items() if len(s) >= 2]
+    # «Щонайменше N»: a report of 10 dead also confirms that at least 9 died. So N is the largest figure
+    # that two reports reach or exceed (owner, 03.12.2026: Kyiv's 9–10 dead were told as 1, because two
+    # reports about the Opera's artist «confirmed» 1 while «зросла до 10» and «9 людей» did not match).
+    confirmed = [n for n in sources if len({i for m, s in sources.items() if m >= n for i in s}) >= 2]
     n = max(confirmed) if confirmed else min(sources)
     return next(f for f in figures if f["n"] == n), sorted(sources)
 

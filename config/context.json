@@ -21,6 +21,30 @@
         "https://24tv.ua/krimskiy_mist_tag6037/",
         "https://en.wikipedia.org/wiki/Crimean_Bridge"
       ]
+    },
+    {
+      "id": "banderol",
+      "match": "[Бб]андерол",
+      "text": "«Бандероль» — це нова російська малогабаритна крилата ракета з реактивним двигуном.",
+      "sources": [
+        "https://slovoidilo.ua/2026/07/24/infografika/bezpeka/rosijska-banderol-vidomo-pro-novu-vorozhu-raketu-reaktyvnym-dvyhunom",
+        "https://www.kyivpost.com/uk/post/81405",
+        "https://espreso.tv/viyna-z-rosiyeyu-rf-4-travnya-ymovirno-upershe-vdarila-raketoyu-banderol-po-kharkivshchini-oblasna-prokuratura"
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "id": "banderol",
+      "_comment": "Owner, 03.12.2026: «бандероль» has many meanings — explain what the weapon is. The program adds this sentence right after the first line that names it, unless the story already says «ракета».",
+      "match": "бандерол",
+      "skip_if": "ракет",
+      "text": "«Бандероль» — це нова російська малогабаритна крилата ракета з реактивним двигуном.",
+      "sources": [
+        "https://slovoidilo.ua/2026/07/24/infografika/bezpeka/rosijska-banderol-vidomo-pro-novu-vorozhu-raketu-reaktyvnym-dvyhunom",
+        "https://www.kyivpost.com/uk/post/81405",
+        "https://espreso.tv/viyna-z-rosiyeyu-rf-4-travnya-ymovirno-upershe-vdarila-raketoyu-banderol-po-kharkivshchini-oblasna-prokuratura"
+      ]
     }
   ]
 }

@@ -10,6 +10,8 @@ import pytest
 REPO = pathlib.Path(__file__).resolve().parents[1]
 FIXTURES = pathlib.Path(__file__).parent / "fixtures"
 sys.path.insert(0, str(REPO))
+# no live weather / NBU requests from tests (brief/morning.py)
+os.environ.setdefault("BRIEF_SERVICE_LINES", "0")
 
 
 def make_item(i, title, description="", source="Українська правда", source_id="pravda", published="2026-10-20T15:00:00+00:00",
