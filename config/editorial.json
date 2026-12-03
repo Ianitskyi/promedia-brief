@@ -572,6 +572,8 @@
     "service_voice_name": "Yaroslava",
     "service_tempo": 1.08,
     "monthly_credits": 30000,
+    "_edition_weekdays_comment": "Owner, 03.12.2026: editions Monday to Friday only (0 = Monday); the month's credits are shared among these days. The schedule in .github/workflows/daily-edition.yml must match.",
+    "edition_weekdays": [0, 1, 2, 3, 4],
     "credits_per_char": 1.0,
     "reserve": 0.1,
     "min_stories": 2,

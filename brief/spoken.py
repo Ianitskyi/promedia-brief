@@ -129,7 +129,10 @@ def day_budget(date, cfg=None, usage=None):
     used = usage.get(month, {}).get("characters", 0)
     credits = cfg.get("monthly_credits", 30000) * (1 - cfg.get("reserve", 0.1))
     left = credits / cfg.get("credits_per_char", 1.0) - used
-    days_left = calendar.monthrange(y, m)[1] - d + 1
+    # Only the days an edition comes out share the credits (owner, 03.12.2026: no editions at weekends)
+    days = cfg.get("edition_weekdays", [0, 1, 2, 3, 4, 5, 6])
+    days_left = sum(1 for k in range(d, calendar.monthrange(y, m)[1] + 1)
+                    if dt.date(y, m, k).weekday() in days) or 1
     return max(0, int(left / days_left))
 
 

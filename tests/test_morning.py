@@ -57,3 +57,13 @@ def test_pick_at_least():
     assert chosen["n"] == 9 and values == [1, 4, 9, 10]
     # reports that disagree with no confirmation still give the smallest
     assert pick([{"n": 6, "item_id": "a"}])[0]["n"] == 6
+
+
+def test_budget_shared_by_weekdays_only():
+    # owner, 03.12.2026: no weekend editions — 20 weekdays from 4 to 31 December share the credits
+    from brief.spoken import day_budget
+    cfg = {"monthly_credits": 30000, "reserve": 0.1, "edition_weekdays": [0, 1, 2, 3, 4]}
+    usage = {"2026-12": {"characters": 2429}}
+    assert day_budget("2026-12-04", cfg, usage) == int((27000 - 2429) / 20)
+    every_day = dict(cfg, edition_weekdays=list(range(7)))
+    assert day_budget("2026-12-04", every_day, usage) == int((27000 - 2429) / 28)
