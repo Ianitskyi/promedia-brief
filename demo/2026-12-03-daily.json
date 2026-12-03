@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-03",
+  "variant": "daily",
+  "audio": "demo/2026-12-03-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 60.11,
+  "asr_mean_cer": 0.04,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "85c43661ca46780ce60448f0804c7ceb3102347379228d5d5f5cc78a3a419ae6",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-03-daily/intro.mp3",
+      "duration_sec": 4.9,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок четверга третього грудня."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Транспорт Києва",
+      "audio": "demo/2026-12-03-daily/story-1.mp3",
+      "duration_sec": 14.34,
+      "topics": [
+        "Економіка"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "З 2 грудня в Києві тимчасово зупинили весь наземний електротранспорт.",
+        "Як повідомили в КМДА, причина — складна ситуація в енергосистемі.",
+        "Замість трамваїв і тролейбусів курсують автобуси за 40 маршрутами."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1460080-u-kievi-timcasovo-prizupinili-ruh-nazemnogo-elektrotransportu-kmda"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyyiv-kmda-pryzupynennya-elektrotransport/33911716.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/02/novyna/suspilstvo/kyyevi-pryzupynyly-rux-tramvayiv-trolejbusiv-chym-yix-zaminyat"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/u-kyyevi-zupynyly-tramvayi-ta-trolejbusy"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/u-kyievi-zupynyly-ves-nazemnyy-elektrotransport"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245788.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312986-rf-atakuvala-energetiku-bez-svitla-zalishilisya-spozhivachi-u-vosmi-oblastyah-a-v-kievi-ta-dvoh-oblast"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/03/rosijska-ataka-na-kyyiv-10-zagyblyh-i-59-postrazhdalyh-sered-nyh-dity"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-03-daily/story-2.mp3",
+      "duration_sec": 27.46,
+      "topics": [
+        "Війна та безпека",
+        "Політика",
+        "Культура"
+      ],
+      "regions": [
+        "kharkiv",
+        "kyiv"
+      ],
+      "text": [
+        "Унаслідок російських ударів за добу в Україні загинули щонайменше 7 людей, ще щонайменше 14 людей поранено.",
+        "Найбільше постраждалих на Харківщині та у Києві та області.",
+        "2 грудня російська «Бандероль» влучила в автовокзал в Основ'янському районі Харкова.",
+        "Під час російської атаки на Київ 2 грудня пошкоджено будівлю Національної опери."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosiyani-vdarili-po-avtovokzalu-v-harkovi-ye-zagibli-ta-poraneni"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120775-vnoci-rosiiani-atakuvali-budinok-na-zolocivshhini-vid-otrimanix-travm-pomer-colovik"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/sestero-zagiblih-unaslidok-udaru-po-avtovokzalu-v-harkovi-terehov.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/02/8065618"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275364-rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-vidomo-pro-shistyokh-zahyblykh"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1460139-rosiani-but-po-harkovu-2-grudna-pid-udarom-opinivsa-avtovokzal-e-zagibli"
+        },
+        {
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/rosiyani-vdarili-po-avtovokzalu-u-harkovi-uzhe-6-zagiblih-12014294.html"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/rosiyska-raketa-vdaryla-po-avtovokzalu-v-kharkovi-ie-zahybli"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vorog-udaryv-banderollyu-po-avtovokzalu-v-harkovi-roste-kilkist-zagyblyh-i574789"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-shestero-liudei-zahynuly-vosmero-poraneni"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rosiiany-vdaryly-banderolliu-po-avtovokzalu-v-kharkovi-ye-zahybli"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/02/novyna/suspilstvo/rosiyany-vdaryly-banderollyu-po-avtovokzalu-xarkovi-ye-zahybli-ta-poraneni"
+        },
+        {
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/u-kharkovi-pislya-udaru-po-avtovokzalu-zahynuly-shestero-lyudey"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kharkiv-ataka-rf-zahybli-poraneni/33911775.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/6-zagyblyh-ta13-postrazhdalyh"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245713.html"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/02/shestero-lyudej-zaginuli-vnaslidok-rosijskogo-raketnogo-udaru-po-avtovokzalu-v-harkovi"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/u-kharkovi-vnaslidok-rosiyskoho-udaru-banderolliu-po-avtovokzalu-zahynuly-shestero-liudey-shche-13-poraneni"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312981-rosiyani-vdarili-po-avtovokzalu-v-harkovi-e-zagibli-ta-poraneni"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/327270-rosiiany-vdaryly-avtovokzalu-kharkovi-zahybli-poraneni"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/prilit-po-avtovokzalu-v-harkovi-znikaye-svitlo-ye-zagibli-ta-poraneni"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/rf-vdaryla-po-avtovokzalu-v-kharkovi-shestero-zahyblykh"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/02/rosiiany-vdaryly-banderolliu-po-avtovokzalu-v-kharkovi-ie-zahybli-ta"
+        },
+        {
+          "name": "Zaholovok.com.ua (Закарпаття. Про головне)",
+          "url": "https://zaholovok.com.ua/rosiyany-vdaryly-po-avtovokzalu-u-kharkovi-ye-zahybli-ta-poraneni"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rosiyany-vdaryly-po-avtovokzalu-v-osnov-yanskomu-rajoni-harkova"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/02/rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-ie-zahybli-ta-poraneni"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-merezhi-z-yavylys-kadry-z-mistsya-udaru-po-avtovokzalu-v-harkovi-de-zagynulo-shhonajmenshe-i574797"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/u-harkovi-vnaslidok-ataky-rf-zagynuly-shestero-lyudej"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/02/rosiyany-vdaryly-po-avtovokzalu-v-harkovi-shestero-zagyblyh-12-poranenyh-video"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/udar-po-avtovozklalu-v-kharkovi-medyky-boriutsia-za-zhyttia-tiazhkoporanenykh"
+        },
+        {
+          "name": "Море людей",
+          "url": "https://moreliudei.media/teksty/rf-vdaryla-raketoiu-po-avtovokzalu-v-kharkovi-ta-atakuvala-visim"
+        },
+        {
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/367542-rf-vdaryla-banderollu-po-avtovokzalu-v-kharkovi-6-ludei-zagynuly.html"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/shestero-liudei-zahynuly-cherez-udar-po-avtostantsii-v-kharkovi-fotohrafii-z-mistsia-vluchannia"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/avtovokzal-harkiv-lubinec-pokazav-video-naslidkiv-rosiyskogo-udaru-novini-harkova-50664480.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1460202-vnoci-2-grudna-armia-rf-atakuvala-visim-oblastej-ukraini-e-zagibli-ta-poraneni-koreckij"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120805-rosiiani-vdarili-banderolliu-po-avtovokzalu-v-xarkovi-zaginuli-sestero-liudei"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rosijani-vluchili-raketoju-v-avtovokzal-u-kharkovi-shestero-zahiblikh-.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245797.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/02/785223_rosiya_vdarila_avtovokzalu.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120873-zelenskii-vidreaguvav-na-udar-rf-po-avtovokzalu-v-xarkovi-ta-zaklikav-partneriv-ne-zvolikati-z-ppo"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosiyani-vdarili-po-centralnomu-avtovokzalu-harkova-shestero-zagiblih-13-poranenih"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/udar-po-avtovokzalu-u-harkovi-energetiki-vidnovili-elektropostachannya"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/banderol-po-avtovokzalu-v-harkovi-ta-fejki-pro-vijsko-pidsumki-2-grudnya"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiya-vdarila-po-avtovokzalu-u-harkovi-shestero-zagiblih-50664419.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosiyany-zavdaly-masovanogo-udaru-po-tsentru-kyyeva-goryat-avtomobili-postrazhdala-kyyivska-opera-i574833"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460393-vnaslidok-rosijskogo-obstrilu-kieva-postrazdala-nacionalna-opera-ukraini"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460434-perezila-dvi-svitovi-vijni-ta-rosijskij-obstril-istoria-budivli-nacionalnoi-operi-v-kievi"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/shhe-vrantsi-anonsuvaly-prem-yeru-yak-vyglyadaye-natsionalna-opera-pislya-rosijskogo-obstrilu-i574856"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/275406-unaslidok-ataky-rf-na-kyyiv-zahynuv-kontrabasyst-natsionalnoyi-opery-teatr-pryzupynyv-robotu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460500-pracivnik-operi-u-kievi-zaginuv-unaslidok-ataki-rf-nacopera-prizupinae-robotu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/02/8065735"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/02/unaslidok-rosiiskoho-udaru-po-kyievu-zahynuv-zasluzhenyi-artyst"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/02/785365_kiievi_cherez_rosiysku_ataku.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/culture/1246267.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosijskyj-udar-obirvav-zhyttya-zasluzhenogo-artysta-ukrayiny-oleksandra-melnyka-ta-zmusyv-i574858"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/02/unaslidok-rosijskogo-obstrilu-kyyeva-2-grudnya-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/culture/1246260.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/unaslidok-ataky-na-kyyiv-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk-shhe-dekilka-pratsivnykiv-natsopery-poraneni"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-zasluzhenyy-artyst-ukrainy-oleksandr-melnyk"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rosii-zahynuv-artyst-natsionalnoi-opery/33912173.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1460522-ce-bula-nasa-gordist-u-kievi-cerez-rosijsku-ataku-poskodzena-nacionalna-medicna-biblioteka"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/roztroshcheni-vikna-ta-pidloha-u-krovi-natsionalnu-operu-pokazaly-pislia-udaru-zs-rf-po-kyievu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460517-mi-cekali-vihodu-na-scenu-balerina-nacionalnoi-operi-rozpovila-pro-moment-udaru-drona"
+        }
+      ],
+      "digest": {
+        "killed": 7,
+        "injured": 14,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Харківщині",
+            "kind": "загиблі",
+            "n": 6,
+            "source": "Слобідський край",
+            "url": "https://slk.kh.ua/oblast-online/harkiv/sestero-zagiblih-unaslidok-udaru-po-avtovokzalu-v-harkovi-terehov.html"
+          },
+          {
+            "place": "на Харківщині",
+            "kind": "поранені",
+            "n": 13,
+            "source": "Гвара Медіа",
+            "url": "https://gwaramedia.com/rosiyani-vdarili-po-avtovokzalu-v-harkovi-ye-zagibli-ta-poraneni"
+          },
+          {
+            "place": "у Києві та області",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "ОстроВ",
+            "url": "https://ostro.org/news/shhe-vrantsi-anonsuvaly-prem-yeru-yak-vyglyadaye-natsionalna-opera-pislya-rosijskogo-obstrilu-i574856"
+          },
+          {
+            "place": "у Києві та області",
+            "kind": "поранені",
+            "n": 1,
+            "source": "ОстроВ",
+            "url": "https://ostro.org/news/rosiyany-zavdaly-masovanogo-udaru-po-tsentru-kyyeva-goryat-avtomobili-postrazhdala-kyyivska-opera-i574833"
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-03-daily/outro.mp3",
+      "duration_sec": 7.21,
+      "text": [
+        "Це був BRIEF станом на ранок четверга третього грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}

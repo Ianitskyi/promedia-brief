@@ -1,0 +1,974 @@
+{
+  "date": "2026-12-03",
+  "kind": "spoken",
+  "made_at": "2026-12-03T05:37:17+00:00",
+  "approved_sha256": "029fd3f1db7802af6d00ffea8201a2af9a07f85d184dd5dbabc93e4285e9b635",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок четверга третього грудня."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Транспорт Києва",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "З 2 грудня в Києві тимчасово зупинили весь наземний електротранспорт."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "Як повідомили в КМДА, причина — складна ситуація в енергосистемі."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "Замість трамваїв і тролейбусів курсують автобуси за 40 маршрутами."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "ea3719700cafa065",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1460080-u-kievi-timcasovo-prizupinili-ruh-nazemnogo-elektrotransportu-kmda",
+          "title": "У Києві тимчасово призупинили рух наземного електротранспорту — КМДА",
+          "published_at": "2026-12-02T06:38:51+00:00"
+        },
+        {
+          "item_id": "79f4e81f41c02357",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyyiv-kmda-pryzupynennya-elektrotransport/33911716.html",
+          "title": "КМДА: у Києві від сьогодні призупиняють рух усього наземного електротранспорту",
+          "published_at": "2026-12-02T06:44:13+00:00"
+        },
+        {
+          "item_id": "e08130774901e012",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/02/novyna/suspilstvo/kyyevi-pryzupynyly-rux-tramvayiv-trolejbusiv-chym-yix-zaminyat",
+          "title": "У Києві призупинили рух трамваїв і тролейбусів: чим їх замінять",
+          "published_at": "2026-12-02T07:44:19+00:00"
+        },
+        {
+          "item_id": "612f303fef0df752",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/u-kyyevi-zupynyly-tramvayi-ta-trolejbusy",
+          "title": "У Києві зупинили трамваї та тролейбуси, на Київщині запровадили екстрені відключення світла",
+          "published_at": "2026-12-02T08:25:05+00:00"
+        },
+        {
+          "item_id": "2bae5b6b9b67fed3",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/u-kyievi-zupynyly-ves-nazemnyy-elektrotransport",
+          "title": "У Києві зупинили весь наземний електротранспорт",
+          "published_at": "2026-12-02T09:40:02+00:00"
+        },
+        {
+          "item_id": "042d236dbacf4c09",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245788.html",
+          "title": "Ситуація з тепло- і водопостачанням в Києві стабілізувалася, складніше з електропостачанням – мер",
+          "published_at": "2026-12-02T10:33:28+00:00",
+          "related": true
+        },
+        {
+          "item_id": "97260250044c45db",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312986-rf-atakuvala-energetiku-bez-svitla-zalishilisya-spozhivachi-u-vosmi-oblastyah-a-v-kievi-ta-dvoh-oblast",
+          "title": "рф атакувала енергетику, без світла залишилися споживачі у восьми областях, а в Києві та двох областях діють аварійні відключення",
+          "published_at": "2026-12-02T10:24:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "61ca4b5dfdb87870",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/03/rosijska-ataka-na-kyyiv-10-zagyblyh-i-59-postrazhdalyh-sered-nyh-dity",
+          "title": "Російська атака на Київ: 10 загиблих і 59 постраждалих, серед них діти",
+          "published_at": "2026-12-03T05:03:36+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-2bae5b6b9b67fed3"
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "Унаслідок російських ударів за добу в Україні загинули щонайменше 7 людей, ще щонайменше 14 людей поранено."
+        },
+        {
+          "id": "story-2-s2",
+          "kind": "story",
+          "text": "Найбільше постраждалих на Харківщині та у Києві та області."
+        },
+        {
+          "id": "story-2-s3",
+          "kind": "story",
+          "text": "2 грудня російська «Бандероль» влучила в автовокзал в Основ'янському районі Харкова."
+        },
+        {
+          "id": "story-2-s4",
+          "kind": "story",
+          "text": "Під час російської атаки на Київ 2 грудня пошкоджено будівлю Національної опери."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "7e898bedbf6be1d4",
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosiyani-vdarili-po-avtovokzalu-v-harkovi-ye-zagibli-ta-poraneni",
+          "title": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені",
+          "published_at": "2026-12-02T06:21:04+00:00"
+        },
+        {
+          "item_id": "0146d9c1b4577424",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120775-vnoci-rosiiani-atakuvali-budinok-na-zolocivshhini-vid-otrimanix-travm-pomer-colovik",
+          "title": "У Калиновому дрон РФ влучив у будинок: загинув чоловік",
+          "published_at": "2026-12-02T07:36:00+00:00"
+        },
+        {
+          "item_id": "1178818d3287c079",
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/sestero-zagiblih-unaslidok-udaru-po-avtovokzalu-v-harkovi-terehov.html",
+          "title": "Російська «бандероль» ударила по автовокзалу в Харкові: є загиблі та поранені (оновлено)",
+          "published_at": "2026-12-02T08:22:00+00:00"
+        },
+        {
+          "item_id": "af9d9a020c8a6b03",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/02/8065618",
+          "title": "Росіяни вдарили по автовокзалу в Харкові: загинули 6 людей, ще 12 поранені",
+          "published_at": "2026-12-02T08:22:00+00:00"
+        },
+        {
+          "item_id": "f25ad92d3ca8f3f4",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275364-rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-vidomo-pro-shistyokh-zahyblykh",
+          "title": "росіяни вдарили по автовокзалу в Харкові. Відомо про шістьох загиблих та 13 постраждалих",
+          "published_at": "2026-12-02T08:23:00+00:00"
+        },
+        {
+          "item_id": "ba3f03a132583366",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1460139-rosiani-but-po-harkovu-2-grudna-pid-udarom-opinivsa-avtovokzal-e-zagibli",
+          "title": "Росіяни 2 грудня вдарили по автовокзалу у Харкові: є загиблі",
+          "published_at": "2026-12-02T08:24:56+00:00"
+        },
+        {
+          "item_id": "eaaa7da67be97a94",
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/rosiyani-vdarili-po-avtovokzalu-u-harkovi-uzhe-6-zagiblih-12014294.html",
+          "title": "Росіяни вдарили по автовокзалу у Харкові. Відомо про вісьмох загиблих",
+          "published_at": "2026-12-02T08:26:00+00:00"
+        },
+        {
+          "item_id": "1603a8ef6b9c66f1",
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/rosiyska-raketa-vdaryla-po-avtovokzalu-v-kharkovi-ie-zahybli",
+          "title": "Російська ракета вдарила по автовокзалу в Харкові: шестеро загиблих",
+          "published_at": "2026-12-02T08:27:52+00:00"
+        },
+        {
+          "item_id": "08c26ed473c2d8dd",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vorog-udaryv-banderollyu-po-avtovokzalu-v-harkovi-roste-kilkist-zagyblyh-i574789",
+          "title": "Ворог ударив \"бандероллю\" по автовокзалу в Харкові: росте кількість загиблих і поранених",
+          "published_at": "2026-12-02T08:29:00+00:00"
+        },
+        {
+          "item_id": "c37a92c54bc21a60",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-shestero-liudei-zahynuly-vosmero-poraneni",
+          "title": "Росіяни вдарили по автовокзалу в Харкові: шестеро людей загинули, восьмеро поранені",
+          "published_at": "2026-12-02T08:29:00+00:00"
+        },
+        {
+          "item_id": "3e9f7e23a9f127a6",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rosiiany-vdaryly-banderolliu-po-avtovokzalu-v-kharkovi-ye-zahybli",
+          "title": "росіяни вдарили «Бандероллю» по автовокзалу в Харкові: є загиблі",
+          "published_at": "2026-12-02T08:29:50+00:00"
+        },
+        {
+          "item_id": "c9fbbd9cf0796fab",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/02/novyna/suspilstvo/rosiyany-vdaryly-banderollyu-po-avtovokzalu-xarkovi-ye-zahybli-ta-poraneni",
+          "title": "Росіяни вдарили «Бандероллю» по автовокзалу в Харкові, є загиблі та поранені",
+          "published_at": "2026-12-02T08:30:55+00:00"
+        },
+        {
+          "item_id": "e0cc2172afd50346",
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/u-kharkovi-pislya-udaru-po-avtovokzalu-zahynuly-shestero-lyudey",
+          "title": "Росіяни вдарили по автовокзалу у Харкові: щонайменше шестеро людей загинули",
+          "published_at": "2026-12-02T08:31:00+00:00"
+        },
+        {
+          "item_id": "b510e0e5f07da68e",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kharkiv-ataka-rf-zahybli-poraneni/33911775.html",
+          "title": "Сили РФ вдарили по автовокзалу в Харкові, є загиблі і поранені – влада",
+          "published_at": "2026-12-02T08:36:21+00:00"
+        },
+        {
+          "item_id": "705e9ffc15453b52",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/6-zagyblyh-ta13-postrazhdalyh",
+          "title": "Атака рф на автовокзал у Харкові: 6 загиблих та13 постраждалих, пошкоджені десятки транспортних засобів",
+          "published_at": "2026-12-02T08:37:25+00:00"
+        },
+        {
+          "item_id": "f90dc3f035c621e2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245713.html",
+          "title": "У Харкові 8 постраждалих і 6 загиблих – мер",
+          "published_at": "2026-12-02T08:40:35+00:00"
+        },
+        {
+          "item_id": "8aa720b5b163c6d7",
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/02/shestero-lyudej-zaginuli-vnaslidok-rosijskogo-raketnogo-udaru-po-avtovokzalu-v-harkovi",
+          "title": "Шестеро людей загинули внаслідок російського ракетного удару по автовокзалу в Харкові",
+          "published_at": "2026-12-02T08:47:24+00:00"
+        },
+        {
+          "item_id": "72cd2e0727c2280d",
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/u-kharkovi-vnaslidok-rosiyskoho-udaru-banderolliu-po-avtovokzalu-zahynuly-shestero-liudey-shche-13-poraneni",
+          "title": "У Харкові внаслідок російського удару «Бандероллю» по автовокзалу загинули шестеро людей, ще 13 поранені",
+          "published_at": "2026-12-02T08:51:42+00:00"
+        },
+        {
+          "item_id": "8c8d9ba7a6a5ebb4",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20312981-rosiyani-vdarili-po-avtovokzalu-v-harkovi-e-zagibli-ta-poraneni",
+          "title": "росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені",
+          "published_at": "2026-12-02T08:52:00+00:00"
+        },
+        {
+          "item_id": "c445eb122f1ad433",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/327270-rosiiany-vdaryly-avtovokzalu-kharkovi-zahybli-poraneni",
+          "title": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені",
+          "published_at": "2026-12-02T08:53:00+00:00"
+        },
+        {
+          "item_id": "d6bfaca6a3420a5b",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/prilit-po-avtovokzalu-v-harkovi-znikaye-svitlo-ye-zagibli-ta-poraneni",
+          "title": "“Приліт” по автовокзалу в Харкові: зникає світло, є загиблі та поранені",
+          "published_at": "2026-12-02T08:53:05+00:00"
+        },
+        {
+          "item_id": "6c8134c03654510e",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/rf-vdaryla-po-avtovokzalu-v-kharkovi-shestero-zahyblykh",
+          "title": "Росія вдарила по автовокзалу в Харкові — шестеро загиблих (ФОТО, ОНОВЛЕНО)",
+          "published_at": "2026-12-02T08:56:23+00:00"
+        },
+        {
+          "item_id": "5767f5cd7be4aaab",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/02/rosiiany-vdaryly-banderolliu-po-avtovokzalu-v-kharkovi-ie-zahybli-ta",
+          "title": "Росіяни вдарили “Бандероллю” по автовокзалу в Харкові: є загиблі та постраждалі",
+          "published_at": "2026-12-02T08:56:27+00:00"
+        },
+        {
+          "item_id": "b105774f47f65a5b",
+          "name": "Zaholovok.com.ua (Закарпаття. Про головне)",
+          "url": "https://zaholovok.com.ua/rosiyany-vdaryly-po-avtovokzalu-u-kharkovi-ye-zahybli-ta-poraneni",
+          "title": "Росіяни вдарили по автовокзалу у Харкові, є загиблі та поранені",
+          "published_at": "2026-12-02T08:56:57+00:00"
+        },
+        {
+          "item_id": "bd26db972f1592b9",
+          "name": "Букви",
+          "url": "https://bukvy.org/rosiyany-vdaryly-po-avtovokzalu-v-osnov-yanskomu-rajoni-harkova",
+          "title": "Росіяни вдарили по автовокзалу в Основ’янському районі Харкова",
+          "published_at": "2026-12-02T08:58:25+00:00"
+        },
+        {
+          "item_id": "6543e52d873d4bd8",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/02/rosiiany-vdaryly-po-avtovokzalu-v-kharkovi-ie-zahybli-ta-poraneni",
+          "title": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені",
+          "published_at": "2026-12-02T08:58:54+00:00"
+        },
+        {
+          "item_id": "203b347c73b7d64e",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-merezhi-z-yavylys-kadry-z-mistsya-udaru-po-avtovokzalu-v-harkovi-de-zagynulo-shhonajmenshe-i574797",
+          "title": "У мережі з'явились кадри з місця удару по автовокзалу в Харкові, де загинуло щонайменше шестеро людей",
+          "published_at": "2026-12-02T09:11:00+00:00"
+        },
+        {
+          "item_id": "29223593428a3cc1",
+          "name": "Курс",
+          "url": "https://kurs.if.ua/u-harkovi-vnaslidok-ataky-rf-zagynuly-shestero-lyudej",
+          "title": "У Харкові внаслідок атаки рф загинуло шестеро людей",
+          "published_at": "2026-12-02T09:11:39+00:00"
+        },
+        {
+          "item_id": "0e3b5df8cc991d86",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/02/rosiyany-vdaryly-po-avtovokzalu-v-harkovi-shestero-zagyblyh-12-poranenyh-video",
+          "title": "росіяни вдарили по автовокзалу в Харкові: шестеро загиблих, 12 поранених (ВІДЕО)",
+          "published_at": "2026-12-02T09:22:42+00:00"
+        },
+        {
+          "item_id": "ccf1bc90f879615f",
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/udar-po-avtovozklalu-v-kharkovi-medyky-boriutsia-za-zhyttia-tiazhkoporanenykh",
+          "title": "Удар по автовокзалу в Харкові: медики борються за життя тяжкопоранених",
+          "published_at": "2026-12-02T09:22:55+00:00"
+        },
+        {
+          "item_id": "15ddd7d96675249c",
+          "name": "Море людей",
+          "url": "https://moreliudei.media/teksty/rf-vdaryla-raketoiu-po-avtovokzalu-v-kharkovi-ta-atakuvala-visim",
+          "title": "рф вдарила ракетою по автовокзалу в Харкові та атакувала вісім областей: є загиблі й постраждалі",
+          "published_at": "2026-12-02T09:40:44+00:00"
+        },
+        {
+          "item_id": "fceb60e629e39cda",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/367542-rf-vdaryla-banderollu-po-avtovokzalu-v-kharkovi-6-ludei-zagynuly.html",
+          "title": "РФ вдарила \"Бандероллю\" по автовокзалу в Харкові, 6 людей загинули",
+          "published_at": "2026-12-02T10:00:53+00:00"
+        },
+        {
+          "item_id": "1fdd3a9e93b965e7",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/shestero-liudei-zahynuly-cherez-udar-po-avtostantsii-v-kharkovi-fotohrafii-z-mistsia-vluchannia",
+          "title": "Шестеро людей загинули через удар по автостанції в Харкові: фотографії з місця влучання",
+          "published_at": "2026-12-02T10:03:14+00:00"
+        },
+        {
+          "item_id": "f003f897bc3269ad",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/avtovokzal-harkiv-lubinec-pokazav-video-naslidkiv-rosiyskogo-udaru-novini-harkova-50664480.html",
+          "title": "Російський удар по автовокзалу у Харкові: омбудсмен показав відео наслідків атаки",
+          "published_at": "2026-12-02T10:07:00+00:00"
+        },
+        {
+          "item_id": "0e6f3d7c94ff3ece",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1460202-vnoci-2-grudna-armia-rf-atakuvala-visim-oblastej-ukraini-e-zagibli-ta-poraneni-koreckij",
+          "title": "Вночі 2 грудня армія РФ атакувала вісім областей України, є загиблі та поранені — Корецький",
+          "published_at": "2026-12-02T10:07:35+00:00"
+        },
+        {
+          "item_id": "eb4e9b59a09d0ec5",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120805-rosiiani-vdarili-banderolliu-po-avtovokzalu-v-xarkovi-zaginuli-sestero-liudei",
+          "title": "Російський удар по автовокзалу Харкова: 6 загиблих",
+          "published_at": "2026-12-02T10:13:00+00:00"
+        },
+        {
+          "item_id": "3d02dbc92b173b53",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rosijani-vluchili-raketoju-v-avtovokzal-u-kharkovi-shestero-zahiblikh-.html",
+          "title": "Росіяни влучили ракетою в автовокзал у Харкові: шестеро загиблих",
+          "published_at": "2026-12-02T10:24:00+00:00"
+        },
+        {
+          "item_id": "ec8893b84b9a3316",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1245797.html",
+          "title": "У Харкові 6 загиблих, ще 13 людей постраждали, місто частково знеструмлено",
+          "published_at": "2026-12-02T10:36:01+00:00"
+        },
+        {
+          "item_id": "b2cced6ab7de1e67",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/02/785223_rosiya_vdarila_avtovokzalu.html",
+          "title": "Росія вдарила по автовокзалу в Харкові: є загиблі та поранені (оновлено)",
+          "published_at": "2026-12-02T10:55:00+00:00"
+        },
+        {
+          "item_id": "f4a50b8af1f6d135",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1120873-zelenskii-vidreaguvav-na-udar-rf-po-avtovokzalu-v-xarkovi-ta-zaklikav-partneriv-ne-zvolikati-z-ppo",
+          "title": "Зеленський відреагував на удар по автовокзалу Харкова",
+          "published_at": "2026-12-02T11:02:00+00:00"
+        },
+        {
+          "item_id": "48d167795cd0266c",
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosiyani-vdarili-po-centralnomu-avtovokzalu-harkova-shestero-zagiblih-13-poranenih",
+          "title": "Росіяни вдарили по центральному автовокзалу Харкова: шестеро загиблих, 13 поранених",
+          "published_at": "2026-12-02T12:06:00+00:00"
+        },
+        {
+          "item_id": "6ae08a9bbab70acc",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/udar-po-avtovokzalu-u-harkovi-energetiki-vidnovili-elektropostachannya",
+          "title": "Удар по автовокзалу у Харкові: енергетики відновили електропостачання",
+          "published_at": "2026-12-02T18:04:47+00:00"
+        },
+        {
+          "item_id": "6eba6dd8a349d244",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/02/banderol-po-avtovokzalu-v-harkovi-ta-fejki-pro-vijsko-pidsumki-2-grudnya",
+          "title": "«Бандероль» по автовокзалу в Харкові та фейки про військо – підсумки 2 грудня",
+          "published_at": "2026-12-02T21:00:36+00:00"
+        },
+        {
+          "item_id": "972dab689f130a41",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiya-vdarila-po-avtovokzalu-u-harkovi-shestero-zagiblih-50664419.html",
+          "title": "Росія вдарила Бандероллю по автовокзалу в Харкові: 6 загиблих і 13 поранених, пошкоджено 13 автобусів, люди чекали посадки — головне",
+          "published_at": "2026-12-02T10:21:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "9f7a23f916dbe839",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosiyany-zavdaly-masovanogo-udaru-po-tsentru-kyyeva-goryat-avtomobili-postrazhdala-kyyivska-opera-i574833",
+          "title": "Росіяни завдали масованого удару по центру Києва: горять автомобілі, постраждала Національна опера",
+          "published_at": "2026-12-02T14:33:00+00:00"
+        },
+        {
+          "item_id": "bb76e60f878aa915",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460393-vnaslidok-rosijskogo-obstrilu-kieva-postrazdala-nacionalna-opera-ukraini",
+          "title": "Внаслідок російського обстрілу Києва постраждала Національна опера України: усе про атаку та її наслідки",
+          "published_at": "2026-12-02T15:11:32+00:00"
+        },
+        {
+          "item_id": "63cc03e0c11627c3",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460434-perezila-dvi-svitovi-vijni-ta-rosijskij-obstril-istoria-budivli-nacionalnoi-operi-v-kievi",
+          "title": "Пережила дві світові війни та російський обстріл: історія будівлі Національної опери в Києві",
+          "published_at": "2026-12-02T17:31:19+00:00"
+        },
+        {
+          "item_id": "21a561f32a0c4472",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/shhe-vrantsi-anonsuvaly-prem-yeru-yak-vyglyadaye-natsionalna-opera-pislya-rosijskogo-obstrilu-i574856",
+          "title": "Ще вранці анонсували премʼєру: як зараз виглядає Національна опера після російського обстрілу центра Києва",
+          "published_at": "2026-12-02T18:28:51+00:00"
+        },
+        {
+          "item_id": "43380c95c0bf261a",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/275406-unaslidok-ataky-rf-na-kyyiv-zahynuv-kontrabasyst-natsionalnoyi-opery-teatr-pryzupynyv-robotu",
+          "title": "Унаслідок атаки рф на Київ загинув контрабасист Національної опери, театр призупинив роботу",
+          "published_at": "2026-12-02T18:30:00+00:00"
+        },
+        {
+          "item_id": "dfbf21076a0277c9",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460500-pracivnik-operi-u-kievi-zaginuv-unaslidok-ataki-rf-nacopera-prizupinae-robotu",
+          "title": "Контрабасист Нацопери загинув унаслідок атаки РФ: заклад призупиняє роботу",
+          "published_at": "2026-12-02T18:42:14+00:00"
+        },
+        {
+          "item_id": "9ec0865032dff683",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/02/8065735",
+          "title": "Унаслідок російської атаки на Київ загинув артист Національної опери Олександр Мельник",
+          "published_at": "2026-12-02T18:45:00+00:00"
+        },
+        {
+          "item_id": "4ea56c1b104edc8e",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/02/unaslidok-rosiiskoho-udaru-po-kyievu-zahynuv-zasluzhenyi-artyst",
+          "title": "Унаслідок російського удару по Києву загинув заслужений артист України Олександр Мельник",
+          "published_at": "2026-12-02T18:48:54+00:00"
+        },
+        {
+          "item_id": "a0aa3e9aeced1eb0",
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/02/785365_kiievi_cherez_rosiysku_ataku.html",
+          "title": "У Києві через російську атаку пошкоджена Національна опера: загинув заслужений артист України (оновлено)",
+          "published_at": "2026-12-02T18:56:00+00:00"
+        },
+        {
+          "item_id": "e2b8f91688e2b035",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/culture/1246267.html",
+          "title": "Загинув артист оркестру Національної опери України через ворожу атаку, театр зупинив роботу – художній керівник",
+          "published_at": "2026-12-02T19:01:56+00:00"
+        },
+        {
+          "item_id": "9d0adb18e8923e98",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosijskyj-udar-obirvav-zhyttya-zasluzhenogo-artysta-ukrayiny-oleksandra-melnyka-ta-zmusyv-i574858",
+          "title": "Російський удар обірвав життя заслуженого артиста України Олександра Мельника та змусив Національну оперу призупинити роботу",
+          "published_at": "2026-12-02T19:21:00+00:00"
+        },
+        {
+          "item_id": "ae222362fd06e374",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/02/unaslidok-rosijskogo-obstrilu-kyyeva-2-grudnya-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk",
+          "title": "Унаслідок російського обстрілу Києва 2 грудня загинув Заслужений артист України Олександр Мельник",
+          "published_at": "2026-12-02T19:32:05+00:00"
+        },
+        {
+          "item_id": "7afb582d521e09f2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/culture/1246260.html",
+          "title": "Національна опера скасувала показ вистав до з'ясування масштабу пошкоджень після російської атаки",
+          "published_at": "2026-12-02T19:38:42+00:00"
+        },
+        {
+          "item_id": "55405838d3156161",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/02/unaslidok-ataky-na-kyyiv-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk-shhe-dekilka-pratsivnykiv-natsopery-poraneni",
+          "title": "Унаслідок атаки на Київ загинув заслужений артист України Олександр Мельник, ще декілька працівників Нацопери поранені",
+          "published_at": "2026-12-02T19:59:50+00:00"
+        },
+        {
+          "item_id": "4741a4a4ca9a92bb",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/02/unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-zasluzhenyy-artyst-ukrainy-oleksandr-melnyk",
+          "title": "Унаслідок російської атаки на Київ загинув заслужений артист України Олександр Мельник",
+          "published_at": "2026-12-02T20:05:30+00:00"
+        },
+        {
+          "item_id": "b8d0035dfaf43d85",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rosii-zahynuv-artyst-natsionalnoi-opery/33912173.html",
+          "title": "Через атаку Росії загинув артист Національної опери. Найближчі вистави скасували",
+          "published_at": "2026-12-02T20:32:24+00:00"
+        },
+        {
+          "item_id": "334cadca3d5c973d",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1460522-ce-bula-nasa-gordist-u-kievi-cerez-rosijsku-ataku-poskodzena-nacionalna-medicna-biblioteka",
+          "title": "«Це була наша гордість»: у Києві через російську атаку пошкоджена Національна медична бібліотека",
+          "published_at": "2026-12-02T20:41:29+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ccec0b0eaf1027a7",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/roztroshcheni-vikna-ta-pidloha-u-krovi-natsionalnu-operu-pokazaly-pislia-udaru-zs-rf-po-kyievu",
+          "title": "Розтрощені вікна та підлога у крові: Національну оперу показали після удару зс рф по Києву",
+          "published_at": "2026-12-02T20:24:05+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f550af5b80937a00",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/culture/1460517-mi-cekali-vihodu-na-scenu-balerina-nacionalnoi-operi-rozpovila-pro-moment-udaru-drona",
+          "title": "Ми чекали виходу на сцену: балерина Національної опери розповіла про удар дрона перед репетицією «Щедрика»",
+          "published_at": "2026-12-02T20:11:46+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-0146d9c1b4577424",
+        "national-c-21a561f32a0c4472"
+      ],
+      "digest": {
+        "killed": 7,
+        "injured": 14,
+        "regions": {
+          "kharkiv": {
+            "injured": {
+              "n": 13,
+              "clause": "вже 13 постраждалих",
+              "item_id": "7e898bedbf6be1d4",
+              "source": "Гвара Медіа",
+              "url": "https://gwaramedia.com/rosiyani-vdarili-po-avtovokzalu-v-harkovi-ye-zagibli-ta-poraneni",
+              "reported": [
+                8,
+                10,
+                12,
+                13
+              ]
+            },
+            "killed": {
+              "n": 6,
+              "clause": "Наразі відомо про шістьох загиблих",
+              "item_id": "1178818d3287c079",
+              "source": "Слобідський край",
+              "url": "https://slk.kh.ua/oblast-online/harkiv/sestero-zagiblih-unaslidok-udaru-po-avtovokzalu-v-harkovi-terehov.html",
+              "reported": [
+                6,
+                8
+              ]
+            }
+          },
+          "kyiv": {
+            "injured": {
+              "n": 1,
+              "clause": "постраждала Національна опера",
+              "item_id": "9f7a23f916dbe839",
+              "source": "ОстроВ",
+              "url": "https://ostro.org/news/rosiyany-zavdaly-masovanogo-udaru-po-tsentru-kyyeva-goryat-avtomobili-postrazhdala-kyyivska-opera-i574833",
+              "reported": [
+                1
+              ]
+            },
+            "killed": {
+              "n": 1,
+              "clause": "Унаслідок атаки загинула людина",
+              "item_id": "21a561f32a0c4472",
+              "source": "ОстроВ",
+              "url": "https://ostro.org/news/shhe-vrantsi-anonsuvaly-prem-yeru-yak-vyglyadaye-natsionalna-opera-pislya-rosijskogo-obstrilu-i574856",
+              "reported": [
+                1
+              ]
+            }
+          }
+        },
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "apart": [],
+        "skipped": [
+          {
+            "item_id": "0146d9c1b4577424",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "ba3f03a132583366",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "3e9f7e23a9f127a6",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "f90dc3f035c621e2",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "d6bfaca6a3420a5b",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "5767f5cd7be4aaab",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "bd26db972f1592b9",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "15ddd7d96675249c",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "0e6f3d7c94ff3ece",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "f4a50b8af1f6d135",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "6ae08a9bbab70acc",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "63cc03e0c11627c3",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "dfbf21076a0277c9",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "e2b8f91688e2b035",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "7afb582d521e09f2",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "b8d0035dfaf43d85",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "334cadca3d5c973d",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "ccec0b0eaf1027a7",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "f550af5b80937a00",
+            "skipped": "регіон не визначено однозначно"
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок четверга третього грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "7e898bedbf6be1d4": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені. Вранці 2 грудня війська РФ вдарили ракетою по автовокзалу в Основ'янському районі Харкова. Є загиблі та поранені. Про це повідомив мер Ігор Терехов. За його словами, росіяни атакували місто «Бандероллю». Станом на 10:18 відомо про шістьох загиблих. Оновлено 10:46: вже 13 постраждалих . Оновлено 10:33: 12 людей поранено . Нагадаємо, вночі 2 грудня російські війська поцілили дроном по приватному будинку в селі Калинове Золочівської громади. Від отриманих поранень загинув 24-річний чоловік.",
+    "0146d9c1b4577424": "У Калиновому дрон РФ влучив у будинок: загинув чоловік. Вночі 2 грудня російські війська поцілили дроном по приватному будинку в селі Калинове Золочівської громади. Від отриманих поранень загинув 24-річний чоловік.",
+    "1178818d3287c079": "Російська «бандероль» ударила по автовокзалу в Харкові: є загиблі та поранені (оновлено). Російські військові завдали удару по автовокзалу в Основ’янському районі Харкова. Наразі відомо про шістьох загиблих, також є поранені.",
+    "af9d9a020c8a6b03": "Росіяни вдарили по автовокзалу в Харкові: загинули 6 людей, ще 12 поранені. Російські війська 2 грудня обстріляли автовокзал у Харкові. Загинуло 6 людей, поранено 12. Дані наводить мер Ігор Терехов.",
+    "f25ad92d3ca8f3f4": "росіяни вдарили по автовокзалу в Харкові. Відомо про шістьох загиблих та 13 постраждалих. ",
+    "ba3f03a132583366": "Росіяни 2 грудня вдарили по автовокзалу у Харкові: є загиблі. Від ранку 2 грудня росіяни атакують Харків. Влучання «Бандеролі» зафіксували на автовокзалів Основ'янському районі Харкова. Загинули люди",
+    "eaaa7da67be97a94": "Росіяни вдарили по автовокзалу у Харкові. Відомо про вісьмох загиблих. Деталі атаки повідомив міський голова Харкова Ігор Терехов. — Ворог завдав удару «бандероллю» по Основʼянському району, — написав він. Згодом мер Харкова уточнив, що приліт стався по автовокзалу. Є жертви та поранені. Станом на 10:25 відомо про шістьох загиблих. Станом на 10:40 Відомо про 8 жертв та 12 поранених.",
+    "1603a8ef6b9c66f1": "Російська ракета вдарила по автовокзалу в Харкові: шестеро загиблих. Шестеро людей загинули внаслідок російського ракетного удару по харківському автовокзалу — станції «Харків-1» на проспекті Аерокосмічному в Основ’янському районі Харкова. Удар стався 2 грудня близько десятої ранку, повідомив міський голова Ігор Терехов. За його словами, росія атакувала харківс",
+    "08c26ed473c2d8dd": "Ворог ударив \"бандероллю\" по автовокзалу в Харкові: росте кількість загиблих і поранених. \"Ворог завдав удару \"бандероллю\" по Основʼянському району. Наслідки уточнюємо\", - повідлмив міський голова Харкова Ігор Терехов у Телеграм о 10:10 2 грудня. Згодом він у точнив, що рашисти вдарили по автовокзалу. є загиблі та поранені. \"Вже шестеро загиблих\", - повідомив Терехов...",
+    "c37a92c54bc21a60": "Росіяни вдарили по автовокзалу в Харкові: шестеро людей загинули, восьмеро поранені. The post Росіяни вдарили по автовокзалу в Харкові: шестеро людей загинули, восьмеро поранені appeared first on Фарватер. Схід .",
+    "3e9f7e23a9f127a6": "росіяни вдарили «Бандероллю» по автовокзалу в Харкові: є загиблі. Ворог атакував Основ’янський район Харкова ракетою «Бандероль». Зафіксували влучання приблизно о 10:07 ранку. За інформацією Ігоря Терехова, наразі…",
+    "c9fbbd9cf0796fab": "Росіяни вдарили «Бандероллю» по автовокзалу в Харкові, є загиблі та поранені. Російські війська 2 грудня вдарили по автовокзалу в Основ'янському районі Харкова. Внаслідок атаки загинули шестеро людей, ще 12 зазнали поранень.",
+    "e0cc2172afd50346": "Росіяни вдарили по автовокзалу у Харкові: щонайменше шестеро людей загинули. Наслідки російського удару по автовокзалу в Харкові уточнюють.",
+    "b510e0e5f07da68e": "Сили РФ вдарили по автовокзалу в Харкові, є загиблі і поранені – влада. За даними влади, загинули шість людей, ще 12 поранені",
+    "705e9ffc15453b52": "Атака рф на автовокзал у Харкові: 6 загиблих та13 постраждалих, пошкоджені десятки транспортних засобів. Російські війська вранці 2 грудня завдали удару по автовокзалу в Основ'янському районі Харкова. Внаслідок атаки загинули щонайменше шестеро людей. Про це повідомив міський голова Харкова Ігор Терехов у своєму Telegram, пише Рубрика. Першу інформацію про російську атаку мер оприлюднив о 10:10. За його словами, окупанти вдарили по Основ'янському району боєприпасом типу \"Бандероль\". Уже о 10:14 […] The post Атака рф на автовокзал у Харкові: 6 загиблих та13 постраждалих, пошкоджені десятки транспортних засобів appeared first on Рубрика .",
+    "f90dc3f035c621e2": "У Харкові 8 постраждалих і 6 загиблих – мер. Станом на 10:26 відомо про 8 постраждалих та 6 загиблих внаслідок удару по автовокзалу, повідомив міський голова Харкова Ігор Терехов.",
+    "8aa720b5b163c6d7": "Шестеро людей загинули внаслідок російського ракетного удару по автовокзалу в Харкові. Вже відомо про 13 постраждалих. Кількість поранених зростає.",
+    "72cd2e0727c2280d": "У Харкові внаслідок російського удару «Бандероллю» по автовокзалу загинули шестеро людей, ще 13 поранені. The post У Харкові внаслідок російського удару «Бандероллю» по автовокзалу загинули шестеро людей, ще 13 поранені appeared first on Точка Сходу .",
+    "8c8d9ba7a6a5ebb4": "росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені. За попередніми даними, обстріл забрав життя шістьох людей",
+    "c445eb122f1ad433": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені. Вдень 2 грудня російські війська завдали удару по автовокзалу в Харкові. Внаслідок атаки загинули шестеро людей, ще 13 отримали поранення.",
+    "d6bfaca6a3420a5b": "“Приліт” по автовокзалу в Харкові: зникає світло, є загиблі та поранені. Вранці 2 грудня близько 10:10 в Харкові пролунав вибух. Незабаром мер Ігор Терехов повідомив про...",
+    "6c8134c03654510e": "Росія вдарила по автовокзалу в Харкові — шестеро загиблих (ФОТО, ОНОВЛЕНО). Російські війська вдарили по автовокзалу в Основ’янському районі Харкова вранці в середу, 2 грудня. Про це повідомили голова Харківської обласної військової адміністрації Олег Синєгубов та мер Харкова Ігор Терехов. За словами міського голови, росіяни вдарили по автовокзалу «Бандероллю» — це гібрид реактивного дрона та крилатої ракети. Зі слів Синєгубова, загалом унаслідок цієї атаки загинули шестеро... Запис Росія вдарила по автовокзалу в Харкові — шестеро загиблих (ФОТО, ОНОВЛЕНО) спершу з'явиться на Громадське радіо .",
+    "5767f5cd7be4aaab": "Росіяни вдарили “Бандероллю” по автовокзалу в Харкові: є загиблі та постраждалі. Вранці 2 грудня російські війська атакували автовокзал у Харкові, є загиблі та постраждалі. Про це повідомили мер Харкова Ігор Терехов та очільник Харківської ОВА Олег Синєгубов. Терехов уточнив, що окупанти завдали удару “Бандероллю” по Основ’янському району міста. Відомо про щонайменше 6 загиблих і 13 поранених.",
+    "b105774f47f65a5b": "Росіяни вдарили по автовокзалу у Харкові, є загиблі та поранені. Валерія Рубаняк ср, 02/12/2026 - 10:56 У середу, 2 грудня, росіяни вдарили Бандероллю по автовокзалу в Основʼянському районі Харкова. Унаслідок атаки загинули шестеро людей, ще щонайменше 13 людей – поранені. Про це повідомив міський голова Харкова Ігор Терехов. За інформацією очільника Харківської ОВА Олега Синєгубова, кількість постраждалих наразі зросла до 13. Медики надають їм необхідну допомогу. «Виникла пожежа в будівлі вокзалу. Пошкоджені автобуси, автомобілі та інші забудови. Рятувальники оперативно ліквідували пожежу», – розповіли у ДСНС.",
+    "bd26db972f1592b9": "Росіяни вдарили по автовокзалу в Основ’янському районі Харкова. Російські війська завдали удару по автовокзалу в Основ’янському районі Харкова. Унаслідок атаки, за попередніми даними, є загиблі та поранені. Запис Росіяни вдарили по автовокзалу в Основ’янському районі Харкова спершу з'явиться на Букви .",
+    "6543e52d873d4bd8": "Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені. У середу вранці, 2 грудня, російські війська завдали удару по автовокзалу в Харкові. Внаслідок атаки загинули шестеро людей, ще понад 10 зазнали поранень. Про це повідомив міський голова Харкова Ігор Терехов. Про влучання по автовокзалу мер повідомив о 10:14. Спершу було відомо про трьох загиблих, однак за кілька хвилин кількість жертв зросла до шести. Доповнено Уповноважений … Continue reading Росіяни вдарили по автовокзалу в Харкові: є загиблі та поранені →",
+    "203b347c73b7d64e": "У мережі з'явились кадри з місця удару по автовокзалу в Харкові, де загинуло щонайменше шестеро людей. Відео опублікував місцевий паблік 2 грудня. Раніше повідомлялось, що ворог ударив \"бандероллю\" по автовокзалу в Харкові: росте кількість загиблих і поранених.",
+    "29223593428a3cc1": "У Харкові внаслідок атаки рф загинуло шестеро людей. Вранці 2 грудня рф вдарила по автовокзалу у Харкові, наразі відомо про 6 щонайменше загиблих, пише КУРС з посиланням на міського голову Харкова Ігоря Терехова. Як повідомив міський голова, ворог завдав удару «бандероллю» в Основʼянському районі по автовокзалу. Внаслідок удару пошкодились автобуси, автомобілі та інші забудови. Рятувальники оперативно ліквідували пожежу. Станом на 10:31 год. відомо […]",
+    "0e3b5df8cc991d86": "росіяни вдарили по автовокзалу в Харкові: шестеро загиблих, 12 поранених (ВІДЕО). Приліт ворожої \"Бандеролі\" стався близько 10 години ранку.",
+    "ccf1bc90f879615f": "Удар по автовокзалу в Харкові: медики борються за життя тяжкопоранених. Унаслідок російської атаки по автовокзалу в Харкові є поранені, стан який оцінюється як вкрай тяжкий. На цей момент відомо про шістьох загиблих та 13 поранених, повідомив журналістам на місці обстрілу начальник Харківської ОВА Олег Синєгубов. «Cеред поранених кілька людей у вкрай важкому стані. Їм б",
+    "15ddd7d96675249c": "рф вдарила ракетою по автовокзалу в Харкові та атакувала вісім областей: є загиблі й постраждалі. The post рф вдарила ракетою по автовокзалу в Харкові та атакувала вісім областей: є загиблі й постраждалі appeared first on Море Людей .",
+    "fceb60e629e39cda": "РФ вдарила \"Бандероллю\" по автовокзалу в Харкові, 6 людей загинули. Росія вдарила по автовокзалу в Основ'янському районі Харкова: щонайменше 6 загиблих і 12 поранених",
+    "1fdd3a9e93b965e7": "Шестеро людей загинули через удар по автостанції в Харкові: фотографії з місця влучання. Вранці 2 грудня росіяни вдарили по території автовокзалу в Харкові. За даними речниці обласної прокуратури Валерії Чиріної, загинули…",
+    "f003f897bc3269ad": "Російський удар по автовокзалу у Харкові: омбудсмен показав відео наслідків атаки. Уповноважений Верховної Ради з прав людини Дмитро Лубінець показав кадри з Харкова після російського удару по автовокзалу у середу, 2 грудня, де загинули щонайменше шестеро людей.",
+    "0e6f3d7c94ff3ece": "Вночі 2 грудня армія РФ атакувала вісім областей України, є загиблі та поранені — Корецький. Також, за словами прем'єр-міністра Сергія Корецького, сьогодні вранці росіяни вдарили ракетою по центральному автовокзалу Харкова. Є загиблі і поранені",
+    "eb4e9b59a09d0ec5": "Російський удар по автовокзалу Харкова: 6 загиблих. Російська армія завдала удару крилатою ракетою «Бандероль» по автовокзалу в Основʼянському районі Харкова.",
+    "3d02dbc92b173b53": "Росіяни влучили ракетою в автовокзал у Харкові: шестеро загиблих. Є поранені.",
+    "ec8893b84b9a3316": "У Харкові 6 загиблих, ще 13 людей постраждали, місто частково знеструмлено. За оновленими даними, внаслідок удару російської \"Бандеролі\" по автовокзалу в Основ'янському районі Харкова загинули 6 людей, ще 13 постраждали.",
+    "b2cced6ab7de1e67": "Росія вдарила по автовокзалу в Харкові: є загиблі та поранені (оновлено). Внаслідок обстрілу є шестеро загиблих.",
+    "f4a50b8af1f6d135": "Зеленський відреагував на удар по автовокзалу Харкова. Президент України Володимир Зеленський прокоментував ранковий російський обстріл автовокзалу в центральній частині Харкова, внаслідок якого загинули шестеро людей і ще тринадцятеро зазнали поранень.",
+    "48d167795cd0266c": "Росіяни вдарили по центральному автовокзалу Харкова: шестеро загиблих, 13 поранених. Вранці 2 грудня російські війська завдали удару по центральному автовокзалу в Основ’янському районі Харкова. Внаслідок атаки загинули шестеро людей, ще 13 отримали поранення",
+    "6ae08a9bbab70acc": "Удар по автовокзалу у Харкові: енергетики відновили електропостачання. У Харкові енергетики усунули пошкодження після варварського удару по автовокзалу. В АТ “Харківобленерго” повідомили, що...",
+    "6eba6dd8a349d244": "«Бандероль» по автовокзалу в Харкові та фейки про військо – підсумки 2 грудня. Ракетного удару завдали росіяни по автовокзалу в Харкові, загинули шестеро людей, завтра в місті –...",
+    "972dab689f130a41": "Росія вдарила Бандероллю по автовокзалу в Харкові: 6 загиблих і 13 поранених, пошкоджено 13 автобусів, люди чекали посадки — головне. Війська країни-агресора Росії у середу, 2 грудня, вдарили по автовокзалу у Харкові, відомо про щонайменше шістьох загиблих, повідомив мер Ігор Терехов.",
+    "ea3719700cafa065": "У Києві тимчасово призупинили рух наземного електротранспорту — КМДА. У Києві тимчасово призупинили рух наземного електротранспорту. Це пов'язано зі складною ситуацією в енергосистемі країни та відповідно до вказівки начальника штабу з ліквідації наслідків надзвичайної ситуації.",
+    "79f4e81f41c02357": "КМДА: у Києві від сьогодні призупиняють рух усього наземного електротранспорту. Це рішення ухвалили у зв’язку зі складною ситуацією в енергосистемі",
+    "e08130774901e012": "У Києві призупинили рух трамваїв і тролейбусів: чим їх замінять. У Києві 2 грудня призупинили рух наземного електротранспорту через складну ситуацію в енергосистемі. Замість трамваїв і тролейбусів курсуватимуть автобуси за 40 маршрутами.",
+    "612f303fef0df752": "У Києві зупинили трамваї та тролейбуси, на Київщині запровадили екстрені відключення світла. У Києві через складну ситуацію в енергосистемі тимчасово зупинили рух усього наземного електротранспорту — тролейбусів і трамваїв. На частині маршрутів замість них курсуватимуть дублюючі автобуси. Водночас у столиці та двох районах Київської області запровадили екстрені відключення електроенергії. Про це повідомили пресслужба Київської міської державної адміністрації та ДТЕК, пише Рубрика. Як зазначили у міськраді, від 2 […] The post У Києві зупинили трамваї та тролейбуси, на Київщині запровадили екстрені відключення світла appeared first on Рубрика .",
+    "2bae5b6b9b67fed3": "У Києві зупинили весь наземний електротранспорт. У Києві від ранку середи, 2 грудня тимчасово зупинили весь наземний електротранспорт. Замість трамваїв і тролейбусів запустять автобуси, які дублюють їхні маршрути. Про це повідомила Київська міська державна адміністрація. Там пояснили, що ухвалили таке рішення у зв’язку зі складною ситуацією в енергосистемі країни та відповідно до вказівки керівника робіт з ліквідації наслідків надзвичайної ситуації регіонального... Запис У Києві зупинили весь наземний електротранспорт спершу з'явиться на Громадське радіо .",
+    "042d236dbacf4c09": "Ситуація з тепло- і водопостачанням в Києві стабілізувалася, складніше з електропостачанням – мер. Мер Києва Віталій Кличко повідомив, що тепло- і водопостачання в столиці, порушене після російської атаки, наразі відновлено в штатному режимі.",
+    "97260250044c45db": "рф атакувала енергетику, без світла залишилися споживачі у восьми областях, а в Києві та двох областях діють аварійні відключення. Укренерго повідомило про нові знеструмлення на ранок 2 грудня",
+    "61ca4b5dfdb87870": "Російська атака на Київ: 10 загиблих і 59 постраждалих, серед них діти. Пошкодження та пожежі зафіксували у семи районах столиці.",
+    "f4eba34c0d859817": "Чернігів повністю знеструмлений через атаку РФ на об'єкт енергетичної інфраструктури. Російські війська зранку 2 грудня атакували об'єкт енергетичної інфраструктури на Чернігівщині. Внаслідок атаки місто Чернігів повністю знеструмлене",
+    "243730a97860e8a8": "Чернігів повністю знеструмлено внаслідок російської атаки – міськрада. Внаслідок російської атаки по Чернігову було пошкоджено об'єкт енергетичної інфраструктури, повідомляє пресслужба Чернігівської міської ради.",
+    "171dd99086fffe57": "Після атаки РФ Чернігів повністю знеструмлений – влада. Російські війська атакували об’єкт енергетичної інфраструктури на Чернігівщині",
+    "4f96fd6a9c20a506": "Чернігів повністю знеструмлений після ворожої атаки. Ворог вдарив по об’єкту енергетичної інфраструктури.",
+    "6a271fa8812c5273": "У Чернігові стався блекаут. Окупанти атакували об’єкт енергетики.",
+    "0b52984ca1f7501b": "Чернігів повністю знеструмлено внаслідок російської атаки. Ворог вдарив по об’єкту енергетичної інфраструктури",
+    "f7ee30e33267ce86": "Росіяни повністю знеструмили Чернігів. Чернігів у середу, 2 грудня залишився без світла після удару росіян по об’єкту енергетичної інфраструктури. Про це повідомила Чернігівська міська рада. Як сказано в повідомленні, внаслідок ворожої атаки пошкоджено об’єкт енергетичної інфраструктури. Наразі місто повністю знеструмлене. Також там зазначили, що у зв’язку з відсутністю електропостачання в місті тимчасово зупинили рух усіх тролейбусів. Крім того, в... Запис Росіяни повністю знеструмили Чернігів спершу з'явиться на Громадське радіо .",
+    "3e91a66d40783555": "Внаслідок ворожої атаки знеструмлено Чернігів. Російські війська зранку атакували енергетичну інфраструктуру на Чернігівщині, внаслідок чого обласний центр повністю знеструмлений.",
+    "39e566824765c88d": "«Місто повністю знеструмлене»: що відбувається в Чернігові. ",
+    "1f58502b1d084a3d": "У Чернігові росіяни обстріляли енергетичний об'єкт та магазин. Місто повністю знеструмлене (оновлено). Ворог вдарив по об’єкту енергетичної інфраструктури. На сході міста під удар потрапив магазин.",
+    "ee71542a3aae50aa": "Росіяни двічі вдарили дронами по лікарні на Чернігівщині. Російські війська двічі прицільно завдали ударів дронами по будівлі КНП «Семенівська міська лікарня» Чернігівської області.",
+    "0a66ed00ca89e90d": "На Чернігівщині унаслідок обстрілів пошкоджено підприємство та приватне подвір'я. Під атаку знову потрапили Прилуки, де пролунало щонайменше три вибухи.",
+    "ebbd35c1bf7366b6": "Згорів сарай, зруйновано гараж, а будинок пошкоджений: росіяни атакували Полюшкине на прикордонні Чернігівщини. Російські війська 2 грудня о 13:45 та 14:50 атакували село Полюшкине на прикордонні Чернігівщини. Більше про це читайте на сайті Суспільного",
+    "fe9573ac58e8a969": "Російські військові вночі знищили амбулаторію у Краматорську. У ніч на 2 грудня російські війська завдали авіаційного удару по Краматорську, внаслідок якого була знищена амбулаторія №2 Центру первинної медико-санітарної допомоги №1. За інформацією начальника Краматорської міської військової",
+    "6d14822adb758076": "«Тут отримували медичну допомогу цілі покоління містян»: росіяни авіаударом знищили амбулаторію у Краматорську. У Краматорську внаслідок нічної російської атаки фактично знищено один із головних закладів первинної медичної допомоги міста. Пошкоджень також зазнали житлові будинки та гуртожиток.",
+    "4201f0d31c8ab12a": "Російські військові зруйнували авіабомбою амбулаторію №2 в Краматорську. Російські загарбники у ніч на 2 листопада вдарили 500-кілограмовою авіабомбою по амбулаторії №2 ЦПМСД №1 на вулиці Дніпровській у Краматорську. Медичний заклад, за оцінками місцевої влади, фактично знищений. Серед людей, попередньо, ніхто не постраждав. Про це повідомили у пресслужбі Краматорської міської ради. Авіабомба влучила по…",
+    "17fc9c1640076bd2": "У Краматорську росіяни знищили амбулаторію №2. Сьогодні вночі російські війська завдали авіаційного удару по Краматорську. Про це повідомила Краматорська міська рада. Близько 02:58 російська авіабомба ФАБ-500 з УМПК влучила в приміщення амбулаторії №2 Центру первинної медико-санітарної допомоги №1 на вулиці Дніпровській. Медичний заклад фактично знищено. За попередньою інформацією, постраждалих немає. Вибухова хвиля та уламки пошкодили ще сім об’єктів: приватні будинки та […]",
+    "b3a597a020fcb55f": "У Краматорську внаслідок російського удару півтонною авіабомбою зруйнована амбулаторія №2. The post У Краматорську внаслідок російського удару півтонною авіабомбою зруйнована амбулаторія №2 appeared first on Точка Сходу .",
+    "36833a621b911a4f": "Рашисти скинули півтонну авіабомбу на Краматорськ: знищено амбулаторію №2, пошкоджено ще сім об’єктів. \"Сьогодні вночі російські війська завдали авіаційного удару по Краматорську. Близько 02:58 російська авіабомба ФАБ-500 влучила в приміщення амбулаторії №2 Центру первинної медико-санітарної допомоги №1 на вулиці Дніпровській\", - повідомляє 2 грудня Телеграм-канал \"Донбасс. Важно\" з посиланням на...",
+    "ceecd5422b189d6d": "Росіяни вдарили ФАБ-500 по Краматорську: знищено амбулаторію. У Краматорську на Донеччині російська 500-кілограмова авіабомба влучила в медичну амбулаторію, яка тепер фактично знищена. Про це повідомила Краматорська міська рада. «Сьогодні вночі російські війська завдали авіаційного удару по Краматорську. Близько 02:58 російська авіабомба ФАБ-500 з УМПК влучила в приміщення амбулаторії № 2 Центру первинної медико-санітарної допомоги №1 на вулиці Дніпровській. Медичний заклад фактично знищено»,... Запис Росіяни вдарили ФАБ-500 по Краматорську: знищено амбулаторію спершу з'явиться на Громадське радіо .",
+    "ebef410e7cb9a2aa": "На Донеччині рятувальники загасили три пожежі, дві з них спричинили російські обстріли (фото). На Донеччині російські обстріли спричинили пожежі у житлових будинках Краматорська та Слов’янська. За минулу добу рятувальники ліквідували три займання Запис На Донеччині рятувальники загасили три пожежі, дві з них спричинили російські обстріли (фото) спершу з'явиться на Антикризовий медіа-центр .",
+    "4b37871f89b92e68": "Через невдачі під час наземних штурмів росіяни посилюють удари по Слов’янську та Краматорську, — військові. На Слов’янському напрямку російські війська намагаються прорвати українську оборону малими піхотними групами, однак не досягають бажаних результатів. Водночас противник нарощує інтенсивність авіаційних та дронових атак по прифронтових містах Донеччини.",
+    "8264c8f7fdd20480": "У Краматорську російська авіабомба знищила амбулаторію. Унаслідок удару пошкоджені приватні будинки, багатоповерхівка та гуртожиток. За попередніми даними, постраждалих немає.",
+    "711aed2f614ba2bf": "Зупинення роботи мостів не вплине на надання екстреної медичної допомоги у Києві та інших містах - Ляшко. Зупинення роботи мостів не вплине на надання екстреної медичної допомоги у Києві, Черкасах, Кременчуці, Дніпрі та Запоріжжі.",
+    "0db3ef6032a02686": "У Києві та ще кількох містах перекриття мостів не вплине на екстрену меддопомогу, — Ляшко. У Києві, Черкасах, Кременчуці, Дніпрі та Запоріжжі підготували маршрути роботи екстреної медичної допомоги на випадок зупинення руху мостами. Про це в телеефірі повідомив міністр охорони здоров’я Віктор Ляшко.",
+    "a9433b8991caeb52": "Перекриття мостів у Києві: Ляшко заявив, що пацієнтів зможуть перевезти гелікоптерами або рятувальними човнами. Тимчасове перекриття руху мостами через Дніпро не вплине на роботу екстреної медичної допомоги у Києві, Каневі, Черкасах, Кременчуці, Дніпрі та Запоріжжі. Відповідні логістичні маршрути вже відпрацювали в аварійному режимі.",
+    "f765d7877f381bd0": "В Одесі після атаки палає склад, у Дніпрі загинула людина. Уночі росіяни атакували українські міста безпілотниками. ",
+    "ce6353204c79dcd7": "Уночі до –10°: погода в Дніпрі та області 3 грудня. The post Уночі до –10°: погода в Дніпрі та області 3 грудня appeared first on Місто і річка .",
+    "49b017a0a03acf9d": "Відключення світла у Дніпрі та області 3 грудня: графік ДТЕК для всіх груп. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині 3 грудня застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ДТЕК. Відключення застосовуватимуть за таким графіком: Група 1.1: 10:00–16:30, 19:00–00:00. Група 2.1: 01:00–04:30, 10:00–13:30, 19:00–00:00. Група 3.1: 10:00–16:30, 19:00–22:30. Група 4.1: 10:00–16:30, 19:00–22:30. Група 5.1: 04:00–07:30, 13:00–19:30, 22:00–00:00. Група 6.1: 06:00–07:30, 13:00–19:30, 22:00–00:00.",
+    "e23f263170eb5fd3": "Атаки, нові підозри за використання «Biopatid», церковний журнал з Кремлем. Головні новини Дніпра та області 2 грудня. Оперативні новини Дніпра та Дніпропетровської області за 2 грудня 2026 року читайте в хроніці подій від редакції Суспільне Дніпро. Фото, історії людей",
+    "9f7a23f916dbe839": "Росіяни завдали масованого удару по центру Києва: горять автомобілі, постраждала Національна опера. У соціальних мережах публікують наслідки ворожої атаки на центр Києва. «За нашими даними, удари припали по маршрутці та легкових автомобілях», — підписав своє відео telegram-канал «Київ оперативний». Поруч із місцем удару розташована Національна опера. Ймовірно,...",
+    "bb76e60f878aa915": "Внаслідок російського обстрілу Києва постраждала Національна опера України: усе про атаку та її наслідки. У Києві під час масованої російської атаки, 2 грудня, внаслідок падіння уламків зазнала пошкоджень будівля Національної опери України імені Тараса Шевченка",
+    "63cc03e0c11627c3": "Пережила дві світові війни та російський обстріл: історія будівлі Національної опери в Києві. Що варто знати про історію будівлі Національної опери, яка пошкоджена внаслідок обструл Росії по Києву 2 грудня, факти про Національну оперу, історія Національної опери.",
+    "21a561f32a0c4472": "Ще вранці анонсували премʼєру: як зараз виглядає Національна опера після російського обстрілу центра Києва. \"2 грудня російські війська завдали удару по історичному центру столиці поблизу Національної опери України імені Тараса Шевченка. Унаслідок атаки загинула людина та є постраждалі\", - повідомило Міністерство культури 2 грудня. У будівлі театру вибито вікна та пошкоджено стіни. На місці працюють...",
+    "43380c95c0bf261a": "Унаслідок атаки рф на Київ загинув контрабасист Національної опери, театр призупинив роботу. ",
+    "dfbf21076a0277c9": "Контрабасист Нацопери загинув унаслідок атаки РФ: заклад призупиняє роботу. Заслужений артист Олександр Мельник загинув унаслідок атаки Росії по Національній опері, що відомо про Олександра Мельника, Національна опера призупиняє роботу.",
+    "9ec0865032dff683": "Унаслідок російської атаки на Київ загинув артист Національної опери Олександр Мельник. ",
+    "4ea56c1b104edc8e": "Унаслідок російського удару по Києву загинув заслужений артист України Олександр Мельник. У середу, 2 грудня, внаслідок російської атаки на Київ загинув заслужений артист України, контрабасист Національної опери Олександр Мельник. Ще кілька працівників театру зазнали травм. Про це повідомив художній керівник опери Національної опери України Анатолій Солов’яненко. “На жаль, внаслідок сьогоднішньої атаки, загинув наш чудовий багаторічний колега, заслужений артист України Олександр Йосипович Мельник, кілька колег травмовані”, — написав […] The post Унаслідок російського удару по Києву загинув заслужений артист України Олександр Мельник first appeared on Новинарня .",
+    "a0aa3e9aeced1eb0": "У Києві через російську атаку пошкоджена Національна опера: загинув заслужений артист України (оновлено). Унаслідок падіння уламків безпілотника в будівлі театру вибило вікна. Кілька працівників закладу травмовані.",
+    "e2b8f91688e2b035": "Загинув артист оркестру Національної опери України через ворожу атаку, театр зупинив роботу – художній керівник. Унаслідок атаки Росії загинув заслужений артист України Олександр Мельник, ще декілька працівників Національної опери України травмовано, повідомив художній керівник театру Анатолій Солов'яненко.",
+    "9d0adb18e8923e98": "Російський удар обірвав життя заслуженого артиста України Олександра Мельника та змусив Національну оперу призупинити роботу. Заслужений артист України Олександр Мельник загинув унаслідок російського обстрілу Києва. Національна опера України змушена призупинити роботу. Про це повідомив художній керівник Національної опери України, народний артист України Анатолій Солов'яненко. За його словами, внаслідок сьогоднішньої...",
+    "ae222362fd06e374": "Унаслідок російського обстрілу Києва 2 грудня загинув Заслужений артист України Олександр Мельник. Ще кілька працівників Національної опери України травмовані.",
+    "7afb582d521e09f2": "Національна опера скасувала показ вистав до з'ясування масштабу пошкоджень після російської атаки. Показ вистав у Національній опері України скасовано до з'ясування масштабу пошкоджень будівлі внаслідок російської повітряної атаки.",
+    "55405838d3156161": "Унаслідок атаки на Київ загинув заслужений артист України Олександр Мельник, ще декілька працівників Нацопери поранені. Унаслідок ворожої атаки на Київ 2 грудня загинув заслужений артист України Олександр Мельник. Під час удару також постраждали кілька працівників театру, а будівля опери зазнала пошкоджень. Про це повідомив художній керівник опери Анатолій Солов'яненко, пише Рубрика. «Унаслідок сьогоднішньої атаки, загинув наш чудовий багаторічний колега, заслужений артист України Олександр Йосипович Мельник, кілька колег травмовані», — зазначив він. […] The post Унаслідок атаки на Київ загинув заслужений артист України Олександр Мельник, ще декілька працівників Нацопери поранені appeared first on Рубрика .",
+    "4741a4a4ca9a92bb": "Унаслідок російської атаки на Київ загинув заслужений артист України Олександр Мельник. Унаслідок російської атаки на Київ 2 грудня загинув заслужений артист України Олександр Мельник. Про це повідомив художній керівник опери Національної опери України Анатолій Солов’яненко. «На жаль, внаслідок сьогоднішньої атаки, загинув наш чудовий багаторічний колега, заслужений артист України Олександр Йосипович Мельник, кілька колег травмовані», — зазначив він. Солов’яненко заявив, що Нацопера змушена призупинити роботу. У будівлі... Запис Унаслідок російської атаки на Київ загинув заслужений артист України Олександр Мельник спершу з'явиться на Громадське радіо .",
+    "b8d0035dfaf43d85": "Через атаку Росії загинув артист Національної опери. Найближчі вистави скасували. Пресслужба театру підтвердила, що атака пошкодила будівлю, дані про руйнування уточнюються",
+    "334cadca3d5c973d": "«Це була наша гордість»: у Києві через російську атаку пошкоджена Національна медична бібліотека. Унаслідок російської атаки 2 грудня пошкоджена Національна наукова медична бібліотека в Києві — пам'ятка архітектури XIX століття. Постраждали вікна та історичні приміщення, зокрема Польська бібліотека й кабінет Терещенка",
+    "ccec0b0eaf1027a7": "Розтрощені вікна та підлога у крові: Національну оперу показали після удару зс рф по Києву. Ірта-fax - Інформаційний портал У Києві внаслідок російської атаки 2 грудня пошкодження отримала будівля Національної опери: постраждали артисти, які репетирували балет “Щедрик”. Який вигляд мають приміщення зараз, показав театральний режисер Іван Уривський на своїй сторінці в Instagram. Деталі На фото видно, що вибухова хвиля пошкодила пройоми біля автентичних дверей на вході до опери. Деякі дерев’яні двері від вибуху потрощило […] Ірта-Fax STREAM",
+    "f550af5b80937a00": "Ми чекали виходу на сцену: балерина Національної опери розповіла про удар дрона перед репетицією «Щедрика». У Національній опері України мала відбутися перша репетиція балету «Щедрик», коли впав російський дрон, що відбулося в момент удару ексклюзивно розповіла прима-балерина Анастасія Шевченко.",
+    "4017f90b972aa756": "Зеленський прибув на Запорізький напрямок. Президент України відвідав командний пункт 128-ї окремої гірсько-штурмової бригади.",
+    "2b04bfa37e1b34e3": "Зеленський прибув на Запорізький напрямок фронту: що обговорив з військовими. Президент Зеленський приїхав у командний пункт 128-ї бригади, яка тримає оборону на Запорізькому напрямку.",
+    "65e64911d8212e61": "Доповіді та нагороди бійців: Зеленський відвідав Запорізький напрямок, — ВІДЕО. Президент Володимир Зеленський побував у командному пункті 128-ї окремої гірсько-штурмової Закарпатської бригади, яка тримає фронт у районі Степногірська та Лукʼянівського. Про це йдеться у соцмережах голови держави. Він заслухав доповіді Головнокомандувача Михайла Драпатого та комбрига... The post Доповіді та нагороди бійців: Зеленський відвідав Запорізький напрямок, — ВІДЕО first appeared on Перший Запорізький .",
+    "8e5599d6dbf7613c": "Зеленський відвідав командні пункти ЗСУ на Запоріжжі. Володимир Зеленський відвідав командні пункти 128-ї бригади та 7-го корпусу ДШВ на Запорізькому напрямку. Президент повідомив про результати бойових операцій, звільнення 37 населених пунктів і втрати російської армії.",
+    "d8d94d4e59ea1064": "Володимир Зеленський відвідав командний пункт 128-ї бригади та нагородив військових. Президент України Володимир Зеленський відвідав командн",
+    "ccec6817f008db0f": "Зеленський відвідав командні пункти 128-ї гірсько-штурмової бригади та 7-го корпусу ДШВ на Запорізькому напрямку. Володимир Зеленський відвідав командні пункти 128-ї гірсько-штурмової бригади та 7-го корпусу ДШВ на Запорізькому напрямку, обговорив ситуацію на фронті та нагородив військових",
+    "6ee21d58c7e0844c": "У передмісті Запоріжжя внаслідок російського удару загинула людина — ОВА. У ніч проти четверга, 3 грудня, у Запорізькому районі внаслідок російського удару загинула людина.",
+    "c3dceb037227f13f": "У ДТП розбився заступник командира російської 104-ї дивізії ВДВ, підрозділи якої воюють на Запоріжжі. У дорожньо-транспортній пригоді загинув заступник командира 104-ї гвардійської десантно-штурмової дивізії повітрянодесантних військ РФ Сергій Ішин. Разом із ним убився ще один російський військовик. Про це в середу, 2 грудня, повідомляє “Мілітарний” з посиланням на телеграм-канал “Досье шпиона”. За інформацією каналу, аварія сталася 29 листопада 2026 року. Позашляховик Toyota Land Cruiser зіткнувся з автомобілем “ГАЗель”. Унаслідок […] The post У ДТП розбився заступник командира російської 104-ї дивізії ВДВ, підрозділи якої воюють на Запоріжжі first appeared on Новинарня .",
+    "0fb78e388b816d67": "Зеленський: Дніпро та Запоріжжя отримають додаткові генератори й автобуси. Президент зустрівся з представниками громад цих областей та обговорили найбільш важливі питання.",
+    "187df511310af9dd": "На Полтавщині уламки дрона пошкодили дачні будинки (оновлено). 2 грудня у Кременчуцькому районі ворожий БпЛА впав на території дачного кооперативу.",
+    "96f40a5f7e36f48e": "Російський дрон пошкодив будинки у Кременчуцькому районі. Внаслідок падіння російського безпілотника на Полтавщині зафіксували пошкодження житла. Дрон впав на території дачного кооперативу у Кременчуцькому районі, повідомив начальник... Запис Російський дрон пошкодив будинки у Кременчуцькому районі спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "f2242b4c556d8311": "У Полтавській області уламки російського дрона пошкодили дачні будинки: є поранений. 2 грудня у Кременчуцькому районі ворожий БпЛА впав на території дачного кооперативу. Про це повідомили у Полтавській ОВА. За уточненою інформацією, одна людина отримала травми. Через атаку пошкоджені прилеглі будинки. Інформація уточнюється. Нагадаємо, 1 грудня під час масованої комбінованої атаки ворога в області працювала ППО. Зафіксовано падіння уламків у різних районах області. Фото: ілюстративне (ДСНС) Запис У Полтавській області уламки російського дрона пошкодили дачні будинки: є поранений спершу з'явиться на У Полтаві .",
+    "7917675b2c1891be": "У Кременчуцькому районі російський БпЛА впав на території дачного кооперативу: пошкоджені будинки. У Кременчуцькому районі Полтавської області російський безпілотник упав на території дачного кооперативу. Пошкоджені прилеглі будинки, попередньо, травмованих немає",
+    "3dad771a566e14ac": "У Полтавському районі дрон атакував заправку: є загиблий та травмовані (оновлено). У Машівській громаді Полтавського району ворожий БпЛА влучив у АЗС. Одна людина загинула, ще четверо отримали травми.",
+    "3a62a6979482cf25": "На Полтавщині російський БпЛА влучив у АЗС: одна людина загинула, шестеро травмовані. Удару зазнала автозаправна станція в Машівській громаді Полтавського району. Інформація щодо наслідків уточнюється Сообщение На Полтавщині російський БпЛА влучив у АЗС: одна людина загинула, шестеро травмовані появились сначала на Кременчуцький Телеграф .",
+    "353b2b500b415a57": "На Полтавщині російський дрон влучив в АЗС: загинула людина, ще четверо – поранені. 2 грудня у Машівській громаді Полтавського району ворожий БпЛА влучив у АЗС. Про це повідомили у Полтавській ОВА. За попередніми даними, одна людина загинула. Ще четверо травмовано, їм надається уся необхідна медична допомога. Інформація уточнюється. Нагадаємо, у Полтавській області уламки російського дрона пошкодили дачні будинки: є поранений. Фото: ДСНС Запис На Полтавщині російський дрон влучив в АЗС: загинула людина, ще четверо – поранені спершу з'явиться на У Полтаві .",
+    "05bd141a982bd7b9": "Російський дрон влучив в АЗС на Полтавщині: одна людина загинула, четверо поранених. Усім постраждалим надають необхідну медичну допомогу.",
+    "384092ce7a484377": "РФ атакувала дроном АЗС на Полтавщині: одна людина загинула, четверо травмовані. Російські окупанти атакували безпілотником автозаправну станцію в Машівській громаді Полтавського району. Унаслідок удару одна людина загинула, ще четверо дістали травми. Запис РФ атакувала дроном АЗС на Полтавщині: одна людина загинула, четверо травмовані спершу з'явиться на Букви .",
+    "1edd57ddf7f6ffd4": "Російський дрон влучив у АЗС на Полтавщині: є загиблий і поранені. Російський безпілотник влучив в АЗС у Полтавській області: одна людина загинула, чотирьох травмовано.",
+    "9cf7a01282330920": "У Полтавській області внаслідок атаки рф повністю зруйнований будинок: наслідки. 2 грудня у Карлівці зафіксовано влучання ворожого БпЛА по території житлової забудови. Про це повідомили у Полтавській ОВА. Один будинок зруйновано. Також пошкоджено покрівлі та скління вікон прилеглих будинків. Станом на зараз, звернень до екстрених служб щодо травмованих не надходило. Інформація уточнюється. Нагадаємо, 2 грудня у Машівській громаді Полтавського району ворожий БпЛА влучив у АЗС. Одна [...] Запис У Полтавській області внаслідок атаки рф повністю зруйнований будинок: наслідки спершу з'явиться на У Полтаві .",
+    "437e19251f6d878b": "На Полтавщині зросла кількість постраждалих унаслідок удару по АЗС: госпіталізували шістьох. Одна людина загинула Сообщение На Полтавщині зросла кількість постраждалих унаслідок удару по АЗС: госпіталізували шістьох появились сначала на Кременчуцький Телеграф .",
+    "5a06220421f2f7da": "ОВА: на Полтавщині через атаки РФ загинула людина, ще восьмеро – поранені. За даними ОВА, у Машівській громаді Полтавського району російський БпЛА влучив у АЗС – тут загинула людина, ще шестеро травмовані",
+    "2432a67bce3a2a23": "Російський дрон влучив у АЗС на Полтавщині: загинула людина, є постраждалі. Російський безпілотник 2 грудня влучив в АЗС у Полтавській області: одна людина загинула, шістьох травмовано. Про це повідомив очільник Полтавської обласної військової адміністрації Віталій Дяківнич. У постраждалих – травми різного ступеня тяжкості. Їх госпіталізували.",
+    "de76b89f72ac7052": "Росіяни вдарили по АЗС на Полтавщині, одна людина загинула, шестеро поранені – ОВА. Російські окупанти вдарили БПЛА по АЗС у Машівській громаді Полтавського району, повідомив начальник Полтавської ОВА Віталій Дяківнич.",
+    "754dba409b11e4b9": "На Полтавщині унаслідок обстрілів РФ загинула людина, також є поранені (оновлено). Пошкоджено дачний кооператив та АЗС.",
+    "5a5f4048701eae46": "Удар рф по АЗС на Полтавщині забрав життя людини, Чернігів залишився без світла. Російські війська атакували безпілотниками Полтавську та Чернігівську області. У Машівській громаді дрон влучив у автозаправну станцію, внаслідок чого одна людина загинула, ще четверо дістали травми. На Чернігівщині російський удар пошкодив енергетичний об'єкт, через що обласний центр залишився без електроенергії. Про це повідомляє Чернігівська міськрада, Укренерго, начальник Полтавської обласної військової адміністрації Віталій Дяківнич у соцмережах, пише […] The post Удар рф по АЗС на Полтавщині забрав життя людини, Чернігів залишився без світла appeared first on Рубрика .",
+    "c02f26974e8a97dc": "«Дах упав, немає нічого»: що розповіли власники пошкоджених будинків внаслідок обстрілу у Карлівці. У Карлівці на Полтавщині 2 грудня БпЛА влучив у житлові забудови. Що розповіли місцеві очевидці обстрілу про руйнування будинків - у сюжеті",
+    "583971ea4512f3a6": "«Укрзалізниця» збільшила кількість поїздів між Черкасами та Золотоношею після російської атаки по мостовому переходу. Після російської атаки на Черкаси, де було пошкоджено один з мостових переходів, виникли ускладнення руху через Дніпро. Тому з 2 грудня «Укрзалізниця» запускає 11 додаткових човникових рейсів між Черкасами та Золотоношею. Про це повідомила пресслужба перевізника. Там зазначили, що у зв’язку з ускладненням руху через Дніпро на Черкащині, з 2 грудня між Черкасами та Золотоношею... Запис «Укрзалізниця» збільшила кількість поїздів між Черкасами та Золотоношею після російської атаки по мостовому переходу спершу з'явиться на Громадське радіо .",
+    "e8767339b92b5668": "Укрзалізниця запроваджує додаткове сполучення між Черкасами та Золотоношею. Приміські рейси курсуватимуть уже з 2 грудня у зв'язку з ускладненнями руху через Дніпро на Черкащині",
+    "92c8cf655891aef0": "Черкаську дамбу перекрито: між Черкасами та Золотоношею курсуватимуть 11 човникових потягів. З 2 грудня між Черкасами та Золотоношею запроваджують 11 додаткових приміських поїздів. Вони забезпечать сполучення між містами та допоможуть пасажирам перетинати Дніпро на час перекриття руху Черкаською дамбою. Про це інформує Рубрика, посилаючись на \"Укрзалізницю\". Як зазначив перевізник, загалом призначили 11 додаткових рейсів: шість із Черкас до Золотоноші, п'ять у зворотному напрямку. На маршруті передбачені […] The post Черкаську дамбу перекрито: між Черкасами та Золотоношею курсуватимуть 11 човникових потягів appeared first on Рубрика .",
+    "0769131d6bf1359f": "Від російського удару по Черкасах 1 грудня найбільше постраждав мікрорайон Лісовий. Росіяни напередодні масовано атакували Черкаси. Внаслідок пошкодження одного з мостових переходів виникли ускладнення з рухом через річку Дніпро. У зв’язку з цим «Укрзалізниця» запустила додаткові рейси між Черкасами та Золотоношею. В самих Черкасах найбільше постраждав мікрорайон Лісовий. Про це розповіла YouTube-продюсерка та членкиня правління Громадського радіо Мирослава Станкевич. Мікрорайон Лісовий розташований найближче до дамби, яку... Запис Від російського удару по Черкасах 1 грудня найбільше постраждав мікрорайон Лісовий спершу з'явиться на Громадське радіо .",
+    "bfc09678ec91c583": "Два рейси скасували, але рух триває: що відомо про додаткові поїзди Черкаси – Золотоноша. Додаткові поїзди Черкаси – Золотоноша, що запровадили з 2 грудня, курсують за графіком. Водночас були зміни через тривогу. Інформацію в коментарі «18000» підтвердили в пресслужбі Укрзалізниці. Як зазначили в компанії, 2 грудня через безпекову ситуацію були відхилення від графіка руху поїздів. Скасували два рейси: № 6104 Черкаси – Золотоноша; № 6103 Золотоноша – Черкаси. Нині поїзди продовжують курсувати, враховуючи безпекову ситуацію. У четвер, 3 грудня, поїзди попередньо також курсуватимуть, але за новим графіком.",
+    "264cb9ed26a8de6c": "Укрзалізниця призначила 11 додаткових рейсів між Черкасами та Золотоношею. Ірта-fax - Інформаційний портал Укрзалізниця призначила 11 додаткових приміських рейсів між Черкасами та Золотоношею через ускладнення руху через Дніпро. Шість рейсів запланували з Черкас до станції Золотоноша-1, ще п’ять - у зворотному напрямку. Денис Молотов",
+    "8f5cc90689f5814f": "«Якщо до цього дійде, розглянемо один-два пільгові рейси на день», – нардеп про доїзд із Золотоніщини на Черкаси. Нині розглядають два варіанти перевезення людей із лівого на правий берег Черкащини: за курсування потягів і без них. За необхідності – спробують запровадити пільговий проїзд із Золотоноші у Черкаси, оскільки ціна в 400 гривень, як анонсували раніше, є зависокою. Про це «18000» розповів народний депутат та ексмер Золотоноші Віталій Войцехівський. - Квитки по 400–500 гривень по маршруту Золотоноша – Канів – Черкаси – це нереально. У дві сторони й кожен день – люди вивозять свою зарплату.",
+    "c22170c0984f8af1": "Укрзалізниця оновила розклад додаткових поїздів між Черкасами та Золотоношею. Із 3 грудня зміниться графік додаткових приміських поїздів між Черкасами та Золотоношею. Загалом курсуватимуть 11 рейсів: шість із Золотоноші до Черкас і п’ять у зворотному напрямку. Про це повідомили в «Укрзалізниці». Перший додатковий поїзд вирушатиме із Золотоноші до Черкас о 06:30, а з Черкас до Золотоноші — о 07:32. Найбільше рейсів передбачили на ранок і вечір. Час у дорозі становитиме від 44 до 52 хвилин. Розклад поїздів із 3 грудня Золотоноша‑1 — Черкаси: №6101 — 06:30–07:22; №6103 — 08:31–09:21; №6105 — 10:25–11:11; №6107 — 12:15–13:01; №6113 — 18:35–19:21; №6115 — 20:26–21:12.",
+    "1d13fec40dcbb48a": "Оприлюднили новий розклад додаткових поїздів із Черкас до Золотоноші. 3 грудня \"Укрзалізниця\" оновлює графік додаткових приміських поїздів між Черкасами та Золотоношею. Загалом курсуватимуть 11 додаткових рейсів: шість із Золотоноші та п’ять із Черкас. Про це повідомляє пресслужба \"Укрзалізниці\". Перший поїзд вирушатиме із Золотоноші о 06:30, а з Черкас у зворотному напрямку – о 07:32. Час у дорозі становитиме від 44 до 52 хвилин. Розклад рейсів із 3 грудня: Золотоноша-1 – Черкаси: №6101: 06:30–07:22...",
+    "66615b3853ebf58a": "Укрзалізниця оновила розклад додаткових рейсів між Черкасами та Золотоношею. Укрзалізниця оновила розклад додаткових рейсів з Черкас до Золотоноші та у зворотному напрямку. Всього додали 11 рейсів: п'ять з Черкас та шість з Золотоноші",
+    "8586970d67de44e4": "\"Укрзалізниця\" оновила розклад додаткових рейсів з Черкас до Золотоноші та зворотно з 3 грудня. АТ \"Укрзалізниця\" повідомило про оновлення розкладу додаткових рейсів з Черкас до Золотоноші та зворотно з 3 грудня: призначено 11 додаткових рейсів: 6 із Золотоноші та 5 із Черкас.",
+    "ab6069892a43889a": "Зеленський: Сили оборони на Олександрівському напрямку звільнили близько 875 км² територій. Також деокуповані 37 населених пунктів.",
+    "99df88d1615c5dcc": "Українські військові із січня звільнили близько 875 км² територій та 37 населених пунктів на Олександрівському напрямку. ",
+    "e6fee593a08cddc5": "Сили оборони звільнили 37 населених пунктів на Олександрівському напрямку за 11 місяців. The post Сили оборони звільнили 37 населених пунктів на Олександрівському напрямку за 11 місяців appeared first on Точка Сходу .",
+    "3c75dd561a29b50c": "Українські десантники звільнили 37 населених пунктів на Олександрівському напрямку – Зеленський. З січня триває наступальна операція Десантно-штурмових військ ЗСУ на Олександрівському напрямку. Про це повідомив президент України Володимир Зеленський. За його словами, за цей час українські військові звільнили близько 875 квадратних кілометрів території та 37 населених пунктів. «Дуже сильні показники й втрат окупантів: майже 12 тисяч росіян знищені, ще п’ять – поранені. 70 окупантів взяли в […]",
+    "f5ef32d715cc5923": "Українські військові на Олександрівському напрямку звільнили близько 875 км² територій. Від початку 2026 року українські десантно-штурмові війська звільнили близько 875 км² території та 37 населених пунктів на Олександрівському напрямку. За цей час російська армія втратила майже 12 тисяч військових убитими та ще близько 5 тисяч пораненими. Наступальна операція триває. Про це повідомив президент України Володимир Зеленський після доповідей головнокомандувача ЗСУ Михайла Драпатого та командувача Десантно-штурмових … Continue reading Українські військові на Олександрівському напрямку звільнили близько 875 км² територій →",
+    "0ba3e35c523736ef": "Із січня звільнено близько 875 км² території та 37 населених пунктів на Олександрівському напрямку: Зеленський заслухав доповідь військових. На командному пункті 7-го корпусу швидкого реагування Десантно-штурмових військ Президент України Володимир Зеленський разом із Головнокомандувачем ЗСУ Михайлом Драпатим поспілкувався з командирами бригад і провів безпекову нараду щодо ситуації в Запорізькій області. Про це пише Рубрика, посилаючись на Офіс Президента.",
+    "a954c4066fb06195": "У Запоріжжі оновили ГПВ 2 грудня: що змінилося. Сьогодні, 2 грудня, у Запоріжжі та Запорізькій області діятимуть графіки погодинних відключень електроенергії. Світло вимикатимуть у всіх 12 підчергах. Сообщение У Запоріжжі оновили ГПВ 2 грудня: що змінилося появились сначала на inform.zp.ua .",
+    "15f7e1fec610a6c6": "Погодинні відключення світла в Запорізькій області: графік на 3 грудня. У Запоріжжі та області 3 грудня цілодобово діятимуть графіки погодинних відключень електроенергії та графіки обмеження потужності для всіх черг",
+    "f10b0acc003b3ce3": "Графіки погодинних відключень у Запоріжжі 3 грудня: коли не буде світла. Сьогодні, 3 грудня, у Запоріжжі та Запорізькій області діятимуть графіки погодинних відключень електроенергії. Сообщение Графіки погодинних відключень у Запоріжжі 3 грудня: коли не буде світла появились сначала на inform.zp.ua .",
+    "6c9ce0ad737eaf7c": "Одна людина загинула та дев’ять поранено: під обстрілами були 55 міст та сіл запорізької області. Впродовж 1 грудня російські війська завдали 749 ударів по 55 містах та селах Запорізької області. Зафіксовано 158 повідомлень про руйнування та пошкодження житла, автівок та об’єктів інфраструктури. На жаль, внаслідок ударів по Запоріжжю одна людина... The post Одна людина загинула та дев’ять поранено: під обстрілами були 55 міст та сіл запорізької області first appeared on Перший Запорізький .",
+    "4862c904458a1983": "Педагоги Запорізької області отримають щомісячні доплати у розмірі 2600 гривень. Педагоги, які навчають дітей очно або у змішаному форматі у прифронтових і прикордонних громадах, мають додаткову підтримку держави — щомісячну доплату 2600 грн понад посадовий оклад. До переліку територій можливих бойових дій включили 20 громад Запорізької, Миколаївської, Сумської та Чернігівської областей. Педагоги, які працюють там отримують доплату за роботу в несприятливих умовах. Щоб забезпечити ці […] Сообщение Педагоги Запорізької області отримають щомісячні доплати у розмірі 2600 гривень появились сначала на Локатор-Медіа .",
+    "24b838ff37675420": "Anthropic виключила Запорізьку область зі списку доступних регіонів Claude: як працює ШІ. Користувачі із Запоріжжя повідомляють про проблеми з доступом до ШІ-асистента Claude від Anthropic. Деякі не можуть відкрити сервіс через домашній інтернет навіть із платною підпискою, тоді як інші кажуть, що він продовжує працювати. Причина може бути в оновленій політиці компанії: з 12 листопада 2026 року Запорізька область входить до переліку непідтримуваних регіонів.",
+    "7abc469d5f19ca69": "Внаслідок ворожих обстрілів знеструмлена частина споживачів у восьми областях України. Як повідомив на брифінгу 2 грудня перший заступник міністра енергетики України Артем Некрасов, внаслідок обстрілів енергетичної інфраструктури та бойових дій знеструмлена частина споживачів у Дніпропетровській, Запорізькій, Кіровоградській, Одеській, Сумській, Харківській, Черкаській та...",
+    "bc68653053b33b77": "Через російські обстріли енергетики на Кіровоградщині знеструмлена частина споживачів. На ранок 2 грудня через російські обстріли енергетичної інфраструктури та бойові дії частина споживачів у восьми областях України залишилася без електрики. Серед них — Кіровоградщина",
+    "89cbd32bf41a04e0": "Через російські атаки знеструмлені споживачі у восьми областях України. The post Через російські атаки знеструмлені споживачі у восьми областях України appeared first on Фарватер. Схід .",
+    "0881a126077979e5": "Знеструмлена частина споживачів на Черкащині, – Міненерго. У Черкаській області частина споживачів залишається без електроенергії внаслідок російських обстрілів енергетичної інфраструктури та бойових дій. Про це повідомив перший заступник Міністра енергетики України Артем Некрасов. За інформацією міністерства, через обстріли та бойові дії знеструмлені споживачі у восьми областях, зокрема на Черкащині, Дніпропетровщині, Запоріжжі, Кіровоградщині, Одещині, Сумщині, Харківщині та Чернігівщині. «Енергетики цілодобово працюють над відновленням стабільного електропостачання.",
+    "410f09323f02b4e4": "На Харківщині застосували аварійні відключення світла. Вранці 2 грудня на Харківщині застосували аварійні відключення світла через складну ситуацію в енергосистемі, повідомили в «Харківобленерго». Водночас із аварійними в регіоні діють графіки погодинних відключень світла",
+    "145c275145450bd9": "Світло на Харківщині вимикатимуть протягом доби: графік відключень на 2 грудня. Графіки погодинних відключень світла діятимуть на Харківщині 2 грудня через складну ситуацію в енергосистемі після російських обстрілів.",
+    "e62b1c86f21cda9d": "Аварійні відключення світла запровадили на Харківщині вранці 2 грудня. Вранці 2 грудня в АТ “Харківобленерго” попередили, що в Харківській області запровадили графіки аварійних відключень...",
+    "716557cfedc024aa": "На Харківщині діють аварійні відключення світла. Внаслідок російських обстрілів енергетичної інфраструктури частина жителів Харківщини залишилася без електропостачання. Через пошкодження обладнання та зниження напруги у…",
+    "6b3deb1da8dd0ece": "На Харківщині 3 грудня діятимуть погодинні відключення світла: оновлений графік. У Харківській області 3 грудня з 00:00 до 23:59 діятимуть графіки погодинних відключень електроенергії. Причиною є складна ситуація в енергосистемі, спричинена російськими ударами",
+    "7c9fb94dd235e504": "У Харківській області 3 грудня діятимуть графіки погодинних відключень електрики. Для промисловості та бізнесу з 00:00 до 24:00 діятимуть графіки обмеження потужності (ГОП).",
+    "1ff8520d84c8d1e1": "Олег Синєгубов: ситуація на Харківщині станом на 2 грудня. на сайті Gromada Group Media | Олег Синєгубов: ситуація на Харківщині станом на 2 грудня",
+    "26c185c8e54eba96": "Середня зарплата у Харківській області знизилась. Найвищі зарплати в області отримують працівники сфери інформації та телекомунікацій.",
+    "be8b4726b0da61d6": "На Волині 15-річний хлопець урятував 72-річну сусідку з палаючого будинку. У селі Ситниця Луцького району Волинської області 15-річний Артем Пащук виніс із палаючого будинку 72-річну сусідку. Поки його сестра викликала рятувальників, підліток самотужки зайшов у задимлене приміщення та допоміг жінці вибратися назовні. Запис На Волині 15-річний хлопець урятував 72-річну сусідку з палаючого будинку спершу з'явиться на Букви .",
+    "05229c2f53dfefef": "На Волині 15-річний школяр виніс літню жінку з палаючого будинку – ДСНС. У селі Ситниця Луцького району 15-річний учень Луцького ліцею №28 Артем Пащук виніс із палаючого будинку 72-річну сусідку Ганну Баш, повідомляє Державна служба з надзвичайних ситуацій (ДСНС).",
+    "e9f4b04d122480ce": "«Взяв попід руки та виніс на вулицю». На Волині підліток врятував 72-річну сусідку під час пожежі. На Волині 15-річний школяр Луцького ліцею № 28 Артем Пащук врятував 72-річну сусідку Ганну Баш під час пожежі. Хлопець виніс жінку на вулицю до приїзду пожежників.",
+    "edca7e1e3eac8ff2": "На Волині пожежа в приватному господарстві травмувала трьох людей: одна жінка у важкому стані. Увечері 1 грудня в селі Бережанка Городищенської громади Луцького району виникла пожежа на території приватного домогосподарства. Вогонь охопив дровітню, поширився на вікна й двері розташованого поруч житлового будинку. Про це повідомляють на сторінці рятувальників у “Фейсбук”. Повідомлення про займання надійшло на лінію 101 о 21:19. На місце події спрямували рятувальників з м. Горохова та працівників […] The post На Волині пожежа в приватному господарстві травмувала трьох людей: одна жінка у важкому стані appeared first on Волинь Online .",
+    "952d8c8f52d9ea86": "На Донецькому напрямку загинув 22-річний офіцер Іван Сидоренко з Лозно-Олександрівської громади. На Волині простилися з молодим офіцером із Лозно-Олександ",
+    "86fdae39c97d2541": "На Волині суд виніс вирок у справі про продаж авто, ввезених як гуманітарна допомога. 22 автомобілі загальною вартістю понад 4,2 мільйона гривень ввезли в Україну з Євросоюзу під виглядом гуманітарної допомоги для ЗСУ. Насправді частину транспорту замість передачі військовим продавали приватним покупцям. Про це повідомляє пресслужба Волинського прикордонного загону. Незаконну схему викрили оперативні співробітники Волинського прикордонного загону спільно з детективами ТУ БЕБ у Волинській області. За даними слідства, протиправна […] The post На Волині суд виніс вирок у справі про продаж авто, ввезених як гуманітарна допомога appeared first on Волинь Online .",
+    "25f89e408f4fb5f5": "Відключення світла в Луцьку та області: актуальні графіки на 3 грудня. На Волині та в Луцьку 3 грудня діятимуть графіки погодинного відключення світла для побутових споживачів. Ситуація впродовж доби може змінюватися",
+    "b89b7710a4dc05db": "Не стало ветерана з району. 2 грудня 2026 року помер житель села Волиця, колишній військовослужбовець Андрій Степанович Глодік. Він народився у 1992 році. З перших днів повномасштабного вторгнення Андрій захищав Україну. Згодом його демобілізували за станом здоров’я, повідомили у Камінь-Каширській громаді. Чин похорону розпочнеться 3 грудня о 12:00 біля будинку покійного. Поховають Андрія на місцевому кладовищі. У районі жалоба. Щирі […]",
+    "319cd3afc910fb91": "На війні загинув Герой із Камінь-Каширської громади Андрій Годік. Сьогодні, 2 грудня 2026 року, передчасно відійшов у вічність житель села Волиця, колишній військовослужбовець – Глодік Андрій Степанович, 1992 року народження. Про це повідомляють на сторінці Камінь-Каширської громади у “Фейсбук”. З перших днів повномасштабного вторгнення Андрій став на захист України, долучившись до лав тих, хто зі зброєю в руках боронить рідну землю. За станом здоров’я […] The post На війні загинув Герой із Камінь-Каширської громади Андрій Годік appeared first on Волинь Online .",
+    "095116dfc944a9a5": "Відключення світла на Хмельниччині: повідомили графік на 3 грудня. Завтра, 3 грудня, на Хмельниччині буде діяти графік погодинних відключень світла. Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності",
+    "4fed66f23073e2e4": "Хмельницькобленерго оприлюднило графік погодинних відключень світла на 3 грудня. У кожної підчерги протягом доби вимикатимуть світло від 6 до 10 годин.",
+    "8cc989983f5f8558": "На Хмельниччині провели у засвіти трьох загиблих на війні воїнів. У лавах Небесного війська – Богдан Марчук, Андрій Білянський та Василь Тарнавський…",
+    "8d11faed1d76eb3f": "У Хмельницькому можливі затримки чотирьох тролейбусних маршрутів: де і коли. Затримки пов'язані з роботами енергетиків на вулиці Зарічанській.",
+    "eb8c22f6d567c686": "Графіки відключення електроенергії на Закарпатті 2 грудня. «Закарпаттяобленерго» оприлюднило графіки погодинних відключень електроенергії на 2 грудня.",
+    "7acb8431ea03cd03": "Графіки відключення світла на Закарпатті на 2 грудня. Валерія Рубаняк ср, 02/12/2026 - 09:07 У середу, 2 грудня, у Закарпатській області для споживачів запровадили графіки погодинних відключень електроенергії. Обмеження діятимуть протягом дня для усіх черг. Про це поінформували у «Закарпаттяобленерго». «Застосування графіків – вимушена міра після масових ракетно-дронових атак, які пошкодили енергетичну інфраструктуру країни. Графіки застосовуються виключно за вказівкою диспетчера НЕК «Укренерго», – йдеться у повідомленні. Перевірити, до якої черги належить ваш будинок, можна тут.",
+    "6e3e2d200c608cb4": "Оприлюднили графіки на 3 грудня: де на Закарпатті не буде світла. У четвер, 3 грудня, у Закарпатській області на декілька годин відключатимуть світло абонентам.",
+    "36c29fb197a0d5bc": "На Закарпатті 3 грудня діятимуть графіки погодинних відключень електроенергії. На Закарпатті 2 грудня будуть діяти графіки погодинних відключень електроенергії. Про це повідомили у Закарпаттяобленерго. За інформацією підприємства, графіки застосують для всіх черг.",
+    "4c18b610540d2b44": "Якою буде погода 2 грудня в Закарпатській області. На Закарпатті 2 грудня очікується мінлива хмарність без опадів. Вранці у горах подекуди можливий слабкий туман, а на окремих ділянках доріг зберігатиметься ожеледиця.",
+    "fc7ca1ae6d24c148": "Слабкі опади та до 2° тепла прогнозують на Закарпатті. Валерія Рубаняк ср, 02/12/2026 - 17:55 На Закарпатті у четвер, 3 грудня, прогнозують мінливу хмарність та слабкі опади і туман місцями. Температура повітря вночі знизиться до 7-12° морозу, а вдень триматиметься в межах 3° морозу - 2° тепла. За даними Закарпатського гідрометцентру, в Ужгороді очікується до 8-10° морозу вночі та 0-2° морозу вдень. Місцями вночі та вранці буде слабкий туман, а на дорогах – ожеледиця. Впродовж дня можливі слабкі опади. Видимість добра – 10 км і більше, слабких опадах 2-4 км, в слабкому тумані 500-1000 м. Вітер північно-західний 3-8 м/с.",
+    "163357adb03972f4": "В Ужгороді зареєстрували петицію про виділення коштів з бюджету міста на нові паркомісця. Валерія Рубаняк ср, 02/12/2026 - 16:35 В Ужгороді зареєстрували петицію з пропозицією виділити кошти з міського бюджету на облаштування нових паркомісць у найбільш завантажених районах. Авторка – Тетяна Тарасюк – пропонує провести аудит вулиць, визначити пріоритетні локації для паркування та посилити контроль за кількістю паркомісць під час будівництва нових багатоповерхівок. Як зазначає авторка петиції, кількість авто в Ужгороді зростає, водночас паркувальна інфраструктура не розвивається пропорційно.",
+    "1f2e79740817f03d": "Ужгородців закликають взяти участь у благодійному забігу до Дня святого Миколая. Валерія Рубаняк ср, 02/12/2026 - 14:48 У суботу, 5 грудня, в Ужгороді відбудеться традиційний благодійний забіг «Пробіжи — допоможи» до Дня святого Миколая. Учасники зможуть подолати дистанції 2 та 4 км. Також організують дитячі забіги та збиратимуть кошти на благодійність. Як розповіли в Ужгородській міській раді, це вже одинадцятий благодійний забіг до Дня святого Миколая. Старт – на площі Петефі. Реєстрація учасників триватиме з 09:00 до 10:00. О 10:00 запланована розминка, а о 10:15 розпочнеться забіг. Після забігу усі учасники отримають медалі.",
+    "f492e31c628293ae": "У Чернівцях до Дня святого Миколая відбудеться фестиваль «Амбасадор Дитинства». У кінопалаці «Чернівці» 6 грудня відбудеться Всеукраїнський фестиваль «Амбасадор Дитинства». Вхід на фестиваль — вільний за попередньої реєстрації. Про це пише С4 із посиланням на Telegram-канал Амбасадор Дитинства. Долучитися до події організатори запрошують дітей, батьків та молодь, а також родини військовослужбовців і ветеранів, дітей загиблих захисників, внутрішньо переміщені родини, багатодітні та малозабезпечені родини та жителів […]",
+    "124b7bf7b3bb100c": "Подарунки до святого Миколая: які ціни на солодощі у Житомирі та яку суму на них готові витрачати містяни. Ціна подарункових пакунків із солодощами до святого Миколая у Житомирі коливається від 60 до 500 гривень. Журналісти Суспільного перевірили актуальні ціни та розпитали містян, який бюджет вони готові витратити на цукеркові набори",
+    "2c4546f054e27290": "Дітлахів з Одеси запрошують до Майстерні Святого Миколая. Одеський обласний центр української культури напередодні свята запрошує дітей віком 8–12 років до творчої майстерні, де кожен зможе стати справжнім помічником Святого Миколая. Веселі інтерактиви та три творчі майстерні, де можна власноруч виготовити святкову прикрасу на вибір: янгол-витинанка «Крила Різдва», прикраса із ниток «Нитяний Янгол», сніжинка із соломи «Соломʼяне диво». 3 грудня 2026 року, початок [...]"
+  },
+  "budget_characters": 877,
+  "characters": 870,
+  "stories": 2,
+  "retold": 2,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 28196,
+      "output_tokens": 1469,
+      "request_id": "req_011CheFYboxqTQMejWZNaZDy"
+    },
+    "rejected": [],
+    "fallback": [],
+    "left_out": [
+      "national-c-17fc9c1640076bd2",
+      "national-c-0db3ef6032a02686",
+      "national-c-ce6353204c79dcd7",
+      "national-c-2b04bfa37e1b34e3",
+      "regional-c-05bd141a982bd7b9",
+      "regional-c-0769131d6bf1359f",
+      "regional-c-0ba3e35c523736ef",
+      "regional-c-15f7e1fec610a6c6",
+      "regional-c-0881a126077979e5",
+      "regional-c-145c275145450bd9"
+    ],
+    "freshened": [],
+    "strikes_digest": {
+      "merged": true,
+      "stories": 2,
+      "killed": 7,
+      "injured": 14,
+      "apart": []
+    },
+    "cut_for_budget": [
+      [
+        "national-c-0b52984ca1f7501b"
+      ]
+    ],
+    "teaser_rejected": "зупинка електротранспорту в Києві, удар по автовокзалу в Харкові та знеструмлення Чернігова"
+  },
+  "script_sha256": "85c43661ca46780ce60448f0804c7ceb3102347379228d5d5f5cc78a3a419ae6",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок четверга третього грудня.\nЗ 2 грудня в Києві тимчасово зупинили весь наземний електротранспорт.\nЯк повідомили в КМДА, причина — складна ситуація в енергосистемі.\nЗамість трамваїв і тролейбусів курсують автобуси за 40 маршрутами.\nУнаслідок російських ударів за добу в Україні загинули щонайменше 7 людей, ще щонайменше 14 людей поранено.\nНайбільше постраждалих на Харківщині та у Києві та області.\n2 грудня російська «Бандероль» влучила в автовокзал в Основ'янському районі Харкова.\nПід час російської атаки на Київ 2 грудня пошкоджено будівлю Національної опери.\nЦе був BRIEF станом на ранок четверга третього грудня. Посилання на першоджерела — на сайті BRIEF."
+}
