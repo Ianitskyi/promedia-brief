@@ -46,9 +46,23 @@ jobs:
           echo "date=$D" >> "$GITHUB_OUTPUT"
           daily() { python -c "import json;print(json.load(open('config/editorial.json'))['daily']['$1'])"; }
           for k in tts_model voice service_voice service_tempo min_paid_characters cutoff; do echo "$k=$(daily $k)" >> "$GITHUB_OUTPUT"; done
-          # A late scheduled run must not redo (and pay for) an edition already made today, e.g. by hand.
+          # A late scheduled run must not redo (and pay for) an edition already made today, e.g. by hand —
+          # unless that edition was made before the morning cutoff (owner, 2026-12-02: an edition built at
+          # 02:22 kept out the night's news, and the 07:41 run then did nothing).
+          made_after_cutoff() {
+            python - "$D" <<'PY'
+          import json, sys, datetime as dt
+          from zoneinfo import ZoneInfo
+          d = sys.argv[1]
+          cutoff = json.load(open("config/editorial.json"))["daily"].get("cutoff", "08:00")
+          h, m = (int(x) for x in cutoff.split(":"))
+          at = dt.datetime.fromisoformat(d).replace(hour=h, minute=m, tzinfo=ZoneInfo("Europe/Kyiv"))
+          made = dt.datetime.fromisoformat(json.load(open(f"editions/{d}/spoken.json"))["made_at"])
+          sys.exit(0 if made >= at - dt.timedelta(minutes=30) else 1)
+          PY
+          }
           if [ "${{ github.event_name }}" = "schedule" ] && [ -f "editions/$D/spoken.json" ] \
-             && grep -q "\"date\": \"$D\"" demo/index.json; then
+             && grep -q "\"date\": \"$D\"" demo/index.json && made_after_cutoff; then
             echo "skip=1" >> "$GITHUB_OUTPUT"
             echo "Edition $D is already published; this scheduled run does nothing." >> "$GITHUB_STEP_SUMMARY"
           fi
@@ -62,6 +76,7 @@ jobs:
         if: steps.cfg.outputs.skip != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BRIEF_MORNING: "1"  # weather in Kyiv and the NBU rate at the end (owner, 2026-12-02)
         run: |
           set -o pipefail
           python -m brief spoken --date "${{ steps.cfg.outputs.date }}" | tee -a "$GITHUB_STEP_SUMMARY"

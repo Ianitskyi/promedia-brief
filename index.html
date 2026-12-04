@@ -260,7 +260,7 @@ function personalOrder(d){
   const picked=shortMode?rest.filter(s=>w(s)>0):rest;
   const sonic=d.sonic||{};
   return [sonic.intro&&{audio:sonic.intro,kind:'sound'}, ...segs.filter(s=>s.kind==='intro'), ...stories.slice(0,2), ...picked,
-          ...segs.filter(s=>s.kind==='outro'), sonic.outro&&{audio:sonic.outro,kind:'sound'}].filter(Boolean);
+          ...segs.filter(s=>s.kind==='morning'||s.kind==='outro'), sonic.outro&&{audio:sonic.outro,kind:'sound'}].filter(Boolean);
 }
 function editionList(d){
   const full=[{audio:d.audio,kind:'full',duration_sec:d.duration_sec}];

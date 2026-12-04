@@ -412,6 +412,23 @@ def build(date, now=None):
             story["evidence"][m["id"]] = f"{m['title']}. {m.get('description', '')}"
         return story
 
+    def with_same_event(story, other, n=3):
+        """The latest headlines of another cluster about the same event, as extra sources (owner, 2026-12-02:
+        the 16-outlet Cherkasy bridge cluster stood in for «у Києві п'ятеро загиблих» about the same night's
+        attack, and the five dead on Obolon never reached the editor)."""
+        if len(story["sources"]) >= 25:
+            return story
+        story = dict(story, sources=list(story["sources"]), evidence=dict(story["evidence"]))
+        latest = sorted((items_by_id[i] for i in other["item_ids"]),
+                        key=lambda m: m.get("published_at") or "", reverse=True)[:n]
+        for m in latest:
+            if m["id"] in story["evidence"]:
+                continue
+            story["sources"].append({"item_id": m["id"], "name": m["source"], "url": m["url"], "title": m["title"],
+                                     "published_at": m.get("published_at"), "related": True})
+            story["evidence"][m["id"]] = f"{m['title']}. {m.get('description', '')}"
+        return story
+
     def on_topic(c, r):  # a related cluster whose headlines carry c's main name («Кримськ…»), not just a place
         name = c.get("topic_name")
         return bool(name) and any(name in content_stems(items_by_id[i]["title"]) for i in r["item_ids"][:10])
@@ -451,11 +468,13 @@ def build(date, now=None):
                 story, why = story_for(c, c.get("primary_region") if block != "national" else None, slot == 0)
                 if story and not any(x["status"] == "unsupported" for x in story["sentences"]):
                     c = dict(c, score=max(c["score"], dup["score"]), score_breakdown=dup["score_breakdown"])
-                    picked[slot] = (c, with_related(c, story))
+                    picked[slot] = (c, with_same_event(with_related(c, story), dup))
                     skipped.append({"cluster": dup["id"], "block": block, "reason": f"same event, told by {c['id']}"})
                     continue
             if dup:
                 skipped.append({"cluster": c["id"], "block": block, "reason": f"possible duplicate of {dup['id']}"})
+                if slot is not None:  # what the other outlets add about the same event still reaches the editor
+                    picked[slot] = (dup, with_same_event(picked[slot][1], c))
                 continue
             key = c.get("primary_region")
             if per_region and key and counts.get(key, 0) >= per_region:
@@ -483,11 +502,49 @@ def build(date, now=None):
     lead = take(subjects, ed_cfg.get("national_subjects", 3), "national")
     national = take(by_score, ed_cfg["national_stories"] - len(lead), "national", used={c["id"] for c, _ in lead},
                     prior=lead)
-    national = sorted(lead + national, key=lambda p: -p[0]["score"])
+    # Not only the war (owner, 2026-12-02: «невже нічого важливішого не сталося? ніяких регулювань державних,
+    # призначень, перемовин, бізнес-новин?»): the editor always also gets the most widely reported story of
+    # each other subject; Claude decides what goes on air and in which order.
+    other = []
+    for t in ed_cfg.get("national_other_topics", []):
+        cands = [c for c in subjects if c["topics"][0] == t
+                 and c["independent_sources"] >= ed_cfg.get("national_other_min_sources", 3)]
+        other += take(cands, 1, "national", used={c["id"] for c, _ in lead + national + other},
+                      prior=lead + national + other)
+    national = sorted(lead + national + other, key=lambda p: -p[0]["score"])
     used = {c["id"] for c, _ in national}
     roundup = take(sorted((c for c in clusters if c["primary_region"] and c["id"] not in used),
                           key=lambda c: -c["score"]), ed_cfg["regional_roundup_stories"], "regional",
                    per_region=ed_cfg["regional_roundup_max_per_region"], prior=national)
+    # Every region Russia struck that day gets its strike report among the candidates (owner, 2026-12-02:
+    # the attack on Odesa, told by 20 outlets in seven small clusters, never reached the editor). The program
+    # then folds them into one strike summary (brief/strikes.py), so they cost little air time.
+    from .strikes import ATTACK, INJURED, KILLED, RUSSIA
+    STRIKE_ROUNDUP = re.compile(r"(хронік|день війни|дня війни|головне за|підсумк)", re.I)
+
+    def strike_report(c):
+        ts = " ".join(items_by_id[i]["title"] for i in c["item_ids"])
+        return bool(ATTACK.search(ts) and RUSSIA.search(ts))
+
+    hit = {c.get("primary_region") for c, _ in national + roundup if strike_report(c)}
+    taken = {c["id"] for c, _ in national + roundup}
+    best = {}
+    for c in clusters:
+        r = c.get("primary_region")
+        if not r or r in hit or c["id"] in taken or not strike_report(c):
+            continue
+        ts = " ".join(items_by_id[i]["title"] for i in c["item_ids"])
+        if STRIKE_ROUNDUP.search(ts):  # «хроніка 1742-го дня війни» is not a report of one strike
+            continue
+        key = (bool(KILLED.search(ts) or INJURED.search(ts)), c.get("coverage", c["independent_sources"]))
+        best.setdefault(r, []).append((key, c))
+    # regions ordered by their best report; within a region, the next report if the best one fails the checks
+    regions = sorted(best.values(), key=lambda v: max(k for k, _ in v), reverse=True)
+    extra = [c for v in regions for _, c in sorted(v, key=lambda x: x[0], reverse=True)]
+    # only strike reports can repeat a strike report (a loose match once took Odesa for «слово року»)
+    roundup += take(extra, ed_cfg.get("regional_strike_reports", 0), "regional", per_region=1,
+                    prior=[p for p in national + roundup if strike_report(p[0])])
+
     local = {}
     for r in ed_cfg["pilot_regions"]:
         cands = []
