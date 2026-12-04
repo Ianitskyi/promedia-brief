@@ -19,6 +19,27 @@ from brief.speech import spell_numbers
     ("загинули 72 людини", "загинули сімдесят дві людини"),
     ("31 людину поранено", "тридцять одну людину поранено"),
     ("у 2026 році", "у дві тисячі двадцять шостому році"),
+    # owner, 03.12.2026: «за сорок маршрутами»
+    ("автобуси за 40 маршрутами", "автобуси за сорока маршрутами"),
+    ("під 3 мостами", "під трьома мостами"),
+    ("за 2 тижні", "за два тижні"),
+    ("за 5 днів", "за п'ять днів"),
 ])
 def test_number_case(text, spoken):
     assert spell_numbers(text) == spoken
+
+
+def test_brovarskyi_stress():
+    # owner, 04.12.2026: Бровáрський район, not Бро́варський
+    from brief import speech
+    out = speech.apply_stress("у Броварському районі", speech.load_stress())
+    assert "Брова́рському" in out
+
+
+def test_number_word_in_source_confirms_digit():
+    # owner, 04.12.2026: «четверо загиблих» in the source, «4 людини загинули» in the retelling
+    from brief.factcheck import _found
+    src = "У Києві загинули щонайменше четверо людей, серед поранених двоє дітей."
+    assert _found({"type": "number", "value": "4"}, src)
+    assert _found({"type": "number", "value": "2"}, src)
+    assert not _found({"type": "number", "value": "5"}, src)

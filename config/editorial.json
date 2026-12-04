@@ -575,6 +575,8 @@
     "service_voice_name": "Yaroslava",
     "service_tempo": 1.08,
     "monthly_credits": 30000,
+    "_edition_weekdays_comment": "Owner, 03.12.2026: editions Monday to Friday only (0 = Monday); the month's credits are shared among these days. The schedule in .github/workflows/daily-edition.yml must match.",
+    "edition_weekdays": [0, 1, 2, 3, 4],
     "credits_per_char": 1.0,
     "reserve": 0.1,
     "_length_comment": "Owner, 2026-12-02: an edition of 2 to 5 minutes. ~17 characters a second: 2 min ≈ 2000, 5 min ≈ 5000. The day's share of monthly_credits decides within that; below target_min_characters the plan is too small.",

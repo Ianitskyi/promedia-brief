@@ -328,6 +328,9 @@ def template_segment(seg_id, kind, block, lines, lexicon, **extra):
     return {"id": seg_id, "kind": kind, "block": block, "sentences": sentences, **extra}
 
 
+_TOLL = re.compile(r"загин|загибл|поранен|постражд|жертв", re.I)
+
+
 def build(date, now=None):
     now = now or now_utc()
     ed = config("editorial.json")
@@ -490,7 +493,8 @@ def build(date, now=None):
                 continue
 
             counts[key] = counts.get(key, 0) + 1
-            picked.append((c, with_related(c, story)))
+            story = with_related(c, story)  # own copy: duplicates may add sources to it
+            picked.append((c, dict(story, sources=list(story["sources"]), evidence=dict(story["evidence"]))))
         return picked
 
     # The day's biggest subjects — most outlets, least routine — are always among the candidates, whatever

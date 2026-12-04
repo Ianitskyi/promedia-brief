@@ -145,7 +145,10 @@ def day_budget(date, cfg=None, usage=None):
     used = usage.get(month, {}).get("characters", 0)
     credits = cfg.get("monthly_credits", 30000) * (1 - cfg.get("reserve", 0.1))
     left = credits / cfg.get("credits_per_char", 1.0) - used
-    days_left = calendar.monthrange(y, m)[1] - d + 1
+    # Only the days an edition comes out share the credits (owner, 03.12.2026: no editions at weekends)
+    days = cfg.get("edition_weekdays", [0, 1, 2, 3, 4, 5, 6])
+    days_left = sum(1 for k in range(d, calendar.monthrange(y, m)[1] + 1)
+                    if dt.date(y, m, k).weekday() in days) or 1
     # owner, 2026-12-02: «випуск від 2 до 5 хв» — never more than max_characters (≈5 min) a day
     return max(0, min(int(left / days_left), cfg.get("max_characters", 10 ** 9)))
 
@@ -174,6 +177,24 @@ def apply_terms(text, terms=None):
             return (new[:1].upper() if first.isupper() else new[:1].lower()) + new[1:]
         text = re.sub(t["pattern"], sub, text, flags=re.I)
     return text
+
+
+def add_glosses(items, glosses=None):
+    """One explaining sentence after the first line that names a thing listeners may not know
+    (config/context.json → glosses; owner, 03.12.2026: «бандероль» без пояснення). Only once per edition,
+    and not when the story already explains it. Returns the ids of the glosses added."""
+    added = []
+    for g in (config("context.json").get("glosses", []) if glosses is None else glosses):
+        for r in items:
+            k = next((n for n, t in enumerate(r["lines"]) if re.search(g["match"], t, re.I)), None)
+            if k is None:
+                continue
+            near = " ".join(r["lines"][k:k + 2])  # the line itself and the next: already explained there?
+            if not (g.get("skip_if") and re.search(g["skip_if"], near, re.I)) and g["text"] not in r["lines"]:
+                r["lines"] = r["lines"][:k + 1] + [g["text"]] + r["lines"][k + 1:]
+                added.append(g["id"])
+            break
+    return added
 
 
 def _with_terms(evidence):
@@ -349,6 +370,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         r["lines"] = [apply_terms(t) for t in r["lines"]]
         r["title"] = apply_terms(r.get("title"))
     teaser = apply_terms(teaser)
+    log["glosses"] = add_glosses(retold)
 
     words = date_words(date)
     # Owner, 27.11.2026: intro and outro name the weekday too («станом на ранок п'ятниці 27 листопада»).

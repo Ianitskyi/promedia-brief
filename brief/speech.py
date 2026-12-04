@@ -291,6 +291,8 @@ _PEOPLE = ("загибл", "поранен", "постражд", "травмов
 _PREP_CASE = {"про": "acc", "на": "acc", "за": "acc", "через": "acc", "в": "loc", "у": "loc", "при": "loc",
               "до": "gen", "від": "gen", "для": "gen", "без": "gen", "близько": "gen", "біля": "gen",
               "серед": "gen", "щодо": "gen", "із": "ins", "з": "ins", "зі": "ins", "між": "ins", "над": "ins"}
+_INS_PREPS = {"за", "під", "перед", "над", "між", "поза", "з", "із", "зі"}
+_INS_ENDINGS = ("ами", "ями", "ьми", "ими", "ом", "ем", "єм", "ою", "ею", "єю")
 _SKIP_BEFORE = {"щонайменше", "принаймні", "майже", "понад", "ще", "лише", "тільки", "приблизно"}
 
 
@@ -302,6 +304,10 @@ def number_case(before: str, after: str):
     prep = words[-1] if words else ""
     nxt = (re.findall(r"[\w'’]+", after.lower()) or [""])[0]
     case = _PREP_CASE.get(prep)
+    # «за 40 маршрутами», «під 3 мостами», «перед 2 виборами» — the noun's instrumental ending decides
+    # (owner, 03.12.2026: «за сорок маршрутами» instead of «за сорока маршрутами»).
+    if prep in _INS_PREPS and nxt.endswith(_INS_ENDINGS):
+        return "ins", nxt.startswith(_PEOPLE)
     if case == "ins" and not nxt.endswith(("им", "ими", "ом", "ою", "ею", "ами", "ями", "ма")):
         case = "gen"  # «з 5 областей», «з 2 до 4»
     if case == "loc" and not nxt.endswith(("ах", "ях", "ому", "ій", "их")):

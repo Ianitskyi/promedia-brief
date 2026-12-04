@@ -15,7 +15,8 @@ on:
         description: "Edition date (YYYY-MM-DD, Kyiv). Empty = today"
         required: false
   schedule:
-    - cron: "41 5 * * *"  # ≈07:41 Kyiv in winter time, 08:41 in summer time
+    # Monday to Friday only (owner, 03.12.2026); a weekend edition can still be started by hand
+    - cron: "41 5 * * 1-5"  # ≈07:41 Kyiv in winter time, 08:41 in summer time
 
 permissions:
   contents: write
