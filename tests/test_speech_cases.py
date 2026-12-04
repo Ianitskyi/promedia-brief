@@ -30,10 +30,12 @@ def test_number_case(text, spoken):
 
 
 def test_brovarskyi_stress():
-    # owner, 04.12.2026: Бровáрський район, not Бро́варський
+    # owner, 04.12.2026: Броварськи́й — stress on the ending in every form
     from brief import speech
-    out = speech.apply_stress("у Броварському районі", speech.load_stress())
-    assert "Брова́рському" in out
+    st = speech.load_stress()
+    assert "Броварсько\u0301му" in speech.apply_stress("у Броварському районі", st)
+    assert "Броварськи\u0301й" in speech.apply_stress("Броварський район", st)
+    assert "Броварсько\u0301го" in speech.apply_stress("з Броварського району", st)
 
 
 def test_number_word_in_source_confirms_digit():
