@@ -68,7 +68,14 @@ def extract_claims(text):
 def _found(claim, evidence_text):
     t, v = claim["type"], claim["value"]
     if t == "number":
-        return v in numbers(evidence_text)
+        if v in numbers(evidence_text):
+            return True
+        # owner, 04.12.2026: the source says «четверо загиблих», the retelling «4» (numbers are written as
+        # digits for the voice) — the whole retelling was rejected. A number word in the source counts too.
+        from .strikes import WORDS
+        words = {w for w, n in WORDS.items() if str(n) == v}
+        src = {norm_word(w).replace("’", "'").replace("ʼ", "'") for w in re.findall(r"[\w'’ʼ]+", evidence_text or "")}
+        return bool(words & src)
     if t == "quote":
         if _norm_space(v) in _norm_space(evidence_text):
             return True

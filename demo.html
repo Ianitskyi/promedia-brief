@@ -54,7 +54,7 @@ audio{width:100%;margin:8px 0}.facts{display:flex;flex-wrap:wrap;gap:7px;margin-
 </main>
 <promedia-global-footer></promedia-global-footer>
 <script>
-const KIND={intro:'Вступ',heading:'Перехід',story:'Сюжет',reminder:'Нагадування',outro:'Завершення'};
+const KIND={intro:'Вступ',heading:'Перехід',story:'Сюжет',reminder:'Нагадування',morning:'Погода і курс',outro:'Завершення'};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function show(file){
   const d=await (await fetch(file,{cache:'no-store'})).json();

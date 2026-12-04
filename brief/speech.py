@@ -124,6 +124,8 @@ def ordinal(n: int, case="nom") -> str:
 # Nouns that change form after a number: (one, few, many, feminine, form after a fraction).
 NOUNS = [
     ("гривня", "гривні", "гривень", True, "гривні"),
+    ("копійка", "копійки", "копійок", True, "копійки"),
+    ("градус", "градуси", "градусів", False, "градуса"),
     ("тисяча", "тисячі", "тисяч", True, "тисячі"),
     ("мільйон", "мільйони", "мільйонів", False, "мільйона"),
     ("мільярд", "мільярди", "мільярдів", False, "мільярда"),
@@ -206,7 +208,11 @@ def spell_numbers(text):
             tail = m.string[m.end():m.end() + 30]
             # «від 14 до 20 листопада»: the first number is a date too
             date_range = word.lower() in ("до", "по") and re.match(r"\s*(\d{1,2}|(?:[\w'’]+ )?[\w'’]+(?:ого|ього))\s+(" + _MONTHS + r")", tail)
-            found = number_case(m.string[max(0, m.start() - 40):m.start()], word) if space and not date_range else None
+            # A number that ends a phrase still takes the case of its preposition (owner, 2026-12-02:
+            # «кількість поранених зросла до 5.» must be «до п'яти», not «до п'ять»).
+            at_end = not space and not word and re.match(r"(?:[.,;!?)»\"]|\s*$)", m.string[m.end():])
+            found = (number_case(m.string[max(0, m.start() - 40):m.start()], word)
+                     if (space or at_end) and not date_range else None)
             if date_range and n <= 31:
                 spoken = ordinal(n, "gen")
             elif noun and found and found[0] in ("gen", "loc", "ins"):
