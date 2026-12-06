@@ -50,3 +50,17 @@ def test_sadovyi_stress():
     assert "Садови" + a + "й" in out and "Садо" + a + "ви" not in out
     assert "Садово" + a + "го" in out
     assert out.count(STRESS) == 4
+
+
+def test_sources_without_item_id_do_not_stop_the_check(tmp_path, monkeypatch):
+    """Погода й курс НБУ (сегмент morning) мають джерела без item_id — перевірка наголосів не падає (06.12.2026)."""
+    monkeypatch.setattr(places, "STORE", tmp_path / "place-stress.json")
+    spoken = {"segments": [
+        {"id": "story-1", "from_stories": ["s1"], "sources": [{"item_id": "a", "url": "u"}],
+         "sentences": [{"text": "Поблизу села Садове дрон атакував мопед."}]},
+        {"id": "morning", "sources": [{"name": "НБУ", "title": "Курс", "url": "https://bank.gov.ua"}],
+         "sentences": [{"text": "Офіційний курс долара — сорок одна гривня."}]},
+    ]}
+    approved = {"segments": [{"id": "s1", "regions": ["kherson"]}], "evidence": {"a": "село Садове"}}
+    log = places.check(spoken, approved, get=fake_wiki)
+    assert log["checked"][0]["stressed"] == "Садо́ве"
