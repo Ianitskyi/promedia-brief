@@ -89,7 +89,8 @@ def check(spoken, approved, get=fetch):
     region_of = {s["id"]: s.get("regions") or [] for s in approved.get("segments", [])}
     for seg in spoken.get("segments", []):
         regions = next((region_of[i] for i in seg.get("from_stories") or [] if region_of.get(i)), [])
-        text = " ".join(approved.get("evidence", {}).get(src["item_id"], "") for src in seg.get("sources", []))
+        text = " ".join(approved.get("evidence", {}).get(src.get("item_id"), "")
+                        for src in seg.get("sources", []))  # weather/NBU links have no item_id
         text += " " + " ".join(s["text"] for s in seg.get("sentences", []))
         for name in settlements(text):
             key = f"{name}|{regions[0] if regions else ''}"
