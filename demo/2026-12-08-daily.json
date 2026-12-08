@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-08",
+  "variant": "daily",
+  "audio": "demo/2026-12-08-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 69.55,
+  "asr_mean_cer": 0.054,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 3. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "2f320d88e6c76a3f4a3114d6dcc588b4a65b19e22c08b2a92727257d2a811501",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-08-daily/intro.mp3",
+      "duration_sec": 11.3,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок вівторка восьмого грудня: підтримка України від Норвегії та Нідерландів та заява генсека НАТО щодо вимог Росії."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога партнерів",
+      "audio": "demo/2026-12-08-daily/story-1.mp3",
+      "duration_sec": 12.97,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [],
+      "text": [
+        "Норвегія заклала в бюджет понад 8,5 мільярда доларів на підтримку України у 2027 році, повідомив Зеленський.",
+        "Нідерланди виділяють 350 мільйонів євро на програму PURL."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1248605.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/08/8066564"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4192798-zelenskij-podakuvav-britanii-niderlandam-i-norvegii-za-novi-kroki-na-pidtrimku-ukraini.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/pidtrimka-ukrajini-storm-shadow-vid-britaniji-350-mln-yevro-ta-8-5-mlrd-dol-vid-partneriv-50666037.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/08/novyna/finansy/norvehiya-vydilyt-8-mlrd-dopomohu-ukrayini-2027-roczi"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-norvrgija-dopomoha-ukrajini-zelensky/33915389.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1462552-norvegia-zaklala-v-budzet-ponad-85-milarda-dolariv-na-dopomogu-ukraini-u-2027-roci-zelenskij"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/v-ukrayini-zapustyat-fond-pidtrymky-biznesu-u-londoni-pidpysaly-strahovu-hartiyu-na-1-mlrd"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275679-v-ukrayini-v-sichni-planuiut-zapustyty-fond-pidtrymky-biznesu-u-londoni-pidpysaly-strakhovu-khartiiu-na-1-mlrd-zelenskyy"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/33915150.html"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Рютте про НАТО",
+      "audio": "demo/2026-12-08-daily/story-2.mp3",
+      "duration_sec": 13.48,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Генсек НАТО Марк Рютте відкинув вимогу Росії вивести війська Альянсу зі Східної Європи.",
+        "За його словами, це не буде предметом мирних переговорів щодо України."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1462432-rumunia-ta-estonia-vidreaguvali-na-vimogu-rf-pro-vivedenna-vijsk-nato-z-centralnoi-ta-shidnoi-evropi"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/07/8066548"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/nato-prisutnist-sil-alyansu-u-shidniy-yevropi-ne-stane-temoyu-peregovoriv-50666007.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4192783-shidni-pozicii-nato-ne-obgovoruutsa-na-zodnih-mirnih-peregovorah-rutte.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/POLITICS/sili-nato-na-skhidnomu-flanzi-ne-obhovorjuvatimut-na-perehovorakh-shchodo-ukrajini-rjutte.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/blizko-700-tisjach-rosijan-zahinuli-u-povnomasshtabnij-vijni-proti-ukrajini-rjutte.html"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по Краматорську",
+      "audio": "demo/2026-12-08-daily/story-3.mp3",
+      "duration_sec": 8.39,
+      "topics": [
+        "Війна та безпека",
+        "Медіа"
+      ],
+      "regions": [
+        "donetsk"
+      ],
+      "text": [
+        "У Краматорську рятувальники дістали чоловіка з-під завалів п'ятиповерхівки після російського удару.",
+        "Його доправили до лікарні."
+      ],
+      "sources": [
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/u-kramatorsku-nadzvichainiki-vriatuvali-cholovika-z-pid-zavaliv-baghatokvartirnogho-budinku"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/z-pid-zavaliv-bahatopoverkhivky-v-kramatorsku-vriatuvaly-cholovika-rosiiany-byly-po-mistu-v-nich-na-7-hrudnia"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1462437-z-pid-zavaliv-bagatokvartirnogo-budinku-u-kramatorsku-ratuvalniki-distali-colovika"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/410999-armiya-rf-vdaryla-po-pyatypoverhivczi-u-kramatorsku-budynok-chastkovo-obrushyvsya-pid-zavalamy-opynylysya-lyudy"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/07/u-kramatorsku-na-donechchyni-rosiiany-vdaryly-po-zhytlovomu-budynku-z-pid-zavaliv-vriatuvaly-cholovika"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-kramatorsku-ryatuvalnyky-vytyagly-cholovika-z-pid-zavaliv-p-yatypoverhivky-zrujnovanoyi-vnaslidok-i575271"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/obstril-kramatorska-cholovika-vriatuvaly-z-pid-zavaliv"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/za-tizden-rosiiani-39-raziv-obstriliali-kramatorsku-gromadu-sestero-liudei-zaginuli-shhe-sestero-poraneni"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/rosijski-fpv-drony-vbyly-lyudynu-v-kramatorsku-ta-poranyly-shhe-shistoh-meshkancziv-donechchyny"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/48-richnogho-cholovika-z-kramatorska-viznano-vinnim-u-dierzhavnii-zra"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-08-daily/morning.mp3",
+      "duration_sec": 11.05,
+      "text": [
+        "О восьмій ранку в Києві — мінус 1 градус, хмарно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 4 копійки, євро — 48 гривень 91 копійка."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-08-daily/outro.mp3",
+      "duration_sec": 6.16,
+      "text": [
+        "Це був BRIEF станом на ранок вівторка восьмого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
