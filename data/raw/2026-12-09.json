@@ -1,9 +1,460 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T20:57:02+00:00",
-  "source_count": 122,
-  "item_count": 1947,
+  "generated_at": "2026-12-10T09:36:20+00:00",
+  "source_count": 123,
+  "item_count": 2009,
   "items": [
+    {
+      "id": "cd8a7d34f6385dee",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/business/327621-odeska-vlada-vidzvituvala-8-mlrd-kredytiv-ahrariiv",
+      "title": "Одеська влада відзвітувала про ₴8 млрд кредитів для аграріїв",
+      "published_at": "2026-12-09T21:55:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:55:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Аграрні підприємства Одеської області від початку 2026 року залучили 8,3 мільярда гривень кредитів за державною програмою «Доступні кредити 5-7-9%».",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "6ac0cf3df4805541",
+      "source_id": "map-899",
+      "source": "Громада. Груп",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://gromada.group/news/all/pravoohoronci-dokumentuyut-naslidki-zbrojnoyi-agresiyi-rf-na-harkivshini",
+      "title": "Правоохоронці документують наслідки збройної агресії рф на Харківщині",
+      "published_at": "2026-12-09T21:53:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:53:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Поліцейські задокументували факти збройної агресії рф на Харківщині",
+      "categories": [
+        "Всi новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3ef242870693428a",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/piloti_zsu_posadili_vertolit_bilya_sela_zaradi_7_richnogo_hlopchika_z_praporom_n1651922",
+      "title": "Пілоти ЗСУ посадили вертоліт біля села заради 7-річного хлопчика з прапором України",
+      "published_at": "2026-12-09T21:42:00+00:00",
+      "published_raw": "2026-12-09T21:42:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Пілоти ЗСУ посадили вертоліт біля села заради 7-річного хлопчика з прапором України]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "80e844933fe02e7a",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/09/novyna/polityka/dyrektor-fbr-tayemno-vidvidav-moskvu-zustrivsya-hlavoyu-fsb-axios",
+      "title": "Директор ФБР таємно відвідав Москву і зустрівся з главою ФСБ – Axios",
+      "published_at": "2026-12-09T21:38:46+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:38:46 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Директор ФБР Кеш Патель таємно побував у Москві 6-8 грудня та, за даними Axios, зустрівся з главою ФСБ Олександром Бортніковим. Мета візиту невідома.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f4cf02336b074a34",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/okupant_proyshov_29_km_zaradi_feykovogo_fotozvitu_z_praporom_rf_a_potim_zdavsya_u_polon_n1651921",
+      "title": "Росіянин пройшов 29 км заради фейкового фотозвіту з прапором РФ, а потім здався в полон",
+      "published_at": "2026-12-09T21:36:00+00:00",
+      "published_raw": "2026-12-09T21:36:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Росіянин пройшов 29 км заради фейкового фотозвіту з прапором РФ, а потім здався в полон]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a45eb145d6cb5f69",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/ukrayina/275787-zelenskyy-vidpoviv-na-petytsiiu-shchodo-preskonferentsiyi-yiyi-provedut-iakshcho-vynykne-neobkhidnist",
+      "title": "Зеленський відповів на петицію щодо пресконференції — її проведуть, «якщо виникне необхідність»",
+      "published_at": "2026-12-09T21:35:00+00:00",
+      "published_raw": "2026-12-09T23:35:00+02:00",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "fbea5d0fabae9b69",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-ssha-zakonoproyekt-shatdaun/33916600.html",
+      "title": "США: Палата представників проголосувала за законопроєкт для уникнення «шатдауну»",
+      "published_at": "2026-12-09T21:33:47+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:33:47 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Схвалений законопроєкт забезпечить фінансування федеральних програм до кінця березня",
+      "categories": [
+        "Новини | Міжнародні",
+        "Новини",
+        "Новини | Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b4182b698c745264",
+      "source_id": "map-645",
+      "source": "CBN",
+      "geography": "regional",
+      "source_region": "kirovohrad",
+      "url": "https://cbn.com.ua/news/hrafiky-vidkliuchennia-svitla-diiatymut-na-kirovohradshchyni-10-hrudnia",
+      "title": "Графіки відключення світла діятимуть на Кіровоградщині 10 грудня (оновлено)",
+      "published_at": "2026-12-09T21:31:15+00:00",
+      "published_raw": "Wed, 09 Dec 26 23:31:15 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "За розпорядженням «Укренерго» на Кіровоградщині 10 грудня діятимуть графіки відключень електроенергії.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e07d4fa5d0a850de",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/v-okupovanomu-donietsku-chieriez-ienierghietichnii-kolaps-zachiniaiutsia-torghivielni-tsientri",
+      "title": "В окупованому Донецьку через енергетичний колапс зачиняються торгівельні центри",
+      "published_at": "2026-12-09T21:30:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 21:30:00 GMT",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "В окупованому Донецьку повідомили про закриття двух торгі",
+      "categories": [
+        "Війна з РФ",
+        "Події",
+        "Донецька область",
+        "Війна",
+        "росія"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "40565cca59842ea7",
+      "source_id": "map-645",
+      "source": "CBN",
+      "geography": "regional",
+      "source_region": "kirovohrad",
+      "url": "https://cbn.com.ua/news/na-fronti-zahynuly-chetvero-viiskovykh-ta-pravookhorontsiv-z-kirovohradshchyny",
+      "title": "На фронті загинули четверо військових та правоохоронців з Кіровоградщини",
+      "published_at": "2026-12-09T21:24:57+00:00",
+      "published_raw": "Wed, 09 Dec 26 23:24:57 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "На війні з росією загинули капітан поліції Віталій Фітенко, лейтенант поліції Віталій Старцев, а також військовослужбовці Андрій Ремез з Новоархангелської громади і Олександр Степаненко з Великоандрусівської громади.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c1203912dca9eb61",
+      "source_id": "babel",
+      "source": "Бабель",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://babel.ua/news/132373-artileriyu-ne-mozhna-zaminiti-dronami-vona-vse-shche-vidigraye-vazhlivu-rol-na-poli-boyu-svitovi-media-pro-rosiysko-ukrajinsku-viynu-9-grudnya",
+      "title": "Артилерію не можна замінити дронами — вона все ще відіграє важливу роль на полі бою. Світові медіа про російсько-українську війну 9 грудня",
+      "published_at": "2026-12-09T21:23:00+00:00",
+      "published_raw": "Wed, 09 Dec 26 23:23:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "776b62a6d28ba6e2",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/kilimki_dlya_vannoyi_yaki_varianti_stayut_vse_populyarnishimi_yak_obrati_potribnu_model_n1651864",
+      "title": "Маленька ванна кімната здаватиметься просторішою: які килимки приходять на зміну прямокутним",
+      "published_at": "2026-12-09T21:12:00+00:00",
+      "published_raw": "2026-12-09T21:12:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Маленька ванна кімната здаватиметься просторішою: які килимки приходять на зміну прямокутним]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dfd4da38717d8631",
+      "source_id": "map-833",
+      "source": "Mind.ua",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://mind.ua/news/20313315-u-monobank-zaprovadili-funkciyu-poprositi-groshi-yak-pracyue-nova-opciya",
+      "title": "У monobank запровадили функцію «Попросити гроші»: як працює нова опція",
+      "published_at": "2026-12-09T21:09:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:09:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Головна умова – обидва користувачі повинні мати контакти одне одного",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2611ce4fea060ab3",
+      "source_id": "map-960",
+      "source": "SPEKA",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://speka.ua/business/blekauti-i-reklama-comu-vimikati-byudzet-vzimku-ne-zavzdi-ekonomiya-9q4qnk",
+      "title": "Блекаути і реклама: чому вимикати бюджет взимку — не завжди економія",
+      "published_at": "2026-12-09T21:08:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:08:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Що зазвичай робить бізнес у блекаути? Оптимізує процеси, максимально оптимізує бюджет і, щоб не витрачати купу коштів на маркетинг, зменшує бюджети на рекламу.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "859ccab2a4793474",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/suspilstvo/275786-uriad-vidnovliuye-konkursy-na-kerivni-posady-v-derzorhanakh-pershi-oholosiat-11-hrudnia",
+      "title": "Уряд відновлює конкурси на керівні посади в держорганах. Перші оголосять 11 грудня",
+      "published_at": "2026-12-09T21:07:00+00:00",
+      "published_raw": "2026-12-09T23:07:00+02:00",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "08d1c1c295473a5f",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-chernihiv-ataka-rf-naslidky/33916599.html",
+      "title": "Удар РФ по Чернігову: рятувальні роботи ускладнюють повторні атаки, число постраждалих зросло",
+      "published_at": "2026-12-09T21:06:16+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:06:16 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "За даними МВС, на місці російського удару по торговельному центру постраждали 26 людей",
+      "categories": [
+        "Новини | Події",
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9529cbda1668e390",
+      "source_id": "map-899",
+      "source": "Громада. Груп",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://gromada.group/news/all/borivshina-pid-vorozhim-vognem",
+      "title": "Борівщина під ворожим вогнем",
+      "published_at": "2026-12-09T21:05:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:05:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Борівська громада потерпає через своє прифронтове положення. Ворог, не маючи жодних успіхів на фронті, зриває свою скажену лють на мирному населенні. По житлових будинках гатять і вдень, і вночі.",
+      "categories": [
+        "Всi новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9dfb01022574c1b5",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/business/327590-pidpryiemstva-mykolaivshchyny-splatyly-maizhe-1-mlrd-podatku-prybutok",
+      "title": "Підприємства Миколаївщини сплатили майже ₴1 млрд податку на прибуток",
+      "published_at": "2026-12-09T21:03:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:03:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "989,4 мільйона гривень податку на прибуток сплатили платники Миколаївської області до державного та місцевих бюджетів за 11 місяців 2026 року. Це на 14,4% більше, ніж за аналогічний період минулого року.",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "c9727e7d93aff6ca",
+      "source_id": "map-1200",
+      "source": "ОстроВ",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://ostro.org/news/u-chernigovi-za-den-cherez-rosijski-udary-33-postrazhdalyh-sered-nyh-7-ditej-i575488",
+      "title": "У Чернігові за день через російські удари - 33 постраждалих, серед них 7 дітей",
+      "published_at": "2026-12-09T21:02:09+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:02:09 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "\"Станом на зараз внаслідок сьогоднішніх ворожих атак постраждали 33 людини, серед них 26 дорослих та 7 дітей. До лікарень госпіталізовано 10 постраждалих, з них двоє дітей. У важкому стані перебувають троє дорослих та одна дитина\", - повідомив у Телеграм о 22.46 9 грудня начальник Чернігівської...",
+      "categories": [
+        "Країна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a97b192d7a68b75a",
+      "source_id": "map-367",
+      "source": "Інтент",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://intent.press/news/crime/2026/na-odeshchini-zhinku-sudili-za-sprobu-vivezti-cholovika-do-moldovi-v-odiazi-babusi",
+      "title": "На Одещині жінку судили за спробу вивезти чоловіка до Молдови в одязі бабусі",
+      "published_at": "2026-12-09T21:01:30+00:00",
+      "published_raw": "Wed, 09 Dec 2026 23:01:30 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "На Одещині суд виніс вирок жінці, яка хотіла вивезти чоловіка до Молдови, одягнувши його як літню жінку з тростиною. Вона отримала 5 років позбавлення волі умовно",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0ad246c7505e3f8c",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/09/blekaut-na-harkivshhini-ta-sesiya-miskradi-v-harkovi-pidsumki-9-grudnya",
+      "title": "Блекаут на Харківщині та сесія міськради в Харкові – підсумки 9 грудня",
+      "published_at": "2026-12-09T21:00:42+00:00",
+      "published_raw": "Wed, 09 Dec 2026 21:00:42 +0000",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Бюджет Харкова на 2027 рік затвердили. Частина області – в тотальному блекауті через ворожі атаки:...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8b5079f465cf56f0",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/na-slovianskomu-napriamku-tiempieratura-uskladniuie-vikonannia-boiovikh-zavdan",
+      "title": "На Слов'янському напрямку українські дронарі переходять в зимовий режим, температура ускладнює виконання бойових завдань",
+      "published_at": "2026-12-09T21:00:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 21:00:00 GMT",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "На Слов'янському напрямку зміна погоди має вплив, ускладню",
+      "categories": [
+        "війська рф",
+        "Події",
+        "Донецька область",
+        "Війна",
+        "росія"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3a0bab5ddb7b7206",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/09/pidsumky/rosijskyj-obstril-chernihova-ta-prysvoyennya-zaporizhzhyu-vidznaky-misto-heroj.-holovne-den",
+      "title": "Російський обстріл Чернігова та присвоєння Запоріжжю відзнаки «Місто-герой». Головне за день",
+      "published_at": "2026-12-09T20:58:36+00:00",
+      "published_raw": "Wed, 09 Dec 2026 22:58:36 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Головні новини середи, 9 грудня, – окупанти завдали серії ударів по Чернігову, а президент Зеленський надав Запоріжжю звання Місто-герой.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8019a60283a16014",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/09/8066989",
+      "title": "Зеленський відповів на петицію щодо проведення пресконференції: \"Контакти з медіа є регулярними\"",
+      "published_at": "2026-12-09T20:58:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 22:58:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Президент України Володимир Зеленський надіслав відповідь щодо проведення окремої пресконференції, на якій журналісти могли б ставити запитання про внутрішню політику та рішення влади без попереднього узгодження їхнього змісту.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
     {
       "id": "cfdedd6094cba0bc",
       "source_id": "map-875",
@@ -228,6 +679,23 @@
       "categories": [
         "Регіони"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3f40f11f59e4989f",
+      "source_id": "hromadske-radio",
+      "source": "Громадське радіо",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.radio/news/2026/12/09/arkheolohy-znayshly-na-poltavshchyni-kulturnyy-shar-bondarykhynskoi-kultury-ta-ulamky-liplenoho-posudu",
+      "title": "Археологи знайшли на Полтавщині культурний шар бондарихинської культури та уламки ліпленого посуду",
+      "published_at": "2026-12-09T20:56:03+00:00",
+      "published_raw": "Wed, 09 Dec 2026 20:56:03 +0000",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Під час археологічної розвідки на території Полтавської області виявили культурний шар бондарихинської культури з фрагментами ліпленого посуду чорноліської культури. Про це повідомив Історико-культурний заповідник «Більськ». Повідомляється, що знахідку виявили в одному з розвідувальних шурфів. Культурний шар датується фінальним бронзовим віком — X-IX століттями до нашої ери. За оцінкою дослідників, знахідка є матеріальним свідченням перших міграцій... Запис Археологи знайшли на Полтавщині культурний шар бондарихинської культури та уламки ліпленого посуду спершу з'явиться на Громадське радіо .",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -653,6 +1121,25 @@
       "status": "new"
     },
     {
+      "id": "db775cbfd735e860",
+      "source_id": "map-833",
+      "source": "Mind.ua",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://mind.ua/news/20313314-dlya-peredachi-zamorozhenih-aktiviv-rosiyi-pid-upravlinnya-es-rozrobili-novij-plan",
+      "title": "Для передачі заморожених активів росії під управління ЄС розробили новий план",
+      "published_at": "2026-12-09T20:43:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 22:43:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Єдиний шлях, яким це може спрацювати, – домовленість Мерца і Макрона про спільні дії",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "b1aa8af1812e267f",
       "source_id": "map-397",
       "source": "Східний Варіант",
@@ -664,6 +1151,29 @@
       "published_raw": "Wed, 09 Dec 2026 20:42:10 GMT",
       "fetched_at": "2026-12-09T20:57:02+00:00",
       "description": "Після наступальних дій в ході операції \"Вівальді\" ворогу н",
+      "categories": [
+        "Війна з РФ",
+        "Події",
+        "Донецька область",
+        "Війна",
+        "росія"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1c1eab25064cf421",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/sprobi-viis-rf-poviernuti-tieritoriyi-na-limanskomu-napriamku-dosit-mliavi-vorogh-namaghaietsia-zakripitisia-na",
+      "title": "На Лиманському напрямку ворог змінює тактику, підлаштовуючись під погоду",
+      "published_at": "2026-12-09T20:42:10+00:00",
+      "published_raw": "Wed, 09 Dec 2026 20:42:10 GMT",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "На Лиманському напрямку ворогу зараз не під силу по вернути",
       "categories": [
         "Війна з РФ",
         "Події",
@@ -802,11 +1312,11 @@
       "geography": "national",
       "source_region": null,
       "url": "https://pravda.com.ua/news/2026/12/09/8066967",
-      "title": "РФ завдала удару по ТЦ в Чернігові: 26 людей постраждали, з них 7 дітей",
+      "title": "РФ завдала удару по ТЦ в Чернігові: 33 людей постраждали, з них 7 дітей",
       "published_at": "2026-12-09T20:37:00+00:00",
       "published_raw": "Wed, 09 Dec 2026 22:37:00 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "Російська армія 9 грудня завдала удару по торгівельному об'єкту в центрі Чернігова, 26 людей постраждали, з них 7 людей. Ще 7 людей постраждали через інші удари по місту в цей вечір.",
+      "description": "Російська армія 9 грудня завдала удару по торгівельному об'єкту в центрі Чернігова, 33 людей постраждали, з них 7 дітей. Ще 7 людей постраждали через інші удари по місту в цей вечір.",
       "categories": [
         "Новини"
       ],
@@ -1277,6 +1787,23 @@
       "status": "new"
     },
     {
+      "id": "8f316649f19bca4c",
+      "source_id": "map-960",
+      "source": "SPEKA",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://speka.ua/news/sist-ukrayinskix-bankivskix-zastosunkiv-uviisli-do-top-50-jevropi-xto-potrapiv-do-reitingu-pkk0xw",
+      "title": "Шість українських банківських застосунків увійшли до топ-50 Європи: хто потрапив до рейтингу",
+      "published_at": "2026-12-09T20:13:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 22:13:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Одразу шість українських банківських застосунків потрапили до рейтингу 50 найпопулярніших фінансових застосунків Європи за кількістю завантажень. Найвище серед них розташувався monobank, а застосунок MyRaif від Райффайзен Банку посів 40-те місце. Рейтинг опублікувало видання Business of Apps.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "48eca5f213884e1b",
       "source_id": "map-940",
       "source": "Букви",
@@ -1370,6 +1897,23 @@
       "status": "new"
     },
     {
+      "id": "8ee359a4d3c854c3",
+      "source_id": "babel",
+      "source": "Бабель",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://babel.ua/news/132381-suknyu-pomsti-princesi-diani-prodali-na-aukcioni-za-rekordni-7-2-mln",
+      "title": "«Сукню помсти» принцеси Діани продали на аукціоні за рекордні $7,2 млн",
+      "published_at": "2026-12-09T20:08:08+00:00",
+      "published_raw": "Wed, 09 Dec 26 22:08:08 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "807ea459d703377e",
       "source_id": "map-833",
       "source": "Mind.ua",
@@ -1384,6 +1928,40 @@
       "categories": [
         "Новини"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0fd173081a7e646f",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/shahtar_prorvalo_u_bratislavi_pislya_troh_pospil_porazok_u_lizi_chempioniv_n1651920",
+      "title": "«Шахтар» розгромив «Слован» і перервав серію поразок у Лізі чемпіонів",
+      "published_at": "2026-12-09T20:06:00+00:00",
+      "published_raw": "2026-12-09T20:06:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ «Шахтар» розгромив «Слован» і перервав серію поразок у Лізі чемпіонів]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3196c2ecd5e5ea51",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/ukrayinu_prosili_ne_zavdavati_udariv_po_moskvi_na_chas_vizitu_direktora_fbr_n1651919",
+      "title": "США просили Україну не завдавати ударів по Москві на час візиту директора ФБР",
+      "published_at": "2026-12-09T20:06:00+00:00",
+      "published_raw": "2026-12-09T20:06:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ США просили Україну не завдавати ударів по Москві на час візиту директора ФБР]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -1583,6 +2161,23 @@
       "status": "new"
     },
     {
+      "id": "e29cdd760bdeaffe",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/grafik_pogodinnih_vidklyuchen_svitla_u_hmelnitskiy_oblasti_2024_n1586025",
+      "title": "Графік погодинних відключень електроенергії у Хмельницькій області",
+      "published_at": "2026-12-09T20:00:27+00:00",
+      "published_raw": "2026-12-09T20:00:27Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графік погодинних відключень електроенергії у Хмельницькій області]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "f9a6e518e8e35144",
       "source_id": "map-890",
       "source": "Місто і річка",
@@ -1734,6 +2329,23 @@
       "status": "new"
     },
     {
+      "id": "acc7db9f32d24f11",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/de_ne_bude_svitla_na_prikarpatti_grafik_vidklyuchennya_n1586044",
+      "title": "Графік погодинного відключення електроенергії на Прикарпатті",
+      "published_at": "2026-12-09T20:00:00+00:00",
+      "published_raw": "2026-12-09T20:00:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графік погодинного відключення електроенергії на Прикарпатті]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "473785aa80601c20",
       "source_id": "hromadske-radio",
       "source": "Громадське радіо",
@@ -1765,6 +2377,23 @@
       "categories": [
         "Антикорупція"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cb508dffc25203a5",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/grafiki_vidklyuchennya_svitla_u_ternopoli_ta_oblasti_2024_n1586047",
+      "title": "Графіки погодинного відключення електроенергії на Тернопільщині",
+      "published_at": "2026-12-09T19:58:41+00:00",
+      "published_raw": "2026-12-09T19:58:41Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графіки погодинного відключення електроенергії на Тернопільщині]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -2510,6 +3139,23 @@
       "status": "new"
     },
     {
+      "id": "020736dfd6a9ba5d",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/grafiki_pogodinnogo_vidklyuchennya_elektroenergiyi_na_lvivshhini_n1586061",
+      "title": "Графіки погодинного відключення електроенергії на Львівщині",
+      "published_at": "2026-12-09T19:40:00+00:00",
+      "published_raw": "2026-12-09T19:40:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графіки погодинного відключення електроенергії на Львівщині]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "036ef9f6d9427582",
       "source_id": "map-894",
       "source": "Інтерфакс-Україна",
@@ -2617,6 +3263,25 @@
       "published_at": "2026-12-09T19:37:18+00:00",
       "published_raw": "Wed, 09 Dec 2026 21:37:18 +0200",
       "fetched_at": "2026-12-09T20:57:02+00:00",
+      "description": "Тривалість обмежень залежить від підчерги.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "38b2e6830c17997a",
+      "source_id": "map-593",
+      "source": "Є",
+      "geography": "regional",
+      "source_region": "khmelnytskyi",
+      "url": "https://ye.ua/syspilstvo/81394_Grafik_vidklyichen_elektroenergiyi_u_Hmelnickiy_oblasti_na_10_grudnya_(ONOVLENO).html",
+      "title": "Графік відключень електроенергії у Хмельницькій області на 10 грудня (ОНОВЛЕНО)",
+      "published_at": "2026-12-09T19:37:18+00:00",
+      "published_raw": "Wed, 09 Dec 2026 21:37:18 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
       "description": "Тривалість обмежень залежить від підчерги.",
       "categories": [
         "Суспільство"
@@ -3012,6 +3677,23 @@
       "status": "new"
     },
     {
+      "id": "0ba74cd452de840d",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/de_ne_bude_svitla_na_bukovini_2024_grafik_vidklyuchennya_n1586045",
+      "title": "Графіки погодинного відключення електроенергії на Буковині",
+      "published_at": "2026-12-09T19:22:44+00:00",
+      "published_raw": "2026-12-09T19:22:44Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графіки погодинного відключення електроенергії на Буковині]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "2d49a95c39c48b77",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -3124,6 +3806,23 @@
       "status": "new"
     },
     {
+      "id": "707f01f7c51d4b33",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/mer_okupovanogo_skadovska_stav_vikonavchim_direktorom_lvivskogo_rv_amu_n1651918",
+      "title": "Мер окупованого Скадовська став виконавчим директором відділення Асоціації міст України у Львові",
+      "published_at": "2026-12-09T19:21:00+00:00",
+      "published_raw": "2026-12-09T19:21:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Мер окупованого Скадовська став виконавчим директором відділення Асоціації міст України у Львові]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "1554afd2b3338fe7",
       "source_id": "map-696",
       "source": "Молодий буковинець",
@@ -3216,6 +3915,23 @@
       "categories": [
         "Life/Знаменитості"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2873feded02a1e2e",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/koli_viklyuchatimut_svitlo_na_zakarpatti_grafiki_pogodinnogo_vidklyuchennya_n1586041",
+      "title": "Графік погодинного відключення електроенергії на Закарпатті",
+      "published_at": "2026-12-09T19:20:00+00:00",
+      "published_raw": "2026-12-09T19:20:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графік погодинного відключення електроенергії на Закарпатті]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -3553,6 +4269,23 @@
       "status": "new"
     },
     {
+      "id": "d0eebfa7ca2da635",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/grafiki_vidklyuchennya_svitla_u_lutsku_ta_volinskiy_oblasti_2024_n1586056",
+      "title": "Графік погодинного відключення електроенергії на Волині",
+      "published_at": "2026-12-09T19:11:51+00:00",
+      "published_raw": "2026-12-09T19:11:51Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графік погодинного відключення електроенергії на Волині]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "8cd4748104bc9c7a",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -3698,6 +4431,23 @@
         "Соціум",
         "Новини"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6b9adae520c02d90",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/grafiki_vidklyuchennya_svitla_u_rivnomu_ta_oblasti_2024_n1586054",
+      "title": "Графік погодинних відключень електроенергії у Рівненській області",
+      "published_at": "2026-12-09T19:10:19+00:00",
+      "published_raw": "2026-12-09T19:10:19Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Графік погодинних відключень електроенергії у Рівненській області]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -4680,6 +5430,25 @@
       "status": "new"
     },
     {
+      "id": "cc031ee2a8f4e43c",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/09/8066982",
+      "title": "Держсекретар США розкритикував Зеленського через його слова про політику Трампа",
+      "published_at": "2026-12-09T18:53:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 20:53:00 +0200",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "Державний секретар США Марко Рубіо розкритикував нещодавні заяви українського президента Володимира Зеленського щодо політики адміністрації американського лідера Дональда Трампа щодо України.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "fbd16c6a82d21c66",
       "source_id": "babel",
       "source": "Бабель",
@@ -4894,7 +5663,7 @@
       "geography": "regional",
       "source_region": "kherson",
       "url": "https://vgoru.org/novini/na-xersonshhini-poproshhalisia-iz-zagiblim-viiskovim-z-cornobayivki-vasilem-shherboiu",
-      "title": "На Херсонщині попрощалися із загиблим військовим з Чорнобаївки Василем Щербою",
+      "title": "На Херсонщині попрощалися із загиблим військовим із Чорнобаївки Василем Щербою",
       "published_at": "2026-12-09T18:47:59+00:00",
       "published_raw": "Wed, 09 Dec 2026 20:47:59 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
@@ -5008,27 +5777,6 @@
         "Війна Росії з Україною",
         "Запоріжжя",
         "Наслідки атаки"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "fc90ddb8458ba280",
-      "source_id": "map-984",
-      "source": "#ШОТАМ",
-      "geography": "regional",
-      "source_region": "kyiv",
-      "url": "https://shotam.info/na-ternopilshchyni-rozkopuiut-zamulenyy-vkhid-do-pechery-zavdovzhky-1200-metriv-video",
-      "title": "На Тернопільщині розкопують замулений вхід до печери завдовжки 1200 метрів (ВІДЕО)",
-      "published_at": "2026-12-09T18:46:14+00:00",
-      "published_raw": "Wed, 09 Dec 2026 18:46:14 +0000",
-      "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "The post На Тернопільщині розкопують замулений вхід до печери завдовжки 1200 метрів (ВІДЕО) appeared first on #ШОТАМ . У селі Олексинці на Тернопільщині проводять розкопки замуленого входу до лабіринтової печери Олексинська. Її довжина становить приблизно 1200 метрів. Про це повідомив спелеолог Юрій Касьян. Експедицію очолює Ігор Стефанишин. Дослідники розчищають ходи печери вручну за допомогою лопат і відер. Для роботи також використовують відбійний молоток. «Якщо хтось у дитинстві не награвся в пасочки, то можуть […]",
-      "categories": [
-        "Суспільство",
-        "печера",
-        "Тернопільщина"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -5479,6 +6227,23 @@
       "status": "new"
     },
     {
+      "id": "20a2af6c8ce93c31",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/rosiyani_vdarili_po_tts_u_tsentri_chernigova_postrazhdali_diti_n1651917",
+      "title": "Десятки людей постраждали внаслідок удару російського дрона по ТЦ у Чернігові",
+      "published_at": "2026-12-09T18:38:00+00:00",
+      "published_raw": "2026-12-09T18:38:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Десятки людей постраждали внаслідок удару російського дрона по ТЦ у Чернігові]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "4a88a9c53c1eebbf",
       "source_id": "hromadske-radio",
       "source": "Громадське радіо",
@@ -5792,7 +6557,7 @@
       "geography": "regional",
       "source_region": "donetsk",
       "url": "https://ostro.org/news/rosijskyj-udar-po-tsentru-chernigova-ponad-20-postrazhdalyh-lyudej-distayut-z-pid-zavaliv-i575479",
-      "title": "Російський удар по центру Чернігова: понад 20 постраждалих, людей дістають з-під завалів",
+      "title": "Російський удар по центру Чернігова: понад 30 постраждалих, людей дістають з-під завалів",
       "published_at": "2026-12-09T18:29:17+00:00",
       "published_raw": "Wed, 09 Dec 2026 20:29:17 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
@@ -6989,6 +7754,23 @@
       "status": "new"
     },
     {
+      "id": "1e1fc9cc26690b95",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/verhovniy_sud_ostatochno_povernuv_gromadi_ozero_korsa_u_bryuhovichah_n1651915",
+      "title": "Верховний Суд остаточно повернув громаді Львова озеро Корса у Брюховичах",
+      "published_at": "2026-12-09T18:08:00+00:00",
+      "published_raw": "2026-12-09T18:08:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Верховний Суд остаточно повернув громаді Львова озеро Корса у Брюховичах]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "da22c76009b241fc",
       "source_id": "ukrinform",
       "source": "Укрінформ",
@@ -7651,6 +8433,23 @@
       "status": "new"
     },
     {
+      "id": "90c63aa80a0bff4b",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/vulitsya_prorokiv_n1651912",
+      "title": "Вулиця Пророків. Уроки Революці Гідності",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "published_raw": "2026-12-09T18:00:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Вулиця Пророків]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "e5d91b60450b7349",
       "source_id": "rubryka",
       "source": "Рубрика",
@@ -7835,6 +8634,28 @@
       "description": "На сесії Харківської міської ради 9 грудня депутат Дмитро Булах запропонував повертатися до сесій у звичному форматі, які б відбувалися в укритті.",
       "categories": [
         "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2b91de9a2ac8d8e3",
+      "source_id": "map-984",
+      "source": "#ШОТАМ",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://shotam.info/ukrainski-studenty-rozrobyly-prystriy-shcho-vymiriuie-shvydkist-futbolistiv",
+      "title": "Українські студенти розробили пристрій, що вимірює швидкість футболістів",
+      "published_at": "2026-12-09T17:55:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 17:55:00 +0000",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "The post Українські студенти розробили пристрій, що вимірює швидкість футболістів appeared first on #ШОТАМ . Студенти Житомирської політехніки розробили спеціалізоване обладнання для вимірювання швидкості спортсменів і фіксації тренувальних показників. Про це йдеться в сюжеті телеканалу СК1, пише Dev.ua. Над створенням пристрою студенти працювали протягом шести місяців. Обладнання вже протестували під час реальних тренувань, а перші п’ять комплектів передали до різних філій академії. За словами одного з розробників проєкту Ярослава, попри […]",
+      "categories": [
+        "Технології",
+        "розробка",
+        "студент",
+        "футбол"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -8130,6 +8951,23 @@
       "status": "new"
     },
     {
+      "id": "45545f29b34758f8",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/shahrayi_pid_viglyadom_sbu_vidurili_u_75_richnoyi_kiyanki_12_mln_grn_n1651914",
+      "title": "Шахраї під виглядом СБУ видурили у 75-річної киянки 12 млн грн",
+      "published_at": "2026-12-09T17:47:28+00:00",
+      "published_raw": "2026-12-09T17:47:28Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Шахраї під виглядом СБУ видурили у 75-річної киянки 12 млн грн]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "0fac88501e6991db",
       "source_id": "map-1222",
       "source": "Без Купюр",
@@ -8182,6 +9020,27 @@
       "fetched_at": "2026-12-09T19:26:17+00:00",
       "description": "Очільник Служби зовнішньої розвідки Рустем Умєров після зустрічі представників США, України, країн E5, ЄС та НАТО заявив про «узгоджені позиції» щодо подальшого переговорного процесу",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "fc90ddb8458ba280",
+      "source_id": "map-984",
+      "source": "#ШОТАМ",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://shotam.info/na-ternopilshchyni-rozkopuiut-zamulenyy-vkhid-do-pechery-zavdovzhky-1200-metriv-video",
+      "title": "На Тернопільщині розкопують замулений вхід до печери завдовжки 1200 метрів (ВІДЕО)",
+      "published_at": "2026-12-09T17:46:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 17:46:00 +0000",
+      "fetched_at": "2026-12-09T19:26:17+00:00",
+      "description": "The post На Тернопільщині розкопують замулений вхід до печери завдовжки 1200 метрів (ВІДЕО) appeared first on #ШОТАМ . У селі Олексинці на Тернопільщині проводять розкопки замуленого входу до лабіринтової печери Олексинська. Її довжина становить приблизно 1200 метрів. Про це повідомив спелеолог Юрій Касьян. Експедицію очолює Ігор Стефанишин. Дослідники розчищають ходи печери вручну за допомогою лопат і відер. Для роботи також використовують відбійний молоток. «Якщо хтось у дитинстві не награвся в пасочки, то можуть […]",
+      "categories": [
+        "Суспільство",
+        "печера",
+        "Тернопільщина"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -8740,6 +9599,23 @@
       "categories": [
         "Новини Чернівців / топ новини / Війна з Росією"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "58313e57c6d5319d",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/v_ukrayini_zapustyat_novu_ipotechnu_programu_dlya_veteraniv_pereselentsiv_i_postrazhdalih_vid_viyni_n1651913",
+      "title": "В Україні запустять нову іпотечну програму для ветеранів, переселенців і постраждалих від війни",
+      "published_at": "2026-12-09T17:34:43+00:00",
+      "published_raw": "2026-12-09T17:34:43Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ В Україні запустять нову іпотечну програму для ветеранів, переселенців і постраждалих від війни]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -12737,6 +13613,23 @@
       "status": "new"
     },
     {
+      "id": "72310c5819ce9d95",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/volodimir_zelenskiy_prisvoyiv_zaporizhzhyu_pochesnu_vidznaku_misto_geroy_ukrayini_n1651910",
+      "title": "Володимир Зеленський присвоїв Запоріжжю почесну відзнаку «Місто-герой України»",
+      "published_at": "2026-12-09T16:16:00+00:00",
+      "published_raw": "2026-12-09T16:16:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Володимир Зеленський присвоїв Запоріжжю почесну відзнаку «Місто-герой України»]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "32e2dbb196f48b16",
       "source_id": "radiosvoboda",
       "source": "Радіо Свобода",
@@ -12770,6 +13663,23 @@
       "published_raw": "Wed, 09 Dec 2026 18:15:19 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
       "description": "Президент Володимир Зеленський присвоїв Запоріжжю почесну відзнаку – Місто-герой України. Відзнаку присвоєно за масовий героїзм, стійкість і подвиг мешканців.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b3236f6d0a948b9c",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/u_lvovi_za_403_mln_grn_prodayut_administrativnu_budivlyu_ukrzaliznitsi_n1651908",
+      "title": "У Львові за 40,3 млн грн продають адміністративну будівлю Укрзалізниці",
+      "published_at": "2026-12-09T16:15:17+00:00",
+      "published_raw": "2026-12-09T16:15:17Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ У Львові за 40,3 млн грн продають адміністративну будівлю Укрзалізниці]]>",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -13448,6 +14358,23 @@
       "status": "new"
     },
     {
+      "id": "d3acb788738405f3",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/bezbaryerni_vhodi_ta_noviy_pavilyon_u_lvovi_onovili_zupinku_tramvayiv_na_lichakivskiy_n1651909",
+      "title": "Безбар’єрні входи та новий павільйон: у Львові оновили зупинку трамваїв на Личаківській",
+      "published_at": "2026-12-09T16:04:52+00:00",
+      "published_raw": "2026-12-09T16:04:52Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Безбар’єрні входи та новий павільйон: у Львові оновили зупинку трамваїв на Личаківській]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "19b86fc99ad18b91",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -13557,7 +14484,7 @@
       "fetched_at": "2026-12-09T05:44:33+00:00",
       "description": "Що відомо про Черкаський м'ясокомбінат, його власників та борги",
       "categories": [
-        "Стрічка новин"
+        "Публікації"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -13859,6 +14786,23 @@
       "status": "new"
     },
     {
+      "id": "7af7f4902455fe1d",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/u_lvovi_vidkrili_noviy_tsentr_z_vigotovlennya_zakordonnih_pasportiv_n1651911",
+      "title": "У Львові відкрили новий центр з оформлення закордонних паспортів",
+      "published_at": "2026-12-09T15:59:51+00:00",
+      "published_raw": "2026-12-09T15:59:51Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ У Львові відкрили новий центр з оформлення закордонних паспортів]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "9ff0701f3dfe6a76",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -13970,6 +14914,29 @@
       "status": "new"
     },
     {
+      "id": "d3edc68e747e4693",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/na-limanskomu-napriamku-front-nasichienii-vorozhimi-dronami-rozviduvachami-tsie-uskladniuie-viediennia-oboroni",
+      "title": "На Лиманському напрямку фронт насичений ворожими дронами-розвідувачами, це ускладнює ведення оборони",
+      "published_at": "2026-12-09T15:58:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 15:58:00 GMT",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "На Лиманському напрямку йдуть дронові бої. Ворог насичує фр",
+      "categories": [
+        "Війна з РФ",
+        "Події",
+        "Донецька область",
+        "Війна",
+        "росія"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "5e994ea9c8782dde",
       "source_id": "radiosvoboda",
       "source": "Радіо Свобода",
@@ -14008,6 +14975,23 @@
         "Пожежі",
         "ДСНС"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5ba142ca3502c397",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/trohi_tishi_posered_neviznachenosti_palindrom_pro_tihiy_tur_muziku_yak_terapiyu_ta_poshuk_sebe_n1651890",
+      "title": "«Мені важливо, щоб люди користувалися моєю музикою, поки я є». Інтерв’ю з музикантом Степаном Б",
+      "published_at": "2026-12-09T15:57:31+00:00",
+      "published_raw": "2026-12-09T15:57:31Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ «Мені важливо, щоб люди користувалися моєю музикою, поки я є»]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -14096,6 +15080,23 @@
       "published_raw": "Wed, 09 Dec 2026 17:55:54 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
       "description": "Російські війська завдали чисельних авіаударів по приватному сектору Словʼянська. Є загибла та поранені, пошкоджено понад 50 будинків. Про це повідомив очільник Словʼянської МВА Вадим Лях",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "99f5d0cf76b18f43",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/u_rivnomu_lebid_vpav_z_neba_i_rozbiv_lobove_sklo_v_avtomobili_n1651900",
+      "title": "У Рівному лебідь зачепився за електричні дроти та розбив лобове скло в автомобілі",
+      "published_at": "2026-12-09T15:55:41+00:00",
+      "published_raw": "2026-12-09T15:55:41Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ У Рівному лебідь зачепився за електричні дроти та розбив лобове скло в автомобілі]]>",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -14584,6 +15585,23 @@
       "status": "new"
     },
     {
+      "id": "2df29588d2bb1111",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/shtrafi_za_prodazh_alkogolyu_i_tyutyunu_bez_litsenziyi_zbilshili_u_desyat_raziv_n1651895",
+      "title": "В Україні у 10 разів збільшили штрафи за продаж алкоголю і тютюну без ліцензії",
+      "published_at": "2026-12-09T15:45:00+00:00",
+      "published_raw": "2026-12-09T15:45:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ В Україні у 10 разів збільшили штрафи за продаж алкоголю і тютюну без ліцензії]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "9ee9f007d926c686",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -14936,6 +15954,23 @@
       "status": "new"
     },
     {
+      "id": "3e6204472e4f2498",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/bilya_zaliznitsi_u_frankivsku_planuyut_zvesti_bagatofunktsionalniy_zhk_n1651904",
+      "title": "Біля залізниці у Франківську планують звести 10-поверховий ЖК",
+      "published_at": "2026-12-09T15:38:13+00:00",
+      "published_raw": "2026-12-09T15:38:13Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Біля залізниці у Франківську планують звести 10-поверховий ЖК]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "a879858560a69c91",
       "source_id": "map-988",
       "source": "Шпальта",
@@ -15064,6 +16099,23 @@
       "categories": [
         "\"На щиті\""
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dd41ce677742402a",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/eksdirektorku_lvivskoyi_man_sudili_za_mahinatsiyi_iz_zakupivleyu_robototehniki_n1651889",
+      "title": "У Львові судили ексдиректорку МАН за махінації із закупівлею робототехніки",
+      "published_at": "2026-12-09T15:34:00+00:00",
+      "published_raw": "2026-12-09T15:34:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ У Львові судили ексдиректорку МАН за махінації із закупівлею робототехніки]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -15836,23 +16888,40 @@
       "status": "new"
     },
     {
+      "id": "ac2a63e46ac772cc",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/genshtab_zsu_podyakuvav_rosiyskomu_voyenachalniku_gyerasimovu_za_regulyarnu_brehnyu_putinu_n1651896",
+      "title": "Генштаб ЗСУ подякував російському воєначальнику Гєрасімову за регулярну брехню Путіну",
+      "published_at": "2026-12-09T15:23:00+00:00",
+      "published_raw": "2026-12-09T15:23:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Генштаб ЗСУ подякував російському воєначальнику Гєрасімову за регулярну брехню Путіну ]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "1ebec44df7867410",
       "source_id": "map-1220",
       "source": "Перша електронна газета",
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/290671-poshkodzhenyj-rosijsjkym-udarom-liczej-u-kropyvnyczjkomu-potrebuye-dopomogy",
-      "title": "ĐŸĐžŃˆĐşĐžĐ´ĐśĐľĐ˝Đ¸Đš Ń€ĐžŃŃ–ĐšŃŃŒĐşĐ¸Đź ŃƒĐ´Đ°Ń€ĐžĐź ĐťŃ–Ń†ĐľĐš Ńƒ ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐžĐźŃƒ ĐżĐžŃ‚Ń€ĐľĐąŃƒŃ” Đ´ĐžĐżĐžĐźĐžĐłĐ¸",
+      "title": "Пошкоджений російським ударом ліцей у Кропивницькому потребує допомоги",
       "published_at": "2026-12-09T15:22:04+00:00",
       "published_raw": "Wed, 09 Dec 2026 15:22:04 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "ĐŁĐ˝Đ°ŃĐťŃ–Đ´ĐžĐş Ń€ĐžŃŃ–ĐšŃŃŒĐşĐžĐłĐž ŃƒĐ´Đ°Ń€Ńƒ ĐżĐž ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐžĐźŃƒ 8 ĐłŃ€ŃƒĐ´Đ˝Ń ĐżĐžŃŃ‚Ń€Đ°ĐśĐ´Đ°Đ˛ ĐžĐ´Đ¸Đ˝ Ń–Đˇ ĐşĐžŃ€ĐżŃƒŃŃ–Đ˛ ĐŚĐľĐ˝Ń‚Ń€Đ°ĐťŃŒĐ˝ĐžŃƒĐşŃ€Đ°Ń—Đ˝ŃŃŒĐşĐžĐłĐž Đ˝Đ°ŃƒĐşĐžĐ˛ĐžĐłĐž ĐťŃ–Ń†ĐľŃŽ. ĐĐ° ĐźĐžĐźĐľĐ˝Ń‚ Đ°Ń‚Đ°ĐşĐ¸ Đ˛ ĐˇĐ°ĐşĐťĐ°Đ´Ń– ĐżĐľŃ€ĐľĐąŃƒĐ˛Đ°Đ˛ 161 ŃƒŃ‡ĐľĐ˝ŃŒ. ĐŁŃŃ–Ń… Đ´Ń–Ń‚ĐľĐš Đ˛Đ´Đ°ĐťĐžŃŃ ĐľĐ˛Đ°ĐşŃƒŃŽĐ˛Đ°Ń‚Đ¸, ĐżĐžŃŃ‚Ń€Đ°ĐśĐ´Đ°ĐťĐ¸Ń… Đ˝ĐľĐźĐ°Ń”.",
+      "description": "Унаслідок російського удару по Кропивницькому 8 грудня постраждав один із корпусів Центральноукраїнського наукового ліцею. На момент атаки в закладі перебував 161 учень. Усіх дітей вдалося евакуювати, постраждалих немає. Про це під час брифінгу розповіла директорка [далі...] The post Пошкоджений російським ударом ліцей у Кропивницькому потребує допомоги first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "Đ’Ń–ĐšĐ˝Đ°",
-        "ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐ¸Đš",
-        "Ń€ĐžŃŃ–ĐšŃŃŒĐşĐ° Đ°ĐłŃ€ĐľŃŃ–Ń",
-        "Đ˘ĐľĐźĐ° Đ´Đ˝Ń"
+        "Соціум",
+        "Війна",
+        "Кропивницький",
+        "російська агресія",
+        "Тема дня"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -16363,6 +17432,23 @@
       "categories": [
         "Новини"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c1e48e272617dd78",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/hmelnichanin_otrimav_7_rokiv_vyaznitsi_za_vipadkoviy_pidpal_znayomogo_cholovika_n1651882",
+      "title": "Хмельничанин отримав 7 років в'язниці за випадковий підпал знайомого",
+      "published_at": "2026-12-09T15:15:00+00:00",
+      "published_raw": "2026-12-09T15:15:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Хмельничанин отримав 7 років в'язниці за випадковий підпал знайомого]]>",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -18218,6 +19304,23 @@
       "status": "new"
     },
     {
+      "id": "d98d34b24fb14657",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/viyskova_vantazhivka_na_smert_zbila_zhinku_u_lvovi_n1651899",
+      "title": "Військова вантажівка на смерть збила жінку у Львові",
+      "published_at": "2026-12-09T14:45:00+00:00",
+      "published_raw": "2026-12-09T14:45:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Військова вантажівка на смерть збила жінку у Львові ]]>",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "1010a9fcdbcf2503",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -18936,6 +20039,23 @@
       "published_raw": "Wed, 09 Dec 2026 14:34:14 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
       "description": "Як знайти своє покликання, чому важливо помічати тих, хто змінює життя інших, і як особисті історії можуть допомогти формувати довіру в суспільстві? Запитання, на які в етері «Громадського радіо» відповіла засновниця проєкту Світлана Сом. Запис «Ти не можеш цього не робити»: кого і як об’єднує проєкт Карітасу України «Покликані діяти» спершу з'явиться на Громадське радіо .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8a201b0cf95b3211",
+      "source_id": "map-1058",
+      "source": "ZAXID.NET",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://zaxid.net/defitsit_vitaminiv_i_mineraliv_vzimku_yak_yogo_uniknuti_poradi_diyetologa_n1651887",
+      "title": "Поповнюємо організм вітамінами і мінералами: які овочі та фрукти допоможуть уникнути дефіциту",
+      "published_at": "2026-12-09T14:34:00+00:00",
+      "published_raw": "2026-12-09T14:34:00Z",
+      "fetched_at": "2026-12-10T09:36:20+00:00",
+      "description": "[CDATA[ Поповнюємо організм вітамінами і мінералами: які овочі та фрукти допоможуть уникнути дефіциту]]>",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -19919,17 +21039,17 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/290669-u-svitlovodsjku-pidlitka-zasudyly-do-12-rokiv-za-vbyvstvo-16-richnoyi-divchyny",
-      "title": "ĐŁ ĐĄĐ˛Ń–Ń‚ĐťĐžĐ˛ĐžĐ´ŃŃŒĐşŃƒ ĐżŃ–Đ´ĐťŃ–Ń‚ĐşĐ° ĐˇĐ°ŃŃƒĐ´Đ¸ĐťĐ¸ Đ´Đž 12 Ń€ĐžĐşŃ–Đ˛ ĐˇĐ° Đ˛ĐąĐ¸Đ˛ŃŃ‚Đ˛Đž 16-Ń€Ń–Ń‡Đ˝ĐžŃ— Đ´Ń–Đ˛Ń‡Đ¸Đ˝Đ¸",
+      "title": "У Світловодську підлітка засудили до 12 років за вбивство 16-річної дівчини",
       "published_at": "2026-12-09T14:15:11+00:00",
       "published_raw": "Wed, 09 Dec 2026 14:15:11 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "ĐĽĐťĐžĐżĐľŃ†ŃŒ ĐżĐžĐˇĐ˝Đ°ĐšĐžĐźĐ¸Đ˛ŃŃ Đˇ Đ´Ń–Đ˛Ń‡Đ¸Đ˝ĐžŃŽ Đ˛ Telegram, Đ° ĐˇĐ° ĐşŃ–ĐťŃŒĐşĐ° Đ´Đ˝Ń–Đ˛ Đ˛ĐžĐ˝Đ¸ Đ´ĐžĐźĐžĐ˛Đ¸ĐťĐ¸ŃŃ ĐˇŃƒŃŃ‚Ń€Ń–Ń‚Đ¸ŃŃ Ńƒ ĐşĐ˛Đ°Ń€Ń‚Đ¸Ń€Ń– Ń—Ń— ĐąĐ°ĐąŃƒŃŃ–. ĐŸŃ–ŃĐťŃ ĐˇŃƒŃŃ‚Ń€Ń–Ń‡Ń– Ń…ĐťĐžĐżĐľŃ†ŃŒ ŃƒĐąĐ¸Đ˛ Đ´Ń–Đ˛Ń‡Đ¸Đ˝Ńƒ Đ˝ĐžĐśĐľĐź. ĐĄĐ˛Ń–Ń‚ĐťĐžĐ˛ĐžĐ´ŃŃŒĐşĐ¸Đš ĐźŃ–ŃŃŒĐşŃ€Đ°ĐšĐžĐ˝Đ˝Đ¸Đš ŃŃƒĐ´ ĐżŃ€Đ¸ĐˇĐ˝Đ°Ń‡Đ¸Đ˛ ĐšĐžĐźŃƒ 12 Ń€ĐžĐşŃ–Đ˛ ŃƒĐ˛â€™ŃĐˇĐ˝ĐľĐ˝Đ˝Ń.",
+      "description": "Хлопець познайомився з дівчиною в Telegram, а за кілька днів вони домовилися зустрітися у квартирі її бабусі. Після зустрічі хлопець убив дівчину ножем. Світловодський міськрайонний суд призначив йому 12 років ув’язнення. Про це повідомляє Перша [далі...] The post У Світловодську підлітка засудили до 12 років за вбивство 16-річної дівчини first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "Đ˛ĐąĐ¸Đ˛ŃŃ‚Đ˛Đž",
-        "ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ°",
-        "ĐżĐžĐşĐ°Ń€Đ°Đ˝Đ˝Ń",
-        "ĐżŃ€ĐžĐşŃƒŃ€Đ°Ń‚ŃƒŃ€Đ°"
+        "Соціум",
+        "вбивство",
+        "Кіровоградщина",
+        "покарання",
+        "прокуратура"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -21566,15 +22686,15 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/sport/290670-yaku-stypediyu-otrymayutj-krashhi-sportsmeny-kirovogradshhyny",
-      "title": "ĐŻĐşŃƒ ŃŃ‚Đ¸ĐżĐľĐ´Ń–ŃŽ ĐžŃ‚Ń€Đ¸ĐźĐ°ŃŽŃ‚ŃŒ ĐşŃ€Đ°Ń‰Ń– ŃĐżĐžŃ€Ń‚ŃĐźĐľĐ˝Đ¸ ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ¸",
+      "title": "Яку стипедію отримають кращі спортсмени Кіровоградщини",
       "published_at": "2026-12-09T13:41:40+00:00",
       "published_raw": "Wed, 09 Dec 2026 13:41:40 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "ĐŁ 2027 Ń€ĐžŃ†Ń– Đˇ ĐžĐąĐťĐ°ŃĐ˝ĐžĐłĐž ĐąŃŽĐ´ĐśĐľŃ‚Ńƒ Đ˛Đ¸Ń‚Ń€Đ°Ń‚ŃŃ‚ŃŒ ĐżĐžĐ˝Đ°Đ´ 1,8 ĐźŃ–ĐťŃŒĐšĐžĐ˝Đ¸ ĐłŃ€Đ¸Đ˛ĐľĐ˝ŃŒ ŃŃ‚Đ¸ĐżĐľĐ˝Đ´Ń–ŃŽ Đ˝Đ°ĐšĐşŃ€Đ°Ń‰Đ¸Đź ŃĐżĐžŃ€Ń‚ŃĐźĐľĐ˝Đ°Đź ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ¸.",
+      "description": "У 2027 році з обласного бюджету витратять понад 1,8 мільйони гривень стипендію найкращим спортсменам Кіровоградщини. Відповідне рішення було ухвалене на засіданні обласної комісії з відбору претендентів на призначення стипендій для спортсменів Кіровоградщини та їх тренерів, [далі...] The post Яку стипедію отримають кращі спортсмени Кіровоградщини first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐżĐžŃ€Ń‚",
-        "ŃĐżĐžŃ€Ń‚",
-        "ŃŃ‚Đ¸ĐżĐľĐ˝Đ´Ń–Ń"
+        "Спорт",
+        "спорт",
+        "стипендія"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -24202,17 +25322,17 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/290665-trymala-dytynu-na-lanczyugu-na-kirovogradshhyni-oskarzhatj-vyrok-materi-vyhovateljczi",
-      "title": "Đ˘Ń€Đ¸ĐźĐ°ĐťĐ° Đ´Đ¸Ń‚Đ¸Đ˝Ńƒ Đ˝Đ° ĐťĐ°Đ˝Ń†ŃŽĐłŃƒ: Đ˝Đ° ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Ń– ĐžŃĐşĐ°Ń€ĐśĐ°Ń‚ŃŒ Đ˛Đ¸Ń€ĐžĐş ĐźĐ°Ń‚ĐľŃ€Ń–-Đ˛Đ¸Ń…ĐžĐ˛Đ°Ń‚ĐľĐťŃŒŃ†Ń–Â",
+      "title": "Тримала дитину на ланцюгу: на Кіровоградщині оскаржать вирок матері-виховательці",
       "published_at": "2026-12-09T12:43:49+00:00",
       "published_raw": "Wed, 09 Dec 2026 12:43:49 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´ŃŃŒĐşĐ° ĐžĐąĐťĐ°ŃĐ˝Đ° ĐżŃ€ĐžĐşŃƒŃ€Đ°Ń‚ŃƒŃ€Đ° ĐžŃĐşĐ°Ń€ĐśĐ¸Ń‚ŃŒ Đ˛Đ¸Ń€ĐžĐş ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐžĐłĐž Ń€Đ°ĐšĐžĐ˝Đ˝ĐžĐłĐž ŃŃƒĐ´Ńƒ Ń‰ĐžĐ´Đž ĐźĐ°Ń‚ĐľŃ€Ń–-Đ˛Đ¸Ń…ĐžĐ˛Đ°Ń‚ĐľĐťŃŒĐşĐ¸ Đ´Đ¸Ń‚ŃŃ‡ĐžĐłĐž ĐąŃƒĐ´Đ¸Đ˝ĐşŃƒ ŃŃ–ĐźĐľĐšĐ˝ĐžĐłĐž Ń‚Đ¸ĐżŃƒ, ŃĐşĐ° ĐžĐąĐźĐľĐśŃƒĐ˛Đ°ĐťĐ° ŃĐ˛ĐžĐąĐžĐ´Ńƒ Đ˝ĐľĐżĐžĐ˛Đ˝ĐžĐťŃ–Ń‚Đ˝ŃŒĐžŃ— Đ˛Đ¸Ń…ĐžĐ˛Đ°Đ˝ĐşĐ¸.",
+      "description": "Кіровоградська обласна прокуратура оскаржить вирок Кропивницького районного суду щодо матері-виховательки дитячого будинку сімейного типу, яка обмежувала свободу неповнолітньої вихованки. Прокуратура вважає, що призначене покарання надто м’яке з огляду на обставини злочину та його наслідки для [далі...] The post Тримала дитину на ланцюгу: на Кіровоградщині оскаржать вирок матері-виховательці first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "Đ´Ń–Ń‚Đ¸ Đˇ Ń–Đ˝Đ˛Đ°ĐťŃ–Đ´Đ˝Ń–ŃŃ‚ŃŽ",
-        "ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ°",
-        "ĐżŃ€ĐžĐşŃƒŃ€Đ°Ń‚ŃƒŃ€Đ°",
-        "ŃŃƒĐ´"
+        "Соціум",
+        "діти з інвалідністю",
+        "Кіровоградщина",
+        "прокуратура",
+        "суд"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -26898,16 +28018,16 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/290661-na-vulyczi-nezalezhnosti-u-kropyvnyczjkomu-zupynyly-pyanogo-vodiya-volkswagen",
-      "title": "ĐĐ° Đ˛ŃƒĐťĐ¸Ń†Ń– ĐĐľĐˇĐ°ĐťĐľĐśĐ˝ĐžŃŃ‚Ń– Ńƒ ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐžĐźŃƒ ĐˇŃƒĐżĐ¸Đ˝Đ¸ĐťĐ¸ Đżâ€™ŃĐ˝ĐžĐłĐž Đ˛ĐžĐ´Ń–Ń Volkswagen",
+      "title": "На вулиці Незалежності у Кропивницькому зупинили п’яного водія Volkswagen",
       "published_at": "2026-12-09T11:31:15+00:00",
       "published_raw": "Wed, 09 Dec 2026 11:31:15 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "ĐŁ ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐžĐźŃƒ ĐżĐ°Ń‚Ń€ŃƒĐťŃŒĐ˝Ń– ĐˇŃƒĐżĐ¸Đ˝Đ¸ĐťĐ¸ Đ˛ĐžĐ´Ń–Ń Volkswagen Tiguan, Ńƒ ŃĐşĐžĐłĐž Đ˛Đ¸ŃĐ˛Đ¸ĐťĐ¸ 2,38 ĐżŃ€ĐžĐźŃ–ĐťĐľ Đ°ĐťĐşĐžĐłĐžĐťŃŽ Đ˛ ĐşŃ€ĐžĐ˛Ń– – ĐźĐ°ĐšĐśĐľ Ńƒ 12 Ń€Đ°ĐˇŃ–Đ˛ ĐąŃ–ĐťŃŒŃˆĐľ ĐˇĐ° Đ´ĐžĐżŃƒŃŃ‚Đ¸ĐźŃƒ Đ˝ĐžŃ€ĐźŃƒ.",
+      "description": "У Кропивницькому патрульні зупинили водія Volkswagen Tiguan, у якого виявили 2,38 проміле алкоголю в крові – майже у 12 разів більше за допустиму норму. Про це повідомляє Перша електронна газета з посиланням на пресслужбу патрульної [далі...] The post На вулиці Незалежності у Кропивницькому зупинили п’яного водія Volkswagen first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "ĐšŃ€ĐžĐżĐ¸Đ˛Đ˝Đ¸Ń†ŃŒĐşĐ¸Đš",
-        "Đ˝ĐľŃ‚Đ˛ĐľŃ€ĐľĐˇŃ– Đ˛ĐžĐ´Ń–Ń—",
-        "ĐŸĐ°Ń‚Ń€ŃƒĐťŃŒĐ˝Đ° ĐżĐžĐťŃ–Ń†Ń–Ń"
+        "Соціум",
+        "Кропивницький",
+        "нетверезі водії",
+        "Патрульна поліція"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -28696,17 +29816,17 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/290658-unaslidok-vorozhoyi-ataky-na-donechchyni-zagynuly-dvoye-policzejsjkyh-kirovogradshhyny",
-      "title": "ĐŁĐ˝Đ°ŃĐťŃ–Đ´ĐžĐş Đ˛ĐžŃ€ĐžĐśĐžŃ— Đ°Ń‚Đ°ĐşĐ¸ Đ˝Đ° Đ”ĐžĐ˝ĐľŃ‡Ń‡Đ¸Đ˝Ń– ĐˇĐ°ĐłĐ¸Đ˝ŃƒĐťĐ¸ Đ´Đ˛ĐžŃ” ĐżĐžĐťŃ–Ń†ĐľĐšŃŃŒĐşĐ¸Ń… ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ¸",
+      "title": "Унаслідок ворожої атаки на Донеччині загинули двоє поліцейських Кіровоградщини",
       "published_at": "2026-12-09T10:35:52+00:00",
       "published_raw": "Wed, 09 Dec 2026 10:35:52 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "Â ĐŁ Đ˝ĐľĐ´Ń–ĐťŃŽ, 6 ĐłŃ€ŃƒĐ´Đ˝Ń, ĐżŃ–Đ´ Ń‡Đ°Ń Đ˛Đ¸ĐşĐžĐ˝Đ°Đ˝Đ˝Ń ĐąĐžĐšĐžĐ˛ĐžĐłĐž ĐˇĐ°Đ˛Đ´Đ°Đ˝Đ˝Ń Đ˝Đ° Đ”ĐžĐ˝ĐľŃ‡Ń‡Đ¸Đ˝Ń– ĐˇĐ°ĐłĐ¸Đ˝ŃƒĐťĐ¸ Đ´Đ˛ĐžŃ” ĐżĐžĐťŃ–Ń†ĐľĐšŃŃŒĐşĐ¸Ń… Ń–Đˇ ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ¸ – ĐşĐ°ĐżŃ–Ń‚Đ°Đ˝ Đ’Ń–Ń‚Đ°ĐťŃ–Đš Đ¤Ń–Ń‚ĐľĐ˝ĐşĐž Ń‚Đ° ĐťĐľĐšŃ‚ĐľĐ˝Đ°Đ˝Ń‚ Đ’Ń–Ń‚Đ°ĐťŃ–Đš ĐĄŃ‚Đ°Ń€Ń†ĐľĐ˛.",
+      "description": "У неділю, 6 грудня, під час виконання бойового завдання на Донеччині загинули двоє поліцейських із Кіровоградщини – капітан Віталій Фітенко та лейтенант Віталій Старцев. Про це повідомляє Перша електронна газета з посиланням на поліцію Кіровоградської [далі...] The post Унаслідок ворожої атаки на Донеччині загинули двоє поліцейських Кіровоградщини first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "Đ’Ń–ĐšĐ˝Đ°",
-        "ĐˇĐ°ĐłĐ¸ĐąĐťŃ–",
-        "ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Đ°",
-        "ĐżĐžĐťŃ–Ń†Ń–Ń"
+        "Соціум",
+        "Війна",
+        "загиблі",
+        "Кіровоградщина",
+        "поліція"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -30916,17 +32036,17 @@
       "geography": "regional",
       "source_region": "kirovohrad",
       "url": "https://persha.kr.ua/news/life/217678-yak-zaspokoyity-dytynu-pid-chas-tryvozhnyh-syren",
-      "title": "ĐŻĐş ĐˇĐ°ŃĐżĐžĐşĐžŃ—Ń‚Đ¸ Đ´Đ¸Ń‚Đ¸Đ˝Ńƒ ĐżŃ–Đ´ Ń‡Đ°Ń Ń‚Ń€Đ¸Đ˛ĐžĐśĐ˝Đ¸Ń… ŃĐ¸Ń€ĐľĐ˝",
+      "title": "Як заспокоїти дитину під час тривожних сирен",
       "published_at": "2026-12-09T09:16:45+00:00",
       "published_raw": "Wed, 09 Dec 2026 09:16:45 +0000",
       "fetched_at": "2026-12-09T19:26:17+00:00",
-      "description": "Đ’ĐśĐľ Ń‡ĐžŃ‚Đ¸Ń€Đ¸ Ń€ĐžĐşĐ¸ ŃƒĐşŃ€Đ°Ń—Đ˝ŃŃŒĐşŃ– Đ´Ń–Ń‚Đ¸ ĐˇĐ°ĐźŃ–ŃŃ‚ŃŒ ĐˇĐ°ŃĐżĐžĐşŃ–ĐšĐťĐ¸Đ˛ĐžŃ— ĐşĐžĐťĐ¸ŃĐşĐžĐ˛ĐžŃ— Ń‡ŃƒŃŽŃ‚ŃŒ ĐłŃƒŃ‡Đ˝Ń– ĐˇĐ˛ŃƒĐşĐ¸ ŃĐ¸Ń€ĐľĐ˝Đ¸, Ń‰Đž ŃĐżĐžĐ˛Ń–Ń‰Đ°ŃŽŃ‚ŃŒ ĐżŃ€Đž ĐżĐžĐ˛Ń–Ń‚Ń€ŃĐ˝Ńƒ Ń‚Ń€Đ¸Đ˛ĐžĐłŃƒ, Đ°ĐąĐž Đ˛Đ¸ĐąŃƒŃ…Ń–Đ˛, Ń‰Đž ŃĐ˛Ń–Đ´Ń‡Đ°Ń‚ŃŒ ĐżŃ€Đž ĐˇĐťĐžŃ‡Đ¸Đ˝Đ˝Ń– Đ´Ń–Ń— Ń€Ń„ ĐżŃ€ĐžŃ‚Đ¸ Ń†Đ¸Đ˛Ń–ĐťŃŒĐ˝Đ¸Ń….",
+      "description": "Вже чотири роки українські діти замість заспокійливої колискової чують гучні звуки сирени, що сповіщають про повітряну тривогу, або вибухів, що свідчать про злочинні дії рф проти цивільних. Як заспокоїти дитину та навчити її правильно реагувати [далі...] The post Як заспокоїти дитину під час тривожних сирен first appeared on Перша електронна газета .",
       "categories": [
-        "ĐĄĐžŃ†Ń–ŃƒĐź",
-        "Đ’Ń–ĐšĐ˝Đ°",
-        "Đ´Ń–Ń‚Đ¸",
-        "ĐżĐžŃ€Đ°Đ´Đ¸ ĐżŃĐ¸Ń…ĐžĐťĐžĐłĐ°",
-        "ĐżŃĐ¸Ń…ĐžĐťĐžĐłŃ–Ń‡Đ˝Đ° Đ´ĐžĐżĐžĐźĐžĐłĐ°"
+        "Соціум",
+        "Війна",
+        "діти",
+        "поради психолога",
+        "психологічна допомога"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -33423,7 +34543,7 @@
       "geography": "regional",
       "source_region": "kherson",
       "url": "https://vgoru.org/novini/cerez-obstrili-rf-na-xersonshhini-poraneni-dvoje-policeiskix",
-      "title": "Через обстріли РФ на Херсонщині поранені двоє поліцейських",
+      "title": "Через обстріли РФ на Херсонщині поранені двоє поліціянтів",
       "published_at": "2026-12-09T07:35:58+00:00",
       "published_raw": "Wed, 09 Dec 2026 09:35:58 +0200",
       "fetched_at": "2026-12-09T19:26:17+00:00",
@@ -37808,6 +38928,12 @@
       "fetched": 1537,
       "added": 128,
       "errors": 3
+    },
+    {
+      "at": "2026-12-10T09:36:20+00:00",
+      "fetched": 1031,
+      "added": 62,
+      "errors": 5
     }
   ]
 }
