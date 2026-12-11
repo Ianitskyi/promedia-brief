@@ -108,6 +108,10 @@ def test_budget_shares_the_rest_of_the_month_and_cuts_the_least_important(root, 
     short = spoken.build(DATE, budget=1)
     assert short["stories"] == 2 < full["stories"]  # min_stories keeps an edition audible
     assert short["log"]["cut_for_budget"]
+    # Lesson 10.12.2026: over budget with min_stories left, the stories are shortened, not sent to the free voice
+    two = short
+    leads = sum(len(seg["sentences"]) for seg in two["segments"] if seg["kind"] == "story")
+    assert leads == two["stories"] and two["log"]["trimmed_for_budget"]
     assert spoken.record_usage(DATE, 800, "elevenlabs") == 800
     assert spoken.record_usage(DATE, 900, "elevenlabs") == 900  # a re-render replaces the day's count
 
