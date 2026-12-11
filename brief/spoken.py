@@ -413,6 +413,19 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         items.pop()
         segs = assemble(items, teaser)
     log["cut_for_budget"] = [r["ids"] for r in retold[len(items):]]
+    # Still over with only min_stories left: shorten the stories from their ends (the lead of each stays).
+    # Lesson 10.12.2026: 1376 characters for a budget of 1209 sent the edition to the free voice, its
+    # audio check failed and nothing came out — a shorter paid edition is better than none.
+    if characters(segs) > budget:
+        items = [dict(r, lines=list(r["lines"])) for r in items]
+        trimmed = []
+        while characters(segs) > budget:
+            r = next((r for r in reversed(items) if len(r["lines"]) > 1), None)
+            if r is None:
+                break
+            trimmed.append(r["lines"].pop())
+            segs = assemble(items, teaser)
+        log["trimmed_for_budget"] = trimmed
     # The teaser must not promise what was cut (owner, 2026-12-02: «перебої зі світлом, теплом і водою
     # в Києві» were announced, then cut for the budget): keep only the topics of stories still on air.
     if log["cut_for_budget"] and teaser:
