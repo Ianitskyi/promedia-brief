@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-12",
+  "variant": "daily",
+  "audio": "demo/2026-12-12-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 79.09,
+  "asr_mean_cer": 0.043,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 3. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "208cf67f6c42c142c4cc5b3159080b4d87e83c8326e50fa01548c853bf09efec",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-12-daily/intro.mp3",
+      "duration_sec": 11.87,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок суботи дванадцятого грудня: масована ракетна атака й удар по Південному мосту в Києві та удар по автобусу в Запоріжжі."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по Києву",
+      "audio": "demo/2026-12-12-daily/story-1.mp3",
+      "duration_sec": 15.53,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Російські війська в ніч на 11 грудня атакували балістичними ракетами Київ, Дніпро і Харків.",
+        "У Києві є влучання в Південний міст.",
+        "На Київщині загинули двоє людей.",
+        "Південним мостом проходить також зелена лінія метро."
+      ],
+      "sources": [
+        {
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118878/rosiya-masovano-atakuvala-kyyiv-i-12-rehioniv-ye-zahybli-j-poraneni-poshkodzheni-mosty-foto"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-10-grudnya-stolicya-pid-obstrilom-balistiki-shcho-vidomo-novini-kiyeva-50667020.html"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар у Запоріжжі",
+      "audio": "demo/2026-12-12-daily/story-2.mp3",
+      "duration_sec": 17.64,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "zaporizhzhia",
+        "kharkiv",
+        "kirovohrad",
+        "zhytomyr"
+      ],
+      "text": [
+        "Два удари по громадському транспорту за день: у Запоріжжі загинули 25 людей.",
+        "За даними Запорізької ОВА, 16 людей поранені, серед них дитина.",
+        "Того ж дня удар по маршрутці в місті забрав життя 5 людей."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/unaslidok-rosijskogo-udaru-po-marshrutczi-v-zaporizhzhi-zaginuli-pyatero-lyudej"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/11/410554_rosiyany-vdaryly-po-gromadskomu-transportu-v-zaporizhzhi-ye-zagybli"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/pyat-lyudej-zagynuly-vden-rosiyany-vdaryly-po-marshrutczi-z-pasazhyramy-u-zaporizhzhi"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275863-piatero-liudey-zahynuly-pislia-rosiyskoho-udaru-po-marshturtsi-v-zaporizzi"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/11/8067283"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/11/novyna/bezpeka/armiya-rf-vdaryla-po-transportu-zaporizhzhi-pyatero-lyudej-zahynuly-bahato-poranenyx"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/411741-rf-vdaryla-po-gromadskomu-transportu-u-zaporizhzhi-pyatero-zagyblyh"
+        },
+        {
+          "name": "РАІ",
+          "url": "https://rai.ua/novyny/na-zaporizhzhi-rosiia-zavdala-udaru-po-hromadskomu-transportu-zahynuly-5-liudei"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosijski-vijska-vdruge-vdarili-po-avtobusu-v-zaporizhzhi-20-lyudej-zaginuli"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/vijska-rf-vdaryly-po-marshruttsi-v-zaporizhzhi-p-iatero-zahyblykh"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/11/p-iatero-liudey-zahynuly-cherez-udar-rosiian-po-marshruttsi-v-zaporizhzhi-foto-video"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/rosiyany-atakuvaly-municzypalnyj-avtobus-u-zaporizhzhi-20-lyudej-zagynulo"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/11/8067319"
+        },
+        {
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/20-zagiblih-i-11-poranenih-rosiyani-atakuvali-munitsipalniy-avtobus-u--12015133.html"
+        },
+        {
+          "name": "Відбудова.Запоріжжя",
+          "url": "https://vidbudova.zp.ua/dva-udary-po-hromadskomu-transportu-za-den-u-zaporizhzhi-zahynuly-25-liudei"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/11/rosiiany-atakuvaly-shche-odyn-avtobus-u-zaporizhzhi-20-zahyblykh-11-poranenykh"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/11/novyna/bezpeka/zaporizhzhi-vnaslidok-udaru-po-avtobusu-zahynuly-20-lyudej-ye-poraneni"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275875-rosiiany-vdaryly-po-avtobusu-u-zaporizzi-zahynuly-20-liudey"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/327727-rosiiany-vdaryly-munitsypalnomu-avtobusu-zaporizhzhi-20-zahyblykh-11"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1464337-vijskovi-rf-atakuvali-municipalnij-avtobus-v-zaporizzi-20-ludej-zaginuli-11-poraneni"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/11/410608_u-zaporizhzhi-rosiyany-atakuvaly-municzypalnyj-avtobus-vidomo-pro-20-zagyblyh"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/11/20-zagiblih-11-poranenih-rf-vdarila-po-avtobusu-v-zaporizhzhi-foto"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rosiiany-atakuiut-hromadskyi-transport-zaporizhzhia-ye-zahybli"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/u-zaporizhzhi-okupanty-dvichi-za-den-atakuvaly-hromadskyy-transport-zahynuly-20-liudey-sered-poranenykh-dytyna"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14996-shchonaymenshe-20-lyudey-zahynuly-vnaslidok-tsilespryamovanoho-udaru-rosiyskoho-drona-po-avtobusu-v-zaporizhzhi"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/rosiiani-vdarili-po-avtobusakh-iz-liudmi-u-zaporizhzhi-baghato-zaghiblikh-i-poranienikh-foto"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/shhonajmenshe-20-lyudej-zagynuly-vnaslidok-rosijskogo-udaru-po-pasazhyrskomu-avtobusu-v-zaporizhzhi-i575651"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132424-rosiyani-dvichi-za-den-atakuvali-avtobusi-v-zaporizhzhi-zaginuli-25-lyudey"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/411771-rosiyany-atakuvaly-municzypalnyj-avtobus-na-mostu-v-zaporizhzhi-desyatky-zhertv"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/vijska-rf-vdaryly-po-avtobusu-v-zaporizhzhi-20-zahyblykh"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/11/410634_rosiyany-atakuvaly-dniprovskyj-rajon-zaporizhzhya-shho-vidomo"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/rosiiany-udaryly-po-avtobusakh-u-zaporizhzhi-vidomo-pro-25-zahyblykh-sered-nykh-dytyna-onovliuietsia"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/11/novyna/suspilstvo/zaporizhzhi-zrosla-kilkist-poranenyx-vnaslidok-rosijskoho-udaru-po-avtobusu"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/rosiyany-vdaryly-kabamy-po-dniprovskomu-rajonu-zaporizhzhya-postrazhdaly-lyudy"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1464402-na-zaporizzi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-atak-po-gromadskomu-transportu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/11/8067349"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-avtobus-u-zaporizhzhi-zaginuli-20-lyudey-11-poraneni-sered-nih-ditina-50667308.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1123071-u-zaporizzi-rosiiskii-dron-vdariv-po-municipalnomu-avtobusu-je-zagibli"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/11/tragediya-v-zaporizhzhi-raketi-po-harkovu-ta-masovanij-udar-pidsumki-11-grudnya"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Теракт у Києві",
+      "audio": "demo/2026-12-12-daily/story-3.mp3",
+      "duration_sec": 13.2,
+      "topics": [
+        "Війна та безпека",
+        "Медіа"
+      ],
+      "regions": [
+        "kyiv",
+        "donetsk",
+        "luhansk",
+        "lviv",
+        "zakarpattia"
+      ],
+      "text": [
+        "Унаслідок вибуху автомобіля в центрі Києва 11 грудня загинули четверо військових.",
+        "Серед них, за даними медіа, бригадний генерал Сергій Сірченко.",
+        "СБУ кваліфікувала вибух як теракт."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyskovi/275862-terakt-u-kyyevi-unaslidok-vybukhu-avto-zahynuv-bryhadnyy-heneral-serhiy-sirchenko"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/14974-pid-chas-vybukhu-avto-v-kyyevi-zahynuv-viyskovyy-media-nazvaly-imya"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/11/novyna/bezpeka/vybux-centri-kyyeva-vnaslidok-pidryvu-avto-mih-zahynuty-bryhadnyj-heneral-serhij-sirchenko-zmi"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/unaslidok-tieraktu-v-tsientri-kiieva-migh-zaghinuti-kolishnii-komanduvach-otu-lughansk-sierghii-sirchienko"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/11/terakt-u-kiyevi-nemichev-povidomiv-pro-zagibel-brigadnogo-generala-sirchenka"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1464225-pid-cas-teraktu-u-kievi-zaginuv-brigadnij-general-sergij-sircenko"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/275870-unaslidok-teraktu-u-kyyevi-zahynuly-troye-viyskovykh"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132421-terakt-v-kiyevi-zaginuli-troye-viyskovih-sered-nih-zastupnik-komandira-ok-pivnich-sergiy-sirchenko"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/11/8067311"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/unaslidok-teraktu-v-kyievi-mih-zahynuty-ekskomanduvach-otu-luhansk-serhiy-sirchenko"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/11/sbu-kvalifikuvala-vybukh-u-tsentri-kyieva-iak-terakt-za-danymy-media-zahynuly-bryhadnyy-heneral-serhiy-sirchenko-ta-shche-dvoie-ofitseriv"
+        },
+        {
+          "name": "PMG.ua",
+          "url": "https://pmg.ua/life/144921-pid-chas-teraktu-v-kyyevi-mih-zahynuty-bryhadnyy-heneral-serhiy-sirchenko-iakyy-rodom-iz-zakarpattia"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/pid-chas-teraktu-v-kiyevi-zaginuli-troye-vijskovix-sered-nix-zastupnik-komanduvacha-ok-pivnich"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/411764-zagyblyj-pid-chas-vybuhu-v-kyyevi-general-sergij-sirchenko-voyuvav-na-doneczkomu-napryamku"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4194391-u-mukacevi-12-grudna-ogolosili-dnem-zalobi-cerez-zagibel-zemlaka-brigadnogo-generala-sircenka.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/sergiy-sirchenko-zaginuv-pid-chas-teraktu-v-kiyevi-podrobici-podiji-50667378.html"
+        },
+        {
+          "name": "Varosh",
+          "url": "https://varosh.com.ua/noviny/unaslidok-teraktu-v-kyyevi-11-hrudnia-zahynuv-bryhadnyy-heneral-serhiy-sirchenko-v-mukachevi-oholosyly-den-zaloby"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15013-buv-moyim-druhom-zaluzhnyy-vidreahuvav-na-zahybel-henerala-serhiya-sirchenka"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/11/zahybel-bryhadnoho-henerala-sirchenka-v-yoho-ridnomu-misti-oholosyly-den-zhaloby"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/vibuh-u-kiyevi-11-grudnya-sergiy-sirchenko-zaginuv-u-terakti-na-velikiy-zhitomirskiy-novini-kiyeva-50667158.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/11/unaslidok-teraktu-v-kyyevi-zagynuly-geroj-ukrayiny-z-mukachevo-ta-major-zi-lvova"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/11/golovni-novyny-lvivshhyny-11-grudnya"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/11/sered-zahyblykh-ofitseriv-u-terakti-buv-lviv-ianyn-viktor-romaniuk"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-12-daily/morning.mp3",
+      "duration_sec": 7.52,
+      "text": [
+        "Офіційний курс Нацбанку: долар — 45 гривень 25 копійок, євро — 49 гривень 16 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-12-daily/outro.mp3",
+      "duration_sec": 7.13,
+      "text": [
+        "Це був BRIEF станом на ранок суботи дванадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
