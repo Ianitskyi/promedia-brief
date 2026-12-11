@@ -6,11 +6,11 @@
   "model": "eleven_v3",
   "voice": "TEyBWD5tAHAWqAGEv6yI",
   "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
-  "duration_sec": 79.09,
-  "asr_mean_cer": 0.043,
+  "duration_sec": 78.05,
+  "asr_mean_cer": 0.038,
   "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
   "description": "Щоденний випуск BRIEF. Новин у випуску: 3. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
-  "script_sha256": "208cf67f6c42c142c4cc5b3159080b4d87e83c8326e50fa01548c853bf09efec",
+  "script_sha256": "72621c0dfee973320e67eaa7458fe354556d3c7c9a9a6e7ff1d60fd4e2f39ded",
   "sonic": {
     "intro": "audio/intro.mp3",
     "outro": "audio/outro.mp3"
@@ -22,9 +22,9 @@
       "block": "intro",
       "title": null,
       "audio": "demo/2026-12-12-daily/intro.mp3",
-      "duration_sec": 11.87,
+      "duration_sec": 9.94,
       "text": [
-        "Це BRIEF. Головне за добу станом на ранок суботи дванадцятого грудня: масована ракетна атака й удар по Південному мосту в Києві та удар по автобусу в Запоріжжі."
+        "Це BRIEF. Головне за добу станом на ранок суботи дванадцятого грудня: удари по Запоріжжю, удар по Києву та теракт у центрі столиці."
       ],
       "sources": []
     },
@@ -32,40 +32,9 @@
       "id": "story-1",
       "kind": "story",
       "block": "national",
-      "title": "Удар по Києву",
+      "title": "Удар по Запоріжжю",
       "audio": "demo/2026-12-12-daily/story-1.mp3",
-      "duration_sec": 15.53,
-      "topics": [
-        "Війна та безпека",
-        "Економіка"
-      ],
-      "regions": [
-        "kyiv"
-      ],
-      "text": [
-        "Російські війська в ніч на 11 грудня атакували балістичними ракетами Київ, Дніпро і Харків.",
-        "У Києві є влучання в Південний міст.",
-        "На Київщині загинули двоє людей.",
-        "Південним мостом проходить також зелена лінія метро."
-      ],
-      "sources": [
-        {
-          "name": "Тексти",
-          "url": "https://texty.org.ua/fragments/118878/rosiya-masovano-atakuvala-kyyiv-i-12-rehioniv-ye-zahybli-j-poraneni-poshkodzheni-mosty-foto"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-10-grudnya-stolicya-pid-obstrilom-balistiki-shcho-vidomo-novini-kiyeva-50667020.html"
-        }
-      ]
-    },
-    {
-      "id": "story-2",
-      "kind": "story",
-      "block": "national",
-      "title": "Удар у Запоріжжі",
-      "audio": "demo/2026-12-12-daily/story-2.mp3",
-      "duration_sec": 17.64,
+      "duration_sec": 14.81,
       "topics": [
         "Війна та безпека",
         "Політика"
@@ -78,8 +47,8 @@
       ],
       "text": [
         "Два удари по громадському транспорту за день: у Запоріжжі загинули 25 людей.",
-        "За даними Запорізької ОВА, 16 людей поранені, серед них дитина.",
-        "Того ж дня удар по маршрутці в місті забрав життя 5 людей."
+        "Ще 16 поранені, серед них дитина, повідомив Михайло Семікін.",
+        "Раніше того ж дня росіяни вдарили по маршрутці, там загинули 5 людей."
       ],
       "sources": [
         {
@@ -241,12 +210,43 @@
       ]
     },
     {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Атака на Київ",
+      "audio": "demo/2026-12-12-daily/story-2.mp3",
+      "duration_sec": 18.45,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "У ніч на 11 грудня Росія вдарила балістичними ракетами по Києву, Дніпру та Харкову.",
+        "У столиці є влучання в Південний міст.",
+        "На Київщині загинули 2 людей.",
+        "Південним мостом проходить також зелена лінія метро."
+      ],
+      "sources": [
+        {
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118878/rosiya-masovano-atakuvala-kyyiv-i-12-rehioniv-ye-zahybli-j-poraneni-poshkodzheni-mosty-foto"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-10-grudnya-stolicya-pid-obstrilom-balistiki-shcho-vidomo-novini-kiyeva-50667020.html"
+        }
+      ]
+    },
+    {
       "id": "story-3",
       "kind": "story",
       "block": "national",
       "title": "Теракт у Києві",
       "audio": "demo/2026-12-12-daily/story-3.mp3",
-      "duration_sec": 13.2,
+      "duration_sec": 14.0,
       "topics": [
         "Війна та безпека",
         "Медіа"
@@ -259,8 +259,8 @@
         "zakarpattia"
       ],
       "text": [
-        "Унаслідок вибуху автомобіля в центрі Києва 11 грудня загинули четверо військових.",
-        "Серед них, за даними медіа, бригадний генерал Сергій Сірченко.",
+        "Унаслідок вибуху автомобіля в центрі Києва 11 грудня загинули 4 людей.",
+        "Серед них бригадний генерал Сергій Сірченко, заступник командувача ОК «Північ».",
         "СБУ кваліфікувала вибух як теракт."
       ],
       "sources": [

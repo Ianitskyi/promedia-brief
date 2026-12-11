@@ -1,6 +1,6 @@
 # BRIEF — чернетка випуску за 2026-12-12
 
-Статус: **draft** · згенеровано 2026-12-11T22:19:34+00:00 · sha256 `70b395fcdd98`
+Статус: **draft** · згенеровано 2026-12-11T22:24:47+00:00 · sha256 `67205a5dcec5`
 
 > Чернетка для редакційної перевірки. Не публікувати без затвердження.
 
@@ -8,9 +8,9 @@
 ✓ Повний список джерел доступний на сайті BRIEF.
 ✓ Випуск за дванадцяте грудня.
 ✓ Новини України.
-### national #1 · score 0.9205 · Війна та безпека, Медіа · обов'язкова
-✓ Теракт у Києві. Унаслідок вибуху авто загинув бригадний генерал Сергій Сірченко, повідомляє hromadske.
-  - чутлива тема (загин, вибух); незалежних джерел: 16
+### national #1 · score 0.9203 · Війна та безпека, Медіа · обов'язкова
+✓ Теракт у Києві. Загинули четверо військових, серед них заступник командира ОК «Північ» Сергій Сірченко — джерела «Бабеля» (доповнено), повідомляє Бабель.
+  - чутлива тема (загин); незалежних джерел: 16
 
   - [hromadske](https://hromadske.ua/viyskovi/275862-terakt-u-kyyevi-unaslidok-vybukhu-avto-zahynuv-bryhadnyy-heneral-serhiy-sirchenko) — Теракт у Києві. Унаслідок вибуху авто загинув бригадний генерал Сергій Сірченко
   - [Твоє місто](https://tvoemisto.tv/uk/news/14974-pid-chas-vybukhu-avto-v-kyyevi-zahynuv-viyskovyy-media-nazvaly-imya) — Під час вибуху авто в Києві міг загинути бригадний генерал Сергій Сірченко — медіа
@@ -36,7 +36,7 @@
   - [Дивись.info](https://dyvys.info/2026/12/11/golovni-novyny-lvivshhyny-11-grudnya) — Теракт у Києві, дискусія щодо львівського меморіалу, перевірка Планів стійкості: головні новини дня
   - [Львівський портал](https://portal.lviv.ua/news/2026/12/11/sered-zahyblykh-ofitseriv-u-terakti-buv-lviv-ianyn-viktor-romaniuk) — Серед загиблих офіцерів у теракті був львів’янин Віктор Романюк
 
-### national #2 · score 0.8594 · Війна та безпека, Політика · обов'язкова
+### national #2 · score 0.8592 · Війна та безпека, Політика · обов'язкова
 ✓ Росіяни атакували муніципальний автобус у Запоріжжі: п’ятеро людей загинули, семеро поранені, повідомляє Район.in.ua.
   - чутлива тема (загин, поранен, атак); незалежних джерел: 24
 
@@ -80,7 +80,7 @@
   - [Район.in.ua](https://rayon.in.ua/news/1123071-u-zaporizzi-rosiiskii-dron-vdariv-po-municipalnomu-avtobusu-je-zagibli) — У Запоріжжі дрон атакував автобус: п’ятеро загиблих
   - [Об'єктив Новини](https://objectiv.tv/uk/objectively/2026/12/11/tragediya-v-zaporizhzhi-raketi-po-harkovu-ta-masovanij-udar-pidsumki-11-grudnya) — Трагедія в Запоріжжі, ракети по Харкову та масований удар – підсумки 11 грудня
 
-### national #3 · score 0.7699 · Війна та безпека, Економіка · обов'язкова
+### national #3 · score 0.7697 · Війна та безпека, Економіка · обов'язкова
 ✓ Протягом 11 грудня російські війська завдали понад 30 ударів дронами по Нікопольському та Синельниківському районах Дніпропетровщини.
   - чутлива тема (удар); незалежних джерел: 5
 ✓ Одна людина внаслідок атак загинула, ще одну — поранено.
@@ -95,7 +95,7 @@
   - [Укрінформ](https://ukrinform.ua/rubric-regions/4194392-rosiani-atakuvali-dniprovskij-rajon-zaporizza-poraneni-semero-ludej.html) — Росіяни атакували Дніпровський район Запоріжжя, поранені семеро людей
   - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1251240.html) — Вже відомо про сімох постраждалих у Дніпровському районі Запоріжжя
 
-### national #4 · score 0.6814 · Війна та безпека, Економіка
+### national #4 · score 0.6812 · Війна та безпека, Економіка
 ✓ Роботу Херсонської ТЕЦ не зможуть відновити протягом цієї зими.
 ✓ Енергоооб'єкт не зможе працювати взаимку через масштабні руйнування після чергової російської атаки.
   - чутлива тема (атак); незалежних джерел: 6
@@ -114,13 +114,7 @@
   - [Фарватер.Схід](https://farvatermedia.com/news/rosiiany-skynuly-sim-aviabomb-na-khersonsku-tets-stantsiia-zaznala-znachnykh-ruinuvan) — Росіяни скинули сім авіабомб на Херсонську ТЕЦ — станція зазнала значних руйнувань
   - [Слово і Діло](https://slovoidilo.ua/2026/12/11/novyna/bezpeka/spustyly-odrazu-7-aviabomb-xersonska-tecz-opynylasya-masovanym-udarom-vijsk-rf) — Спустили одразу 7 авіабомб: Херсонська ТЕЦ опинилася під масованим ударом військ рф
 
-### national #5 · score 0.6598 · Війна та безпека, Міжнародне
-⚠ Росіяни вдарили по Центральному мосту в Дніпрі та приватному будинку на Київщині — є загиблі та поранені.
-  - чутлива тема (загибл, поранен); незалежних джерел: 1
-
-  - [Бабель](https://babel.ua/news/132412-rosiyani-vdarili-po-centralnomu-mostu-u-dnipri-ta-privatnomu-budinku-na-kijivshchini-ye-zagibli-ta-poraneni) — Росіяни вдарили по Центральному мосту в Дніпрі та приватному будинку на Київщині — є загиблі та поранені
-
-### national #6 · score 0.6497 · Міжнародне, Політика
+### national #5 · score 0.6493 · Міжнародне, Політика
 ✓ Президент США Дональд Трамп заявив, що поговорив телефоном із російським лідером володимиром путіним, який погодився на перемир'я з Україною з 31 грудня до 2 січня, а також із 6 до 8 січня.
 
   - [Українська правда](https://pravda.com.ua/news/2026/12/11/8067362) — Трамп: Путін погодився на новорічне та різдвяне перемир’я
@@ -141,11 +135,12 @@
   - [Бабель](https://babel.ua/news/132433-zelenskiy-ukrajina-pogodilasya-na-timchasove-peremir-ya-z-rf-na-period-rizdvyanih-i-novorichnih-svyat) — Зеленський: Україна погодилася на тимчасове перемирʼя з РФ на період різдвяних і новорічних свят
   - [ОстроВ](https://ostro.org/news/zelenskyj-pogodyvsya-na-peremyr-ya-i-nagadav-shho-v-ukrayini-rizdvo-vidznachayut-25-grudnya-i575693) — Зеленський погодився на перемир’я і нагадав, що в Україні Різдво відзначають 25 грудня
   - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1251258.html) — Україна підтримує пропозицію Трампа про припинення вогню, обговорюються дати 24-26 грудня, з 31 грудня по 2 січня і 6-8 січня – Зеленський
-  - [Одеське життя](https://odessa-life.od.ua/news/tramp-zayavil-o-dogovorennosti-s-putinym-o-prazdnichnom-peremirii-v-ukraine-i-masshtabnom-obmene-plennymi) — Трамп заявил о договоренности с Путиным о «праздничном перемирии» и обмене пленными 1702 на 1702
   - [ZN.UA](https://zn.ua/ukr/war/zelenskij-pohovoriv-iz-trampom-shcho-vidomo-pro-peremirja-na-rizdvo-ta-novij-rik.html) — Зеленський поговорив із Трампом: що відомо про перемир'я на Різдво та Новий рік
+  - [Одеське життя](https://odessa-life.od.ua/news/tramp-zayavil-o-dogovorennosti-s-putinym-o-prazdnichnom-peremirii-v-ukraine-i-masshtabnom-obmene-plennymi) — Трамп заявил о договоренности с Путиным о «праздничном перемирии» и обмене пленными 1702 на 1702
   - [Новини Донбасу](https://novosti.dn.ua/news/411848-zelenskyj-pislya-rozmovy-iz-trampom-ukrayina-pidtrymuye-prypynennya-vognyu-na-svyata) — Зеленський після розмови із Трампом: Україна підтримує припинення вогню на свята
+  - [Суспільне Новини](https://suspilne.media/1464479-ukraina-pidtrimue-propoziciu-trampa-sodo-pripinenna-vognu-na-svata-zelenskij) — Україна підтримує пропозицію Трампа щодо припинення вогню на свята — Зеленський
 
-### national #7 · score 0.6343 · Економіка, Суспільство
+### national #6 · score 0.6341 · Економіка, Суспільство
 ✓ Графік погодинних відключень світла на Харківщині діятиме 12 грудня з 00:00 до 24:00 за даними «Харківобленерго».
 
   - [Об'єктив Новини](https://objectiv.tv/uk/objectively/2026/12/11/na-harkivshhini-rozpochalisya-avarijni-vidklyuchennya-svitla) — На Харківщині розпочалися аварійні відключення світла
@@ -156,7 +151,7 @@
   - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/rosiyany-poshkodyly-budynky-ta-tekhniku-pid-chas-atak-na-kharkivshchynu) — Росіяни атакували Харківщину понад 80 безпілотниками за добу
   - [Громада. Груп](https://gromada.group/news/vijna/u-harkivskij-ova-rozpovili-pro-poryadok-vedennya-vijskovogo-obliku-na-pidpriyemstvah-oblasti) — У Харківській ОВА розповіли про порядок ведення військового обліку на підприємствах області
 
-### national #8 · score 0.628 · Війна та безпека, Міжнародне
+### national #7 · score 0.6278 · Війна та безпека, Міжнародне
 ⚠ Російські війська атакували безпілотником один із найбільших торговельно-розважальних центрів Кривого Рогу.
   - чутлива тема (атак); незалежних джерел: 1
 
@@ -165,7 +160,7 @@
   - [Zaholovok.com.ua (Закарпаття. Про головне)](https://zaholovok.com.ua/voroh-atakuvav-ukrayinu-raketamy-riznykh-typiv-i-158-dronamy) — Ворог атакував Україну ракетами різних типів і 158 дронами
   - [Район.in.ua](https://rayon.in.ua/news/1122900-volin-atakuvali-blizko-10-reaktivnix-saxediv-naslidki-padinnia-ulamkiv) — Волинь атакували близько десяти БпЛА: є пошкодження
 
-### national #9 · score 0.5847 · Війна та безпека, Бізнес
+### national #8 · score 0.5845 · Війна та безпека, Бізнес
 ✓ В ніч на 11 грудня Сили оборони України завдали ураження по нафтопереробному заводу "Новатек-Усть-Луга" в районі населеного пункту Слободка Ленінградської області РФ.
 
   - [Українська правда](https://pravda.com.ua/news/2026/12/11/8067317) — Сили оборони уразили російський порт Усть-Луга
@@ -175,7 +170,7 @@
   - [Бабель](https://babel.ua/news/132423-ukrajinski-viyskovi-atakuvali-npz-u-leningradskiy-oblasti-rf) — Українські військові атакували НПЗ у Ленінградській області РФ
   - [ОстроВ](https://ostro.org/news/v-leningradskij-oblasti-urazheno-npz-genshtab-zsu-i575654) — В Ленінградській області уражено НПЗ - Генштаб ЗСУ
 
-### national #10 · score 0.5779 · Війна та безпека, Економіка
+### national #9 · score 0.5776 · Війна та безпека, Економіка
 ✓ 11 грудня у Полтаві у Свято-Успенському кафедральному соборі Православної Церкви України відбулося прощання з полеглими захисниками Андрієм Омельченком, Віталієм Романовим та Олександром Гармашем, повідомляє У Полтаві.
 
   - [У Полтаві](https://upoltavi.com.ua/2026/12/11/grafik-vidklyuchennya-svitla-na-poltavshhyni-na-11-grudnya) — Графік відключення світла на Полтавщині на 11 грудня
@@ -187,7 +182,7 @@
   - [У Полтаві](https://upoltavi.com.ua/2026/12/11/u-czentri-poltavy-perekryyut-ruh-transportu) — У центрі Полтави перекриють рух транспорту
   - [Суспільне Новини](https://suspilne.media/poltava/1464457-na-poltavsini-12-grudna-vidklucatimut-svitlo-aki-grafiki) — На Полтавщині 12 грудня відключатимуть світло: які графіки
 
-### national #11 · score 0.5573 · Міжнародне, Війна та безпека
+### national #10 · score 0.557 · Міжнародне, Війна та безпека
 ✓ Німеччина обговорює з Польщею та Румунією розміщення на їхній території від чотирьох до десяти радарів, які виявлятимуть запуски російських балістичних ракет і передаватимуть відповідні дані Україні через системи НАТО.
   - чутлива тема (ракет); незалежних джерел: 5
 ✓ Домовленість щодо цього плану можуть досягти до кінця грудня.
@@ -198,7 +193,7 @@
   - [Mind.ua](https://mind.ua/news/20313405-nimechchina-hoche-rozmistiti-v-polshchi-ta-rumuniyi-radari-dlya-viyavlennya-rosijskoyi-balistiki-dani-pereda) — Німеччина хоче розмістити в Польщі та Румунії радари для виявлення російської балістики: дані передаватимуть Україні
   - [МикВісті](https://nikvesti.com/news/defence/327704-nimechchyna-planuie-rozmistyty-polshchi-rumunii-radary-vyiavlennia) — Німеччина планує розмістити в Польщі та Румунії радари для виявлення балістики РФ, — FT
 
-### national #12 · score 0.5472 · Міжнародне, Війна та безпека
+### national #11 · score 0.547 · Міжнародне, Війна та безпека
 ✓ У Брюсселі представники України, США, країн Європи та НАТО обговорили повоєнні гарантії безпеки, чисельність, структуру та спроможності ЗСУ.
 ✓ Остаточних зобов'язань сторони поки не погодили.
 
@@ -207,7 +202,17 @@
   - [Слово і Діло](https://slovoidilo.ua/2026/12/11/novyna/polityka/ukrayina-ssha-ta-yevropa-provely-perehovory-shhodo-povoyennoyi-chyselnosti-zsu-kushner) — Україна, США та Європа провели переговори щодо повоєнної чисельності ЗСУ – Кушнер
   - [Радіо Свобода](https://radiosvoboda.org/a/news-kushner-obhovorennia-predstavnyky-ukrainy-nato-e5-i-es-povoienna-chyselnist-zsu/33918037.html) — Кушнер розповів про обговорення з представниками України, НАТО і Європи повоєнної чисельності ЗСУ
 
-### national #13 · score 0.5087 · Економіка, Війна та безпека
+### national #12 · score 0.541 · Війна та безпека, Міжнародне
+✓ Від початку повномасштабного російського вторгнення в Україну в лавах армії РФ загинули щонайменше 2648 громадян країн Центральної Азії та 23 592 уродженці цих країн, які мали російське громадянство.
+  - чутлива тема (загин); незалежних джерел: 3
+✓ Загалом ідеться про 26 240 загиблих військовослужбовців російської армії.
+  - чутлива тема (загибл); незалежних джерел: 3
+
+  - [Бабель](https://babel.ua/news/132416-bbc-na-viyni-v-ukrajini-zaginuli-ponad-2-6-tisyachi-gromadyan-krajin-centralnoji-aziji-yaki-voyuvali-na-boci-rf) — BBC: На війні проти України загинуло понад 2 тисячі громадян країн Центральної Азії, що воювали на боці РФ
+  - [Слово і Діло](https://slovoidilo.ua/2026/12/11/novyna/svit/vijni-proty-ukrayiny-zahynuly-26-tysyachi-hromadyan-krayin-centralnoyi-aziyi-bbc) — На війні проти України загинули понад 2,6 тисячі громадян країн Центральної Азії – BBC
+  - [Новинарня](https://novynarnia.com/2026/12/11/rf-verbuvala-mihrantiv-iz-tsentralnoi-azii-do-armii-zhurnalisty) — РФ вербувала мігрантів із Центральної Азії до армії: журналісти встановили масштаби їхніх втрат на війні проти України
+
+### national #13 · score 0.5085 · Економіка, Війна та безпека
 ✓ 12 грудня 2026 року в Івано-Франківську та області вимикатимуть світло.
 ✓ Графіки погодинних відключень електроенергії оприлюднило «Прикарпаттяобленерго».
 
@@ -217,7 +222,7 @@
   - [Репортер](https://report.if.ua/socium/na-prykarpatti-12-grudnya-diyatymut-grafiky-pogodynnyh-vymknen) — На Прикарпатті 12 грудня діятимуть графіки погодинних вимкнень
   - [ПІК](https://pik.net.ua/2026/12/11/na-prykarpatti-12-grudnya-prognozuyut-mokryj-snig-ta-ozheledytsyu) — На Прикарпатті 12 грудня прогнозують мокрий сніг та ожеледицю
 
-### national #14 · score 0.5056 · Міжнародне, Політика
+### national #14 · score 0.5053 · Міжнародне, Політика
 ✓ Цей черговий пакет додатково посилить антиросійські обмеження в енергетичному та фінансовому секторах, а також обмеження на поїздки громадян РФ до країн Євросоюзу, повідомляє Суспільне.
 
   - [Суспільне Новини](https://suspilne.media/1464387-posli-krain-cleniv-evrosouzu-pogodili-22-j-paket-sankcij-proti-rf) — Посли країн-членів Євросоюзу погодили 22-й пакет санкцій проти РФ
@@ -238,7 +243,7 @@
   - [Радіо Свобода](https://radiosvoboda.org/a/news-es-uzhodzhennia-22-paket-sanktsii-proty-rosii/33917978.html) — ЄС спробує узгодити 22-й пакет санкцій проти Росії, спорт досі під питанням – дипломати
   - [ZN.UA](https://zn.ua/ukr/europe/sanktsiji-na-tri-roki-vpered-jes-pohodiv-novij-paket-proti-rosiji.html) — Санкції на три роки вперед: ЄС погодив новий пакет проти Росії
 
-### national #15 · score 0.4831 · Політика, Технології та AI
+### national #15 · score 0.4829 · Політика, Технології та AI
 ✓ Уряд схвалив запуск MedTech Sandbox – експериментального проєкту з тестування медичного програмного забезпечення, цифрових технологій та рішень на основі штучного інтелекту.
 
   - [SPEKA](https://speka.ua/news/v-ukrayini-zapuskayut-medtech-sandbox-dlya-testuvannya-medicnix-innovacii-v5mqyz) — В Україні запускають MedTech Sandbox для тестування медичних інновацій
@@ -247,7 +252,7 @@
   - [Рубрика](https://rubryka.com/2026/12/11/uryad-shvalyv-zapusk-medtech-sandbox-dlya-testuvannya-tsyfrovyh-medychnyh-tehnologij-ta-rishen-na-osnovi-shi) — Уряд схвалив запуск MedTech Sandbox для тестування цифрових медичних технологій та рішень на основі ШІ
   - [SPEKA](https://speka.ua/news/derzava-yak-partner-medicnix-innovacii-yak-v-ukrayini-dopomagatimut-rozroblyati-i-testuvati-medtech-risennya-9x1oyd) — Держава як партнер медичних інновацій: як в Україні допомагатимуть розробляти й тестувати MedTech-рішення
 
-### national #16 · score 0.3801 · Культура, Міжнародне
+### national #16 · score 0.3799 · Культура, Міжнародне
 ✓ ЮНЕСКО внесла ще 52 українські культурні цінності до списку об'єктів під посиленим захистом.
 ✓ Загальна кількість зросла до 98.
 
@@ -260,7 +265,7 @@
   - [Вгору](https://vgoru.org/novini/iunesko-vnesla-sim-kulturnix-objektiv-xersonshhini-do-spisku-pamiatok-pid-posilenim-zaxistom) — ЮНЕСКО внесла сім культурних об’єктів Херсонщини до списку пам’яток під посиленим захистом
   - [Суспільне Новини](https://suspilne.media/mykolaiv/1464321-anticne-misto-olvia-na-mikolaivsini-otrimalo-posilenij-zahist-unesko) — Античне місто Ольвія на Миколаївщині отримало посилений захист ЮНЕСКО
 
-### national #17 · score 0.3421 · Суспільство
+### national #17 · score 0.3418 · Суспільство
 ✓ У Харкові викрили двох підозрюваних у крадіжках обладнання КП «ХТМ» із підвалів багатоповерхівок.
 
   - [Суспільне Новини](https://suspilne.media/kharkiv/1464350-kharkiv-kradizhky-obladnannia-ktm-pidvaly-dvoje-pidozriuvanykh) — У Харкові викрили двох чоловіків, які можуть бути причетні до крадіжок обладнання «ХТМ» у підвалах будинків
@@ -269,7 +274,7 @@
   - [Харків Times](https://times.kharkiv.ua/2026/12/11/dvoye-sprytnykiv-skoyily-shhonajmenshe-17-kradizhok-obladnannya-teploenergetykiv-u-harkovi) — Двоє «спритників» скоїли щонайменше 17 крадіжок обладнання теплоенергетиків у Харкові (фото)
   - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/u-kharkovi-zminyly-marshruty-dvokh-tramvayiv-i-pyaty-troleybusiv) — У Харкові змінили маршрути двох трамваїв і п’яти тролейбусів: як курсує транспорт
 
-### national #18 · score 0.2886 · Технології та AI
+### national #18 · score 0.2883 · Технології та AI
 ✓ В Японії померло мавпеня Панч — мережею раніше ширилося вірусне відео, де він обіймав іграшку замість мами.
   - чутлива тема (помер); незалежних джерел: 3
 
@@ -285,7 +290,7 @@
 **[ЗВУКОВИЙ ПЕРЕХІД]**
 
 ✓ А тепер — новини регіонів.
-### regional #1 · score 0.538 · Економіка, Суспільство
+### regional #1 · score 0.5377 · Економіка, Суспільство
 ✓ У суботу, 12 грудня, на Львівщині будуть діяти графіки погодинного відключення електроенергії.
 
   - [Дивись.info](https://dyvys.info/2026/12/11/yak-vymykatymut-svitlo-na-lvivshhyni-11-grudnya) — Як вимикатимуть світло на Львівщині 11 грудня (оновлено)
@@ -294,7 +299,7 @@
   - [Твоє місто](https://tvoemisto.tv/uk/news/15010-yak-vymykatymut-svitlo-u-lvovi-ta-oblasti-zavtra-hrafik-vidklyuchen) — Як вимикатимуть світло у Львові та області завтра: графік відключень
   - [Твоє місто](https://tvoemisto.tv/uk/news/14994-aktualnyy-hrafik-vidklyuchennya-svitla-na-lvivshchyni-na-sohodni) — Актуальний графік відключення світла на Львівщині на сьогодні
 
-### regional #2 · score 0.5373 · Війна та безпека, Економіка
+### regional #2 · score 0.537 · Війна та безпека, Економіка
 ✓ Через постійні ворожі обстріли та наслідки попередніх ракетно-дронових атак за розпорядженням НЕК «Укренерго» 12 грудня з 00:00 до 24:00 у Черкаській області будуть застосовані графіки погодинних відключень (ГПВ).
   - чутлива тема (обстріл, атак, ракет); незалежних джерел: 3
 
@@ -304,21 +309,21 @@
   - [ЗMI.ck.ua](https://zmi.ck.ua/oblast/grafk-vdklyuchennya-svtla-na-cherkaschin-na-12-grudnya.html) — Графік відключення світла на Черкащині на 12 грудня
   - [ЗMI.ck.ua](https://zmi.ck.ua/oblast/na-cherkaschin-prognozuyut-do-10-sm-sngu-ta-morozi-do-12-gradusv.html) — На Черкащині прогнозують до 10 см снігу та морози до 12 градусів
 
-### regional #3 · score 0.5313 · Економіка, Бізнес
+### regional #3 · score 0.5311 · Економіка, Бізнес
 ✓ На Закарпатті 12 грудня діятимуть графіки погодинних відключень електроенергії.
 
   - [Varosh](https://varosh.com.ua/noviny/hrafiky-vidkliuchennia-elektroenerhiyi-na-zakarpatti-11-hrudnia) — Графіки відключення електроенергії на Закарпатті 11 грудня
   - [PMG.ua](https://pmg.ua/life/144927-hrafik-vidkliuchen-na-12-hrudnia-koly-vymykatymut-svitlo-v-subotu) — Графік відключень на 12 грудня: коли вимикатимуть світло в суботу
   - [Суспільне Новини](https://suspilne.media/uzhhorod/1464444-na-zakarpatti-12-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii) — На Закарпатті 12 грудня застосують графіки погодинних відключень електроенергії
 
-### regional #4 · score 0.5222 · Війна та безпека, Економіка
+### regional #4 · score 0.522 · Війна та безпека, Економіка
 ✓ Обстріли знеструмили Київ і дев’ять областей.
   - чутлива тема (обстріл); незалежних джерел: 2
 
   - [Район.in.ua](https://rayon.in.ua/news/1122935-na-ranok-11-grudnia-cerez-obstrili-je-znestrumlennia-u-10-oblastiax-ukrayini) — Обстріли знеструмили Київ і дев’ять областей
   - [Слово і Діло](https://slovoidilo.ua/2026/12/11/novyna/suspilstvo/pislya-ataky-rf-znestrumleno-spozhyvachiv-stolyczi-ta-devyaty-oblastyax-sytuacziya-najhirsha) — Після атаки рф знеструмлено споживачів у столиці та дев'яти областях: де ситуація найгірша
 
-### regional #5 · score 0.5167 · Війна та безпека, Економіка
+### regional #5 · score 0.5166 · Війна та безпека, Економіка
 ⚠ Росія атакувала Київ і 12 регіонів України ракетами та дронами.
   - чутлива тема (атак, ракет); незалежних джерел: 1
 ⚠ Пошкоджені мости, житлові будинки й енергетика, є загиблі та поранені.
@@ -327,7 +332,7 @@
   - [Тексти](https://texty.org.ua/fragments/118878/rosiya-masovano-atakuvala-kyyiv-i-12-rehioniv-ye-zahybli-j-poraneni-poshkodzheni-mosty-foto) — Росія масовано атакувала Київ і 12 регіонів: є загиблі й поранені, пошкоджені мости (ФОТО)
   - [NV](https://nv.ua/ukr/kyiv/ataka-na-kijiv-10-grudnya-stolicya-pid-obstrilom-balistiki-shcho-vidomo-novini-kiyeva-50667020.html) — 16 ракет за годину. Росія атакувала балістикою Київ, Дніпро і Харків, двоє людей загинуло, у столиці влучання в Південний міст — головне
 
-### regional #6 · score 0.5129 · Війна та безпека, Економіка
+### regional #6 · score 0.5127 · Війна та безпека, Економіка
 ✓ На окупованій Луганщині близько 45 тисяч абонентів залишаються без електроенергії.
 ✓ Найскладніша ситуація — у північних районах області, де знеструмлення тривають уже кілька днів.
 
@@ -336,7 +341,7 @@
   - [Реальна газета](https://realgazeta.com.ua/do-80-miedichnikh-pratsivnikiv-brakuie-u-prifrontovikh-raionakh-okupovanoyi-lughanshchini) — До 80% медичних працівників бракує у прифронтових районах окупованої Луганщини
   - [Фарватер.Схід](https://farvatermedia.com/news/na-okupovanii-luhanshchyni-zamist-povnotsinnoho-internetu-vidkryly-dostup-lyshe-do-chotyrokh-rosiiskykh-resursiv) — На окупованій Луганщині замість повноцінного інтернету відкрили доступ лише до чотирьох російських ресурсів
 
-### regional #7 · score 0.5114 · Війна та безпека, Міжнародне
+### regional #7 · score 0.5113 · Війна та безпека, Міжнародне
 ✓ За даними проєкту DeepState, російська окупаційна армія захопила ще одне місто на Донеччині.
   - чутлива тема (захопил); незалежних джерел: 4
 
@@ -346,7 +351,7 @@
   - [Східний Варіант](https://v-variant.com.ua/rosiiani-okupuvali-bilitskie-ta-prosunulisia-bilia-shchie-odnogho-nasielienogho-punktu-na-dobropilskomu-napriamku) — Росіяни окупували Білицьке та просунулися біля ще одного населеного пункту на Добропільському напрямку
   - [Вчасно](https://vchasnoua.com/news/rosiiani-okupuvali-bilicke-i-rvutsia-do-adminkordonu-dnipropetrovshhini-a-bilia-limana-posiriuiut-feikovi-zaiavi-pro-zaxoplennia-sil) — Росіяни окупували Білицьке й рвуться до адмінкордону Дніпропетровщини, а біля Лимана поширюють фейкові заяви про захоплення сіл
 
-### regional #8 · score 0.5049 · Війна та безпека, Міжнародне
+### regional #8 · score 0.51 · Війна та безпека, Міжнародне
 ✓ Волонтери Caritas Краматорськ евакуювали із села Олександрівка на Донеччині родину з шістьма дітьми, котом, собакою та папугою.
 ✓ Сім'я подолала понад 700 км і оселилася у просторому будинку на Вінниччині.
 
@@ -357,7 +362,7 @@
   - [Новини Донбасу](https://novosti.dn.ua/news/411807-rodyna-z-troma-ditmy-z-bylbasivky-otrymala-novyj-dim-na-zakarpatti) — Родина з трьома дітьми з Билбасівки отримала новий дім на Закарпатті
   - [Вільне радіо](https://freeradio.com.ua/dytiachi-budynky-simeinoho-typu-z-donechchyny-pereikhaly-do-14-oblastei-de-zaraz-zhyvut-rodyny-ta-chy-zabezpechyly-ikh-zhytlom) — Дитячі будинки сімейного типу з Донеччини переїхали до 14 областей: де зараз живуть родини та чи забезпечили їх житлом
 
-### regional #9 · score 0.489 · Війна та безпека, Міжнародне
+### regional #9 · score 0.4887 · Війна та безпека, Міжнародне
 ✓ За даними Нацполіції, в результаті дій ворога у Сумській області 10 грудня 2026 р. зафіксовано 3 загиблих, 12 поранених, серед яких 3 дітей.
   - чутлива тема (загибл, поранен); незалежних джерел: 3
 ✓ У Краснопільській громаді внаслідок влучання ворожого дрона в автомобіль загинули жінки віком 41 та 22 роки, поранення отримали чоловіки віком 18 і 20 років.
@@ -371,7 +376,7 @@
   - [Букви](https://bukvy.org/rf-atakuvala-fpv-dronom-tsyvilne-avto-na-sumshhyni-postrazhdala-zhinka) — РФ атакувала FPV-дроном цивільне авто на Сумщині: постраждала жінка
   - [Укрінформ](https://ukrinform.ua/rubric-regions/4194414-na-sumsini-rosijskij-fpvdron-atakuvav-avtivku-tazko-poranena-zinka.html) — На Сумщині російський FPV-дрон атакував автівку, тяжко поранена жінка
 
-### regional #10 · score 0.4931 · Війна та безпека, Міжнародне
+### regional #10 · score 0.4928 · Війна та безпека, Міжнародне
 ✓ Через російські удари по Кременчуку на Полтавщині 11 грудня постраждали двоє людей.
   - чутлива тема (постражд, удар); незалежних джерел: 4
 
@@ -382,7 +387,7 @@
   - [Полтавська хвиля](https://poltavawave.com.ua/na-poltavshchini-vorogh-atakuvav-privatnii-budinok) — Ворог атакував приватний будинок на Полтавщині (оновлено)
   - [У Полтаві](https://upoltavi.com.ua/2026/12/11/u-kremenchuczi-vorozhyj-dron-vluchyv-po-promzoni) — У Кременчуці ворожий дрон влучив по будинку та промзоні. ОНОВЛЕНО
 
-### regional #11 · score 0.3205 · Війна та безпека, Міжнародне
+### regional #11 · score 0.3204 · Війна та безпека, Міжнародне
 ⚠ У п'ятницю, 11 грудня, росіяни атакували Черкащину десчятками крилатих ракет.
   - чутлива тема (атак, ракет); незалежних джерел: 1
 ⚠ Пошкоджено інфраструктуру в обласному центрі та регіоні, внаслідок обстрілу постраждав підліток.
@@ -391,7 +396,7 @@
   - [Слово і Діло](https://slovoidilo.ua/2026/12/11/novyna/suspilstvo/okupanty-zavdaly-raketno-dronovoho-udaru-po-cherkasax-ta-oblasti-poraneno-pidlitka) — Окупанти завдали ракетно-дронового удару по Черкасах та області, поранено підлітка
   - [Суспільне Новини](https://suspilne.media/cherkasy/1464237-ditina-kricala-u-cerkasah-rosijska-raketa-vlucila-u-budinki-dacnogo-sektora) — «Дитина кричала»: у Черкасах російська ракета влучила у будинки дачного сектора
 
-### regional #12 · score 0.4392 · Війна та безпека, Міжнародне
+### regional #12 · score 0.4389 · Війна та безпека, Міжнародне
 ✓ Протягом 10 грудня російські війська атакували Харків і шість населених пунктів області.
   - чутлива тема (атак); незалежних джерел: 3
 ✓ Унаслідок обстрілів пошкоджено житлові будинки, склад, автомобіль та екскаватор.
@@ -408,7 +413,7 @@
   - [Накипіло](https://nakypilo.ua/novyny/rosiiany-obstrilialy-kharkivshchynu-yaki-naslidky) — росіяни обстріляли Харківщину: які наслідки
   - [Обрії Ізюмщини](https://obrii.com.ua/izyumskij-rajon/74815-na-iziumshchyni-vnaslidok-vorozhykh-obstriliv-poshkodzheno-sklad-avtomobil-i-zhytlovyy-budynok.html) — На Ізюмщині внаслідок ворожих обстрілів пошкоджено склад, автомобіль і житловий будинок
 
-### regional #13 · score 0.4985 · Війна та безпека, Економіка
+### regional #13 · score 0.4983 · Війна та безпека, Економіка
 ✓ У Кіровоградській області за розпорядженням Укренерго 12 грудня діятиме графік погодинних відключень електрики.
 
   - [CBN](https://cbn.com.ua/news/cherez-rosiisku-ataku-poshkodzhene-pidpryiemstvo-na-kirovohradshchyni) — Через російську атаку пошкоджене підприємство на Кіровоградщині
@@ -419,15 +424,7 @@
   - [Без Купюр](https://kypur.net/policziya-kirovogradshhyny-dokumentuye-naslidky-vorozhoyi-ataky-po-kropyvnyczikomu) — Поліція Кіровоградщини документує наслідки ворожої атаки по Кропивницькому
   - [CBN](https://cbn.com.ua/news/cherez-nichnu-rosiisku-ataku-u-kropyvnytskomu-poshkodzheni-budynky-ta-avtomobili) — Через нічну російську атаку у Кропивницькому пошкоджені будинки та автомобілі
 
-### regional #14 · score 0.3475 · Війна та безпека, Міжнародне
-⚠ The post В Одесі через російську атаку постраждали п’ятеро людей: пошкоджені багатоповерхівки, адмінбудівля та авто appeared first on Море Людей .
-  - чутлива тема (постражд, атак); незалежних джерел: 1
-
-  - [Море людей](https://moreliudei.media/teksty/v-odesi-cherez-rosiisku-ataku-postrazhdaly-piatero-liudei) — В Одесі через російську атаку постраждали п’ятеро людей: пошкоджені багатоповерхівки, адмінбудівля та авто
-  - [Informer.od.ua](https://informer.od.ua/news/ryatuvalnyky-rozpovily-pro-naslidky-vechirnoyi-ataky-po-odesi) — Рятувальники розповіли про наслідки вечірньої атаки по Одесі
-  - [Інтент](https://intent.press/news/war/2026/ponad-120-riatuvalnikiv-likvidovuvali-naslidki-serii-atak-na-odesu) — Понад 120 рятувальників ліквідовували наслідки серії атак на Одесу
-
-### regional #15 · score 0.3318 · Війна та безпека, Міжнародне
+### regional #14 · score 0.3317 · Війна та безпека, Міжнародне
 ✓ Протягом доби правоохоронці зафіксували 1 335 ударів російських військових із різних видів зброї по підконтрольній частині Донецької області: йдеться як про лінію фронту, так і про житлові квартали.
   - чутлива тема (удар); незалежних джерел: 2
 ✓ Попередньо, за добу серед цивільних ніхто не загинув і не зазнав поранень.
@@ -439,7 +436,7 @@
   - [Укрінформ](https://ukrinform.ua/rubric-regions/4194403-u-maakah-na-doneccini-cerez-vlucanna-rosijskogo-drona-zgoriv-hram.html) — У Маяках на Донеччині через влучання російського дрона згорів храм
   - [Реальна газета](https://realgazeta.com.ua/dva-nasielieni-punkti-doniechchini-zaznali-udariv-okupantiv-protiaghom-dobi) — Два населені пункти Донеччини зазнали ударів окупантів протягом доби
 
-### regional #16 · score 0.2473 · Війна та безпека, Міжнародне
+### regional #15 · score 0.2471 · Війна та безпека, Міжнародне
 ⚠ 9 грудня близько 18:35 російські війська завдали удару по торговому центру в Чернігові.
   - чутлива тема (удар); незалежних джерел: 1
 ⚠ Запис Уродженка Кукович Юлія Ярина загинула внаслідок російського удару по Чернігову спершу з'явиться на Менщина .
@@ -447,7 +444,13 @@
 
   - [Менщина](https://mena.org.ua/urodzhenka-kukovych-yuliia-yaryna-zahynula-vnaslidok-rosiiskoho-udaru-po-chernihovu) — Уродженка Кукович Юлія Ярина загинула внаслідок російського удару по Чернігову
 
-### regional #17 · score 0.3 · Війна та безпека, Бізнес
+### regional #16 · score 0.2808 · Війна та безпека, Міжнародне
+⚠ The post В Одесі через російську атаку постраждали п’ятеро людей: пошкоджені багатоповерхівки, адмінбудівля та авто appeared first on Море Людей .
+  - чутлива тема (постражд, атак); незалежних джерел: 1
+
+  - [Море людей](https://moreliudei.media/teksty/v-odesi-cherez-rosiisku-ataku-postrazhdaly-piatero-liudei) — В Одесі через російську атаку постраждали п’ятеро людей: пошкоджені багатоповерхівки, адмінбудівля та авто
+
+### regional #17 · score 0.2999 · Війна та безпека, Бізнес
 ✓ Упродовж ночі та ранку 11 грудня область атакувало близько 10 російських реактивних «шахедів».
   - чутлива тема (атак); незалежних джерел: 2
 ✓ Внаслідок збиття ворожих цілей є руйнування цивільної інфраструктури, зокрема у Ковельському районі.
@@ -455,7 +458,7 @@
   - [Нове життя](https://novezittya.com.ua/blyzko-10-shakhediv-atakuvaly-volyn) — Близько 10 «Шахедів» атакували Волинь
   - [Сила правди](https://sylapravdy.com/cherez-ataku-rosiyskyh-shahediv-na-volyni-poshkodzhena-czyvilna-infrastruktura-onovlyuyetsya) — Через атаку російських «шахедів» на Волині пошкоджена цивільна інфраструктура (оновлюється)
 
-### regional #18 · score 0.3618 · Війна та безпека, Міжнародне
+### regional #18 · score 0.3615 · Війна та безпека, Міжнародне
 ⚠ На Хмельниччині станом на 4 листопада 2026 року мешканці області подали 2456 заяв на отримання виплат за пошкоджене внаслідок російських атак житло.
   - чутлива тема (атак); незалежних джерел: 1
 ⚠ Із них 2021 отримала позитивне рішення.
@@ -472,12 +475,12 @@
   - [Суспільне Новини](https://suspilne.media/rivne/1464008-rosijska-ataka-na-rivnensini-11-grudna-poskodzenij-privatnij-budinok-vinikla-pozeza) — Російська атака на Рівненщині 11 грудня: пошкоджений приватний будинок, виникла пожежа
   - [Суспільне Новини](https://suspilne.media/rivne/1464283-skinula-halata-vikno-viskocilo-ocevidci-rozpovili-pro-rosijskij-udar-po-rivnensini-10-grudna) — «Скинула халата — вікно вискочило». Очевидці розповіли про російський удар по Рівненщині 10 грудня
 
-### regional #20 · score 0.1788 · Війна та безпека, Міжнародне
+### regional #20 · score 0.1787 · Війна та безпека, Міжнародне
 ✓ У тимчасово окупованому Сімферополі відбувся брифінг «Кримської ліги дронів» та основний етап відбору на симуляторі.
 
   - [Голос Криму](https://voicecrimea.com.ua/uk/news/post/09481aeb-2889-4a41-ad69-98e82cf52f71) — Росіяни масштабують підготовку операторів дронів серед молоді в окупованому Криму: відкрито клас «На висоті!» та проведено брифінг «Кримської ліги дронів»
 
-### regional #21 · score 0.3247 · Економіка, Суспільство
+### regional #21 · score 0.3246 · Економіка, Суспільство
 ⚠ Руслан Сташкевич був на чергуванні в «Епіцентрі» у Чернівцях, коли в ніч проти 9 грудня росіяни атакували Буковину.
   - чутлива тема (атак); незалежних джерел: 1
 ✓ Чоловік намагався знеструмити будівлю та перекрити газ, однак отруївся чадним газом і потрапив до лікарні.
@@ -485,7 +488,7 @@
   - [С4](https://c4.com.ua/novyny/pracivnik-epicentru-v-chernivcyax-rozpoviv-yak-perezhiv-rosijsku-ataku-9-grudnya) — Працівник «Епіцентру» в Чернівцях розповів, як пережив російську атаку 9 грудня
 
 ✓ А тепер — Волинь.
-### local:volyn #1 · score 0.4163 · Війна та безпека
+### local:volyn #1 · score 0.4161 · Війна та безпека
 ✓ Дві камери контролю швидкості встановили у Затурцівській громаді.
 ✓ До кінця наступного тижня камери планують підключити до системи контролю.
   - чутлива тема (наступ); незалежних джерел: 2
@@ -495,7 +498,7 @@
   - [Суспільне Новини](https://suspilne.media/lutsk/1464454-na-volini-dvoh-zinok-uspitalili-z-oznakami-otruenna-cadnim-gazom) — На Волині двох жінок ушпиталили з ознаками отруєння чадним газом
   - [Волинь Оnline](https://volynonline.com/zavtra-na-volyni-diyatymut-grafiky-pogodynnogo-vidklyuchennya-elektroenergiyi-33) — Завтра на Волині діятимуть графіки погодинного відключення електроенергії
 
-### local:volyn #2 · score 0.3488 · Суспільство
+### local:volyn #2 · score 0.3486 · Суспільство
 ✓ У п'ятницю, 11 грудня, у Луцьку відбулось прощання з двома полеглими воїнами.
 ✓ В останню дорогу провели захсиників Андрія Панащука та Сергія Романчука.
 
@@ -506,7 +509,7 @@
   - [Сила правди](https://sylapravdy.com/cherez-ataku-rosiyskyh-shahediv-na-volyni-poshkodzhena-czyvilna-infrastruktura-onovlyuyetsya) — Через атаку російських «шахедів» на Волині пошкоджена цивільна інфраструктура (оновлюється)
   - [Нове життя](https://novezittya.com.ua/blyzko-10-shakhediv-atakuvaly-volyn) — Близько 10 «Шахедів» атакували Волинь
 
-### local:volyn #3 · score 0.2891 · Спорт
+### local:volyn #3 · score 0.2888 · Спорт
 ✓ Повернення професійного футболу на Волинь, розвиток дитячо-юнацького спорту та оновлення футбольної інфраструктури стали одними з ключових тем конференції Асоціації футболу Волині.
 ✓ Участь у заході взяли очільник Волинської ОВА Роман Романюк, голова обласної ради Григорій Недопад, генеральний секретар Української асоціації футболу Ігор Грищенко, представники футбольної спільноти та спортивного активу області.
 
@@ -514,13 +517,13 @@
   - [Волинь Оnline](https://volynonline.com/povernennya-velykogo-futbolu-na-volyn-vidbulasya-konferencziya-oblasnoyi-asocziacziyi-futbolu) — Повернення великого футболу на Волинь: відбулася конференція обласної Асоціації футболу
 
 ✓ Далі — новини регіону: Хмельниччина.
-### local:khmelnytskyi #1 · score 0.4116 · Економіка
+### local:khmelnytskyi #1 · score 0.4113 · Економіка
 ✓ Згідно з графіком, знеструмлення сумарно можуть тривати від 5 до 8 годин, залежно від підчерги.
 
   - [Є](https://ye.ua/syspilstvo/81419_Hmelnickoblenergo_oprilyidnilo_grafik_vidklyichen_elektroenergiyi_na_12_grudnya.html) — Хмельницькобленерго оприлюднило графік відключень електроенергії на 12 грудня
   - [Суспільне Новини](https://suspilne.media/khmelnytskiy/1464135-grafik-pogodinnih-vidklucen-svitla-12-grudna-na-hmelniccini) — Графік погодинних відключень світла 12 грудня на Хмельниччині
 
-### local:khmelnytskyi #2 · score 0.3618 · Війна та безпека, Міжнародне
+### local:khmelnytskyi #2 · score 0.3615 · Війна та безпека, Міжнародне
 ⚠ На Хмельниччині станом на 4 листопада 2026 року мешканці області подали 2456 заяв на отримання виплат за пошкоджене внаслідок російських атак житло.
   - чутлива тема (атак); незалежних джерел: 1
 ⚠ Із них 2021 отримала позитивне рішення.
@@ -530,20 +533,20 @@
   - [Є](https://ye.ua/cruminal/81410_U_Hmelnickomu_cholovik_poshkodiv_igroviy_avtomat_u_parku_Chekmana__yogo_rozshukali.html) — У Хмельницькому чоловік пошкодив ігровий автомат у парку Чекмана: його розшукали
   - [Є](https://ye.ua/syspilstvo/81416_U_Hmelnickomu_poshkodili_memorialniy_poster_zagiblogo_zahisnika_Mikoli_Tarasa.html) — У Хмельницькому пошкодили меморіальний постер загиблого захисника Миколи Тараса
 
-### local:khmelnytskyi #3 · score 0.3218 · Війна та безпека
+### local:khmelnytskyi #3 · score 0.3216 · Війна та безпека
 ✓ У музеї припускають, що постер могли помалювати підлітки.
 
   - [Є](https://ye.ua/syspilstvo/81416_U_Hmelnickomu_poshkodili_memorialniy_poster_zagiblogo_zahisnika_Mikoli_Tarasa.html) — У Хмельницькому пошкодили меморіальний постер загиблого захисника Миколи Тараса
 
 ✓ Закарпаття: головне за добу.
-### local:zakarpattia #1 · score 0.5313 · Економіка, Бізнес
+### local:zakarpattia #1 · score 0.5311 · Економіка, Бізнес
 ✓ На Закарпатті 12 грудня діятимуть графіки погодинних відключень електроенергії.
 
   - [Varosh](https://varosh.com.ua/noviny/hrafiky-vidkliuchennia-elektroenerhiyi-na-zakarpatti-11-hrudnia) — Графіки відключення електроенергії на Закарпатті 11 грудня
   - [PMG.ua](https://pmg.ua/life/144927-hrafik-vidkliuchen-na-12-hrudnia-koly-vymykatymut-svitlo-v-subotu) — Графік відключень на 12 грудня: коли вимикатимуть світло в суботу
   - [Суспільне Новини](https://suspilne.media/uzhhorod/1464444-na-zakarpatti-12-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii) — На Закарпатті 12 грудня застосують графіки погодинних відключень електроенергії
 
-### local:zakarpattia #2 · score 0.4876 · Політика, Війна та безпека
+### local:zakarpattia #2 · score 0.4874 · Політика, Війна та безпека
 ✓ Родинам 11 загиблих захисників передали державні нагороди та військові відзнаки в Ужгороді.
   - чутлива тема (загибл); незалежних джерел: 2
 ✓ Вручення приурочили до Дня Сухопутних військ України, який відзначають 12 грудня.
@@ -551,7 +554,7 @@
   - [Zaholovok.com.ua (Закарпаття. Про головне)](https://zaholovok.com.ua/v-uzhhorodi-rodynam-polehlykh-zakhysnykiv-vruchyly-derzhavni-nahorody) — В Ужгороді родинам полеглих захисників вручили державні нагороди
   - [Суспільне Новини](https://suspilne.media/uzhhorod/1464365-v-uzgorodi-rodinam-11-zagiblih-zahisnikiv-peredali-derzavni-nagorodi-ta-vidznaki) — В Ужгороді родинам 11 загиблих захисників передали державні нагороди та відзнаки
 
-### local:zakarpattia #3 · score 0.3808 · Економіка, Бізнес
+### local:zakarpattia #3 · score 0.3805 · Економіка, Бізнес
 ✓ Із 14 грудня Укрзалізниця запускає 7 нових регіональних поїздів на Закарпатті.
 ✓ Вони сполучатимуть Ужгород із Солотвином, Хустом, Королевом, а також уперше — з прикордонною залізничною станцією «Дякове».
 
