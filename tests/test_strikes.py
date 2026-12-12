@@ -132,3 +132,13 @@ def test_a_headline_about_another_place_does_not_replace_a_line():
     it = {"ids": ["s1"], "lines": ["Окупанти вдарили по Запоріжжю, загинув водій та ще одну людину поранено."],
           "sources": [{"item_id": "a", "title": "Шестеро людей травмовані: війська РФ атакували Черкащину балістикою"}]}
     assert strikes.freshen([it]) == [] and it["lines"][0].startswith("Окупанти вдарили по Запоріжжю")
+
+
+def test_freshen_keeps_a_second_strike_in_the_same_city():
+    # Lesson 12.12.2026: the 6 dead in a minibus are another strike, not an old count of the bus with 20
+    it = {"ids": ["z"], "sources": [{"title": "Через російський удар по автобусу у Запоріжжі загинули 20 людей - головне"}],
+          "lines": ["У Запоріжжі під час удару по автобусу загинули 20 людей.",
+                    "У Запоріжжі через удар по маршрутці загинули 6 людей."]}
+    strikes.freshen([it])
+    assert it["lines"][1].endswith("загинули 6 людей.")
+    assert strikes.TAIL.sub("", "Загинули 20 людей — головне") == "Загинули 20 людей"
