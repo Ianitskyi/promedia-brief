@@ -6,11 +6,11 @@
   "model": "eleven_v3",
   "voice": "TEyBWD5tAHAWqAGEv6yI",
   "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
-  "duration_sec": 78.05,
-  "asr_mean_cer": 0.038,
+  "duration_sec": 66.0,
+  "asr_mean_cer": 0.035,
   "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
-  "description": "Щоденний випуск BRIEF. Новин у випуску: 3. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
-  "script_sha256": "72621c0dfee973320e67eaa7458fe354556d3c7c9a9a6e7ff1d60fd4e2f39ded",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "02038fa3a8591b08fcb4d6ca16e6d3ea0a3b6c1111ef3d299ff2072d9325300c",
   "sonic": {
     "intro": "audio/intro.mp3",
     "outro": "audio/outro.mp3"
@@ -22,9 +22,9 @@
       "block": "intro",
       "title": null,
       "audio": "demo/2026-12-12-daily/intro.mp3",
-      "duration_sec": 9.94,
+      "duration_sec": 9.27,
       "text": [
-        "Це BRIEF. Головне за добу станом на ранок суботи дванадцятого грудня: удари по Запоріжжю, удар по Києву та теракт у центрі столиці."
+        "Це BRIEF. Головне за добу станом на ранок суботи дванадцятого грудня: удари по громадському транспорту в Запоріжжі та теракт у Києві."
       ],
       "sources": []
     },
@@ -32,23 +32,26 @@
       "id": "story-1",
       "kind": "story",
       "block": "national",
-      "title": "Удар по Запоріжжю",
+      "title": "Удари по Запоріжжю",
       "audio": "demo/2026-12-12-daily/story-1.mp3",
-      "duration_sec": 14.81,
+      "duration_sec": 16.37,
       "topics": [
         "Війна та безпека",
         "Політика"
       ],
       "regions": [
         "zaporizhzhia",
+        "dnipropetrovsk",
         "kharkiv",
+        "kherson",
         "kirovohrad",
+        "kyiv",
         "zhytomyr"
       ],
       "text": [
-        "Два удари по громадському транспорту за день: у Запоріжжі загинули 25 людей.",
-        "Ще 16 поранені, серед них дитина, повідомив Михайло Семікін.",
-        "Раніше того ж дня росіяни вдарили по маршрутці, там загинули 5 людей."
+        "Російські дрони 11 грудня двічі влучили в громадський транспорт у Запоріжжі.",
+        "Під час удару по муніципальному автобусу загинули 20 людей, 16 поранені, серед них дитина.",
+        "Через російський удар по автобусу у Запоріжжі загинули 20 людей — головне."
       ],
       "sources": [
         {
@@ -196,6 +199,10 @@
           "url": "https://pravda.com.ua/news/2026/12/11/8067349"
         },
         {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-unaslidok-ataki-rf-na-kiivshchini-zaginuli-2-lyudini-e-poraneni-v-odesi"
+        },
+        {
           "name": "NV",
           "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-avtobus-u-zaporizhzhi-zaginuli-20-lyudey-11-poraneni-sered-nih-ditina-50667308.html"
         },
@@ -206,6 +213,14 @@
         {
           "name": "Об'єктив Новини",
           "url": "https://objectiv.tv/uk/objectively/2026/12/11/tragediya-v-zaporizhzhi-raketi-po-harkovu-ta-masovanij-udar-pidsumki-11-grudnya"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1251269.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4194445-udar-po-marsrutci-v-zaporizzi-kilkist-zagiblih-zrosla-do-sesti-17-poranenih.html"
         }
       ]
     },
@@ -213,40 +228,9 @@
       "id": "story-2",
       "kind": "story",
       "block": "national",
-      "title": "Атака на Київ",
-      "audio": "demo/2026-12-12-daily/story-2.mp3",
-      "duration_sec": 18.45,
-      "topics": [
-        "Війна та безпека",
-        "Економіка"
-      ],
-      "regions": [
-        "kyiv"
-      ],
-      "text": [
-        "У ніч на 11 грудня Росія вдарила балістичними ракетами по Києву, Дніпру та Харкову.",
-        "У столиці є влучання в Південний міст.",
-        "На Київщині загинули 2 людей.",
-        "Південним мостом проходить також зелена лінія метро."
-      ],
-      "sources": [
-        {
-          "name": "Тексти",
-          "url": "https://texty.org.ua/fragments/118878/rosiya-masovano-atakuvala-kyyiv-i-12-rehioniv-ye-zahybli-j-poraneni-poshkodzheni-mosty-foto"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-10-grudnya-stolicya-pid-obstrilom-balistiki-shcho-vidomo-novini-kiyeva-50667020.html"
-        }
-      ]
-    },
-    {
-      "id": "story-3",
-      "kind": "story",
-      "block": "national",
       "title": "Теракт у Києві",
-      "audio": "demo/2026-12-12-daily/story-3.mp3",
-      "duration_sec": 14.0,
+      "audio": "demo/2026-12-12-daily/story-2.mp3",
+      "duration_sec": 16.04,
       "topics": [
         "Війна та безпека",
         "Медіа"
@@ -259,8 +243,8 @@
         "zakarpattia"
       ],
       "text": [
-        "Унаслідок вибуху автомобіля в центрі Києва 11 грудня загинули 4 людей.",
-        "Серед них бригадний генерал Сергій Сірченко, заступник командувача ОК «Північ».",
+        "Четверо військових загинули 11 грудня через вибух автомобіля в центрі Києва.",
+        "За даними джерел медіа, серед них бригадний генерал Сергій Сірченко.",
         "СБУ кваліфікувала вибух як теракт."
       ],
       "sources": [
@@ -317,6 +301,10 @@
           "url": "https://18000.com.ua/strichka-novin/pid-chas-teraktu-v-kiyevi-zaginuli-troye-vijskovix-sered-nix-zastupnik-komanduvacha-ok-pivnich"
         },
         {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/suspilstvo-u-tsentri-kieva-ymovirno-stavsya-terakt-cherez-vibukh-avtivki-e-zagibli"
+        },
+        {
           "name": "Новини Донбасу",
           "url": "https://novosti.dn.ua/news/411764-zagyblyj-pid-chas-vybuhu-v-kyyevi-general-sergij-sirchenko-voyuvav-na-doneczkomu-napryamku"
         },
@@ -345,6 +333,10 @@
           "url": "https://nv.ua/ukr/kyiv/vibuh-u-kiyevi-11-grudnya-sergiy-sirchenko-zaginuv-u-terakti-na-velikiy-zhitomirskiy-novini-kiyeva-50667158.html"
         },
         {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyskovi-novyny-ya-ne-buv-idealnim-komandirom-shcho-vidomo-pro-geroya-ukraini-sergiya-sirchenka-yakiy-zaginuv-u-terakti-v-kievi"
+        },
+        {
           "name": "ПІК",
           "url": "https://pik.net.ua/2026/12/11/unaslidok-teraktu-v-kyyevi-zagynuly-geroj-ukrayiny-z-mukachevo-ta-major-zi-lvova"
         },
@@ -364,11 +356,16 @@
       "block": "outro",
       "title": "Погода і курс",
       "audio": "demo/2026-12-12-daily/morning.mp3",
-      "duration_sec": 7.52,
+      "duration_sec": 10.99,
       "text": [
+        "О восьмій ранку в Києві — 0 градусів, невеликий сніг.",
         "Офіційний курс Нацбанку: долар — 45 гривень 25 копійок, євро — 49 гривень 16 копійок."
       ],
       "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
         {
           "name": "Національний банк України",
           "url": "https://bank.gov.ua/ua/markets/exchangerates"
