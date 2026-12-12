@@ -364,6 +364,10 @@ def same_event(line, head, gaz):
     return bool(_names(line) & _names(head))
 
 
+# «… загинули 20 людей — головне», «…: що відомо», «— фото»: a headline's tail is not part of the news
+TAIL = re.compile(r"\s*[:—–-]\s*(що відомо|що треба знати|деталі|подробиці|головне|фото|відео|онлайн)(\s+.*)?$", re.I)
+
+
 def freshen(items):
     """A story's first paragraph is sometimes older than its own headline (17.11.2026: «наразі відомо
     про 31 загиблого» under the headline «кількість загиблих зросла до 72»). A sentence whose count of
@@ -382,10 +386,16 @@ def freshen(items):
         for line in it["lines"]:
             figs = _figures(line)
             for kind, value in figs.items():
-                fresher = [(h, f[kind]) for h, f in heads if f.get(kind, 0) > value and same_event(line, h, gaz)]
+                # Lesson 12.12.2026: «6 загиблих у маршрутці» was replaced by the headline «20 загиблих в
+                # автобусі» — a second strike in the same city, not an older count. If another line of the
+                # story already gives the headline's figure, the lower figure is about another event.
+                told = [_figures(o).get(kind, 0) for o in it["lines"] if o is not line]
+                fresher = [(h, f[kind]) for h, f in heads if f.get(kind, 0) > value and f[kind] not in told
+                           and same_event(line, h, gaz)]
                 if fresher:
                     head = max(fresher, key=lambda x: x[1])[0]
-                    head = re.sub(r"\s+-\s+", " — ", head).rstrip(" .") + "."
+                    head = re.sub(r"\s+-\s+", " — ", head).rstrip(" .")
+                    head = TAIL.sub("", head).rstrip(" .") + "."
                     log.append({"story": it["ids"], "old": line, "new": head})
                     line = None if head in lines or head in it["lines"] else head
                     break
