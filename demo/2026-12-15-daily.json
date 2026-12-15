@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-15",
+  "variant": "daily",
+  "audio": "demo/2026-12-15-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 61.51,
+  "asr_mean_cer": 0.057,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "f96a02a2c8ab1995148bfa1c36d776c470d81ef6a4c13d39340ca22024a2e554",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-15-daily/intro.mp3",
+      "duration_sec": 4.92,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок вівторка п'ятнадцятого грудня."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-15-daily/story-1.mp3",
+      "duration_sec": 25.9,
+      "topics": [
+        "Війна та безпека",
+        "Економіка",
+        "Політика",
+        "Міжнародне",
+        "Суспільство"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "kyiv",
+        "sumy",
+        "zaporizhzhia",
+        "cherkasy"
+      ],
+      "text": [
+        "Унаслідок російських ударів за добу в Україні загинули щонайменше 2 людини, ще щонайменше 20 людей поранено.",
+        "Найбільше постраждалих на Дніпропетровщині та Запоріжжі.",
+        "Жінка загинула внаслідок російського удару по приміській електричці в Дніпрі 14 грудня.",
+        "Прем'єр Британії Енді Бернем на саміті G20 закликав Путіна негайно припинити війну.",
+        "На Сумщині російський дрон влучив у будинок у Річківській громаді."
+      ],
+      "sources": [
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4194904-vijska-rf-atakuvali-transportnu-infrastrukturu-dnipra-e-zagiblij.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1465041-rf-atakuvala-primisku-elektricku-na-dnipropetrovsini-odna-ludina-zaginula-dvoe-poraneni"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132467-rf-atakuvala-ukrajinu-123-dronami-pid-udarom-bula-primiska-elektrichka-na-dnipropetrovshchini-ye-zagibla-ta-poraneni"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1251580.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/14/rosiia-atakuvala-prymisku-elektrychku-na-dnipropetrovshchyni-zahynula"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/275960-ne-vidiyshla-vid-vahona-pid-chas-ataky-vid-rosiyskoho-udaru-po-elektrychtsi-na-dnipropetrovshchyni-zahynula-pasazyrka"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/14/rosiiany-vdaryly-po-prymiskiy-elektrychtsi-u-dnipri-zahynula-zhinka"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vorog-atakuvav-prymiskyj-poyizd-u-dnipri-odna-zhinka-zagynula-shhe-dvi-poraneni-i575820"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/14/atakuvaly-prymisku-elektrychku"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/rf-atakuvala-elektrychku-na-na-dnipropetrovshhyni-ye-zagybla-ta-poraneni"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiyani-atakuvali-elektrichku-na-dnipropetrovshchini-sered-pasazhiriv-ye-zagibla-i-poraneni-50667750.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/14/8067627"
+        },
+        {
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/udar-po-elektrovozu-v-dnipri-14-hrudnia"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/14/novyna/suspilstvo/rosiyany-vdaryly-po-elektrychczi-dnipropetrovshhyni-ye-zahybla-ta-poraneni"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/327798-ataky-elektrychku-dnipropetrovshchyni-zahynula-pasazhyrka-yaka-vstyhla"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/okupanti-atakuvali-primisku-elektrichku-v-dnipropetrovskij-oblasti-je-zahibla-ta-poraneni.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1251646.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1123325-vorog-atakuvav-primiskii-poyizd-na-dnipropetrovshhini-je-zagibla-ta-poraneni"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/14/ne-vstigla-vidijti-zhinka-zaginula-cherez-udar-po-poyizdu-u-dniprovskij-oblasti"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/okupanti-zavdali-udaru-po-primiskii-ieliektrichtsi-na-dnipropietrovshchini-zaghinula-zhinka-ie-postrazhdali"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1465198-strilanina-u-kamanskomu-rajoni-vnaslidok-akoi-zaginuli-vijskovij-i-policejski-so-rozpovidaut-miscevi"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252118.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/14/rosiyskyy-fpv-dron-ubyv-vchytelku-pid-chas-onlayn-uroku-na-dnipropetrovshchyni"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/14/788275_politsiya_rozshukuie_cholovika.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/14/novyna/suspilstvo/dnipropetrovshhyni-pidozryuvanyj-vidkryv-vohon-bik-pravooxoroncziv-vtik-ye-zhertvy"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465028-premer-velikoi-britanii-bernem-poobicav-publicno-zasuditi-putina-na-samiti-g20"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/endi-bernem-rozpoviv-shcho-skazhe-volodimiru-putinu-pro-ukrajinu-pid-chas-samitu-g20-u-mayami-50667736.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/usa/tramp-khoche-shanoblivoho-stavlennja-do-putina-pid-chas-joho-vistupu-na-samiti-g20.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/14/788389_samiti_g20_premier_britaniyi.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/prem-yer-brytaniyi-bernem-pidtverdyv-pidtrymku-ukrayiny-i-zaklykav-putyna-zavershyty-vijnu-i575899"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4195250-bernem-nazvav-reguluvanna-si-prioritetom-golovuvanna-britanii-u-g20.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4195178-britania-ne-pragne-eskalacii-z-rf-cerez-jmovirnu-kiberataku-na-energetiku-ale-risuce-vidreague-bernem.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/WORLD/poklasti-kraj-ubivstvam-uzhe-zaraz-mozhe-lishe-odna-ljudina-bernem-na-g20-zvernuvsja-do-putina.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/polityka/nixto-ne-vyhraye-cyu-vijnu-bernem-zaklykav-putina-nehajno-prypynyty-ahresiyu-proty-ukrayini"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/14/8067736"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/putin-yakyj-obnulyv-vlasni-prezydentski-stroky-vymagaye-pidtverdyty-legitymnist-kerivnytstva-i575893"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465431-putin-vistupiv-na-samiti-g20-u-maami-pro-so-govoriv"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/14/putin-na-samiti-g20-zayavyv-shho-gotovyj-do-myrnoyi-ugody-z-ukrayinoyu-ale-vysunuv-umovy-kyyevu"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/412155-putin-vysunuv-chergovi-umovy-dlya-ukladennya-myrnoyi-ugody-z-ukrayinoyu"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4195237-merc-na-g20-zvernuvsa-do-lavrova-skilki-se-rosijskih-soldativ-vi-hocete-prinesti-v-zertvu.html"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15103-naperedodni-samitu-g20-u-ssha-nahadaly-pro-deportovanykh-rosiyeyu-ukrayinskykh-ditey"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465345-u-maami-rozpocavsa-samit-g20-bez-zelenskogo-ta-z-rosianami"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195234-vnaslidok-vorozogo-udaru-po-zitlovomu-budinku-na-sumsini-zaginuv-colovik-tazko-poranena-ditina.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/sumy/1465492-na-sumsini-vnaslidok-vlucanna-bezpilotnika-v-budinok-zaginuv-colovik-jogo-12-ricna-donka-u-vazkomu-stani"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/15/788446_sumschini_vnaslidok_vluchannya.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067776"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-bpla-na-sumshchini-bezpilotnik-pociliv-u-dim-zaginuv-cholovik-poraneno-ditinu-50668085.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/suspilstvo/okupanty-vdaryly-po-zhytlovomu-budynku-sumshhyni-ye-zhertva-ta-vazhkoporanena-dytyna"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252141.html"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-u-zaporizhzhi-vnaslidok-atak-rf-9-postrazhdalikh-na-sumshchini-zaginuv-cholovik-u-likarni-yogo-donka"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/na-sumshhyni-cherez-rosijski-obstrily-zagynuv-cholovik"
+        },
+        {
+          "name": "ПАНОРАМА",
+          "url": "https://rama.com.ua/dvoie-zagiblih-shhe-p-jatero-poranenih-pislja-atak-na-sumshhini"
+        },
+        {
+          "name": "ПАНОРАМА",
+          "url": "https://rama.com.ua/maksim-karabelskij-z-sumshhini-zaginuv-pid-pokrovskom"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067774"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/rosijani-vdarili-po-zaporizhzhju-kabami-poshkodzheno-budinki-sered-devjatokh-postrazhdalikh-je-ditina.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252137.html"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/15/411179_rf-atakuvala-dva-rajony-zaporizhzhya-postrazhdala-dytyna-foto"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/unaslidok-atak-rf-na-zaporizhzhya-ta-rajon-poraneni-13-osib-sered-nyh-dytyna"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195271-rosiani-za-dobu-zavdali-698-udariv-po-zaporizkij-oblasti-13-poranenih.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vidklyuchennya-svitla-u-zaporizhzhi-grafik-na-vivtorok-15-grudnya"
+        },
+        {
+          "name": "Бердянськ 24 (Brd24)",
+          "url": "https://brd24.com/news/balytskyy-zaklykav-meshkantsiv-tot-zaporizkoi-oblasti-zapastysia-vodoiu-ta-likamy.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4194901-v-umani-cerez-rosijsku-ataku-poskodzeni-ponad-10-budinkiv-i-lep-dvoe-postrazdalih.html"
+        },
+        {
+          "name": "ЗMI.ck.ua",
+          "url": "https://zmi.ck.ua/oblast/na-cherkaschin-cherez-rosysk-ataki-poshkodjeno-budinki-ta-ob-kti-nfrastrukturi-dvo-lyudey-u-lkarn.html"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/ataka-na-uman-shho-vidomo-pro-rujnuvannya-ta-travmovanogo-foto"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252118.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/cherkasy/1464783-na-cerkasini-vnaslidok-ataki-rf-dvoe-ludej-potrapili-do-likarni"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/ataki-rf-na-cherkasku-oblast-zrujnovano-zhitlovij-budinok-v-ova-pokazali-foto-naslidkiv.html"
+        }
+      ],
+      "digest": {
+        "killed": 2,
+        "injured": 20,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4194904-vijska-rf-atakuvali-transportnu-infrastrukturu-dnipra-e-zagiblij.html"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "поранені",
+            "n": 4,
+            "source": "Громадське радіо",
+            "url": "https://hromadske.radio/news/2026/12/14/rosiiany-vdaryly-po-prymiskiy-elektrychtsi-u-dnipri-zahynula-zhinka"
+          },
+          {
+            "place": "на Сумщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4195234-vnaslidok-vorozogo-udaru-po-zitlovomu-budinku-na-sumsini-zaginuv-colovik-tazko-poranena-ditina.html"
+          },
+          {
+            "place": "на Сумщині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4195234-vnaslidok-vorozogo-udaru-po-zitlovomu-budinku-na-sumsini-zaginuv-colovik-tazko-poranena-ditina.html"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 13,
+            "source": "Букви",
+            "url": "https://bukvy.org/unaslidok-atak-rf-na-zaporizhzhya-ta-rajon-poraneni-13-osib-sered-nyh-dytyna"
+          },
+          {
+            "place": "на Черкащині",
+            "kind": "поранені",
+            "n": 2,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4194901-v-umani-cerez-rosijsku-ataku-poskodzeni-ponad-10-budinkiv-i-lep-dvoe-postrazdalih.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Безоплатний проїзд",
+      "audio": "demo/2026-12-15-daily/story-2.mp3",
+      "duration_sec": 6.26,
+      "topics": [
+        "Політика",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Уряд затвердив безоплатний проїзд у громадському транспорті 29 міст."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/14/8067752"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252115.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/rehiony/275993-u-kyyevi-bezoplatnyy-proyizd-zaprovadiat-iz-zatrymkoiu-cherez-protsedurni-pytannia-koretskyy"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/14/novyna/suspilstvo/bezoplatnyj-proyizd-kyyevi-zapracyuye-najblyzhchymy-dnyamy-koreczkyj"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/zapratsyuye-najblyzhchymy-dnyamy-u-kyyevi-zaprovadyat-bezoplatnyj-proyizd-koretskyj"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/suspilstvo-kiiv-vidmovivsya-zaprovadzhuvati-bezplatniy-proizd-u-komunalnomu-transporti"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252131.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/14/8067766"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/14/uriad-pohodyv-bezoplatnyy-proizd-u-hromadskomu-transporti"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1465485-bezoplatnij-proizd-u-kievi-mozut-zaprovaditi-z-18-grudna-zelenskij"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/14/novyna/suspilstvo/prezydent-sprohnozuvav-koly-same-kyyevi-mozhe-zapracyuvaty-bezoplatnyj-proyizd"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252143.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/u-kyievi-ne-zaprovadiat-bezoplatnyj-proizd-iz-15-hrudnia-kmda"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/suspilstvo/kyyevi-zatrymannya-vodiya-cherez-porushennya-pdr-prolunaly-postrily-vidomo"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/kryminal-u-politsii-poyasnili-postrili-na-oboloni-v-kievi-lunali-pid-chas-zatrimannya-porushnika-pdr"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-15-daily/morning.mp3",
+      "duration_sec": 11.56,
+      "text": [
+        "О восьмій ранку в Києві — мінус 4 градуси, мінлива хмарність.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 34 копійки, євро — 48 гривень 78 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-15-daily/outro.mp3",
+      "duration_sec": 6.68,
+      "text": [
+        "Це був BRIEF станом на ранок вівторка п'ятнадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
