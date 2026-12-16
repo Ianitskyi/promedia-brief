@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-16",
+  "variant": "daily",
+  "audio": "demo/2026-12-16-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 72.48,
+  "asr_mean_cer": 0.024,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "161c6b70945debd012740ca1ff922e9249a1096200515ccf5f83e7b6e749f43e",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-16-daily/intro.mp3",
+      "duration_sec": 13.56,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок середи шістнадцятого грудня: наслідки російської атаки на Київ, перший етап великого обміну полоненими та заява Зеленського про готовність піти з посади."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-16-daily/story-1.mp3",
+      "duration_sec": 24.85,
+      "topics": [
+        "Війна та безпека",
+        "Суспільство",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kyiv",
+        "zaporizhzhia",
+        "kirovohrad",
+        "kharkiv"
+      ],
+      "text": [
+        "Унаслідок російських ударів за добу в Україні загинули щонайменше 10 людей, ще щонайменше 43 людини поранено.",
+        "Найбільше постраждалих у Києві та області та на Запоріжжі.",
+        "7 людей загинули в Києві внаслідок російської атаки балістичними ракетами 15 грудня.",
+        "Володимир Зеленський в інтерв'ю агентству Reuters заявив, що готовий піти з посади і не брати участі у виборах, якщо Росія припинить війну."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252779.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-zahybli-postrazhdali/33920543.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252782.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252790.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/suspilstvo/kyyevi-ta-zaporizhzhi-zrosla-kilkist-postrazhdalyx-vnaslidok-atak-rf-sered-nyx-dity"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/16/8067969"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/udar-po-kiyevu-kilkist-postrazhdalih-vnaslidok-ataki-rf-zrosla-do-20-sered-nih-ye-diti-50668422.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-postrazhdali/33921784.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/16/novyna/suspilstvo/kilkist-poranenyx-vnaslidok-raketnoyi-ataky-kyyiv-syahnula-20-osib"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/16/ataka-na-kyyiv-kilkist-zagyblyh-zrosla-do-semy"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252821.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067939"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-po-kiyevu-ta-dnipru-zelenskiy-vidreaguvav-na-rosiyski-balistichni-udari-50668407.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/polshcha-peredala-ukrajini-tri-vantazhivki-z-heneratorami-ta-zarjadnimi-stantsijami.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276060-zelenskyy-zaiavyv-shcho-hotovyy-pity-z-posady-ta-ne-braty-uchasti-u-vyborakh-iakshcho-rosiia-prypynyt-viynu-reuters"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252786.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4195674-zelenskij-zaaviv-pro-gotovnist-vidmovitisa-vid-ucasti-v-prezidentskih-viborah-akso-putin-pripinit-vijnu.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/zelenskyj-zayavyv-shho-gotovyj-pity-z-posady-yakshho-rf-prypynyt-vijnu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-vybory-vidstavka/33920551.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/327944-zelenskyi-zaiavyv-hotovyi-vidmovytysia-uchasti-vyborakh-yakshcho"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/zelenskiy-gotoviy-piti-u-vidstavku-zayava-pro-umovi-miru-z-rosiyeyu-50668406.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/16/8067951"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/16/novyna/polityka/zelenskyj-zayavyv-pro-hotovnist-pity-vidstavku-ta-ne-braty-uchast-vyborax-ye-umova"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4195689-tramp-vidreaguvav-na-slova-zelenskogo-pro-gotovnist-piti-z-posadi-akso-putin-pripinit-vijnu.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465998-cerez-obstril-kieva-zaginuli-7-ludej-zelenskij-gotovij-piti-z-posadi-za-umovi-pripinenna-vijni-novini-ranku-16-grudna"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067939"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252818.html"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15179-tramp-zaklykav-ukrayinu-ta-rosiyu-shukaty-rishennya-za-prykladom-virmeniyi-y-azerbaydzhanu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kropyvnytskiy/1465992-u-kropivnickomu-bulo-cuti-vibuh-nickna-ataka"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195694-ataka-na-kropivnickij-poskodzenij-promislovij-obekt-u-zitlovomu-budinku-pozeza.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252812.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/16/788703_rosiyani_atakuvali_kropivnitskiy.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-kropivnickiy-poshkodzheno-promisloviy-ob-yekt-i-zhitloviy-budinok-50668418.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kropyvnytskyy-naslidky/33921780.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kropyvnytskyy-ataka-rf-zahybli/33921794.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252825.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195713-rosiani-vnoci-atakuvali-budinok-u-kropivnickomu-dvoe-zagiblih.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vid-vorozhoyi-ataky-na-zaporizhzhya-zagynula-25-richna-divchyna-shhe-8-lyudej-distaly-poranen-i575983"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/15/rosiyski-viyska-vdaryly-po-bahatopoverkhivtsi-v-zaporizhzhi-odna-liudyna-zahynula"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/15/rosijska-ataka-na-zaporizhzhya-ta-harkiv-zagynula-zhinka-ye-poraneni-sered-nyh-dytyna"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/15/u-zaporizhzhi-vnaslidok-vorozhoyi-ataky-zagynula-25-richna-divchyna-shhe-vosmero-lyudej-otrymaly-travmy"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/bezpeka/udar-rf-po-zaporizhzhyu-vidomo-pro-odnu-zahyblu-kilkist-poranenyx-zrosla"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/15/788605_rosiyani_obstrilyali.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195650-udar-rf-po-zaporizzu-odna-ludina-zaginula-kilkist-poranenih-zrosla-do-14.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252784.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195708-na-zaporizzi-do-23-zrosla-kilkist-poranenih-cerez-rosijski-ataki-odna-ludina-zaginula.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1466001-armia-rf-zavdala-bilse-600-udariv-po-zaporizkij-oblasti-uprodovz-dobi-1-zagiblij-23-poranenih-sered-nih-dvoe-ditej"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1465902-z-selisa-kusugum-zaporizkoi-oblasti-ogolosili-obovazkovu-evakuaciu-naselenna"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252794.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252821.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-15-grudnya-poshkodzheno-zhitloviy-budinok-poraneno-4-lyudey-50668303.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/u-zaporizhzhi-cherez-udary-rf-zagynula-zhinka-ye-poraneni-ta-poshkodzhennya-foto-video"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1465815-rosiani-masovano-vdarili-po-zaporizzu-15-grudna-naslidki-ataki-u-voznesenivskomu-rajoni"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252823.html"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/16/411376_rosiyany-atakuvaly-oleksandrivskyj-rajon-zaporizhzhya-16-grudnya-podrobyczi"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vorog-vdaryv-po-zaporizhzhyu-kabamy-devyat-poranenyh-poshkodzheni-budynky-ta-shkola-foto-video"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/zaporizkyj-front-u-ponedilok-oboronczi-vidbyly-shist-rosijskyh-atak"
+        }
+      ],
+      "digest": {
+        "killed": 10,
+        "injured": 43,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "у Києві та області",
+            "kind": "загиблі",
+            "n": 7,
+            "source": "Радіо Свобода",
+            "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-zahybli-postrazhdali/33920543.html"
+          },
+          {
+            "place": "у Києві та області",
+            "kind": "поранені",
+            "n": 20,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/12/16/novyna/suspilstvo/kilkist-poranenyx-vnaslidok-raketnoyi-ataky-kyyiv-syahnula-20-osib"
+          },
+          {
+            "place": "на Кіровоградщині",
+            "kind": "загиблі",
+            "n": 2,
+            "source": "Радіо Свобода",
+            "url": "https://radiosvoboda.org/a/news-kropyvnytskyy-ataka-rf-zahybli/33921794.html"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "ОстроВ",
+            "url": "https://ostro.org/news/vid-vorozhoyi-ataky-na-zaporizhzhya-zagynula-25-richna-divchyna-shhe-8-lyudej-distaly-poranen-i575983"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 23,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4195708-na-zaporizzi-do-23-zrosla-kilkist-poranenih-cerez-rosijski-ataki-odna-ludina-zaginula.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Обмін полоненими",
+      "audio": "demo/2026-12-16-daily/story-2.mp3",
+      "duration_sec": 9.31,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "donetsk",
+        "chernivtsi",
+        "kharkiv",
+        "kherson",
+        "kyiv",
+        "luhansk",
+        "poltava",
+        "sumy",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "Україна повернула з російського полону 500 військових у першому етапі великого обміну 15 грудня."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/vidbuvsya-pershij-etap-novogo-obminu-do-ukrayini-povernuli-500-vijskovih"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067887"
+        },
+        {
+          "name": "20 хвилин. Вінниця",
+          "url": "https://vn.20minut.ua/Podii/vitaemo-vdoma-ukrayina-povertae-z-rosiyskogo-polonu-500-zahisnikiv-12015441.html"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/pid-chas-obminu-vdalosya-povernuti-500-ukrayinskix-vijskovix"
+        },
+        {
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/z-rosijskogo-polonu-povernuli-500-zaxisnikiv"
+        },
+        {
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/500-nashih-geroyiv-povertayutsya-dodomu-vidbuvsya-pershiy-etap-velikog-12015442.html"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/ukraina-povernula-z-rosiyskoho-polonu-500-viyskovykh-pid-chas-pershoho-etapu-velykoho-obminu"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/ukraina-povernula-z-rosiiskoho-polonu-500-viiskovykh-sered-nykh-oborontsi-kharkivshchyny"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/ukrajina-povernula-z-polonu-500-ljudej-sered-nih-je-vijskovi-jaki-zahischali-hersonschinu"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/obmin-polonenymy-v-ukrayinu-15-grudnya-povertayutsya-500-zahysnykiv-i575973"
+        },
+        {
+          "name": "Галка",
+          "url": "https://galka.if.ua/z-rosiyskoho-polonu-povernulysia-500-ukrainskykh-zakhysnykiv-sered-nykh-vazhkoporaneni-shcho-buly-v-nevoli-z-2022-roku-foto"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/ukrayina-povernula-z-rosijskogo-polonu-500-vijskovyh-pid-chas-pershogo-etapu-velykogo-obminu"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/15/ukraina-povernula-z-rosijskoho-polonu-500-zakhysnykiv-vidbuvsia-pershyj-etap-velykoho-obminu"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1123829-ukrayina-povernula-500-viiskovix-iz-polonu-sered-nix-vazkoporaneni"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/412342-ukrayina-ta-rf-provely-pershyj-etap-najmasshtabnishogo-obminu-polonenymy-bilshist-zvilnenyh-brala-uchast-u-boyah-na-donechchyni"
+        },
+        {
+          "name": "ЗMI.ck.ua",
+          "url": "https://zmi.ck.ua/oblast/dodomu-z-polonu-povernuvsya-jitel-umanskogo-rayonu.html"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/15/dvadczyat-zahysnykiv-iz-poltavshhyny-povertayutsya-dodomu"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/15/pershyj-etap-velykogo-obminu-polonenymy-sbu-pokazala-eksklyuzyvni-foto-ta-video"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-16-daily/morning.mp3",
+      "duration_sec": 11.14,
+      "text": [
+        "О восьмій ранку в Києві — мінус 4 градуси, хмарно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 33 копійки, євро — 48 гривень 67 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-16-daily/outro.mp3",
+      "duration_sec": 7.41,
+      "text": [
+        "Це був BRIEF станом на ранок середи шістнадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}

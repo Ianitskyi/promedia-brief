@@ -1,0 +1,1241 @@
+{
+  "date": "2026-12-16",
+  "kind": "spoken",
+  "made_at": "2026-12-16T06:01:34+00:00",
+  "approved_sha256": "841c72baa08d00c8f769591904fe3acf04e685bed3898a73f6a87b7d8b6b00ec",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок середи шістнадцятого грудня: наслідки російської атаки на Київ, перший етап великого обміну полоненими та заява Зеленського про готовність піти з посади."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "Унаслідок російських ударів за добу в Україні загинули щонайменше 10 людей, ще щонайменше 43 людини поранено."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "Найбільше постраждалих у Києві та області та на Запоріжжі."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "7 людей загинули в Києві внаслідок російської атаки балістичними ракетами 15 грудня."
+        },
+        {
+          "id": "story-1-s4",
+          "kind": "story",
+          "text": "Володимир Зеленський в інтерв'ю агентству Reuters заявив, що готовий піти з посади і не брати участі у виборах, якщо Росія припинить війну."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "8488678ab90b850a",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252779.html",
+          "title": "Кількість постраждалих у Києві зросла до 7, п'ятьох госпіталізували – Кличко",
+          "published_at": "2026-12-15T20:59:12+00:00"
+        },
+        {
+          "item_id": "e561ff9770a58126",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-zahybli-postrazhdali/33920543.html",
+          "title": "Атака РФ на Київ: кількість загиблих зросла до семи людей, серед поранених є діти",
+          "published_at": "2026-12-15T21:05:49+00:00"
+        },
+        {
+          "item_id": "7f5d7912e9524f1c",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252782.html",
+          "title": "Кількість загиблих у Києві зросла до 7, постраждали 10 мешканців столиці, серед них 4 дітей – Кличко",
+          "published_at": "2026-12-15T21:09:50+00:00"
+        },
+        {
+          "item_id": "9a561fce1bb8a3e0",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252790.html",
+          "title": "Кількість постраждалих у Києві зросла до 12, дев'ятеро в стаціонарах, серед них 3 дітей – Кличко",
+          "published_at": "2026-12-15T21:29:44+00:00"
+        },
+        {
+          "item_id": "5419682392725325",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/suspilstvo/kyyevi-ta-zaporizhzhi-zrosla-kilkist-postrazhdalyx-vnaslidok-atak-rf-sered-nyx-dity",
+          "title": "У Києві та Запоріжжі зросла кількість постраждалих внаслідок атак рф, серед них – діти",
+          "published_at": "2026-12-15T21:58:35+00:00"
+        },
+        {
+          "item_id": "5bdee5c1c4f3a83b",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/16/8067969",
+          "title": "Російський удар балістикою по Києву: кількість потерпілих зросла до 20, серед яких 4 дитини",
+          "published_at": "2026-12-16T04:14:00+00:00"
+        },
+        {
+          "item_id": "6b1089ffe78854d6",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/udar-po-kiyevu-kilkist-postrazhdalih-vnaslidok-ataki-rf-zrosla-do-20-sered-nih-ye-diti-50668422.html",
+          "title": "Кількість постраждалих унаслідок вечірньої атаки на Київ зросла до 20 — КМВА",
+          "published_at": "2026-12-16T04:42:00+00:00"
+        },
+        {
+          "item_id": "ee58518ec0f7be41",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-postrazhdali/33921784.html",
+          "title": "Удар балістикою по Києву: кількість постраждалих зросла до 20 людей",
+          "published_at": "2026-12-16T04:42:50+00:00"
+        },
+        {
+          "item_id": "90ee917d0204dd6e",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/16/novyna/suspilstvo/kilkist-poranenyx-vnaslidok-raketnoyi-ataky-kyyiv-syahnula-20-osib",
+          "title": "Кількість поранених внаслідок ракетної атаки на Київ сягнула 20 осіб",
+          "published_at": "2026-12-16T04:52:46+00:00"
+        },
+        {
+          "item_id": "7cdd4e51ad48d17f",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/16/ataka-na-kyyiv-kilkist-zagyblyh-zrosla-do-semy",
+          "title": "Атака на Київ: кількість загиблих зросла до семи",
+          "published_at": "2026-12-16T05:00:00+00:00"
+        },
+        {
+          "item_id": "73851752c4fe4e1b",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252821.html",
+          "title": "Кількість постраждалих у Києві внаслідок вчорашньої атаки зросла до 20, серед них 4 дітей",
+          "published_at": "2026-12-16T05:42:32+00:00"
+        },
+        {
+          "item_id": "3f7af6ff2a23745f",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067939",
+          "title": "Росіяни атакували Київ балістикою: 7 людей загинули і 12 постраждали",
+          "published_at": "2026-12-15T20:46:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "2c831d092edaac84",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-po-kiyevu-ta-dnipru-zelenskiy-vidreaguvav-na-rosiyski-balistichni-udari-50668407.html",
+          "title": "Зеленський про удари по Києву та Дніпру: росіяни стараються зробити все, щоб мир не став ближчим",
+          "published_at": "2026-12-15T21:40:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7270412d8bf6b6d3",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/polshcha-peredala-ukrajini-tri-vantazhivki-z-heneratorami-ta-zarjadnimi-stantsijami.html",
+          "title": "Польща передала Україні три вантажівки з генераторами та зарядними станціями",
+          "published_at": "2026-12-15T23:15:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "db721fbe57d82e2a",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276060-zelenskyy-zaiavyv-shcho-hotovyy-pity-z-posady-ta-ne-braty-uchasti-u-vyborakh-iakshcho-rosiia-prypynyt-viynu-reuters",
+          "title": "Зеленський заявив, що готовий піти з посади та не брати участі у виборах, якщо росія припинить війну. Трамп каже, що «він має це зробити» (ДОПОВНЕНО)",
+          "published_at": "2026-12-15T21:17:00+00:00"
+        },
+        {
+          "item_id": "65f734a0b304ef8d",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252786.html",
+          "title": "Зеленський заявив про готовність залишити посаду та не брати участь у виборах, якщо РФ зупинить війну – ЗМІ",
+          "published_at": "2026-12-15T21:19:41+00:00"
+        },
+        {
+          "item_id": "7491bb1af87f7e43",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4195674-zelenskij-zaaviv-pro-gotovnist-vidmovitisa-vid-ucasti-v-prezidentskih-viborah-akso-putin-pripinit-vijnu.html",
+          "title": "Зеленський заявив про готовність відмовитися від участі в президентських виборах, якщо Путін припинить війну",
+          "published_at": "2026-12-15T21:24:00+00:00"
+        },
+        {
+          "item_id": "fa49b836a6b71eef",
+          "name": "Букви",
+          "url": "https://bukvy.org/zelenskyj-zayavyv-shho-gotovyj-pity-z-posady-yakshho-rf-prypynyt-vijnu",
+          "title": "Зеленський заявив, що готовий піти з посади, якщо РФ припинить війну",
+          "published_at": "2026-12-15T21:24:30+00:00"
+        },
+        {
+          "item_id": "7e871c42060e1ae1",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu",
+          "title": "Зеленський готовий не балотуватися на майбутніх виборах, якщо Росія погодиться припинити війну",
+          "published_at": "2026-12-15T21:30:14+00:00"
+        },
+        {
+          "item_id": "c3088fb043a7d0a5",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-vybory-vidstavka/33920551.html",
+          "title": "Зеленський заявив про готовність піти у відставку, якщо Росія припинить війну",
+          "published_at": "2026-12-15T21:36:14+00:00"
+        },
+        {
+          "item_id": "01203d8a4b4da72f",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/327944-zelenskyi-zaiavyv-hotovyi-vidmovytysia-uchasti-vyborakh-yakshcho",
+          "title": "Зеленський заявив, що готовий відмовитися від президентства, якщо Росія припинить війну",
+          "published_at": "2026-12-15T21:53:46+00:00"
+        },
+        {
+          "item_id": "41683f5d7372bdfd",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/zelenskiy-gotoviy-piti-u-vidstavku-zayava-pro-umovi-miru-z-rosiyeyu-50668406.html",
+          "title": "Зеленський заявив, що готовий піти у відставку, якщо Росія зупинить війну",
+          "published_at": "2026-12-15T21:57:00+00:00"
+        },
+        {
+          "item_id": "9b08494c2802e7ab",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/16/8067951",
+          "title": "Зеленський заявив, що готовий піти у відставку заради припинення війни",
+          "published_at": "2026-12-15T22:24:00+00:00"
+        },
+        {
+          "item_id": "729ec2a6dde37985",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html",
+          "title": "Зеленський готовий залишити посаду та більше не балотуватися, якщо Росія припинить війну",
+          "published_at": "2026-12-15T22:24:47+00:00"
+        },
+        {
+          "item_id": "b92f149062c74eb9",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/16/novyna/polityka/zelenskyj-zayavyv-pro-hotovnist-pity-vidstavku-ta-ne-braty-uchast-vyborax-ye-umova",
+          "title": "Зеленський заявив про готовність піти у відставку та не брати участь у виборах, але є умова",
+          "published_at": "2026-12-15T23:14:02+00:00"
+        },
+        {
+          "item_id": "63504036a1979f01",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4195689-tramp-vidreaguvav-na-slova-zelenskogo-pro-gotovnist-piti-z-posadi-akso-putin-pripinit-vijnu.html",
+          "title": "Трамп відреагував на слова Зеленського про готовність піти з посади, якщо Путін припинить війну",
+          "published_at": "2026-12-15T23:43:34+00:00"
+        },
+        {
+          "item_id": "c480edd9d1b435b5",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1465998-cerez-obstril-kieva-zaginuli-7-ludej-zelenskij-gotovij-piti-z-posadi-za-umovi-pripinenna-vijni-novini-ranku-16-grudna",
+          "title": "Через обстріл Києва загинули 7 людей, Зеленський готовий піти з посади за умови припинення війни: новини ранку 16 грудня",
+          "published_at": "2026-12-16T05:57:58+00:00"
+        },
+        {
+          "item_id": "3f7af6ff2a23745f",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067939",
+          "title": "Росіяни атакували Київ балістикою: 7 людей загинули і 12 постраждали",
+          "published_at": "2026-12-15T20:46:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f2af8435d60f36b5",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252818.html",
+          "title": "Віткофф і Кушнер відмовилися відповідати на запитання, чи було вторгнення РФ в Україну незаконним, та анонсували візит до Білорусі для контролю за обміном полоненими",
+          "published_at": "2026-12-16T05:35:24+00:00",
+          "related": true
+        },
+        {
+          "item_id": "72e01e5ed6168ed4",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15179-tramp-zaklykav-ukrayinu-ta-rosiyu-shukaty-rishennya-za-prykladom-virmeniyi-y-azerbaydzhanu",
+          "title": "Трамп закликав Україну та Росію шукати рішення за прикладом Вірменії й Азербайджану",
+          "published_at": "2026-12-15T18:56:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6cf1bd5e249806f6",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kropyvnytskiy/1465992-u-kropivnickomu-bulo-cuti-vibuh-nickna-ataka",
+          "title": "Пошкоджений промисловий обʼєкт і пожежа в будинку: наслідки нічної атаки на Кропивницький",
+          "published_at": "2026-12-16T00:02:02+00:00"
+        },
+        {
+          "item_id": "30b169d0852a5092",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195694-ataka-na-kropivnickij-poskodzenij-promislovij-obekt-u-zitlovomu-budinku-pozeza.html",
+          "title": "Атака на Кропивницький: пошкоджений промисловий об'єкт, у житловому будинку пожежа",
+          "published_at": "2026-12-16T00:59:00+00:00"
+        },
+        {
+          "item_id": "48d4ebcaca5bd025",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252812.html",
+          "title": "У Кропивницькому внаслідок ворожої атаки пошкоджено промисловий об'єкт і сталася пожежа в житловому будинку – ОВА",
+          "published_at": "2026-12-16T01:16:53+00:00"
+        },
+        {
+          "item_id": "7566b6df38eb1164",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/16/788703_rosiyani_atakuvali_kropivnitskiy.html",
+          "title": "Росіяни атакували Кропивницький, у житловому будинку пожежа",
+          "published_at": "2026-12-16T01:42:00+00:00"
+        },
+        {
+          "item_id": "17d35f9006ca8ca5",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-kropivnickiy-poshkodzheno-promisloviy-ob-yekt-i-zhitloviy-budinok-50668418.html",
+          "title": "Росіяни атакували Кропивницький: пошкоджено промисловий об'єкт, загорівся житловий будинок",
+          "published_at": "2026-12-16T02:30:00+00:00"
+        },
+        {
+          "item_id": "5a662ae5d9949175",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kropyvnytskyy-naslidky/33921780.html",
+          "title": "ОВА: сили РФ вночі атакували Кропивницький, пошкоджений один з промислових обʼєктів",
+          "published_at": "2026-12-16T04:24:01+00:00"
+        },
+        {
+          "item_id": "483d60e432c22a0b",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kropyvnytskyy-ataka-rf-zahybli/33921794.html",
+          "title": "У Кропивницькому через російську атаку загинули дві людини – ОВА",
+          "published_at": "2026-12-16T05:46:35+00:00"
+        },
+        {
+          "item_id": "8cf4a85f4ad320b6",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252825.html",
+          "title": "Двоє людей загинули внаслідок нічної атаки на Кропивницький, пожежу ліквідовано – ОВА",
+          "published_at": "2026-12-16T05:53:30+00:00"
+        },
+        {
+          "item_id": "c2682f2c629f010f",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195713-rosiani-vnoci-atakuvali-budinok-u-kropivnickomu-dvoe-zagiblih.html",
+          "title": "Росіяни вночі атакували будинок у Кропивницькому - двоє загиблих",
+          "published_at": "2026-12-16T05:59:11+00:00",
+          "related": true
+        },
+        {
+          "item_id": "5394882ffa0ab612",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vid-vorozhoyi-ataky-na-zaporizhzhya-zagynula-25-richna-divchyna-shhe-8-lyudej-distaly-poranen-i575983",
+          "title": "Від ворожої атаки на Запоріжжя загинула 25-річна дівчина, ще 8 людей дістали поранень",
+          "published_at": "2026-12-15T15:35:08+00:00"
+        },
+        {
+          "item_id": "85fffd52f9e427d5",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/15/rosiyski-viyska-vdaryly-po-bahatopoverkhivtsi-v-zaporizhzhi-odna-liudyna-zahynula",
+          "title": "Російські війська вдарили по багатоповерхівці в Запоріжжі: одна людина загинула",
+          "published_at": "2026-12-15T16:40:39+00:00"
+        },
+        {
+          "item_id": "0026c48fb4cd33dc",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/15/rosijska-ataka-na-zaporizhzhya-ta-harkiv-zagynula-zhinka-ye-poraneni-sered-nyh-dytyna",
+          "title": "Російська атака на Запоріжжя та Харків: загинула жінка, є поранені, серед них – дитина",
+          "published_at": "2026-12-15T16:58:49+00:00"
+        },
+        {
+          "item_id": "f2b6692f3106282a",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/15/u-zaporizhzhi-vnaslidok-vorozhoyi-ataky-zagynula-25-richna-divchyna-shhe-vosmero-lyudej-otrymaly-travmy",
+          "title": "У Запоріжжі внаслідок ворожої атаки загинула 25-річна дівчина, ще восьмеро людей отримали травми",
+          "published_at": "2026-12-15T17:20:10+00:00"
+        },
+        {
+          "item_id": "d05a3e31b30106c4",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/15/novyna/bezpeka/udar-rf-po-zaporizhzhyu-vidomo-pro-odnu-zahyblu-kilkist-poranenyx-zrosla",
+          "title": "Удар рф по Запоріжжю: відомо про одну загиблу, кількість поранених зросла",
+          "published_at": "2026-12-15T18:34:51+00:00"
+        },
+        {
+          "item_id": "f635b3fa2275636d",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/15/788605_rosiyani_obstrilyali.html",
+          "title": "Росіяни обстріляли Запоріжжя, є загибла і постраждалі (оновлено)",
+          "published_at": "2026-12-15T21:01:00+00:00"
+        },
+        {
+          "item_id": "7b4dc5ad6aef86ee",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195650-udar-rf-po-zaporizzu-odna-ludina-zaginula-kilkist-poranenih-zrosla-do-14.html",
+          "title": "Удар РФ по Запоріжжю: одна людина загинула, кількість поранених зросла до 18",
+          "published_at": "2026-12-15T21:13:00+00:00"
+        },
+        {
+          "item_id": "6ae3af92c3539ebe",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252784.html",
+          "title": "Кількість травмованих унаслідок обстрілу Запоріжжя зросла до 18, серед них двоє дітей – Федоров",
+          "published_at": "2026-12-15T21:16:39+00:00"
+        },
+        {
+          "item_id": "265be8abe25ff046",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4195708-na-zaporizzi-do-23-zrosla-kilkist-poranenih-cerez-rosijski-ataki-odna-ludina-zaginula.html",
+          "title": "На Запоріжжі до 23 зросла кількість поранених через російські атаки, одна людина загинула",
+          "published_at": "2026-12-16T05:35:57+00:00"
+        },
+        {
+          "item_id": "d43b3395fa439716",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1466001-armia-rf-zavdala-bilse-600-udariv-po-zaporizkij-oblasti-uprodovz-dobi-1-zagiblij-23-poranenih-sered-nih-dvoe-ditej",
+          "title": "Армія РФ завдала більше 600 ударів по Запорізькій області упродовж доби: 1 загиблий, 23 поранених, серед них двоє дітей",
+          "published_at": "2026-12-16T05:48:57+00:00"
+        },
+        {
+          "item_id": "3b598c91222d222c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1465902-z-selisa-kusugum-zaporizkoi-oblasti-ogolosili-obovazkovu-evakuaciu-naselenna",
+          "title": "З селища Кушугум Запорізької області оголосили обов'язкову евакуацію населення",
+          "published_at": "2026-12-15T16:58:23+00:00",
+          "related": true
+        },
+        {
+          "item_id": "cb89b5647b645963",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252794.html",
+          "title": "Щонайменше одна людина постраждала через удар по багатоповерхівці в Харкові",
+          "published_at": "2026-12-15T22:04:09+00:00",
+          "related": true
+        },
+        {
+          "item_id": "73851752c4fe4e1b",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252821.html",
+          "title": "Кількість постраждалих у Києві внаслідок вчорашньої атаки зросла до 20, серед них 4 дітей",
+          "published_at": "2026-12-16T05:42:32+00:00",
+          "related": true
+        },
+        {
+          "item_id": "4bc7e61bc02ebe70",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-15-grudnya-poshkodzheno-zhitloviy-budinok-poraneno-4-lyudey-50668303.html",
+          "title": "Росія атакувала Запоріжжя: пошкоджено багатоповерхівку, загинула 25-річна дівчина, 18 людей поранені",
+          "published_at": "2026-12-15T21:12:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7d41fecad605f3a4",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/u-zaporizhzhi-cherez-udary-rf-zagynula-zhinka-ye-poraneni-ta-poshkodzhennya-foto-video",
+          "title": "П’ять КАБів за годину: у Запоріжжі через удари РФ загинула жінка, є поранені та пошкодження, — ФОТО, ВІДЕО",
+          "published_at": "2026-12-15T15:59:14+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a70fd10e8bfd233c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1465815-rosiani-masovano-vdarili-po-zaporizzu-15-grudna-naslidki-ataki-u-voznesenivskomu-rajoni",
+          "title": "Росіяни масовано вдарили по Запоріжжю 15 грудня: наслідки атаки у Вознесенівському районі",
+          "published_at": "2026-12-15T15:14:38+00:00",
+          "related": true
+        },
+        {
+          "item_id": "367de73244e31e7e",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1252823.html",
+          "title": "Троє людей поранені внаслідок ворожої атаки на Олександрівський район Запоріжжя, один у тяжкому стані – ОВА",
+          "published_at": "2026-12-16T05:49:49+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a79b9c3bbda91b39",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/16/411376_rosiyany-atakuvaly-oleksandrivskyj-rajon-zaporizhzhya-16-grudnya-podrobyczi",
+          "title": "Росіяни атакували Олександрівський район Запоріжжя 16 грудня: подробиці",
+          "published_at": "2026-12-16T05:26:04+00:00",
+          "related": true
+        },
+        {
+          "item_id": "006b279c19e60392",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vorog-vdaryv-po-zaporizhzhyu-kabamy-devyat-poranenyh-poshkodzheni-budynky-ta-shkola-foto-video",
+          "title": "Ворог вдарив по Запоріжжю КАБами: дев’ять поранених, пошкоджені будинки та школа, — ФОТО, ВІДЕО",
+          "published_at": "2026-12-15T07:58:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "dec896e1eb1797fd",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/zaporizkyj-front-u-ponedilok-oboronczi-vidbyly-shist-rosijskyh-atak",
+          "title": "Запорізький фронт: у понеділок оборонці відбили шість російських атак",
+          "published_at": "2026-12-15T09:33:58+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-5419682392725325",
+        "national-c-01203d8a4b4da72f",
+        "regional-c-17d35f9006ca8ca5",
+        "regional-c-0026c48fb4cd33dc"
+      ],
+      "digest": {
+        "killed": 10,
+        "injured": 43,
+        "regions": {
+          "kyiv": {
+            "killed": {
+              "n": 7,
+              "clause": "кількість загиблих зросла до семи людей",
+              "item_id": "e561ff9770a58126",
+              "source": "Радіо Свобода",
+              "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-zahybli-postrazhdali/33920543.html",
+              "reported": [
+                7
+              ]
+            },
+            "injured": {
+              "n": 20,
+              "clause": "Кількість поранених внаслідок ракетної атаки на Київ сягнула 20 осіб",
+              "item_id": "90ee917d0204dd6e",
+              "source": "Слово і Діло",
+              "url": "https://slovoidilo.ua/2026/12/16/novyna/suspilstvo/kilkist-poranenyx-vnaslidok-raketnoyi-ataky-kyyiv-syahnula-20-osib",
+              "reported": [
+                10,
+                12,
+                20
+              ]
+            }
+          },
+          "kirovohrad": {
+            "killed": {
+              "n": 2,
+              "clause": "У Кропивницькому через російську атаку загинули дві людини – ОВА",
+              "item_id": "483d60e432c22a0b",
+              "source": "Радіо Свобода",
+              "url": "https://radiosvoboda.org/a/news-kropyvnytskyy-ataka-rf-zahybli/33921794.html",
+              "reported": [
+                2
+              ]
+            }
+          },
+          "zaporizhzhia": {
+            "killed": {
+              "n": 1,
+              "clause": "Від ворожої атаки на Запоріжжя загинула 25-річна дівчина",
+              "item_id": "5394882ffa0ab612",
+              "source": "ОстроВ",
+              "url": "https://ostro.org/news/vid-vorozhoyi-ataky-na-zaporizhzhya-zagynula-25-richna-divchyna-shhe-8-lyudej-distaly-poranen-i575983",
+              "reported": [
+                1
+              ]
+            },
+            "injured": {
+              "n": 23,
+              "clause": "На Запоріжжі до 23 зросла кількість поранених через російські атаки",
+              "item_id": "265be8abe25ff046",
+              "source": "Укрінформ",
+              "url": "https://ukrinform.ua/rubric-regions/4195708-na-zaporizzi-do-23-zrosla-kilkist-poranenih-cerez-rosijski-ataki-odna-ludina-zaginula.html",
+              "reported": [
+                8,
+                11,
+                18,
+                23
+              ]
+            }
+          }
+        },
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "apart": [],
+        "skipped": [
+          {
+            "item_id": "8488678ab90b850a",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "5419682392725325",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "5bdee5c1c4f3a83b",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "6b1089ffe78854d6",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "ee58518ec0f7be41",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "3f7af6ff2a23745f",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "2c831d092edaac84",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "7270412d8bf6b6d3",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "db721fbe57d82e2a",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "65f734a0b304ef8d",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "7491bb1af87f7e43",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "fa49b836a6b71eef",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "7e871c42060e1ae1",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "c3088fb043a7d0a5",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "01203d8a4b4da72f",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "41683f5d7372bdfd",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "9b08494c2802e7ab",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "729ec2a6dde37985",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "b92f149062c74eb9",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "63504036a1979f01",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "f2af8435d60f36b5",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "72e01e5ed6168ed4",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "6cf1bd5e249806f6",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "30b169d0852a5092",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "48d4ebcaca5bd025",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "7566b6df38eb1164",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "17d35f9006ca8ca5",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "5a662ae5d9949175",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "0026c48fb4cd33dc",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "f635b3fa2275636d",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "3b598c91222d222c",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "cb89b5647b645963",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "367de73244e31e7e",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "a79b9c3bbda91b39",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "006b279c19e60392",
+            "skipped": "інша дата в тексті: 14 грудня"
+          },
+          {
+            "item_id": "dec896e1eb1797fd",
+            "skipped": "регіон не визначено однозначно"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Обмін полоненими",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "Україна повернула з російського полону 500 військових у першому етапі великого обміну 15 грудня."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "c97ec75f818a48c2",
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/vidbuvsya-pershij-etap-novogo-obminu-do-ukrayini-povernuli-500-vijskovih",
+          "title": "Відбувся перший етап нового обміну: до України повернули 500 військових",
+          "published_at": "2026-12-15T13:06:40+00:00"
+        },
+        {
+          "item_id": "4bf9d9e285f97ba2",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/15/8067887",
+          "title": "Україна повернула 500 захисників у рамках першого етапу обміну",
+          "published_at": "2026-12-15T15:00:00+00:00"
+        },
+        {
+          "item_id": "8758dcacfff098bf",
+          "name": "20 хвилин. Вінниця",
+          "url": "https://vn.20minut.ua/Podii/vitaemo-vdoma-ukrayina-povertae-z-rosiyskogo-polonu-500-zahisnikiv-12015441.html",
+          "title": "«Вітаємо вдома!»: Україна повертає з російського полону 500 захисників",
+          "published_at": "2026-12-15T15:02:00+00:00"
+        },
+        {
+          "item_id": "8ec504b4152c8049",
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/pid-chas-obminu-vdalosya-povernuti-500-ukrayinskix-vijskovix",
+          "title": "Під час обміну вдалося повернути 500 українських військових (ФОТО)",
+          "published_at": "2026-12-15T15:02:01+00:00"
+        },
+        {
+          "item_id": "9a0b17620dff21b4",
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/z-rosijskogo-polonu-povernuli-500-zaxisnikiv",
+          "title": "З російського полону повернули 500 захисників, серед звільнених — 14 буковинців",
+          "published_at": "2026-12-15T15:02:57+00:00"
+        },
+        {
+          "item_id": "e6b57c2244e635dd",
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/500-nashih-geroyiv-povertayutsya-dodomu-vidbuvsya-pershiy-etap-velikog-12015442.html",
+          "title": "500 наших Героїв повертаються додому: відбувся Перший етап великого обміну полоненими",
+          "published_at": "2026-12-15T15:05:00+00:00"
+        },
+        {
+          "item_id": "f2d147d958fc1b32",
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/ukraina-povernula-z-rosiyskoho-polonu-500-viyskovykh-pid-chas-pershoho-etapu-velykoho-obminu",
+          "title": "Україна повернула з полону 500 військових під час першого етапу великого обміну (ФОТО)",
+          "published_at": "2026-12-15T15:05:07+00:00"
+        },
+        {
+          "item_id": "3554a05035a0cf45",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/ukraina-povernula-z-rosiiskoho-polonu-500-viiskovykh-sered-nykh-oborontsi-kharkivshchyny",
+          "title": "Україна повернула з російського полону 500 військових. Серед них — оборонці Харківщини",
+          "published_at": "2026-12-15T15:05:18+00:00"
+        },
+        {
+          "item_id": "30dd8f2db6256bd5",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/ukrajina-povernula-z-polonu-500-ljudej-sered-nih-je-vijskovi-jaki-zahischali-hersonschinu",
+          "title": "Україна повернула з російського полону 500 військових, серед них – захисники Херсонщини",
+          "published_at": "2026-12-15T15:05:34+00:00"
+        },
+        {
+          "item_id": "673def066b8c5c5b",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/obmin-polonenymy-v-ukrayinu-15-grudnya-povertayutsya-500-zahysnykiv-i575973",
+          "title": "Обмін полоненими: в Україну 15 грудня повертаються 500 захисників",
+          "published_at": "2026-12-15T15:06:49+00:00"
+        },
+        {
+          "item_id": "e0042299838ed128",
+          "name": "Галка",
+          "url": "https://galka.if.ua/z-rosiyskoho-polonu-povernulysia-500-ukrainskykh-zakhysnykiv-sered-nykh-vazhkoporaneni-shcho-buly-v-nevoli-z-2022-roku-foto",
+          "title": "З російського полону повернулися 500 українських захисників: серед них важкопоранені, що були в неволі з 2022 року (ФОТО)",
+          "published_at": "2026-12-15T15:08:00+00:00"
+        },
+        {
+          "item_id": "9d10fe0a1dc05221",
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/ukrayina-povernula-z-rosijskogo-polonu-500-vijskovyh-pid-chas-pershogo-etapu-velykogo-obminu",
+          "title": "Україна повернула з російського полону 500 військових під час першого етапу великого обміну",
+          "published_at": "2026-12-15T15:08:01+00:00"
+        },
+        {
+          "item_id": "c644c6b92c8b7f4d",
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/15/ukraina-povernula-z-rosijskoho-polonu-500-zakhysnykiv-vidbuvsia-pershyj-etap-velykoho-obminu",
+          "title": "Україна повернула з російського полону 500 захисників: відбувся перший етап великого обміну",
+          "published_at": "2026-12-15T15:12:17+00:00"
+        },
+        {
+          "item_id": "11368ce81901a553",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1123829-ukrayina-povernula-500-viiskovix-iz-polonu-sered-nix-vazkoporaneni",
+          "title": "Україна повернула 500 військових із російського полону",
+          "published_at": "2026-12-15T15:36:00+00:00"
+        },
+        {
+          "item_id": "8091ae680d0df9f0",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/412342-ukrayina-ta-rf-provely-pershyj-etap-najmasshtabnishogo-obminu-polonenymy-bilshist-zvilnenyh-brala-uchast-u-boyah-na-donechchyni",
+          "title": "Україна та РФ провели перший етап наймасштабнішого обміну полоненими: більшість звільнених брала участь у боях на Донеччині",
+          "published_at": "2026-12-15T15:37:24+00:00"
+        },
+        {
+          "item_id": "339b5eb66436c42a",
+          "name": "ЗMI.ck.ua",
+          "url": "https://zmi.ck.ua/oblast/dodomu-z-polonu-povernuvsya-jitel-umanskogo-rayonu.html",
+          "title": "Додому з полону повернувся житель Уманського району",
+          "published_at": "2026-12-15T18:50:00+00:00"
+        },
+        {
+          "item_id": "240f65c253beb14e",
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/15/dvadczyat-zahysnykiv-iz-poltavshhyny-povertayutsya-dodomu",
+          "title": "Двадцять захисників із Полтавщини повертаються додому",
+          "published_at": "2026-12-15T18:57:05+00:00"
+        },
+        {
+          "item_id": "fcd903e7102e05b0",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/15/pershyj-etap-velykogo-obminu-polonenymy-sbu-pokazala-eksklyuzyvni-foto-ta-video",
+          "title": "Перший етап великого обміну полоненими: СБУ показала ексклюзивні фото та відео",
+          "published_at": "2026-12-15T18:29:35+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-11368ce81901a553"
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "include": true,
+      "sentences": [
+        {
+          "id": "morning-s1",
+          "kind": "morning",
+          "text": "О восьмій ранку в Києві — мінус 4 градуси, хмарно."
+        },
+        {
+          "id": "morning-s2",
+          "kind": "morning",
+          "text": "Офіційний курс Нацбанку: долар — 45 гривень 33 копійки, євро — 48 гривень 67 копійок."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "title": "О восьмій ранку в Києві — мінус 4 градуси, хмарно."
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates",
+          "title": "Офіційний курс Нацбанку: долар — 45 гривень 33 копійки, євро — 48 гривень 67 копійок."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок середи шістнадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "bbfe55591ed78317": "Росіяни понад 30 разів атакували Дніпропетровщину, троє людей поранені. Російські війська понад 30 разів атакували населення Дніпропетровської області FPV-дронами, артилерією та безпілотниками. Через обстріли травмувалися троє людей, їх госпіталізували. The post Росіяни понад 30 разів атакували Дніпропетровщину, троє людей поранені appeared first on Dnipro.media .",
+    "0b65bad96e30a040": "Війська РФ вдарили по Дніпропетровщині дронами й артилерією: троє поранених, пошкоджено енергооб'єкт. Упродовж 15 грудня війська РФ понад 30 разів атакували населені пункти Дніпропетровщини. Застосовували FPV-дрони, артилерію та безпілотники. Через удари троє людей дістали поранення. Пошкоджені авто, енергооб'єкт, будинки",
+    "3ded0f4b1cd2ee7f": "Росія понад 30 разів атакувала Дніпропетровщину: троє поранених. Ворог застосовував FPV-дрони, артилерію та безпілотники.",
+    "561b2616fadb835a": "Понад 30 атак за день: на Дніпровщині троє постраждалих, двоє чоловіків у важкому стані. The post Понад 30 атак за день: на Дніпровщині троє постраждалих, двоє чоловіків у важкому стані appeared first on Місто і річка .",
+    "3baa50f99a5b9bba": "Загинула людина, пошкоджено залізничну й цивільну інфраструктуру: РФ атакувала три райони Дніпропетровщини. У ніч проти 16 грудня російські війська атакували Кам'янський, Нікопольський райони Дніпропетровщини та Павлоград. Пошкоджено залізничну інфраструктуру, будинки, авто, дитсадок. Унаслідок обстрілів загинула людина",
+    "3bbf720228408607": "Жителя Дніпрорудного росіяни засудили до позбавлення волі на 12 років за перекази грошей на підтримку ЗСУ. Росіянами засуджено до 12 років позбавлення волі жителя міста Дніпрорудне за фінансову підтримку ЗСУ. Житель міста Дніпрорудне П., 1975 року народження, у вересні 2023 року отримав громадянство росії, адже без нього на тимчасово окупованій частині Запорізької області неможливо користуватися медичними, соціальними, адміністративними послугами. Не дивлячись на це, чоловік з перших днів повномасштабного вторгнення та початку […] Сообщение Жителя Дніпрорудного росіяни засудили до позбавлення волі на 12 років за перекази грошей на підтримку ЗСУ появились сначала на Локатор-Медіа .",
+    "c874251cb65ab327": "Росіяни атакували п’ять енергооб’єктів ДТЕК на Дніпропетровщині. Унаслідок ударів дронами та ракетою пошкоджені обладнання й транспорт, на об’єктах виникли пожежі. Також росіяни двічі атакували автомобіль ремонтної бригади.",
+    "e5b72db0c21854a3": "Росіяни вдарили по Харкову: серед постраждалих дитина. 15 грудня російські війська атакували Київський район Харкова. Станом на 17:25 відомо про двох постраждалих. Про це повідомив мер Ігор Терехов. За його даними, для удару росіяни застосували безпілотник. Серед постраждалих дитина. Оновлено 17:45 : за даними очільника Харківської обласної військової адміністрації Олега Синєгубова, 10-річна дитина зазнала гострої реакції на стрес. Нагадаємо, вранці 14 грудня у селі Старовірівка Шевченківської громади на Куп’янщині внаслідок удару російського безпілотника загинув чоловік .",
+    "b3e1677a92f25c2e": "Удар РФ по Київському району Харкова: дорослому та дитині знадобилася допомога медиків. Ввечері 15 грудня російський дрон вдарив у Київському районі Харкова. Двом людям, серед яких дитина, знадобилася допомога медиків. Про це повідомив міський голова Ігор Терехов",
+    "d6df3db2481fd517": "У Харкові безпілотник атакував Київський район. Унаслідок російського удару постраждали двоє людей, серед них дитина. Попередні дані повідомив мер Харкова Ігор Терехов.",
+    "62b1867ef849132e": "Удар російського БПЛА по Харкову: серед постраждалих дитина. Про удар російського дрона по Харкову стало відомо о 17.20 15 грудня. “Ворожий дрон завдав...",
+    "5d3ebe155711c255": "Через російські обстріли в Запоріжжі загинула 25-річна жінка, а в Харкові постраждала дитина. ",
+    "12210720986dd98b": "Росіяни завдали удару по Харкову, серед постраждалих – дитина. Армія рф увечері у вівторок, 15 грудня, атакувала Київський район Харкова. Внаслідок удару є постраждалі.",
+    "b2f9cc8b57c1c7dd": "Пʼятеро постраждалих, серед них дитина — росіяни атакували Харківщину. Росіяни завдали ударів БпЛА та КАБами, повідомила Харківська обласна прокуратура. Увечері у Київському районі Харкова...",
+    "db901742f0cdd081": "Ворожий дрон вдарив по району житлової забудови в Харкові, є інформація про постраждалих – Терехов. Російський бойовий дрон завдав удару по району житлової забудови в Київському районі Харкова, є інформація про постраждалих, повідомив міський голова Ігор Терехов.",
+    "3175b2de769c06d3": "Київський район Харкова під атакою дронів та авіабомб: які наслідки російських влучань ввечері 15 грудня. Ввечері Росія завдала кількох ударів по Київському району Харкова. Є попередня інформація про поранених. Удари завдавалися дронами та керованими авіабомбами, повідомив міський голова Ігор Терехов",
+    "cb89b5647b645963": "Щонайменше одна людина постраждала через удар по багатоповерхівці в Харкові. У Харкові зафіксовано влучання російського БпЛА в балкон багатоповерхівки в Київському районі, щонайменше одна людина постраждала, повідомив начальник обласної військової адміністрації Олег Синєгубов.",
+    "f21eabd72d4870d8": "Росіяни вдарили по Дніпру та Харкову, загинула жінка й поранено цивільних. У Дніпрі під час ракетної атаки загинула жінка, а також російський безпілотник влучив у район житлової забудови у Київському районі Харкова. Попередньо, внаслідок атаки щонайменше одна людина постраждала.",
+    "8d8275a10dd9c40b": "Росіяни вдарили дроном по авто в Чугуївському районі: є постраждалі. 15 грудня поблизу села Зарожне Чугуївського району російський FPV-дрон влучив у цивільний автомобіль. Постраждали двоє людей. Про це повідомили в Харківській обласній прокуратурі. За даними слідства, удар стався близько 12:05. Унаслідок атаки 38-річний експедитор отримав поранення, а 64-річний водій зазнав гострої реакції на стрес. Автомобіль, який перевозив товар, пошкоджено. Нагадаємо, що 15 грудня російські війська атакували Київський район Харкова. Унаслідок цього постраждали дві людини .",
+    "db721fbe57d82e2a": "Зеленський заявив, що готовий піти з посади та не брати участі у виборах, якщо росія припинить війну. Трамп каже, що «він має це зробити» (ДОПОВНЕНО). ",
+    "65f734a0b304ef8d": "Зеленський заявив про готовність залишити посаду та не брати участь у виборах, якщо РФ зупинить війну – ЗМІ. Президент України Володимир Зеленський заявив у вівторок, що готовий піти з посади та не балотуватися на майбутніх виборах, якщо Росія погодиться припинити війну, повідомляє агентство Reuters.",
+    "7491bb1af87f7e43": "Зеленський заявив про готовність відмовитися від участі в президентських виборах, якщо Путін припинить війну. Президент Володимир Зеленський заявив, що готовий відійти від влади й не брати участі в наступних президентських виборах, якщо Росія погодиться припинити війну проти України.",
+    "fa49b836a6b71eef": "Зеленський заявив, що готовий піти з посади, якщо РФ припинить війну. Президент України Володимир Зеленський заявив, що готовий піти з посади та не брати участі в майбутніх президентських виборах, якщо Росія погодиться зупинити війну. Запис Зеленський заявив, що готовий піти з посади, якщо РФ припинить війну спершу з'явиться на Букви .",
+    "7e871c42060e1ae1": "Зеленський готовий не балотуватися на майбутніх виборах, якщо Росія погодиться припинити війну. Зеленський розповів, що відмовився їхати до Москви на переговори з Путіним, про що його просив Трамп, проте відкритий до них на нейтральному майданчику",
+    "c3088fb043a7d0a5": "Зеленський заявив про готовність піти у відставку, якщо Росія припинить війну. Зеленський також розповів, що Трамп минулого тижня запропонував йому відвідати Москву для переговорів із Путіним",
+    "01203d8a4b4da72f": "Зеленський заявив, що готовий відмовитися від президентства, якщо Росія припинить війну. Володимир Зеленський в інтерв'ю Reuters сказав, що готовий поступитися посадою, якщо Росія зупинить війну. Їхати на переговори до Москви президент відмовився.",
+    "41683f5d7372bdfd": "Зеленський заявив, що готовий піти у відставку, якщо Росія зупинить війну. Президент України Володимир Зеленський заявив, що готовий піти у відставку та більше ніколи не брати участі у виборах, якщо Росія погодиться припинити війну. Про це він сказав в інтерв'ю агентству Reuters, опублікованому у вівторок, 15 грудня.",
+    "9b08494c2802e7ab": "Зеленський заявив, що готовий піти у відставку заради припинення війни. Президент України Володимир Зеленський заявив у вівторок, що готовий піти у відставку і не балотуватися на другий термін, якщо це допоможе покласти край війні з Росією, але звинуватив лідера Кремля Володимира Путіна в тому, що той ставить під сумнів його легітимність, щоб уникнути мирних переговорів.",
+    "729ec2a6dde37985": "Зеленський готовий залишити посаду та більше не балотуватися, якщо Росія припинить війну. Президент зробив заяву щодо свого політичного майбутнього.",
+    "b92f149062c74eb9": "Зеленський заявив про готовність піти у відставку та не брати участь у виборах, але є умова. Президент України Володимир Зеленський заявив, що готовий піти з посади та не балотуватися на майбутніх виборах, якщо росія погодиться припинити війну.",
+    "63504036a1979f01": "Трамп відреагував на слова Зеленського про готовність піти з посади, якщо Путін припинить війну. Президент США Дональд Трамп прокоментував слова президента України Володимира Зеленського про готовність залишити посаду, якщо Росія припинить війну, проте не згадав про саму умову.",
+    "c480edd9d1b435b5": "Через обстріл Києва загинули 7 людей, Зеленський готовий піти з посади за умови припинення війни: новини ранку 16 грудня. Зеленський готовий піти з посади, якщо Росія погодиться припинити війну. Трамп відповів, що тоді Україні потрібні вибори. Корецький чекає від ЄС 1,45 мільярда євро",
+    "3f7af6ff2a23745f": "Росіяни атакували Київ балістикою: 7 людей загинули і 12 постраждали. 15 грудня Київ зазнав балістичної ракетної атаки РФ – у столиці пролунала серія вибухів. Інформацію підтвердив мер Віталій Кличко.",
+    "f2af8435d60f36b5": "Віткофф і Кушнер відмовилися відповідати на запитання, чи було вторгнення РФ в Україну незаконним, та анонсували візит до Білорусі для контролю за обміном полоненими. Спеціальні посланці президента США Дональда Трампа Стів Віткофф і Джаред Кушнер у вівторок відмовилися відповісти на запитання, чи здійснила Росія незаконне вторгнення в Україну, пояснивши це своєю роллю посередників у переговорах про припинення війни, повідомляє телеканал CNN.",
+    "72e01e5ed6168ed4": "Трамп закликав Україну та Росію шукати рішення за прикладом Вірменії й Азербайджану. Дональд Трамп закликав Володимира Зеленського та Владіміра Путіна сісти за стіл переговорів, навівши як приклад домовленості між Вірменією та Азербайджаном.",
+    "97b104e15441827c": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів. Евакуація стосується, зокрема, селища Комишуваха та десяти навколишніх населених пунктів Запорізького району.",
+    "6f433da983784f97": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів. У Запорізькій області оголосили обов’язкову евакуацію мешканців 11 населених пунктів Комишуваської громади, розташованих у зоні активних бойових дій.",
+    "adc037a7b55a0fa5": "З Комишувахи та ще 10 запорізьких сіл оголосили обов’язкову евакуацію. Оголошена обов’язкова евакуація усього населення з 11 населених пунктів Комишуваської громади Запорізької області. Це пов’язано з погіршенням безпекової ситуації. Про це 15 грудня повідомили у Комишуваській селищній раді. Евакуація проводиться після наказу голови Запорізької обласної... The post З Комишувахи та ще 10 запорізьких сіл оголосили обов’язкову евакуацію first appeared on Перший Запорізький .",
+    "b32fd88c42979076": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів. ",
+    "c2a52bc9cb86f0a8": "З Комишувахи та ще десяти сіл Запорізької області оголосили обов’язкову евакуацію. Обов’язкову евакуацію населення оголосили з 11 сіл та селищ Комишуваської громади Запорізької області, зокрема й з самої Комишувахи. Про це повідомила адміністрація Комишуваської громади у вівторок, 15 грудня. Як сказано в повідомленні, наказом голови Запорізької обласної державної адміністрації, начальника Запорізької обласної військової адміністрації від 14 грудня оголошено обов’язкову евакуацію населення з території активних бойових дій,... Запис З Комишувахи та ще десяти сіл Запорізької області оголосили обов’язкову евакуацію спершу з'явиться на Громадське радіо .",
+    "4e88b678e108d222": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів. ",
+    "52e1349a4c7bcfc9": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів: яких саме. У Комишуваській громаді Запорізького району оголосили обов’язкову евакуацію населення з 11 населених пунктів. Вони розташовані на території активних бойових дій. Сообщение На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів: яких саме появились сначала на inform.zp.ua .",
+    "12e9592c8e6a8194": "На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів. У Запорізькому районі оголосили обов’язкову евакуацію з Комишувахи та ще 10 населених пунктів Комишуваської громади. Про це повідомили в селищній раді. Запис На Запоріжжі оголосили обов’язкову евакуацію з 11 населених пунктів спершу з'явиться на Відбудова. Запоріжжя .",
+    "3449aca5c01eb7ea": "На Запоріжжі розширили зону обов’язкової евакуації. У Запорізькій області оголосили обов’язкову евакуацію мешканців 11 населених пунктів через погіршення безпекової ситуації та загрозу російських обстрілів. Людей організовано вивозитимуть із місць проживання до транзитного центру. Про це повідомили у Комишуваській селищній раді. Евакуація стосується мешканців таких населених пунктів: селище Комишуваха; сіла Зарічне, Жовтеньке, Одарівка, Жовта Круча, Щасливе, Кущове, Новоіванівка, Новотроїцьке, Ясна Поляна та […]",
+    "6cff66244b42d830": "На Запоріжжі оголосили обов’язкову евакуацію жителів 11 населених пунктів. У Запорізькій області через активні бойові дії оголосили обов’язкову евакуацію населення з 11 населених пунктів Комишуваської громади. Відповідний наказ голова Запорізької обласної військової адміністрації підписав 14 грудня. Про це повідомила адміністрація Комишуваської громади. Евакуація стосується жителів таких населених пунктів: Комишуваха; Зарічне; Жовтеньке; Одарівка; Жовта Круча; Щасливе; Кущове; Новоіванівка; Новотроїцьке; Ясна Поляна; Новорозівка. Згідно з наказом, … Continue reading На Запоріжжі оголосили обов’язкову евакуацію жителів 11 населених пунктів →",
+    "3b598c91222d222c": "З селища Кушугум Запорізької області оголосили обов'язкову евакуацію населення. 14 грудня оголосили обов'язкову евакуацію усього населення з селища Кушугум Запорізької області у зв'язку з погіршенням безпекової ситуації",
+    "d43b3395fa439716": "Армія РФ завдала більше 600 ударів по Запорізькій області упродовж доби: 1 загиблий, 23 поранених, серед них двоє дітей. 15 грудня, російські війська завдали більше 600 ударів по території 43 населених пунктів Запорізької області Внаслідок обстрілів одна людина загинула, ще 23 — дістали поранення",
+    "d48fc25828fa162f": "Додому з російського полону повернулися 16 оборонців з Запорізької області, — ФОТО, ВІДЕО. Сьогодні з російського полону звільнили 16 захисників із Запорізької області. Вони вже знаходяться на український землі, на них чекає відновлення. Про це повідомляють президент України Володимир Зеленський, Координаційний штаб з питань поводження з військовополоненими та... The post Додому з російського полону повернулися 16 оборонців з Запорізької області, — ФОТО, ВІДЕО first appeared on Перший Запорізький .",
+    "8488678ab90b850a": "Кількість постраждалих у Києві зросла до 7, п'ятьох госпіталізували – Кличко. Кількість постраждалих у столиці зросла до семи осіб, п'ятьох із них госпіталізували, повідомив міський голова Києва Віталій Кличко у вівторок увечері.",
+    "e561ff9770a58126": "Атака РФ на Київ: кількість загиблих зросла до семи людей, серед поранених є діти. Віталій Кличко підтвердив інформацію про те, що один із поранених помер у лікарні",
+    "7f5d7912e9524f1c": "Кількість загиблих у Києві зросла до 7, постраждали 10 мешканців столиці, серед них 4 дітей – Кличко. Кількість загиблих у столиці внаслідок російської атаки зросла до семи осіб, ще 10 мешканців постраждали, серед них четверо дітей, повідомив міський голова Києва Віталій Кличко у вівторок увечері.",
+    "9a561fce1bb8a3e0": "Кількість постраждалих у Києві зросла до 12, дев'ятеро в стаціонарах, серед них 3 дітей – Кличко. Кількість постраждалих у столиці внаслідок російської атаки зросла до 12 осіб, дев'ятеро поранених перебувають у стаціонарах, серед них троє дітей, повідомив міський голова Києва Віталій Кличко.",
+    "5419682392725325": "У Києві та Запоріжжі зросла кількість постраждалих внаслідок атак рф, серед них – діти. У Києві наслідок атаки балістичних ракет відомо про вже 12 постраждалих та сім загиблих. При цьому у Запоріжжі кількість поранених внаслідок масованого удару зросла до 18 осіб.",
+    "5bdee5c1c4f3a83b": "Російський удар балістикою по Києву: кількість потерпілих зросла до 20, серед яких 4 дитини. Атака росіян на Київ: кількість потерпілих зросла, серед них є діти.",
+    "6b1089ffe78854d6": "Кількість постраждалих унаслідок вечірньої атаки на Київ зросла до 20 — КМВА. Кількість постраждалих у Києві внаслідок удару балістикою ввечері вівторка, 15 грудня, зросла до 20.",
+    "ee58518ec0f7be41": "Удар балістикою по Києву: кількість постраждалих зросла до 20 людей. Серед постраждалих є четверо дітей",
+    "90ee917d0204dd6e": "Кількість поранених внаслідок ракетної атаки на Київ сягнула 20 осіб. Кількість постраждалих у Києві внаслідок атаки російських балістичних ракет зросла до 20, серед них – 4 дитини.",
+    "7cdd4e51ad48d17f": "Атака на Київ: кількість загиблих зросла до семи. Ворог завдав комбінованого удару по столиці.",
+    "73851752c4fe4e1b": "Кількість постраждалих у Києві внаслідок вчорашньої атаки зросла до 20, серед них 4 дітей. Кількість постраждалих у столиці внаслідок російської атаки у вівторок зросла до 20 осіб, серед яких четверо дітей, семеро людей загинули, повідомила Київська міська військова адміністрація в середу вранці.",
+    "2c831d092edaac84": "Зеленський про удари по Києву та Дніпру: росіяни стараються зробити все, щоб мир не став ближчим. Президент України Володимир Зеленський відреагував на удари РФ балістикою по Києву та Дніпру. За його словами, Росія продовжує атакувати Україну навіть тоді, коли американські представники Стів Віткофф та Джаред Кушнер прямують до українських кордонів для підтримки обміну полоненими та гуманітарних зусиль.",
+    "7270412d8bf6b6d3": "Польща передала Україні три вантажівки з генераторами та зарядними станціями. Три вантажівки з обладнанням доставлять до п'яти областей України.",
+    "d0b2da127f1b3c98": "У Коломиї виявили сказ у собаки. Новини ☝️ У Коломиї виявили сказ у собакт. ✅ Інформатор Коломия.",
+    "fd40ea21c3e820e2": "У Коломиї на Івано-Франківщині зафіксували сказ у собаки — у місті діють карантинні обмеження. У Коломиї на Івано-Франківщині виявили сказ у собаки. Тварина загинула. У місті та селах Воскресінці та Королівка проводять карантинні заходи",
+    "bbfd4362f6dc8568": "Через сказ у собаки в частині Коломиї ввели карантин. У Коломиї зафіксували випадок захворювання собаки на сказ, внаслідок чого тварина загинула. У зв’язку з цим у Коломийській міській раді відбулося засідання Державної надзвичайної протиепізоотичної комісії, пише КУРС з посиланням на Коломийську міськраду. На бульварі Лесі Українки та прилеглих вулицях – Шухевича, Валовій, Коновальця, Кобилянської, Чайковського, Гординського, Сагайдачного, Чорновола, Січових Стрільців і Чехова запровадили карантинні […]",
+    "c3e28daaa84a2a88": "У Коломиї запровадили карантин через випадок сказу у собаки: де безкоштовно вакцинувати домашніх тварин (СПИСОК). У Коломиї зафіксували випадок сказу в собаки, внаслідок чого тварина загинула. У зв’язку з цим на засіданні Державної надзвичайної протиепізоотичної комісії в місті запровадили карантинні обмеження та затвердили план ліквідації... The post У Коломиї запровадили карантин через випадок сказу у собаки: де безкоштовно вакцинувати домашніх тварин (СПИСОК) appeared first on Galka.if.ua .",
+    "294d9d6804c8edf0": "Відбувся обмін полоненими, у Коломиї зафіксували сказ: коротко новини за 15 грудня (ВІДЕО). Переглядайте актуальні новини за день у відеоформаті.",
+    "4962cf0a1f0f9858": "Reuters: Після вибухів на заводі в Сербії дефіцит тротилу в Європі може перевищити 10 тисяч тонн на рік. ",
+    "3dc4f6c65821a42a": "Європа може зіткнутися з нестачею тротилу через вибухи на заводі в Сербії – ЗМІ. Вибухи на підприємстві з виробництва тротилу в Сербії можуть призвести до дефіциту цієї речовини в Європі, повідомляє Reuters.",
+    "11ea93ac04904cc9": "Вибухи зупинили сербський завод вибухівки: чи може це посилити дефіцит тротилу в Європі. Вибухи сталися 12 грудня на підприємстві Prva Iskra-Namenska Proizvodnja в Баричі поблизу Белграда. Загинули 14 людей, сотні будинків зазнали руйнувань. Що відомо про наслідки для галузі?",
+    "2870896dd89ff96c": "Дефіцит тротилу в Європі може посилитися після вибуху на заводі в Сербії — Reuters. ",
+    "76bbd690f327c9a7": "У Європі бракує тротилу: як вибух на заводі в Сербії може вдарити по снарядах для ЗСУ. Вибухи 12 грудня знищили сербський завод «Прва Іскра» – одне з лише двох підприємств у Європі (без Росії), які випускали тротил у великих обсягах. Продукція заводу через посередників потрапляла у снаряди для українського війська, тож аварія може посилити дефіцит вибухівки для ЗСУ, пише CNN.",
+    "0bd257ac044425ab": "Через вибух на сербському заводі в Європі дорожчають боєприпаси та затримуються поставки. Вибух на підприємстві з виробництва вибухових речовин Prva Iskra в сербському містечку Барич поблизу Белграда вплинув на європейський ринок боєприпасів. Через втрату важливого постачальника зростають ціни, частина замовників стикається зі зривами поставок, а розширення виробництва в інших країнах гальмує бюрократія. The post Через вибух на сербському заводі в Європі дорожчають боєприпаси та затримуються поставки appeared first on Фарватер. Схід .",
+    "e7d75c75a97aabae": "На Харківщині 16 грудня діятимуть погодинні відключення світла: графік. У Харківській області 16 грудня з 00:00 до 23:59 діятимуть графіки погодинних відключень електроенергії. Причиною є складна ситуація в енергосистемі, спричинена російськими ударами",
+    "48595b3df338decc": "Як 16 грудня вимикатимуть світло у Харкові й області: графіки. У середу, 16 грудня, з 00:00 до 24:00 на Харківщині діятимуть графіки погодинних відключень (ГПВ),...",
+    "97fc64f686d06c9e": "Зміївська громада хоче долучитися до державної програми безоплатного проїзду. 14 грудня депутати Зміївської міської ради підтримали участь громади в державному експериментальному проєкті «Державні маршрути підтримки». Для цього затвердили перелік міських і приміських автобусних маршрутів, які пропонують включити до програми. Про це повідомили у Зміївській міській раді. До переліку увійшли всі міські та приміські маршрути, договори на обслуговування яких уклала міська рада. Маршрути, що сполучають Зміїв із Харковом, належать до компетенції Харківської обласної військової адміністрації.",
+    "c83d33daea1a82e1": "Погода на Донеччині та Луганщині 16 грудня: синоптики прогнозують сніг і мороз. Прогноз погоди у Донецькій та Луганській областях на 16 грудня від Укргідрометцентру: очікується сніг, південно-східний вітер та температура до 3 градусів морозу вночі й до 2 вдень",
+    "c97ec75f818a48c2": "Відбувся перший етап нового обміну: до України повернули 500 військових. 15 грудня відбувся перший етап нового великого обміну. До України повернулися 500 військових, деякі з них перебували в неволі з 2022 року. Про це повідомив президент Володимир Зеленський. Звільнені бійці брали участь у боях на Харківському, Донецькому, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, а також у Курській операції. Також серед військових є важкохворі та важкопоранені. Оновлено 17:09: за даними Координаційного штабу з питань поводження з військовополоненими, це вже 78 обмін військовополоненими.",
+    "4bf9d9e285f97ba2": "Україна повернула 500 захисників у рамках першого етапу обміну. Звільнені військові служили у різних підрозділах, є поранені та важкохворі. Серед них – ті, хто перебував у полоні з 2022 року.",
+    "8758dcacfff098bf": "«Вітаємо вдома!»: Україна повертає з російського полону 500 захисників. Перший етап великого обміну полоненими відбувся 15 грудня. Додому повертаються 500 українських військових із різних складових Сил оборони. Серед звільнених є важкохворі та важкопоранені захисники, а також ті, хто перебував у російській неволі ще з 2022 року. Про це 15 грудня повідомив Президент України Володимир Зеленський. За його словами, звільнені воїни захищали Україну на різних ділянках фронту. Зокрема, вони воювали на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках. Також серед них є учасники Курської операції.",
+    "8ec504b4152c8049": "Під час обміну вдалося повернути 500 українських військових (ФОТО). Під час першого етапу великого обміну вдалося повернути 500 військових. Про це повідомив президент України Володимир Зеленський. «Довго тривала підготовка цих гуманітарних домовленостей. І дуже важливо, що сьогодні наші люди нарешті вдома. Наступні етапи мають продовжитись уже найближчим часом», – зазначив Зеленський. Серед звільнених – воїни, які захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, брали участь у Курській операції. Серед звільнених є важкохворі та важкопоранені.",
+    "9a0b17620dff21b4": "З російського полону повернули 500 захисників, серед звільнених — 14 буковинців. У вівторок, 15 грудня, Україна та росія провели перший етап великого обміну полоненими. З російської неволі додому повернулися 500 захисників, серед яких серед — 14 буковинців. Про це пише С4 із посиланням на Президента України Володимира Зеленського та начальника Чернівецької ОВА Руслана Осипенка. За словами глави держави, воїни захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, […]",
+    "e6b57c2244e635dd": "500 наших Героїв повертаються додому: відбувся Перший етап великого обміну полоненими. Про це повідомив Президент України Володимир Зеленський. — Воїни захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, брали участь у Курській операції. Серед звільнених є важкохворі та важкопоранені. Є й ті, хто перебував у російському полоні ще з 2022 року. Довго тривала підготовка цих гуманітарних домовленостей. І дуже важливо, що сьогодні наші люди нарешті вдома. Наступні етапи мають продовжитись уже найближчим часом, — написав Президент.",
+    "f2d147d958fc1b32": "Україна повернула з полону 500 військових під час першого етапу великого обміну (ФОТО). The post Україна повернула з полону 500 військових під час першого етапу великого обміну (ФОТО) appeared first on #ШОТАМ . 15 грудня 2026 року Україна провела перший етап великого обміну полоненими та повернула додому 500 військових. Серед звільнених є важкохворі, важкопоранені воїни, а також ті, хто перебував у російській неволі ще з 2022 року. Про це повідомив президент України Володимир Зеленський. Звільнені військовослужбовці захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському […]",
+    "3554a05035a0cf45": "Україна повернула з російського полону 500 військових. Серед них — оборонці Харківщини. 15 грудня відбувся перший етап великого обміну військовополоненими між Україною та росією, повідомив президент Володимир Зеленський. Серед звільнених…",
+    "30dd8f2db6256bd5": "Україна повернула з російського полону 500 військових, серед них – захисники Херсонщини. 15 грудня під час першого етапу великого обміну з російського полону додому повернулися 500 українських військових, серед яких є захисники, які обороняли Херсонський напрямок. Про це повідомив президент України Володимир Зеленський. Звільнені військові служили в різних складових Сил оборони та захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках. Також вони [...] Запис Україна повернула з російського полону 500 військових, серед них – захисники Херсонщини спершу з'явиться на Мост .",
+    "673def066b8c5c5b": "Обмін полоненими: в Україну 15 грудня повертаються 500 захисників. \"Перший етап великого обміну полоненими. Додому повертаються 500 наших захисників із різних складових Сил оборони України. Воїни захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, брали участь у Курській операції....",
+    "e0042299838ed128": "З російського полону повернулися 500 українських захисників: серед них важкопоранені, що були в неволі з 2022 року (ФОТО). У межах першого етапу великого обміну полоненими до України повернулися 500 військовослужбовців із різних складових Сил оборони. Серед звільнених є важкохворі, важкопоранені, а також воїни, які перебували в російській неволі... The post З російського полону повернулися 500 українських захисників: серед них важкопоранені, що були в неволі з 2022 року (ФОТО) appeared first on Galka.if.ua .",
+    "9d10fe0a1dc05221": "Україна повернула з російського полону 500 військових під час першого етапу великого обміну. Під час першого етапу великого обміну полоненими додому повернулися 500 українських захисників. Серед звільнених — важкохворі та важкопоранені військові, а також ті, хто перебував у російській неволі ще з 2022 року. Про це повідомляють Вчасні Новини з посиланням на президента України Володимир Зеленський. За його словами, звільнені воїни представляють різні складові Сил оборони України. Вони […]",
+    "c644c6b92c8b7f4d": "Україна повернула з російського полону 500 захисників: відбувся перший етап великого обміну. У межах першого етапу великого обміну полоненими додому повернулися 500 українських військових. Серед звільнених є важкопоранені та важкохворі захисники, а також ті, хто перебував у російській неволі ще з 2022 року. Як повідомили в офіційному зверненні, звільнені воїни представляють різні складові Сил оборони України. Вони захищали країну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському […]",
+    "11368ce81901a553": "Україна повернула 500 військових із російського полону. Під час першого етапу великого обміну Україна повернула 500 військових. Серед них — важкопоранені, важкохворі та захисники, які перебували в російському полоні з 2022 року.",
+    "8091ae680d0df9f0": "Україна та РФ провели перший етап наймасштабнішого обміну полоненими: більшість звільнених брала участь у боях на Донеччині. 15 грудня відбувся перший етап великого обміну полоненими між Україною та Росією. Про це повідомив президент України Володимир Зеленський. За його словами, додому повертаються 500 військових з різних складових Сил оборони України. «Воїни захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, брали участь у Курській операції. Серед звільнених є важкохворі […]",
+    "339b5eb66436c42a": "Додому з полону повернувся житель Уманського району. Під час обміну військовополоненими з російської неволі звільнили жителя Уманського району Михайла Рудницького. У полоні він перебував із 2024 року. Про це повідомила міська голова Умані Ірина Плетньова. Михайла чекала мама, яка проживає в Умані. Попереду на захисника чекають зустріч із рідними, відновлення здоров’я та реабілітація. Загалом під час першого етапу великого обміну додому повернулися 500 українців. Серед них – 21 житель...",
+    "240f65c253beb14e": "Двадцять захисників із Полтавщини повертаються додому. Сьогодні відбувся перший етап великого обміну полоненими. Загалом додому повертаються 500 українських захисників із різних складових Сил оборони. Воїни захищали Україну на Донецькому, Харківському, Сумському, Запорізькому, Луганському, Херсонському, Дніпровському та Київському напрямках, брали участь у Курській операції. Серед звільнених є важкохворі та важкопоранені воїни, а також ті, хто перебував у полоні ще з 2022 року. [...] Запис Двадцять захисників із Полтавщини повертаються додому спершу з'явиться на У Полтаві .",
+    "fcd903e7102e05b0": "Перший етап великого обміну полоненими: СБУ показала ексклюзивні фото та відео. Сьогодні, 15 грудня, відбувся перший етап 78-го комбінованого обміну військовополоненими, у межах якого в Україну повернулися 500 захисників. З російського полону звільнено солдатів, сержантів та офіцерів різних підрозділів Сил оборони України, які захищали державу на найскладніших напрямках фронту. СБУ показала ексклюзивні фото та відео з обміну, пише Рубрика. \"Сьогоднішній обмін – це результат роботи Об'єднаного […] The post Перший етап великого обміну полоненими: СБУ показала ексклюзивні фото та відео appeared first on Рубрика .",
+    "143c026d5f50f06f": "Майже рік вважався зниклим безвісти. Підтвердилася загибель військового з Франківщини Івана Токаря. Підтвердилася загибель військовослужбовця з Івано-Франківщини Івана Токаря. Боєць поліг 24 грудня 2025 року внаслідок вогневого ураження РФ поблизу села Новоселівка Дніпропетровської області",
+    "6a6a002bfa3a4b3f": "Підтвердили загибель захисника з Івано-Франківщини Івана Токаря (ФОТО). Майже рік військовослужбовець вважався зниклим безвісти.",
+    "2fd61c3aeb8c6eb8": "Підтвердилася загибель двох захисників з Прикарпаття Павла Головатюка та Івана Токаря. Підтверджено загибель солдата Івана Токаря, який народився 4 серпня 1980 в села Бубнище. Майже рік військовослужбовець вважався зниклим безвісти, пише КУРС з посиланням на Болехівську міськраду. Іван Токар проходив військову службу на посаді кулеметника. Загинув військовий 24 грудня 2025 року поблизу населеного пункту Новоселівка Синельниківського району Дніпропетровської області внаслідок комплексного вогневого ураження противником під час […]",
+    "7b17714aa0d3a1cb": "Померла 13-річна дівчинка, поранена через російський удар у Річківській громаді. Померла 13-річна дівчинка, яка отримала опіки через влучання безпілотника у Річківській громаді. Цю інформацію Суспільному підтвердив Річківський сільський голова Микола Солодовник",
+    "d5e61971e9756b7d": "ОВА: на Сумщині у лікарні померла 13-річна дівчинка, поранена під час удару дрона РФ, учора загинув її батько. 14 грудня війська РФ атакували приватний будинок у Річківській громаді Сумського району",
+    "8f8b6f51612d53ea": "На Сумщині у лікарні померла 13-річна дівчинка, поранена вчора внаслідок російської атаки. В Сумській області у лікарні померла поранена 14 грудня внаслідок російської атаки 13-річна дівчинка. Про це повідомив начальник Сумської ОВА Олег Григоров. «На превеликий жаль, у лікарні померла дівчинка, яка вчора зазнала важких опіків унаслідок російської атаки на житловий будинок на Сумщині»,— зазначив Григоров. За його словами, стан 13-річної дитини був вкрай важким. Медики робили... Запис На Сумщині у лікарні померла 13-річна дівчинка, поранена вчора внаслідок російської атаки спершу з'явиться на Громадське радіо .",
+    "081b12e3eef385de": "Троє людей, серед них 13-річна дитина, загинули внаслідок ворожих ударів на Сумщині, ще одна жінка поранена. Троє людей, зокрема 13-річна дівчинка, загинули та ще одна жінка дістала поранень унаслідок російських ударів по Сумській області, повідомила Національна поліція України в середу вранці.",
+    "06e5ea77572e8a26": "У трьох лікарнях Сумщини немає укриттів: що відомо про захисні споруди медичних закладів області. У медичній мережі Сумської області 86 закладів охорони здоров'я, і в трьох із них немає укриттів. Про це йдеться у відповіді обласного Управління охорони здоров'я на інформаційний запит редакції \"Трибуна. Суми\".",
+    "25818f132a0f66c4": "Україна повернула з російського полону 500 захисників: серед них — воїни, які боронили Сумщину. 500 українських захисників повернулися з російського полону. Це перший етап великого обміну, повідомив Володимир Зеленський. Найближчим часом мають відбутися наступні етапи. Додому повернулися воїни з різних підрозділів Сил оборони України, які захищали країну на багатьох напрямках, зокрема, боронили Сумщину та брали участь у Курській операції. Серед звільнених є важкохворі й важкопоранені бійці, а також захисники, […] The post Україна повернула з російського полону 500 захисників: серед них — воїни, які боронили Сумщину appeared first on Kordon Media .",
+    "332e7bd5e3733730": "Померла 13-річна дівчинка, яка отримала важкі опіки через російський обстріл Сумщини. Медики робили все можливе, щоб врятувати її життя.",
+    "ad8bdb1d45c939c9": "Кушнер та Віткофф не відповіли, чи вважають вторгнення Росії в Україну незаконним. Спецпосланці американського президента Дональда Трампа – Джаред Кушнер та Стів Віткофф – ухилилися від прямої відповіді на запитання, чи вважають вони вторгнення Росії в Україну незаконним.",
+    "3abd0fcd84d16dad": "Спецпредставники Трампа ухилилися від запитання журналістки про незаконне вторгнення РФ в Україну. «Знаєте, я думаю, що у кожної зі сторін є свої погляди», - заявив Віткофф.",
+    "77f13d0cdd90919b": "«Кожен має свою точку зору»: Віткофф і Кушнер відмовилися визнати незаконність вторгнення Росії в Україну. Посланці Трампа пояснили статусом посередників відмову оцінювати законність вторгнення РФ.",
+    "32885242f07cf956": "У Віткоффа та Кушнера запитали про заяву Путіна щодо вторгнення в Україну – прямої відповіді не було. Стів Віткофф та Джаред Кушнер не відповіли на запитання, чи здійснила РФ незаконне вторгнення в Україну",
+    "7736d255c24f4f23": "«Путін був дуже ображений»: Трамп висловився про причини російського вторгнення в Україну. Трамп не дав прямої відповіді на запитання, чи можна виправдати вторгнення Росії в Україну.",
+    "f3caa7bfb853d97d": "Віткофф і Кушнер їдуть до Білорусі на обмін полоненими, але відмовилися визнати, що росія вторглася в Україну. Зять Трампа заявив, що американські представники не повинні робити «політичних заяв»",
+    "598d43f62b2a64e0": "Віткофф і Кушнер планують приїхати на другий етап взаємного звільнення полонених. Спецпредставники хочуть продемонструвати свої гуманітарні зусилля.",
+    "9c40cc812fa4c3b1": "У МАГАТЕ оцінили, що Північна Корея скоро може мати близько 100 ядерних боєголовок. У КНДР це назвали «абсолютно помилковим». ",
+    "983e8c663799469f": "У МАГАТЕ заявили, що Північна Корея має в арсеналі до 100 ядерних боєголовок — Пхеньян назвав оцінку «абсолютно хибною». ",
+    "9cd8c6152bda75e9": "«Зовнішній світ нічого про нас не знає»: Північна Корея відкинула дані МАГАТЕ про ядерний арсенал у 100 боєголовок. Північна Корея відкинула оцінку Міжнародного агентства з атомної енергії (МАГАТЕ) про те, що її ядерний арсенал наближається до 100 боєголовок, назвавши висновки ООН «надмірно помилковими». Про це у вівторок, 15 грудня, повідомило агентство Bloomberg.",
+    "95a38201aec34ca0": "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент. Хакери використали вразливість у серверному софті Microsoft IIS, щоб викрадати облікові дані та пошту. Викрити злам вдалося випадково — двоє зловмисників самі залишили свої логи відкритими в мережі.",
+    "39dcd573520d4701": "Хакери за допомогою ШІ атакували NASA, Міненергетики та десятки інших держустанов США. Хакери за допомогою штучного інтелекту атакували NASA, Міністерство енергетики та десятки інших державних установ США, скориставшись вразливістю програмного забезпечення Microsoft.",
+    "617e3d8caea9c136": "ШІ-хакери зламали NASA, Патентне відомство та майже 80 установ США. Нова хвиля кібератак із використанням штучного інтелекту зачепила американські держустанови. Хакери зламали NASA, Міністерство енергетики та Патентне відомство США. Вони скористалися нещодавно виявленою вразливістю в програмі Microsoft. Серед жертв — ще майже 80 федеральних, штатних і місцевих установ. Про це пише Reuters.",
+    "648b3384b3ec2083": "Хакери за допомогою ШІ атакували NASA та десятки державних установ США. Ірта-fax - Інформаційний портал Національне управління США з аеронавтики та дослідження космічного простору (NASA), Міністерство енергетики та Патентне відомство стали мішенями масштабної хвилі кібератак. Зловмисники також атакували ще близько 80 федеральних, регіональних і місцевих державних установ країни. Денис Молотов",
+    "91dbc6dbe1149308": "Bloomberg: у Франції компанію Meta оштрафували на 275 млн євро. За даними видання, Meta висувала несправедливі умови для компаній, які бажали використовувати інструменти перевірки реклами.",
+    "faeadfa78582247d": "Власника Facebook та Instagram оштрафували у Франції на €275 млн за зловживання становищем на рекламному ринку. Антимонопольний орган Франції 15 грудня оштрафував американську компанію Meta Platforms на 275 млн євро за зловживання своїм домінуючим становищем на місцевому ринку реклами в соціальних мережах. Про це повідомляє Bloomberg. За словами регулятора, компанія Meta Platforms раніше висувала несправедливі умови для компаній, які бажали використовувати інструменти перевірки реклами на її платформах. Також несправедливо заблокувала сторонній... Запис Власника Facebook та Instagram оштрафували у Франції на €275 млн за зловживання становищем на рекламному ринку спершу з'явиться на Громадське радіо .",
+    "f15f605eeb24546c": "У Франції оштрафували Meta на 275 млн євро за порушення у сфері інтернет-реклами. ",
+    "5dc96e704275bbc2": "У Франції оштрафували Meta на €275 млн через рекламу. ",
+    "d4fb313b1ddf64b2": "Французький телеканал CNews оштрафували на рекордні 400 тисяч євро за трансляцію російської пропаганди. Цей штраф став найбільшим в історії CNews",
+    "9481f6ab1097b115": "Британія розробила нові плани на випадок нападу Росії. ",
+    "14fc2856af4bdc3d": "Велика Британія розробила нові військові плани на випадок нападу Росії. Лондон готується захищати власну територію та союзників по НАТО. Тим часом британський уряд заявив, що влітку Росія здійснила кібератаку на енергетичну інфраструктуру країни.",
+    "e87245feb41cc18c": "Британія розробила нові військові плани захисту на випадок нападу рф. Британські військові сформували нові плани оборони держави й НАТО від можливої російської атаки.",
+    "d127fdf3b2c30dc0": "Науседа назвав \"перебільшеними\" заяви Зеленського про нарощування російських військ у Калінінградській області. Президент Литви заявив, що не може підтвердити інформацію української розвідки.",
+    "3afe2815681d446e": "«Таких цифр не існує». У Литві заперечили Зеленському, який говорив про 40 тисяч військових рф у Калінінградській області. ",
+    "4e60be33604d80cb": "Литва заперечує плани Росії розгорнути 40 тисяч військових у Калінінграді. У адміністрації президента Литви Науседи заявили, що «не існує таких цифр», як 40 тисяч військових, яких Росфлот планує розгорнути в анклаві у Калінінграді. Раніше про це повідомляв президент Зеленський",
+    "5d397ad507b58a89": "Науседа назвав перебільшеними заяви України про нарощування військ рф у Калінінграді. Президент Литви Науседа скептично поставився до заяв України щодо планів рф збільшити угруповання в Калінінградській області.",
+    "c88c6f4bc8a88dba": "Мокрий сніг та до 4° морозу вдень прогнозують на Закарпатті. Валерія Рубаняк вт, 15/12/2026 - 17:55 На Закарпатті у середу, 16 грудня, прогнозують хмарність з проясненнями, слабкий сніг, дощ, місцями туман та ожеледицю на дорогах. Температура повітря вночі знизиться до 5-10° морозу, а вдень триматиметься в межах 4° морозу - 1° тепла. За даними Закарпатського гідрометцентру, в Ужгороді очікується до 5-7° морозу вночі та близько нуля вдень. В горах подекуди до 13-15° морозу. Синоптики попереджають про слабкий сніг вночі, а вдень місцями – мокрий сніг та дощ. На дорогах очікується ожеледиця, вночі та вранці місцями туман, а вдень – слабка ожеледь.",
+    "8975a5cb1a3fa16a": "В Україні у середу подекуди сніжитиме, вдень від -3° до +3°. У середу, 16 грудня, в Україні буде хмарно, на півночі та в центрі невеликий сніг, на заході країни – з дощем, на сході вночі помірний сніг. На дорогах місцями ожеледиця. Вдень по країні – від 3° морозу до 3° тепла, у східних областях 2-7° морозу.",
+    "7e5df8ffe7caf5df": "В середу в Україні прогнозують невеликий сніг, вночі до 14° морозу. На дорогах місцями ожеледиця.",
+    "b655f1b3d7f8481e": "В Україні сьогодні подекуди сніжитиме, вдень від -3° до +3°. У середу, 16 грудня, в Україні буде хмарно, на півночі та в центрі невеликий сніг, на заході країни – з дощем. На дорогах місцями ожеледиця. Вдень по країні – від 3° морозу до 3° тепла, у східних областях 2-7° морозу.",
+    "8380f04838bbfb37": "Сніг, ожеледиця та морози: якою буде погода в Україні 16 грудня. У середу, 16 грудня, у більшості областей України буде хмарно. У західних, а вдень також у північних і більшості центральних областей очікується невеликий сніг. Запис Сніг, ожеледиця та морози: якою буде погода в Україні 16 грудня спершу з'явиться на Букви .",
+    "e5c8d2da1e5a2c1f": "Якою буде погода на Закарпатті 16 грудня. Хмарну з проясненнями погоду, вночі слабкий сніг прогнозують синоптики на Закарпатті 16 грудня. Вдень подекуди пройде мокрий сніг і дощ. На дорогах очікується ожеледиця. Вночі та вранці місцями — слабкий туман",
+    "1bf10ec8ad63ee87": "Київська митниця передала музеям 27 вилучених культурних цінностей. Серед переданих предметів – натільні хрестики, прикраси та амулети часів Русі, елементи військової форми, зброя, нагороди та інше.",
+    "f692a6e352e6faeb": "Київська митниця передала музеям України 27 культурних цінностей. Київська митниця передала шістьом музеям України 27 культурних цінностей різних історичних епох. Раніше ці предмети вилучили під час спроб незаконного переміщення через кордон.",
+    "fd20ee5499351124": "Скарби різних епох: митниця передала 27 артефактів шістьом музеям. Митники передали музеям 27 культурних цінностей, вилучених під час спроб незаконного переміщення через кордон",
+    "11c9572a33d6fc85": "Після саміту G20 у Маямі Трамп згадав про святкове перемир’я, Крим і вибори в Україні. Трамп сказав, що хоче встановити мир, і вкотре заявив, що ця війна ніколи б не почалася, якби він був президентом",
+    "bb05abcb9e376046": "Зеленський сказав, що хоче повернути Крим та вступити до НАТО. Путіна це дуже образило — Трамп на саміті G20. Трамп стверджує, що Україна віддала Крим на вимогу Обами. Путіна він не критикує, пояснюючи, що інакше не зміг би просити його про перемир'я",
+    "d0bc32cdafc321b3": "Трамп заявив, що Зеленський має провести вибори, і звинуватив його у небажанні домовлятися з Росією. Президент США Дональд Трамп заявив, що президент України Володимир Зеленський має провести вибори, попри війну, і що він нібито не зацікавлений у домовленостях із Росією, на відміну від очільника РФ Путіна.",
+    "5e835c71dbb95443": "Я вважаю, що Путін хоче укласти угоду. Не думаю, що Зеленський цього хоче — Трамп. За словами Трампа, Європа дає Зеленському стільки грошей, що той, імовірно, не мусить домовлятися. Ще Трамп переказав скарги жінки з телепередачі на Зеленського — ймовірно, він мав на увазі Юлію Мендель",
+    "6cf1bd5e249806f6": "Пошкоджений промисловий обʼєкт і пожежа в будинку: наслідки нічної атаки на Кропивницький. 16 грудня у Кропивницькому було чути вибух. До цього в Telegram-каналі Повітряних сил попереджали про реактивний дрон на місто з півдня",
+    "30b169d0852a5092": "Атака на Кропивницький: пошкоджений промисловий об'єкт, у житловому будинку пожежа. Внаслідок ворожої атаки на Кропивницький пошкоджений промисловий об'єкт, у житловому будинку виникла пожежа.",
+    "48d4ebcaca5bd025": "У Кропивницькому внаслідок ворожої атаки пошкоджено промисловий об'єкт і сталася пожежа в житловому будинку – ОВА. У Кропивницькому внаслідок ворожої атаки пошкоджено один із промислових об'єктів та виникла пожежа в житловому будинку, повідомив голова Кіровоградської обласної військової адміністрації (ОВА) Андрій Райкович у ніч проти середи.",
+    "7566b6df38eb1164": "Росіяни атакували Кропивницький, у житловому будинку пожежа. Ворог застосував реактивні безпілотники.",
+    "17d35f9006ca8ca5": "Росіяни атакували Кропивницький: пошкоджено промисловий об'єкт, загорівся житловий будинок. У ніч проти середи, 16 грудня, російські війська вдарили по Кропивницькому. Внаслідок атаки пошкоджено промисловий об'єкт, а також загорівся житловий будинок.",
+    "5a662ae5d9949175": "ОВА: сили РФ вночі атакували Кропивницький, пошкоджений один з промислових обʼєктів. Інформація щодо травмованих уточнюється",
+    "483d60e432c22a0b": "У Кропивницькому через російську атаку загинули дві людини – ОВА. Раніше місцева влада повідомляла про пожежу в житловому будинку, яка виникла через атаку РФ",
+    "8cf4a85f4ad320b6": "Двоє людей загинули внаслідок нічної атаки на Кропивницький, пожежу ліквідовано – ОВА. Двоє людей загинули внаслідок нічної ворожої атаки на Кропивницький, пожежу вже ліквідовано, повідомив голова Кіровоградської обласної військової адміністрації Андрій Райкович у середу вранці.",
+    "c2682f2c629f010f": "Росіяни вночі атакували будинок у Кропивницькому - двоє загиблих. У Кропивницькому внаслідок російської атаки вночі 16 грудня загинули дві людини.",
+    "020736dfd6a9ba5d": "Графіки погодинного відключення електроенергії на Львівщині. [CDATA[ Графіки погодинного відключення електроенергії на Львівщині]]>",
+    "ce804afcf36510fc": "Оновлений графік відключення світла на Львівщині на сьогодні. Відключення скоротили.",
+    "9281730c6dee648a": "Актуальний графік відключення електроенергії у Львові на завтра. \"Львівобленерго\" оприлюднило графіки відключення електроенергії на Львівщині на завтра, 16 грудня.",
+    "93184d6642e02f52": "На Львівщині 16 грудня діятимуть графіки погодинного вимкнення світла. У середу, 16 грудня, на Львівщині будуть діяти графіки погодинного відключення електроенергії. Як вимикатимуть світло? Графіки від «Львівобленерго»",
+    "bcd787efebe4d7c3": "Як вимикатимуть світло на Львівщині 16 грудня. У середу, 16 грудня, у Львові та області діятимуть графіки відключення електроенергії.",
+    "440e7ae2c39bfaf1": "У Полтавському районі після атаки горіло підприємство. ",
+    "458e364788115c48": "Росіяни вдарили по підприємству у Полтавському районі. Внаслідок російської атаки виникла пожежа на підприємстві в Полтавському районі. На місці працювали підрозділи ДСНС Полтавщини, повідомила пресслужба Головного управління... Запис Росіяни вдарили по підприємству у Полтавському районі спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "353ff1d90e288987": "Росія завдала удару по підприємству на Полтавщині, виникла пожежа. Про постраждалих не повідомляли.",
+    "321599a54edb160a": "Російські війська завдали удару по підприємству в Полтавському районі. Росіяни завдали удару по підприємству в Полтавському районі, виникла пожежа. Про це повідомила Державна служба з надзвичайних ситуацій. «Виникла пожежа. На місці працювали підрозділи ДСНС Полтавщини», – ідеться у повідомленні. Інформації про постраждалих немає. Пізніше рятувальники повідомили, що у Полтаві внаслідок російської атаки постраждала людина За попередніми даними, пошкоджено авто. Інформація уточнюється. До ліквідації наслідків... Запис Російські війська завдали удару по підприємству в Полтавському районі спершу з'явиться на Громадське радіо .",
+    "4bb6426c524622ae": "Росіяни вдарили по багатоповерхівці у Запоріжжі та били по Полтаві й Сумщині — є загиблі та постраждалі. ",
+    "7950175694ade742": "Росіяни атакували ракетами підприємство у Дніпрі. Російські окупанти атакували ракетами підприємство у Дніпрі. Про це повідомив начальник Дніпропетровської обласної військової адміністрації Олександр Ганжа. «Ворог атакував Дніпро ракетами. Пошкоджено підприємство», – ідеться у повідомленні. На місце виїхали екстрені служби. Нагадаємо, що росіяни завдали удару по підприємству в Полтавському районі, виникла пожежа. Запис Росіяни атакували ракетами підприємство у Дніпрі спершу з'явиться на Громадське радіо .",
+    "ca16126ec0912c0f": "Як змінилися ціни на ринку Полтавщини протягом місяця. У листопаді 2026 року ціни на Полтавщині зросли на 1,6% порівняно з жовтнем, а від початку року — на 12,7%. Серед продуктів найбільше подорожчали овочі, натомість найбільше подешевшали яйця. Про це повідомили у Полтавській ОВА. Загалом ціни на продукти харчування та безалкогольні напої за місяць зросли на 1,3%. Які продукти подорожчали: овочі — на 11,5%; [...] Запис Як змінилися ціни на ринку Полтавщини протягом місяця спершу з'явиться на У Полтаві .",
+    "79aa1f9fede584e7": "У Запорізькій області загинув воїн з Полтавщини Олег Огородов. 14 грудня у Кременчуці попрощалися з солдатом Огородовим Олегом Олексійовичем. У 48-річного захисника залишились мати й брат. Загинув Олег Огородов 30 листопада 2026 року на Запоріжжі, виконуючи бойове завдання по захисту України. Про це повідомили у Кременчуцькій міській раді. Поховали воїна на Свіштовському кладовищі поруч з іншими військовослужбовцями, які загинули в російсько-українській війні. Нагадаємо, у [...] Запис У Запорізькій області загинув воїн з Полтавщини Олег Огородов спершу з'явиться на У Полтаві .",
+    "146be424dbee85d9": "Дар’ївська громада втратила на війні 29-річного воїна Олександра Леуцького. З початком збройної агресії він став на захист Батьківщини, вірно служив українському народові та до кінця виконав свій військовий обов’язок The post Дар’ївська громада втратила на війні 29-річного воїна Олександра Леуцького first appeared on Білозерка.info .",
+    "b6599cc499a748af": "На Херсонщині загинув військовий Олександр Леуцький. На війні загинув 29-річний уродженець Дар’ївської громади Херсонської області Олександр Леуцький. Про це повідомили на сторінці громади. Олександр Леуцький народився 28 квітня 1997 року. Він загинув 11 грудня 2026 рокуна війні. Раніше повідомлялося, що на війні загинув захисник із Берислава Дмитро Заруденець. Запис На Херсонщині загинув військовий Олександр Леуцький спершу з'явиться на Мост .",
+    "0c0e673a0a9a2887": "На фронті загинув військовий із Дар'ївської громади Херсонщини. Захищаючи Україну, загинув військовий із Херсонщини Олександр Леуцький. Йому було 29 років.",
+    "4876e2dfe672ac8e": "На російсько-українській війні загинули Олександр Леуцький та Олексій Мірошниченко з Дар'ївської громади на Херсонщині. На російсько-українській війні загинули двоє військовослужбовців з Дар'ївської громади на Херсонщині Олександр Леуцький та Олексій Мірошниченко",
+    "77ca13e957f3ea36": "У Херсоні планують відключити електроенергію для другої черги. 15 грудня для споживачів другої черги планується відключення електроенергії з 22:50 до 00:00. Про це начальник Херсонської МВА Ярослав Шанько написав у своєму Telegram-каналі. Йдеться про чергу 2, зокрема підчерги 2. 1 та 2. 3. Орієнтовний час відключення — з 22:50 до 00:00. Запис У Херсоні планують відключити електроенергію для другої черги спершу з'явиться на Мост .",
+    "a6fabf14aac767e4": "У Херсоні збільшили кількість черг відключень світла. У Херсоні збільшили кількість черг на відключення електропостачання. Нині їх шість.",
+    "7c37eca1b090d593": "На війні загинув мешканець міста Берислава Херсонської області. , солдат Дмитро Заруденець.",
+    "85079fb5b4020abc": "На війні загинув військовий з Берислава на Херсонщині Дмитро Заруденець. На війні загинув військовослужбовець із Берислава Херсонської області Дмитро Заруденець. Захисник служив оператором безпілотних літальних апаратів",
+    "a0329980c2876f3e": "На війні загинув захисник із Берислава Дмитро Заруденець. На фронті загинув мешканець Берислава, солдат Дмитро Заруденець. Про це повідомила Великоолександрівська селищна територіальна громада. Дмитро Заруденець служив у військовій частині А7381 – був оператором БпЛА відділення управління командира 1-ї самохідної артилерійської батареї. Військовий загинув 10 грудня 2026 року під час бойових дій у Лимані Краматорського району Донецької області. Раніше стало відомо, що на війні [...] Запис На війні загинув захисник із Берислава Дмитро Заруденець спершу з'явиться на Мост .",
+    "ad41b83ac9d76c0d": "Сили оборони звільнили Сотницький Козачок на Харківщині. Українські військові звільнили населений пункт Сотницький Козачок Богодухівського району на Харківщині. Про це повідомили у DeepState. За їхніми даними, російські війська двічі намагалися встановити контроль над Сотницьким Козачком у 2024 році. Вдруге окупація населеного пункту була зафіксована аналітиками DeepState 16 листопада 2024 року. Сотницький Козачок розташоване біля українсько-російського кордону. Зокрема, відстань до державної межі становить орієнтовно 200 метрів.",
+    "133b37b10e461da3": "Сотницький Козачок на півночі Харківщини звільнили ЗСУ – DeepState. Про звільнення села Сотницький Козачок на Золочівщині повідомили аналітики DeepState. «Карта оновлена. Сили Оборони України...",
+    "2c593f6fb0ce62cc": "Українська армія звільнила село біля кордону з Росією – DeepState. Сили оборони України звільнили село Сотницький Козачок Харківської області. Про це повідомили аналітики DeepState. Загалом звільнили 1,39 квадратного кілометра території. Це село розташоване на Південно-Слобожанському напрямку поблизу кордону України та Росії. За даними Генерального штабу ЗСУ, на Південно-Слобожанському напрямку за минулу добу українські війська відбили одну атаку. Нагадаємо, що ЗСУ відбили штурм та знищили бронетехніку […]",
+    "7fbff53c92c7ee67": "Сили оборони звільнили Сотницький Козачок на Харківщині, – DeepState. Сили оборони звільнили населений пункт Сотницький Козачок у Харківській області. Про це повідомляють аналітики DeepState у вівторок, 15 грудня. Відомо, що площа населеного пункту складає 1,39 км². Населений пункт розташований на російсько-українському кордоні – на північний захід від обласного центру. В цьому районі це єдине місце, де РФ вдалося просунутися від державного кордону України для […] The post Сили оборони звільнили Сотницький Козачок на Харківщині, – DeepState first appeared on Новинарня .",
+    "4492f296e1663d0e": "Сили оборони звільнили село Сотницький Козачок на Харківщині — DeepState. Сили оборони України звільнили село Сотницький Козачок на Південно-Слобожанському напрямку Харківської області поблизу кордону з Росією.",
+    "e1580927089c8c99": "ЗСУ звільнили Сотницький Козачок на півночі Харківщини — DeepState. Сотницький Козачок розташований біля самого кордону з країною-агресором росією",
+    "9162823d2ea24a40": "Сотницький Козачок на Харківщині звільнений — DeepState. Українські військові звільнили від окупантів прикордонне село Сотницький Козачок Золочівської громади Харківщини, повідомив проєкт DeepState 15 грудня, читайте",
+    "f6a279c0073b9460": "ЗСУ звільнили від окупантів село на Харківщині. Звільнений Сотницький Козачок стоїть на самому кордоні з росією.",
+    "1bcdf008778691d4": "ĐĐ° ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Ń– Ń‡ĐľŃ€ĐľĐˇ Đ”Đ˘ĐŸ Ń–Đˇ ĐżĐžŃŃ‚Ń€Đ°ĐśĐ´Đ°ĐťĐ¸ĐźĐ¸ ĐžĐąĐźĐľĐśĐ¸ĐťĐ¸ Ń€ŃƒŃ… Ń‚Ń€Đ°ŃĐžŃŽ Đœ-30. ĐĐ° ĐšŃ–Ń€ĐžĐ˛ĐžĐłŃ€Đ°Đ´Ń‰Đ¸Đ˝Ń– Ń‡ĐľŃ€ĐľĐˇ Đ”Đ˘ĐŸ Ń–Đˇ Ń‚Ń€Đ°Đ˛ĐźĐžĐ˛Đ°Đ˝Đ¸ĐźĐ¸ Ń‚Đ¸ĐźŃ‡Đ°ŃĐžĐ˛Đž ĐžĐąĐźĐľĐśĐ¸ĐťĐ¸ Ń€ŃƒŃ… Ń‚Ń€Đ°Đ˝ŃĐżĐžŃ€Ń‚Ńƒ Đ˛ ĐžĐąĐžŃ… Đ˝Đ°ĐżŃ€ŃĐźĐşĐ°Ń… Đ˝Đ° Ń‚Ń€Đ°ŃŃ– Đœ-30 (ĐĄŃ‚Ń€Đ¸Đš – Đ†ĐˇĐ˛Đ°Ń€Đ¸Đ˝Đľ) ĐżĐžĐąĐťĐ¸ĐˇŃƒ ŃĐľĐťĐ° ĐžĐ˝Đ¸ĐşŃ–Ń”Đ˛Đľ ĐĐžĐ˛ĐžŃƒĐşŃ€Đ°Ń—Đ˝ŃŃŒĐşĐžĐłĐž Ń€Đ°ĐšĐžĐ˝Ńƒ.",
+    "6de29a3475705181": "Коли вимикатимуть світло у Дніпрі 16 грудня: графік ЦЕК. Для споживачів ЦЕК на Дніпропетровщині 16 грудня за розпорядженням НЕК «Укренерго» застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ЦЕК. Відключення застосовуватимуть за таким графіком: Черга 1.1: 01:30–08:30, 12:00–19:00, 22:30–00:00. Черга 1.2: 01:30–08:30, 12:00–19:00, 22:30–00:00. Черга 2.1: 01:30–08:30, 12:00–19:00, 22:30–00:00. Черга 2.2: 01:30–08:30, 12:00–19:00, 22:30–00:00. Черга 3.1: 00:00–01:30, 05:00–12:00, 15:30–22:30.",
+    "1ab1d9d6cdbea90b": "На Дніпропетровщині опублікували графіки відключень для ДТЕК на 16 грудня. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині 16 грудня застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ДТЕК. Відключення застосовуватимуть за таким графіком: Група 1.1: 00:00–04:30, 07:00–10:30, 16:00–22:30. Група 2.1: 00:00–04:30, 07:00–13:30, 16:00–19:30. Група 3.1: 00:00–04:30, 07:00–13:30, 16:00–22:30. Група 4.1: 00:00–01:30, 07:00–13:30, 16:00–22:30. Група 5.1: 01:00–07:30, 10:00–16:30, 19:00–00:00. Група 6.1: 01:00–04:30, 10:00–16:30, 19:00–00:00.",
+    "19c1a54b7b36c1f4": "Екстрені відключення електроенергії у Херсоні: графіки й оновлення ситуації на 16 грудня. Щоб уникнути аварійної ситуації, у Херсоні 16 грудня 2026 року продовжують застосовувати екстрені відключення електроенергії. Що відомо про оновлення графіків",
+    "99201921656dd9c7": "У Херсоні тимчасово зупинили рух електротранспорту. У Херсоні тимчасово призупинили рух електротранспорту. Про це начальник Херсонської МВА Ярослав Шанько написав у своєму Telegram-каналі. Містян закликали враховувати цю інформацію під час користування громадським транспортом. Про відновлення роботи тролейбусів мають повідомити додатково. Запис У Херсоні тимчасово зупинили рух електротранспорту спершу з'явиться на Мост .",
+    "825f4d4f46966ad9": "Нині електропостачання Херсона відповідає довоєнним можливостям Антонівки, — Прокудін. Ситуація в енергосистемі Херсонщини вкрай важка. Нині можливості електропостачання всього Херсона співмірні з можливостями, які до повномасштабної війни мала Антонівка.",
+    "5394882ffa0ab612": "Від ворожої атаки на Запоріжжя загинула 25-річна дівчина, ще 8 людей дістали поранень. Про це 15 грудня повідомив у Телеграм член Ради оборони Запорізької області Іван Федоров. \"Ворог атакував кілька районів міста. Понівечені багатоповерхівки та фасади й вікна прилеглих будинків поруч\", - констатував він. Постраждалим надається медична допомога. На місці працюють...",
+    "85fffd52f9e427d5": "Російські війська вдарили по багатоповерхівці в Запоріжжі: одна людина загинула. Російські війська вдарили по багатоповерхівці в Запоріжжі, внаслідок чого одна людина загинула та ще восьмеро зазнали поранень. Про це повідомив співголова Ради оборони області Іван Федоров. «На жаль, через ворожу атаку на Запоріжжя загинула 25-річна дівчина, вісім людей дістали поранень», — повідомив Федоров. За словами Федорова, ворог атакував КАБами щонайменше чотири райони міста. Понівечені багатоповерхівки... Запис Російські війська вдарили по багатоповерхівці в Запоріжжі: одна людина загинула спершу з'явиться на Громадське радіо .",
+    "0026c48fb4cd33dc": "Російська атака на Запоріжжя та Харків: загинула жінка, є поранені, серед них – дитина. Російські війська атакували Запоріжжя та Харків. У Запоріжжі загинула 25-річна жінка, ще восьмеро людей дістали поранення. У Харкові через удар безпілотника 10-річна дитина зазнала гострої реакції на стрес. Про це повідомив співголова Ради оборони Запорізької області Іван Федоров та керівник Харківської ОВА Олег Синєгубов, пише Рубрика. Зокрема російські війська атакували кілька районів Запоріжжя. Через обстріл […] The post Російська атака на Запоріжжя та Харків: загинула жінка, є поранені, серед них – дитина appeared first on Рубрика .",
+    "f2b6692f3106282a": "У Запоріжжі внаслідок ворожої атаки загинула 25-річна дівчина, ще восьмеро людей отримали травми. Ворог атакував кілька районів міста.",
+    "d05a3e31b30106c4": "Удар рф по Запоріжжю: відомо про одну загиблу, кількість поранених зросла. Внаслідок атаки рф на Запоріжжя загинула 25-річна дівчина, кількість поранених зросла до 11, повідомив Федоров.",
+    "f635b3fa2275636d": "Росіяни обстріляли Запоріжжя, є загибла і постраждалі (оновлено). Ворог атакував кілька районів міста. Понівечені багатоповерхівки та фасади й вікна прилеглих будинків.",
+    "7b4dc5ad6aef86ee": "Удар РФ по Запоріжжю: одна людина загинула, кількість поранених зросла до 18. У Запоріжжі внаслідок масованої російської атаки дістали поранення вже 18 людей, загинула одна людина, серед поранених двоє дітей.",
+    "6ae3af92c3539ebe": "Кількість травмованих унаслідок обстрілу Запоріжжя зросла до 18, серед них двоє дітей – Федоров. Кількість травмованих унаслідок масованого російського обстрілу Запоріжжя зросла до 18 осіб, серед них – двоє дітей, повідомив співголова Ради оборони Запорізької області Іван Федоров у вівторок увечері.",
+    "265be8abe25ff046": "На Запоріжжі до 23 зросла кількість поранених через російські атаки, одна людина загинула. Російська армія упродовж доби завдала 615 ударів по 43 населених пунктах Запорізької області, одна людина загинула і 23 зазнали поранень, зокрема двоє дітей, у Запоріжжі.",
+    "4bc7e61bc02ebe70": "Росія атакувала Запоріжжя: пошкоджено багатоповерхівку, загинула 25-річна дівчина, 18 людей поранені. Російські війська у вівторок, 15 грудня, атакували Запоріжжя, пошкоджено багатоповерховий житловий будинок, відомо про поранених.",
+    "7d41fecad605f3a4": "П’ять КАБів за годину: у Запоріжжі через удари РФ загинула жінка, є поранені та пошкодження, — ФОТО, ВІДЕО. 15 грудня ворог вдарив по Хортицькому, Заводському та Вознесенівському районах Запоріжжя. Загинула 25-річна дівчина. Наразі відомо про вісьмох поранених людей. Пошкоджено житлові будинки, автомобілі та заклади соціальної сфери. Про це повідомили т.в.о. голови ЗОВА Михайло... The post П’ять КАБів за годину: у Запоріжжі через удари РФ загинула жінка, є поранені та пошкодження, — ФОТО, ВІДЕО first appeared on Перший Запорізький .",
+    "a70fd10e8bfd233c": "Росіяни масовано вдарили по Запоріжжю 15 грудня: наслідки атаки у Вознесенівському районі. 15 грудня армія РФ декілька атакувала Хортицький, Шевченківський, Заводський та Вознесенівський райони Запоріжжя: 25-річна дівчина загинула, ще вісім людей дістали поранень",
+    "367de73244e31e7e": "Троє людей поранені внаслідок ворожої атаки на Олександрівський район Запоріжжя, один у тяжкому стані – ОВА. Троє людей дістали поранень унаслідок російської атаки на Олександрівський район Запоріжжя, один із постраждалих перебуває у тяжкому стані, повідомив у середу вранці Михайло Семікін (Запорізька ОВА).",
+    "a79b9c3bbda91b39": "Росіяни атакували Олександрівський район Запоріжжя 16 грудня: подробиці. Сьогодні вранці, 16 грудня, російські війська атакували Олександрівський район Запоріжжя. Внаслідок удару є поранені. Сообщение Росіяни атакували Олександрівський район Запоріжжя 16 грудня: подробиці появились сначала на inform.zp.ua .",
+    "006b279c19e60392": "Ворог вдарив по Запоріжжю КАБами: дев’ять поранених, пошкоджені будинки та школа, — ФОТО, ВІДЕО. 14 грудня близько 22:50 росіяни атакували цивільну інфраструктуру Шевченківського та Космічного районів Запоріжжя, застосувавши керовані авіабомби. Наразі відомо про девʼятьох поранених, серед яких 12-річна дівчинка. Через ворожий обстріл частково зруйновано приватні житлові будинки, господарські споруди... The post Ворог вдарив по Запоріжжю КАБами: дев’ять поранених, пошкоджені будинки та школа, — ФОТО, ВІДЕО first appeared on Перший Запорізький .",
+    "dec896e1eb1797fd": "Запорізький фронт: у понеділок оборонці відбили шість російських атак. На Гуляйпільському напрямку минулої доби відбито шість атак загарбників у бік населених пунктів Чарівне, Злагода, Копані та Єгорівка. Про це повідомляє Генштаб ЗСУ у ранковому зведенні 15 грудня. На Оріхівському та Олександрівському напрямках минулої доби... The post Запорізький фронт: у понеділок оборонці відбили шість російських атак first appeared on Перший Запорізький .",
+    "ea0a2c6cca0606da": "За день на Донеччині поранені дев’ятеро цивільних, найбільше — у Краматорську: як минуло 14 грудня в регіоні (ЗВЕДЕННЯ). Російські загарбники не припиняють ударів по підконтрольній Україні частині Донецької області: за добу 14 грудня поліція зафіксувала 1 329 влучань по лінії фронту та житлових кварталах регіону. Серед цивільних внаслідок атак є поранені, зокрема у тяжкому стані. Втім, попередньо, обійшлося без загибелі мирних мешканців. Обстріли…",
+    "1d081794cb29482a": "Обстріли на Донеччині: поранено дев’ятеро людей, серед них медики і волонтери. Рф продовжує завдавати ударів по населених пунктах Донецької області. Протягом минулої доби, 14 грудня, обстріли фіксували у восьми населених пунктах. Внаслідок атак є поранені серед [...] Запис Обстріли на Донеччині: поранено дев’ятеро людей, серед них медики і волонтери спершу з'явиться на Останні новини України | Бахмут IN.UA .",
+    "f12c8c7f3a2abc9c": "Дев’ятеро людей зазнали поранень через обстріли Донеччини, серед постраждалих — волонтери. За добу російські війська завдали 1 329 ударів по лінії фронту та житловому сектору Донеччини. Поранень зазнали дев’ятеро людей, серед них — двоє волонтерів. Про це повідомляють Вчасні Новини з посиланням на пресслужбу поліції Донецької області. Під вогнем перебували вісім населених пунктів: Дружківка, Краматорськ, Слов’янськ, Билбасівка, Малотаранівка, Олександрівка, Петрівка Перша та Привілля. Загалом пошкоджено 17 […]",
+    "8b1e9847ebd47f45": "Росіяни поранили 9 людей на Донеччині за добу, серед них — двоє волонтерів. Під вогнем перебували 8 населених пунктів: міста Дружківка, Краматорськ, Слов’янськ, селища Билбасівка, Малотаранівка, Олександрівка, села Петрівка Перша, Привілля.",
+    "e510274455b1817a": "На Донеччині за добу поранено дев’ятьох людей, серед них двоє волонтерів. Російські війська обстріляли вісім населених пунктів Донеччини. Серед поранених — двоє волонтерів у Краматорську.",
+    "04d271648c1c0144": "СБУ викрила податківця Донеччини, який шпигував за оборонкою. Служба безпеки, Державне бюро розслідувань та прокуратура за сприяння Голови Державної податкової служби України викрили російського агента в одній із філій фіскального органу України, пише КУРС з посиланням на СБУ. Як з’ясувало розслідування, «кротом» виявився завербований фсб заступник начальника Головного управління ДПС у Донецькій області, який зливав рф дані про оборонні підприємства у східному регіоні. […]",
+    "a03d6f54bcfce1ef": "«Головне, щоб Михайло вижив»: на Донеччині росіяни двічі за день атакували волонтерів, один із них — у тяжкому стані. Рятували поранених цивільних і самі стали жертвами російських атак. На Донеччині під ворожі удари потрапили волонтери евакуаційної місії. Нині медики борються за життя одного з них.",
+    "a397ac9f748a39c5": "Російська армія атакувала автомобіль медиків у Краматорську: є поранений. Вдень 14 грудня російські війська атакували під час руху санітарний автомобіль КНП «Центр первинної медико-санітарної допомоги №1» міста Краматорськ. Про це повідомили пресслужбі Краматорської міської військової адміністрації. Внаслідок удару поранений водій авто. «Медичний транспорт – це можливість вчасно дістатися до пацієнта, надати допомогу, врятувати чиєсь життя. І навіть під час руху містом ті, хто щодня […]",
+    "ee19603c36e5271c": "Росіяни щонайменше вдруге за грудень атакували медиків у Краматорську: є поранений. 14 грудня російські війська знову били по медиках у Краматорську. Внаслідок атаки поранень зазнав водій санітарної машини, а сам автомобіль — дістав пошкоджень. Про це повідомили у Краматорській МВА 15 грудня. За їхніми даними, російські війська атакували санітарний автомобіль КНП “Центр первинної медико-санітарної допомоги №1”…",
+    "4bc92ead90b788de": "У Краматорську російські війська атакували санітарний автомобіль: є поранений. Війська рф атакували санітарний автомобіль Центру первинної медико-санітарної допомоги №1 Краматорська. Унаслідок удару водій дістав поранення Запис У Краматорську російські війська атакували санітарний автомобіль: є поранений спершу з'явиться на Антикризовий медіа-центр .",
+    "b1a3d7a126ffc5f5": "Зеленський анонсував зустрічі та кроки, які продемонструють росіянам необхідність завершувати війну. Президент Володимир Зеленський заявив, що у вівторок, 15 грудня, Україна скоординувалася з Європою для отримання подальшої підтримки та необхідного захисту.",
+    "161d615d0c5e6e67": "Краматорськ потребує додаткового захисту від російських FPV-дронів – Зеленський. Президент України Володимир Зеленський заявив про необхідність додаткових рішень для захисту Краматорська та інших напрямків Донеччини від російських FPV-дронів. Відповідні пропозиції він очікує від військового командування. Про це повідомили у Раді національної безпеки і оборони України. Серед основних викликів Володимир Зеленський назвав російські удари FPV-дронами та авіабомбами. За його словами, Україна разом зі Швецією готує Запис Краматорськ потребує додаткового захисту від російських FPV-дронів – Зеленський спершу з'явиться на Антикризовий медіа-центр .",
+    "a7d0fbe9c26202ca": "У Краматорську російський дрон влучив у дев’ятиповерхівку (фото). Війська рф атакували Краматорськ 15 грудня. Ворожий FPV-дрон влучив у дев'ятиповерховий житловий будинок. Унаслідок атаки загорілися дві квартири та балкони на верхніх поверхах Запис У Краматорську російський дрон влучив у дев’ятиповерхівку (фото) спершу з'явиться на Антикризовий медіа-центр .",
+    "c911ffaface288d4": "Російський безпілотник вдарив по багатоповерхівці у Краматорську: виникла пожежа. 15 грудня російська армія FPV-дроном атакувала дев’ятиповерховий будинок у Краматорську. Про це повідомили у пресслужбі ДСНС у Донецькій області. Виникла пожежа у двох квартирах та на балконах верхніх поверхів. Рятувальники загасили вогонь на загальній площі 40 квадратних метрів та не допустили поширення вогню на сусідні приміщення. Інформація про постраждалих не надходила. Нагадаємо, що голова Слов’янської […]",
+    "14f401ef7272750a": "У Слов’янську рятувальники ліквідували дві пожежі, одна з яких виникла через атаку окупантів (відео). У Слов’янську російський FPV-дрон влучив у приватний житловий будинок. Унаслідок атаки споруда загорілася. Надзвичайники загасили вогонь і не допустили його поширення Запис У Слов’янську рятувальники ліквідували дві пожежі, одна з яких виникла через атаку окупантів (відео) спершу з'явиться на Антикризовий медіа-центр .",
+    "f6988ae954da1ce1": "Атака дронів на Волинь: у Маневицькій громаді постраждали двоє людей. У ніч на сьогодні, 15 грудня, Волинь знову зазнала атаки російських безпілотників. Унаслідок падіння ворожого БпЛА в житловому секторі Маневицької громади травмувалися двоє людей. Про це повідомив очільник Волинської обласної військової адміністрації Роман Романюк. За його словами, постраждалі наразі перебувають у медичних закладах. Очільник ОВА побажав їм якнайшвидшого одужання. Також Роман Романюк подякував силам протиповітряної […]",
+    "75af969ad8de6895": "Волинь атакували ворожі дрони: є постраждалі. Безпілотник упав у житловому секторі Маневицької громади.",
+    "38f755f5225fd98b": "Через атаку російських безпілотників на Волині травмовані люди (оновлюється). У ніч на 15 грудня Волинську область знову атакували безпілотники. Через це, за інформацією Волинської облдержадміністрації, у Маневицькій громаді травмовано двоє людей. Про наслідки атаки повідомив тимчасовий виконувач обов’язків голови […] The post Через атаку російських безпілотників на Волині травмовані люди (оновлюється) first appeared on Центр журналістських розслідувань «Сила правди» .",
+    "433196f85dc4a54a": "У Маневицькій громаді впав дрон: двоє постраждалих. Російські безпілотники знову атакували Волинську область. Унаслідок падіння дрона у житловому секторі травмовані двоє людей.",
+    "8e202ae163a2ecd0": "Вибиті вікна, понівечені дахи й будинки: РФ двічі атакувала дронами Маневичі на Волині. Уночі 15 грудня російські дрони двічі атакували селище Маневичі на Волині. Внаслідок падіння БпЛА пошкоджені 15 будинків, двоє людей у лікарні. Що розповіли очевидці?",
+    "d410f264fde0b5d0": "Медзаклад у Білозерці потрапив під російський артобстріл і зазнав значних пошкоджень. Минулої доби російські війська обстріляли з артилерії Білозерку Херсонської області. Влучання значно пошкодило медичний заклад. Про це повідомила поліція Херсонської області. Загалом за добу під обстрілами опинилися 17 населених пунктів правобережжя Херсонщини. Зокрема, війська РФ вдарили дроном «Ланцет» по мікрорайону Таврійський у Херсоні. Удар пошкодив приміщення непрацюючого магазину. У Нововоронцовці та Красносільському FPV-дрони пошкодили два [...] Запис Медзаклад у Білозерці потрапив під російський артобстріл і зазнав значних пошкоджень спершу з'явиться на Мост .",
+    "0cf3e60d3194c345": "Росіяни обстріляли медзаклад у Білозерці та вдарили з РСЗВ по Олександрівці: наслідки атак за добу. Окупанти вдарили по населеному пункту з артилерії. Внаслідок влучань серйозно пошкоджена будівля місцевого медичного закладу The post Росіяни обстріляли медзаклад у Білозерці та вдарили з РСЗВ по Олександрівці: наслідки атак за добу first appeared on Білозерка.info .",
+    "fdb1af6fd2a10bbc": "У Білозерці на Херсонщині внаслідок обстрілу пошкоджений медичний заклад. Білозерка Херсонської області 14 грудня перебувала під артилерійським обстрілом російських військ. Внаслідок влучань значно пошкоджений медичний заклад.",
+    "cafcdace3ad408d9": "На Херсонщині через російські обстріли поранена людина. Минулої доби на Херсонщині через російську агресію поранення дістала одна людина. Про це начальник Херсонської ОВА Олександр Прокудін написав у своєму Telegram-каналі. З 06:00 15 грудня до 06:00 16 грудня під дроновими атаками, авіаударами та артилерійськими обстрілами перебували Херсон і 35 населених пунктів області. Російські військові били по соціальних об’єктах та житлових кварталах. Також були [...] Запис На Херсонщині через російські обстріли поранена людина спершу з'явиться на Мост .",
+    "999ec3aefcd69995": "Російські війська щодня запускають до 420 дронів по Херсонщині, — ОВА. Щодня російські військові запускають від 400 до 420 безпілотників по Херсону та прибережних населених пунктах області.",
+    "459925e21789c361": "Постраждала дитина внаслідок атаки БпЛА по селу на Миколаївщині. Внаслідок атаки безпілотника увечері 15 грудня постраждав 13-річний хлопець у селі Кир'яківка Веснянської громадина Миколаївщині. Стан дитини середньої тяжкості. Стан дитини середньої тяжкості",
+    "ea7aab898e32aad0": "Через російський обстріл Миколаївщини постраждав підліток. У хлопця - стан середньої тяжкості.",
+    "084ce36c3b25cc06": "П'ята атака за п'ять тижнів: росіяни обстріляли Ніжинський жиркомбінат. Війська РФ 15 грудня вчергове обстріляли Ніжинський жиркомбінат на Чернігівщині. Це вже п'ята атака на цивільне підприємство харчової промисловості за останні п'ять тижнів",
+    "e42e1be25276df1d": "П'ята атака за п'ять тижнів: росіяни знову вдарили по підприємству в Ніжині. ",
+    "ed4f7c0a9681b8d0": "19-річна дівчина зазнала осколкових поранень: РФ атакувала телекомунікаційну вежу в Ніжині. Російські війська ввечері 15 грудня атакували телекомунікаційну вежу в Ніжині на Чернігівщині. Внаслідок цього в місті зафіксували пошкодження, а також осколкових поранень зазнала 19-річна дівчина",
+    "b7f95c316834bf38": "Росіяни вп'яте атакували Ніжинський жиркомбінат. Наразі тривають роботи з ліквідації наслідків.",
+    "132b2f8f42f29b56": "Сили оборони уразили російський нафтовий вузол \"Никольськое\" і РЛС у Криму. Внаслідок атаки на території підприємства зафіксовано пожежу.",
+    "2e83bacd8f634fa1": "Сили оборони уразили нафтовий вузол у Тамбовській області й радар у Криму. ",
+    "26c67571bad80940": "Уражено нафтовий вузол «Никольское» та РЛС П-18 у Криму — що відомо. Українські військові завдали ударів по об'єктах нафтової інфраструктури,а також знищили радар російської ППО на окупованому півострові.",
+    "4aa213b189db5f5b": "ЗСУ уразили нафтовий вузол на території РФ, а також РЛС та склад російських військ на окупованих територіях. Сили оборони України уразили об’єкт нафтової інфраструкт",
+    "8c8090b5912c5e0b": "Донеччина, Крим, Росія: українські військові атакували низку об’єктів російських загарбників. 14 грудня Сили оборони України завдали ударів по об’єктах нафтової інфраструктури Росії, радіолокаційній станції в Криму та пункту управління БпЛА в Донецькій області. Про це повідомили у пресслужбі Генерального штабу ЗСУ. Так, на Донеччині українським військам вдалося уразити пункт управління безпілотниками, який розташований у районі…",
+    "c0ef1ec13a020f03": "Сили оборони уразили нафтовий вузол у Тамбовській області. Також пошкоджено російську РЛС в окупованому Криму, що, за оцінкою Генштабу, послаблює можливості ППО противника",
+    "9ec77b1e9bfa7846": "Завтра на Волині діятимуть графіки погодинного відключення електроенергії. Через складну ситуацію в енергосистемі завтра, 16 грудня, на території Волинської області будуть застосовуватися заходи обмеження споживання. Про це повідомили на сторінці ПрАТ «Волиньобленерго» у «Фейсбук». Графіки погодинного відключення діють в такому обсязі: підчерга 1.1: 12:30-16:00 23:00-24:00 підчерга 1.2: 12:30-16:00 підчерга 2.1: 12:30-16:00 23:00-24:00 підчерга 2.2: 14:00-16:00 23:00-24:00 підчерга 3.1: 12:30-16:00 19:30-23:00 підчерга 3.2: 10:00-12:30 […] The post Завтра на Волині діятимуть графіки погодинного відключення електроенергії appeared first on Волинь Online .",
+    "9ef8f46ea46f04a8": "Загинув майже три роки тому: у Локачинській громаді підтвердили втрату Захисника. Сьогодні, 15 грудня, в Локачинську громаду надійшла страшна звістка — при виконанні службових обов’язків під час виконання бойового завдання 3 січня 2024 року поблизу н.п. Роботине Запорізької області загинув житель селища Локачі Пикалюк Іван Іванович. Про це повідомили на сторінці громади у «Фейсбук». Будучи вірним присязі, даній українському народу, Іван Іванович загинув, проводячи визволення Батьківщини […] The post Загинув майже три роки тому: у Локачинській громаді підтвердили втрату Захисника appeared first on Волинь Online .",
+    "fc4437135a3d870e": "Графіки погодинних вимкнень електроенергії на Волині 16 грудня. 16 грудня на Волині та в Луцьку будуть діяти графіки погодинного відключення світла для побутових споживачів. Ситуація впродовж дня може змінюватися",
+    "6eb0bb6375a16862": "Жителі Ковеля на Волині звертаються із заявами про відшкодування збитків після російських атак 11 і 12 грудня. Після російських атак у Ковелі 11 і 12 грудня люди звертаються із заявами до міської ради з проханням компенсувати збитки. Всього на гаоячу лінію надійшло 23 таких звернення",
+    "ffed1877d7869242": "У Ковелі тривають відновлювальні роботи після російських обстрілів. У Ковелі тривають відновлювальні роботи після ворожих обстрілів 11 та 12 грудня. На «Гарячу лінію» надійшло 23 звернення з різних мікрорайонів: 20 — від мешканців щодо пошкодженого житла та 3 — від підприємців, чиї приміщення опинилися неподалік від епіцентру удару. Також пошкоджень зазнали вікна в одному з медичних закладів, у гуртожитку навчального закладу та господарських […] The post У Ковелі тривають відновлювальні роботи після російських обстрілів appeared first on Волинь Online .",
+    "376db2719ad6cd95": "Графік відключення світла на Хмельниччині 16 грудня. 16 грудня на Хмельниччині буде діяти графік погодинних відключень світла. Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності",
+    "3e602fe82de9d029": "Графік погодинних відключень світла на Франківщині на 16 грудня. Відключення діятимуть протягом доби для усіх черг.",
+    "c9bed84a7e5dd89d": "Графік погодинних відключень світла у Хмельницькій області на 16 грудня. Попередньо електроенергію вимикатимуть по 7-12 годин на добу у кожної підчерги.",
+    "8ef6cae64bc1cd8e": "Що насправді вимірюють: як Хмельницький виконує програму моніторингу повітря. ЖАР.INFO проаналізувало міську Програму, бюджетні документи, відповіді міського управління екології та Українського гідрометеорологічного центру, а також 23 файли первинних вимірювань за 2025–2026 роки.",
+    "ea96eeff2f8b38c5": "Авіакрилу Повітряних Сил присвоїли ім'я загиблого пілота F-16 із Хмельниччини Олексія Меся. Він стояв біля витоків створення цього авіаційного формування.",
+    "53234e90f39b6fab": "Зеленський присвоїв авіакрилу Повітряних сил почесне найменування загиблого пілота Олексія Меся. [CDATA[ Зеленський присвоїв авіакрилу Повітряних сил почесне найменування загиблого пілота Олексія Меся]]>",
+    "16f250c2403ea872": "Вважався безвісти зниклим: на Миколаївщині попрощалися із загиблим захисником Олексієм Листопадовим. У Снігурівці на Миколаївщині 15 грудня провели в останню путь Олексія Листопадова. Захисник вважався зниклим безвісти — він загинув 27 червня 2025 року під час виконання бойового завдання на Сумщині.",
+    "f2ccbd8ecaee73d1": "НАБУ проводить обшуки в голови Закарпатської ОВА та заступника мера Ужгорода, — журналіст. НАБУ проводить обшуки в Мирослава Білецького та Івана Завидняка, повідомляє журналіст Віталій Глагола. Слідчі дії пов’язують із земельними питаннями.",
+    "9715889a0e79e767": "Детективи НАБУ проводять обшуки у очільника Закарпатської ОВА і заступника мера Ужгорода – журналіст. Співробітники НАБУ, за даними ЗМІ, проводять обшуки в очільника Закарпатської ОВА Мирослава Білецького та заступника міського голови Ужгорода Івана Завидняка.",
+    "a4d619aca1ed5ceb": "Дев'ятьох закарпатців звільнили з полону та повернули в Україну. П'ятеро військовослужбовців Сухопутних військ ЗСУ із Закарпаття повернулися в Україну під час обміну полоненими. Про це у Telegram-каналі повідомив голова Закарпатської ОВА Мирослав Білецький.",
+    "251eecc13844e116": "На Закарпатті оголосили конкурс журналістських робіт про доступність та інклюзію: як взяти участь. Varosh і Благодійна організація «Благодійний фонд „Комітет медичної допомоги в Закарпатті“ оголошують конкурс журналістських матеріалів „Без бар’єрів“. До участі запрошують журналістів-початківців і досвідчених журналістів, які пишуть або знімають про доступність та інклюзію на Закарпатті. Подати роботи можна до 15 січня 2027 року.",
+    "aecbd826c9142e52": "Закарпатська облрада розгляне на сесії Схему планування області: дві фракції заявили, що не підтримають проєкт. 22 грудня 2026 року відбудеться чергове засідання сесії Закарпатської обласної ради . Серед питань порядку денного — проєкт рішення про схвалення змін до Схеми планування території області до 2046 року.",
+    "3e5c8fa65f6bdd81": "Фракція «ЄС» не підтримує зміни до Схеми планування території Закарпатської області. Валерія Рубаняк вт, 15/12/2026 - 12:15 Депутати фракції «Європейська Солідарність» у Закарпатській облраді не підтримають проєкт змін до Схеми планування території області у запропонованій редакції. Вони вважають, що документ не враховує належним чином зауваження громадськості, не містить чітких критеріїв розміщення енергетичних об’єктів та може загрожувати природним територіям Карпат. Про це йдеться у заяві фракції «Європейська Солідарність», яку оприлюднили 15 грудня.",
+    "031fa5a2e7c93475": "Природоохоронці закликали депутатів Закарпатської облради не підтримувати зміни до Схеми планування області. Валерія Рубаняк вт, 15/12/2026 - 14:35 Громадська природоохоронна організація «Зберегти Пікуй» закликала депутатів Закарпатської облрад не підтримувати проєкт змін до Схеми планування території області у запропонованій редакції. Природоохоронці вважають, що документ потребує доопрацювання, зокрема з урахуванням пропозицій науковців та громадськості, а також попереджають про ризики для довкілля, місцевих громад та екосистеми Карпат.",
+    "1f095f70feed1abf": "На Закарпатті громадам допоможуть оцінювати енергоефективність будівель. Валерія Рубаняк вт, 15/12/2026 - 13:05 Спеціальну онлайн-платформу для оцінки енергоефективності будівель, спільні навчальні програми та консультаційну підтримку експертів створюють для громад Закарпаття та Румунії у межах проєкту ETALON. Ініціатива спрямована на розвиток сучасної транскордонної освітньої екосистеми у сфері енергоефективності та відновлюваної енергетики. Про це розповіли під час презентації проєкту ETALON – «Освітні енергетичні технології для поглибленого навчання та організованої мережі» у румунському місті Сучава.",
+    "10b18777134bffd5": "На Закарпатті 6 років тюрми отримав працівник автомийки за продаж наркотиків на роботі. Валерія Рубаняк вт, 15/12/2026 - 16:38 На Воловеччині до 6 років увʼязнення засудили 31-річного чоловіка із села Верхні Ворота, який продавав канабіс на автомийці, де й працював. Згортки з наркотиком правоохоронці знайшли у деревʼяній альтанці та території. Як у вівторок, 15 грудня, повідомили у Закарпатській обласній прокуратурі, правоохоронці зафіксували два епізоди продажу наркотиків, а також знайшли наркотики у чоловіка вдома. У суді обвинувачений часткового визнав, що продавав наркотики.",
+    "319023c1437a5bac": "Працівника автомийки засудили до 6 років ув’язнення за продаж наркотиків. На Воловеччині 31-річного жителя села Верхні Ворота засудили до шести років позбавлення волі з конфіскацією майна за незаконний збут наркотиків."
+  },
+  "budget_characters": 1260,
+  "below_target": true,
+  "characters": 1142,
+  "stories": 2,
+  "retold": 2,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 43398,
+      "output_tokens": 2274,
+      "request_id": "req_011Ci4tuBYwDryLzhYyWaNUj"
+    },
+    "rejected": [],
+    "fallback": [],
+    "left_out": [
+      "national-c-0b65bad96e30a040",
+      "national-c-12210720986dd98b",
+      "national-c-12e9592c8e6a8194",
+      "national-c-bbfd4362f6dc8568",
+      "national-c-11ea93ac04904cc9",
+      "national-c-48595b3df338decc",
+      "national-c-143c026d5f50f06f",
+      "national-c-081b12e3eef385de",
+      "national-c-32885242f07cf956",
+      "national-c-983e8c663799469f",
+      "national-c-39dcd573520d4701",
+      "national-c-14fc2856af4bdc3d",
+      "national-c-3afe2815681d446e",
+      "national-c-7e5df8ffe7caf5df",
+      "national-c-1bf10ec8ad63ee87",
+      "regional-c-11c9572a33d6fc85",
+      "regional-c-020736dfd6a9ba5d",
+      "regional-c-321599a54edb160a",
+      "regional-c-0c0e673a0a9a2887",
+      "regional-c-133b37b10e461da3",
+      "regional-c-1ab1d9d6cdbea90b",
+      "regional-c-19c1a54b7b36c1f4",
+      "regional-c-1d081794cb29482a",
+      "regional-c-38f755f5225fd98b",
+      "regional-c-0cf3e60d3194c345",
+      "regional-c-459925e21789c361",
+      "regional-c-084ce36c3b25cc06",
+      "regional-c-132b2f8f42f29b56"
+    ],
+    "freshened": [],
+    "strikes_digest": {
+      "merged": true,
+      "stories": 4,
+      "killed": 10,
+      "injured": 43,
+      "apart": []
+    },
+    "glosses": [],
+    "morning": {
+      "weather": {
+        "temperature_c": -3.6,
+        "weather_code": 3,
+        "hour": "2026-12-16T08:00"
+      },
+      "rates": {
+        "USD": 45.3259,
+        "EUR": 48.6681
+      }
+    },
+    "cut_for_budget": [
+      [
+        "national-c-5dc96e704275bbc2"
+      ]
+    ],
+    "trimmed_for_budget": [
+      "Серед звільнених є важкохворі, важкопоранені і ті, хто був у полоні з 2022 року, повідомив Володимир Зеленський.",
+      "2 людей загинули внаслідок нічної російської атаки на Кропивницький 16 грудня, повідомив голова обласної військової адміністрації Андрій Райкович."
+    ]
+  },
+  "script_sha256": "161c6b70945debd012740ca1ff922e9249a1096200515ccf5f83e7b6e749f43e",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок середи шістнадцятого грудня: наслідки російської атаки на Київ, перший етап великого обміну полоненими та заява Зеленського про готовність піти з посади.\nУнаслідок російських ударів за добу в Україні загинули щонайменше 10 людей, ще щонайменше 43 людини поранено.\nНайбільше постраждалих у Києві та області та на Запоріжжі.\n7 людей загинули в Києві внаслідок російської атаки балістичними ракетами 15 грудня.\nВолодимир Зеленський в інтерв'ю агентству Reuters заявив, що готовий піти з посади і не брати участі у виборах, якщо Росія припинить війну.\nУкраїна повернула з російського полону 500 військових у першому етапі великого обміну 15 грудня.\nО восьмій ранку в Києві — мінус 4 градуси, хмарно.\nОфіційний курс Нацбанку: долар — 45 гривень 33 копійки, євро — 48 гривень 67 копійок.\nЦе був BRIEF станом на ранок середи шістнадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+}
