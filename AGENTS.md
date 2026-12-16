@@ -202,7 +202,7 @@ collect → draft (cluster, score, edition.build, factcheck) → check → appro
 | `brief-publish-2026-10-29.yml` | одноразова публікація 29.10 (тригер `.github/brief-audio-publish-trigger.txt`) |
 | `brief-audio-restore.yml` | відновлення вже оплаченого аудіо з артефакту, без нових запитів |
 | `compare-tts.yml`, `tts-ab.yml` | порівняння голосів / A/B наголосів |
-| `deploy-pages.yml` | деплой сайту (весь репозиторій) |
+| `deploy-pages.yml` | деплой сайту (весь репозиторій); якщо GitHub ще не бачить архів сайту, повторює спробу через 30 і 90 с (16.12.2026) |
 | `refresh-registry.yml` | щомісячне оновлення реєстру медіа |
 | `ci.yml` | тести |
 
