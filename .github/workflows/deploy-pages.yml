@@ -25,7 +25,7 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.third.outputs.page_url || steps.second.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -41,6 +41,30 @@ jobs:
         with:
           path: .
 
+      # GitHub sometimes does not list the site archive yet when the deploy step asks for it a moment
+      # after the upload ("No artifacts named github-pages were found"; 14.12 and 16.12.2026: the morning
+      # edition was built but stayed off the site until the deploy was started again by hand). The same
+      # archive is there a little later, so the deploy is tried again after 30 and then 90 seconds.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before the second try
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (second try)
+        id: second
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before the third try
+        if: steps.second.outcome == 'failure'
+        run: sleep 90
+
+      - name: Deploy to GitHub Pages (third try)
+        id: third
+        if: steps.second.outcome == 'failure'
         uses: actions/deploy-pages@v4
