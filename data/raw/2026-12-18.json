@@ -1,9 +1,1461 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:07:36+00:00",
-  "source_count": 46,
-  "item_count": 258,
+  "generated_at": "2026-12-18T06:34:48+00:00",
+  "source_count": 65,
+  "item_count": 340,
   "items": [
+    {
+      "id": "550d299d7e91675f",
+      "source_id": "map-875",
+      "source": "Час Чернігівський",
+      "geography": "regional",
+      "source_region": "chernihiv",
+      "url": "https://cntime.cn.ua/bezoplatnij-proyizd-u-chernigovi-yak-pracyuye-novovvedennya-ta-sho-dumayut-mistyani-article",
+      "title": "Безоплатний проїзд у Чернігові: як працює нововведення, та що думають містяни",
+      "published_at": "2026-12-18T06:34:02+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:34:02 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "94cef01d84b51650",
+      "source_id": "map-586",
+      "source": "Вгору",
+      "geography": "regional",
+      "source_region": "kherson",
+      "url": "https://vgoru.org/novini/kerivniciu-profspilki-na-xersonshhini-pidozriuiut-u-privlasnenni-ponad-500-tisiac-griven",
+      "title": "Керівницю профспілки на Херсонщині підозрюють у привласненні понад 500 тисяч гривень",
+      "published_at": "2026-12-18T06:33:27+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:33:27 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Голові профспілки одного з підприємств Херсона повідомили про підозру у привласненні майже 562 тисяч гривень. Ці кошти призначалия для матеріальної допомоги членам організації.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0a5c594b9282cfc7",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4196562-vijska-rf-vranci-zavdali-aviaudaru-po-slovansku-poranena-zinka.html",
+      "title": "Війська РФ вранці завдали авіаудару по Слов'янську, поранена жінка",
+      "published_at": "2026-12-18T06:32:32+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:32:32 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські загарбники вранці 18 грудня завдали авіаційного удару по середмістю Слов'янська, дістала поранення 77-річна жінка.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8107d6c93495bb31",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/viyskovi/276156-my-tse-pidtrymuyemo-pivnenko-pro-ideiu-peredaty-khartiyi-nove-uhrupovannia-viysk",
+      "title": "«Ми це підтримуємо». Півненко про ідею передати «Хартії» нове угруповання військ",
+      "published_at": "2026-12-18T06:31:00+00:00",
+      "published_raw": "2026-12-18T08:31:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "469f6976c29c80ed",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/18/8068303",
+      "title": "Півненко про битву за Донеччину: У 2027 році вони нас точно не провалять",
+      "published_at": "2026-12-18T06:31:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:31:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Командувач Національної гвардії Олександр Півненко переконаний, що у 2027 році росіянам не вдасться прорвати українську оборону на Донеччині.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9d0b8595686f6baa",
+      "source_id": "map-900",
+      "source": "Голос Криму",
+      "geography": "regional",
+      "source_region": "crimea",
+      "url": "https://voicecrimea.com.ua/uk/news/post/193ad094-01d3-4206-9ef7-3fa5411769ae",
+      "title": "У Києві заочно засудили кримського підприємця за співпрацю з окупаційним «МНС»",
+      "published_at": "2026-12-18T06:31:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:31:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У суді доведено провину мешканця нині тимчасово окупованого Сімферополя, який після окупації Кримського півострова зареєстрував підприємство за законодавством РФ та надавав послуги структурі російської окупаційної адміністрації. Як стало відомо «Голосу Криму» з рішення Святошинського районного суду міста Києва, колаборанта засуджено за провадження господарської діяльності у співпраці з державою-агресором.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d8b319e47ee92c8b",
+      "source_id": "map-1116",
+      "source": "Львівський портал",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://portal.lviv.ua/news/2026/12/18/rakety-ta-bezpilotnyky-znovu-atakuvaly-krymskyj-mist",
+      "title": "Ракети та безпілотники знову атакували Кримський міст",
+      "published_at": "2026-12-18T06:30:16+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:30:16 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У ніч на 18 грудня тимчасово окупований Крим зазнав атаки безпілотників і ракет. Ймовірною ціллю став Керченський міст. Про це повідомляє Telegram-канал «Кримський вітер». За інформацією каналу, станом на 03:38 було зафіксовано п’ять або шість влучань в арку залізничної частини мосту. «Арка поки що на місці, повідомляють підписники», — йдеться у повідомленні. Як повідомляв Львівський … Continue reading Ракети та безпілотники знову атакували Кримський міст →",
+      "categories": [
+        "Війна",
+        "Новини",
+        "Соціум",
+        "Україна",
+        "Крим"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3c02f8de3774c0aa",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/health/2026/12/18/789208_universitetski_likarni_ukrayini.html",
+      "title": "Університетські лікарні в Україні мають стати центрами складного лікування та клінічних випробувань, — Ляшко",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:30:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Університетські лікарні мають приймати найскладніших пацієнтів, впроваджувати експериментальні методи лікування, проводити клінічні випробування та навчати лікарів нових технологій. Також на їхній базі планують запустити кадавер-курси — практичне навчання медиків на тілах померлих людей, які погодилися передати їх для науки й освіти. Про це заявив міністр охорони здоров'я Віктор Ляшко в розмові для проєкту «Це — мед».",
+      "categories": [
+        "Здоров'я"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bd00b8cf6ed23c26",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/war/chastina-mikolajeva-zalishilasja-bez-opalennja.html",
+      "title": "Частина Миколаєва залишилася без опалення",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:30:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Це не єдині наслідки обстрілів міста.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "209fd0218f729d07",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/WORLD/svitova-ekonomika-rukhajetsja-do-aziji-chi-znajdetsja-v-novij-lohistitsi-mistse-dlja-ukrajini.html",
+      "title": "Світова економіка рухається до Азії. Чи знайдеться в новій логістиці місце для України?",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:30:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0c06509180daf30e",
+      "source_id": "map-1200",
+      "source": "ОстроВ",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://ostro.org/news/na-donechchyni-za-dobu-vnaslidok-obstriliv-zagynulo-dvoye-tsyvilnyh-i576219",
+      "title": "На Донеччині за добу внаслідок обстрілів загинуло двоє цивільних",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:30:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "\"За 17 грудня росіяни вбили 2 жителів Донеччини: у Троїцькому та Слов'янську. Ще 8 людей в області за добу отримали поранення\", - повідомив очільник Донецької ОВА Вадим Філашкін. Нагадаємо, за 16 грудня на Донеччині внаслідок обстрілів загинула людина, ще 9 поранено, було зруйновано 22 цивільних...",
+      "categories": [
+        "Донбас"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6275be7821a28f97",
+      "source_id": "map-660",
+      "source": "Кременчуцький Телеграф",
+      "geography": "regional",
+      "source_region": "poltava",
+      "url": "https://telegraf.in.ua/kremenchug/u-kremenchuczi-na-aleyi-nadiyi-proponuyut-vstanovyty-skrynku-nadiyi-dlya-lystiv-vijskovopolonenym.html",
+      "title": "У Кременчуці на Алеї Надії пропонують встановити «Скриньку надії» для листів військовополоненим",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:30:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У Кременчуці на Алеї Надії пропонують встановити спеціальну скриньку, у якій можна буде залишати листи для українських військовополонених. З такою ініціативою 17 грудня під час особистого прийому міського голови звернулися голова громадської організації «Голос тиші» Олена Крюкова та координаторка організації Юлія Якущенко. Як розповіла Олена Крюкова, ініціативу зі встановлення таких скриньок в Україні започаткував після […] Сообщение У Кременчуці на Алеї Надії пропонують встановити «Скриньку надії» для листів військовополоненим появились сначала на Кременчуцький Телеграф .",
+      "categories": [
+        "Війна",
+        "Кременчук",
+        "алея надії",
+        "військовополонені",
+        "листи"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "799c767247c918ad",
+      "source_id": "map-883",
+      "source": "20 хвилин. Вінниця",
+      "geography": "regional",
+      "source_region": "vinnytsia",
+      "url": "https://vn.20minut.ua/Podii/na-vinnichchini-vvodyat-obmezhennya-elektriki-kogo-torknutsya-vidklyuc-11976644.html",
+      "title": "Графік відключення світла: де у Вінниці та області не буде електрики",
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "published_raw": "2026-12-18T08:30:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Вінницяобленерго повідомило про введення обмежень електропостачання на Вінниччині. Причина — дефіцит потужності в енергосистемі України, що виник через пошкодження енергетичної інфраструктури, завдані ворогом. Що діє сьогодні За інформацією АТ «Вінницяобленерго», сьогодні на Вінниччині діятимуть графіки погодинних відключень електроенергії. Також протягом доби діятимуть обмежень споживання потужності для непобутових споживачів області. Що було раніше Кількість поранених зростає. Друга російська атака за день біля Вінниці Погодинні відключення світла ввели на Вінниччині.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bbc65c3a280e20fa",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254363.html",
+      "title": "Півненко про інцидент у Софіївській Борщагівці: провели службове розслідування, застосували дисциплінарні стягнення та передали матеріали до ДБР",
+      "published_at": "2026-12-18T06:28:24+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:28:24 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Ситуація зі штурмовим полком \"Азову\" в Софіївській Борщагівці виникла через брак досвідчених кадрів під час швидкого масштабування підрозділів та непорозуміння щодо направлення військовослужбовця на лікування, заявив командувач Національної гвардії України, генерал-майор Олександр Півненко, запевнивши, що подібні випадки у майбутньому не повторяться.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1fe9a65252d4edd3",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-pivnenko-povernennia-do-natshvardii-iz-szch/33923252.html",
+      "title": "«Кожного другого повертаємо»: Півненко про повернення до Нацгвардії із СЗЧ",
+      "published_at": "2026-12-18T06:28:20+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:28:20 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Військові найчастіше залишають частини під час переміщення в район бойових дій, каже командувач",
+      "categories": [
+        "Новини | Суспільство",
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "289ee75fbda9277b",
+      "source_id": "map-1220",
+      "source": "Перша електронна газета",
+      "geography": "regional",
+      "source_region": "kirovohrad",
+      "url": "https://persha.kr.ua/news/life/291013-u-kropyvnyczjkomu-pohovaly-chotyrjoh-zahysnykiv-ukrayiny-2",
+      "title": "У Кропивницькому поховали чотирьох захисників України",
+      "published_at": "2026-12-18T06:27:44+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:27:44 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Вчора, 17 грудня, у Кропивницькому провели в останню путь чотирьох загиблих захисників – Петра Черечанського, Олександра Похилого, Халмамета Аширова та Сергія Бабіча. Про це повідомляє Перша електронна газета з посиланням на пресслужбу Кропивницької міської ради. [далі...] The post У Кропивницькому поховали чотирьох захисників України first appeared on Перша електронна газета .",
+      "categories": [
+        "Соціум",
+        "Війна",
+        "Кропивницький",
+        "Олександр Похилий",
+        "Петро Черечанський"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "647a6434dec64b05",
+      "source_id": "map-93",
+      "source": "Новини Донбасу",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://novosti.dn.ua/news/412918-rosijski-vijska-atakuvaly-slovyansk-ta-okolyczi-fabamy-j-fpv-dronamy",
+      "title": "Російські війська атакували Слов’янськ та околиці ФАБами й FPV-дронами",
+      "published_at": "2026-12-18T06:27:40+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:27:40 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Уранці, 18 грудня, російські війська завдали авіаудару по центральній частині Слов’янська Донецької області. Внаслідок атаки пошкоджено дев’ятиповерховий житловий будинок, поранення отримала 77-річна місцева жителька. Росіяни атакували місто близько 06:00, застосувавши авіабомбу ФАБ-250. Про це повідомив начальник Слов’янської міської військової адміністрації Вадим Лях. За його словами, це вже не перший день, коли Слов’янськ зазнає російських ударів […]",
+      "categories": [
+        "Новини",
+        "головна новина",
+        "Прифронтовий Донбас",
+        "Прифронтові регіони",
+        "Слов'янськ"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no",
+        "use": "reference"
+      },
+      "status": "new"
+    },
+    {
+      "id": "c71b541f2a8a9cab",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/ataka-na-krimskiy-mist-vibuhi-ta-robota-ppo-u-krimu-u-nich-na-18-grudnya-50669120.html",
+      "title": "В окупованому Криму пролунала серія вибухів: під ударом був Керченський міст, ймовірно пошкоджено його арку, рух потягів зупинили — що відомо",
+      "published_at": "2026-12-18T06:26:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:26:00 +0200",
+      "fetched_at": "2026-12-18T06:07:36+00:00",
+      "description": "У ніч проти п’ятниці, 18 грудня, в окупованому Криму пролунала серія вибухів. Повідомляється про атаку на Кримський міст та, ймовірно, інші цілі.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c9f53fa5cddfe2cb",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254362.html",
+      "title": "Керченський міст уночі ймовірно атакували українські ракети \"Нептун\" – ЗМІ",
+      "published_at": "2026-12-18T06:25:44+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:25:44 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Керченський міст, що сполучає материкову частину РФ із тимчасово окупованим Кримом, імовірно зазнав ракетного удару в ніч проти п'ятниці, 18 грудня, повідомляє видання Kyiv Post із посиланням на місцеві моніторингові канали.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "fbbd6eb07b070181",
+      "source_id": "hromadske-radio",
+      "source": "Громадське радіо",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.radio/news/2026/12/18/konhres-ssha-podolav-veto-trampa-na-zakon-pro-publikatsiiu-novykh-fayliv-epshteyna",
+      "title": "Конгрес США подолав вето Трампа на закон про публікацію нових файлів Епштейна",
+      "published_at": "2026-12-18T06:25:21+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:25:21 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Конгрес США у четвер, 17 грудня подолав вето президента Дональда Трампа на закон про публікацію нових файлів у справі Епштейна. Першою вето подолала Палата представників Конгресу США. За подолання президентського вето проголосували 415 конгресменів, проти — п’ятеро. Таким чином, Палата представників із великим запасом подолала необхідний поріг у дві третини голосів. Ініціативу підтримали як республіканці,... Запис Конгрес США подолав вето Трампа на закон про публікацію нових файлів Епштейна спершу з'явиться на Громадське радіо .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "038b8f672b461e0f",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/18/789248_pyatero_meshkantsiv.html",
+      "title": "Пʼятеро мешканців Дніпропетровщини постраждали від російських атак",
+      "published_at": "2026-12-18T06:25:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:25:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Ворог спрямував на Дніпро та область понад 20 безпілотників і FPV-дронів.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "26732127f28905b6",
+      "source_id": "map-664",
+      "source": "Курс",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://kurs.if.ua/u-frankivsku-rozigrayut-knyzhku-z-rizdvyanymy-istoriyamy-vijskovyh-veteraniv-ta-yihnih-rodyn",
+      "title": "У Франківську розіграють книжку з різдвяними історіями військових, ветеранів та їхніх родин",
+      "published_at": "2026-12-18T06:25:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:25:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Благодійний фонд Shields Ukraine спільно з генеалогічною агенцією RODYNA agency створили книжку різдвяних історій українських військових, ветеранів та їхніх близьких «Ярій, Зірко!». Однією з героїнь збірки стала майор Національної гвардії України з Прикарпаття Христина Бойчук із позивним Кудрява. Перший друкований примірник книжки розіграють 21 грудня в Івано-Франківську серед учасників благодійного збору, пише КУРС. У кожної […]",
+      "categories": [
+        "Суспільство",
+        "Культура",
+        "Хартія",
+        "книжки",
+        "допомога військовим"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ccbc10fabd39dfaf",
+      "source_id": "map-405",
+      "source": "Район.in.ua",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://rayon.in.ua/news/1124558-vorozi-ataki-na-dnipropetrovshhinu-piatero-postrazdalix-poskodzeni-skola-xram-ta-zitlovi-budinki",
+      "title": "На Дніпропетровщині обстріли поранили п’ятьох людей",
+      "published_at": "2026-12-18T06:25:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:25:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Упродовж минулої доби та вночі російські окупаційні війська завдали серії ударів по кількох районах Дніпропетровської області. Внаслідок обстрілів поранення дістали п’ятеро місцевих жителів, зафіксовані значні руйнування цивільної інфраструктури.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-input": "no",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "f0490c203e2dc98c",
+      "source_id": "map-1147",
+      "source": "ПІК",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://pik.net.ua/2026/12/18/u-frankivsku-z-bankivskyh-kartok-pasazhyriv-spysuvatymut-koshty-za-poyizdky-protyagom-ostannogo-misyatsya",
+      "title": "У Франківську з банківських карток пасажирів списуватимуть кошти за поїздки протягом останнього місяця",
+      "published_at": "2026-12-18T06:24:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:24:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Через перебої в роботі банківських сервісів оплата за проїзд у комунальному транспорті тимчасово не списувалася.",
+      "categories": [
+        "Івано-Франківськ",
+        "валідатори",
+        "Галка",
+        "громадський транспорт Франківська",
+        "Електроавтотранс"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c6f8d18811215091",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4196558-rosiani-atakuvali-dronami-mikolaiv-bez-tepla-zalisilisa-zitlovi-budinki.html",
+      "title": "Загарбники атакували дронами Миколаїв - без тепла залишилися житлові будинки",
+      "published_at": "2026-12-18T06:23:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:23:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські загарбники вчора ввечері та сьогодні вночі атакували безпілотниками Миколаїв, унаслідок чого низка житлових будинків залишилася без тепла.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e6ab043feaf66f28",
+      "source_id": "map-99",
+      "source": "Дивись.info",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://dyvys.info/2026/12/18/de-u-lvovi-vodiyi-najchastishe-ne-oplachuyut-parkuvannya",
+      "title": "Де у Львові водії найчастіше не оплачують паркування",
+      "published_at": "2026-12-18T06:23:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:23:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У Львові зафіксували понад 107 тисяч випадків неоплати паркування від початку року, повідомили в управлінні безпеки та вуличної інфраструктури ЛМР.",
+      "categories": [
+        "Місто",
+        "Новини",
+        "Львів",
+        "новини Львова",
+        "паркування"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2afbdb11289612d1",
+      "source_id": "map-683",
+      "source": "Харків Times",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://times.kharkiv.ua/2026/12/18/rosijski-bezpilotnyky-vnochi-atakuvaly-izyum-poshkodzheno-dev-yat-budynkiv",
+      "title": "Російські безпілотники вночі атакували Ізюм: пошкоджено дев’ять будинків",
+      "published_at": "2026-12-18T06:22:10+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:22:10 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські війська атакували місто трьома реактивними ударними БпЛА. Інформації про постраждалих наразі немає.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7583ab3616375a27",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/heopolityka/276171-zelenskyy-perekonavsia-shcho-zadobriuvaty-trampa-marno-bilyy-dim-reahuye-rizko-rubio-ne-vidpovidaye-na-dzvinky-politico",
+      "title": "Зеленський переконався, що «задобрювати» Трампа — марно. Білий дім реагує різко, Рубіо не відповідає на дзвінки — Politico",
+      "published_at": "2026-12-18T06:22:00+00:00",
+      "published_raw": "2026-12-18T08:22:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2b5c4e3a3fe61359",
+      "source_id": "map-833",
+      "source": "Mind.ua",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://mind.ua/news/20313649-ukrayinskij-rinok-avtobusiv-u-listopadi-skorotivsya-na-14",
+      "title": "Український ринок автобусів у листопаді скоротився на 14%",
+      "published_at": "2026-12-18T06:22:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:22:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Найбільше нових автобусів купили марки Ford, ZAZ та Etalon",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bfc46741a7f35c3d",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/medicine/chomu-lyudi-po-riznomu-perenosyat-zastudu-y-covid-19-vcheni-znayshli-zv-yazok-iz-depresiyeyu-ta-trivogoyu-50668900.html",
+      "title": "Злягти на тиждень від звичайного вірусу? Вчені пояснили, чому деякі люди переносять застуду в рази важче",
+      "published_at": "2026-12-18T06:21:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:21:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "В осінньо-зимовий сезон респіраторних вірусів одна й та сама інфекція б’є по людях по-різному.",
+      "categories": [
+        "Техно/Медицина"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "808d2a7df1cf655a",
+      "source_id": "map-332",
+      "source": "Слобідський край",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://slk.kh.ua/news/suspilstvo/vidklucenna-svitla-u-harkovi-ta-oblasti-18-grudna-usi-cergi.html",
+      "title": "Графіки відключень світла у Харкові та області на 18 грудня",
+      "published_at": "2026-12-18T06:21:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:21:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У п’ятницю, 18 грудня, у Харкові та Харківській області протягом усієї доби діятимуть графіки погодинних відключень електроенергії.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "991839089e2a220e",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/advices/145064-dovhotryvala-svichka-z-oliyi-svoyimy-rukamy-dopomozhe-perezhyty-blekauty",
+      "title": "Довготривала свічка з олії своїми руками допоможе пережити блекаути",
+      "published_at": "2026-12-18T06:20:47+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:20:47 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Альтернативне джерело світла можна створити зі звичайних побутових речей.",
+      "categories": [
+        "Поради"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3bb7010789b4f474",
+      "source_id": "novynarnia",
+      "source": "Новинарня",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://novynarnia.com/2026/12/18/terminator-2-komanduvach-ngu-pro-drony",
+      "title": "“Термінатор-2 всі пам’ятають?” Півненко розповів про масштабування безпілотної складової в Нацгвардії",
+      "published_at": "2026-12-18T06:20:36+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:20:36 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Національна гвардія України упродовж 2026 року більш ніж удвічі наростила щомісячне використання безпілотників, і надалі потреба лише зростатиме, адже дрони допомагають знищувати ворога й зберігати життя українських воїнів. Про це командувач НГУ генерал-майор Олександр Півненко повідомив на зустрічі з журналістами, де була присутня “Новинарня“. “Потреба Національної гвардії у дронах на 2027 рік [також] виросте […] The post “Термінатор-2 всі пам’ятають?” Півненко розповів про масштабування безпілотної складової в Нацгвардії first appeared on Новинарня .",
+      "categories": [
+        "Війна",
+        "don't miss",
+        "БПЛА",
+        "війна",
+        "дрони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ec615a7fbc0aa6d5",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-economy/4196561-nafta-podorozcala-za-pidsumkami-tizna-ale-v-patnicu-cini-deso-znizilisa.html",
+      "title": "Нафта подорожчала за підсумками тижня, але в п’ятницю ціни дещо знизилися",
+      "published_at": "2026-12-18T06:20:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:20:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Ціни на нафту в п’ятницю, 18 грудня, дещо знизилися, проте за підсумками тижня основні еталонні сорти демонстрували зростання більш ніж на 5% на тлі посилення атак Ірану на танкери на Близькому Сході.",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "011e58c736e8ea2c",
+      "source_id": "map-191",
+      "source": "Галка",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://galka.if.ua/180-tysiach-na-novu-pidlohu-ta-sportyvnyy-inventar-na-shcho-shkoly-frankivska-vytratiat-pryzy-blago-cup",
+      "title": "180 тисяч на нову підлогу та спортивний інвентар: на що школи Франківська витратять призи Blago Cup",
+      "published_at": "2026-12-18T06:20:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:20:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У Франківську завершився футбольний турнір Blago Cup — Кубок Короля Данила серед шкільних команд. Упродовж трьох днів за перемогу змагалися 20 команд міських ліцеїв. Найкращий результат показав ліцей №13, який... The post 180 тисяч на нову підлогу та спортивний інвентар: на що школи Франківська витратять призи Blago Cup appeared first on Galka.if.ua .",
+      "categories": [
+        "Новини",
+        "Франківські новини",
+        "Біжучий рядок"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "82c2145e34179ef1",
+      "source_id": "map-99",
+      "source": "Дивись.info",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://dyvys.info/2026/12/18/yak-vymykatymut-svitlo-na-lvivshhyni-17-grudnya",
+      "title": "Як вимикатимуть світло на Львівщині 18 грудня",
+      "published_at": "2026-12-18T06:20:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:20:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У п'ятницю, 18 грудня, у Львові та області діятимуть графіки відключення електроенергії.",
+      "categories": [
+        "Новини",
+        "Головні",
+        "Життя",
+        "Львів",
+        "Відключення світла"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "090976dcf55a68ae",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/defence/328073-ataku-mykolaiv-poshkodzheni-piat-bahatopoverkhivok-try-vantazhivky",
+      "title": "Через атаку на Миколаїв пошкоджені п’ять багатоповерхівок і три вантажівки, частина будинків без тепла",
+      "published_at": "2026-12-18T06:20:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:20:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У Миколаєві внаслідок російської атаки без теплопостачання залишилася частина житлових будинків в одному з районів міста. Також пошкоджені будівлі та транспорт.",
+      "categories": [
+        "Оборона"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "787d3d1e295dc184",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/viyskovi/276159-pivnenko-poiasnyv-chomu-viyskovomu-z-petropavlivskoyi-borshchahivky-ne-diahnostuvaly-khvorobu-yoho-ohliadav-boyovyy-medyk-a-ne-likar",
+      "title": "Півненко пояснив, чому військовому з Петропавлівської Борщагівки не діагностували хворобу: його оглядав бойовий медик, а не лікар",
+      "published_at": "2026-12-18T06:19:00+00:00",
+      "published_raw": "2026-12-18T08:19:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "da08b0f65da1812a",
+      "source_id": "map-336",
+      "source": "1kr.ua",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://1kr.ua/news-115388.html",
+      "title": "Кривой Рог стал участником государственной программы бесплатного проезда — что это означает",
+      "published_at": "2026-12-18T06:18:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:18:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Вчера состоялась внеочередная сессия Криворожского городского совета с одним вопросом на повестке дня — «Об участии Криворожского городской территориальной Подробнее",
+      "categories": [
+        "Город"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4c36ac19d56a13eb",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254358.html",
+      "title": "У Миколаєві через атаки БпЛА частина будинків залишилася без теплопостачання, пошкоджені п'ять багатоповерхівок",
+      "published_at": "2026-12-18T06:16:41+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:16:41 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Частина житлових будинків в одному з районів Миколаєва залишилася без теплопостачання внаслідок вечірньої та нічної атак російських БпЛА, також пошкоджено п'ять багатоквартирних будинків, адмінбудівлю та три вантажні автомобілі, постраждалих немає, повідомив голова Миколаївської обласної військовї адміністрації Георгій Решетілов у п'ятницю вранці.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1039973e903ca18f",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/public/328067-hrafik-vidkliuchen-svitla-mykolaievi-18-hrudnia",
+      "title": "Графік і планові відключення світла в Миколаєві на 18 грудня",
+      "published_at": "2026-12-18T06:16:10+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:16:10 +0200",
+      "fetched_at": "2026-12-18T06:07:36+00:00",
+      "description": "У пʼятницю, 18 грудня, у Миколаєві та області світло вимикатимуть за погодинними графіками. Найдовше, 8 годин, без світла буде черга 6.1. Окремо через планові ремонтні роботи без світла залишаться окремі адреси в Миколаєві.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "94e6fb062628c31e",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254356.html",
+      "title": "У Нацгвардії планують у 2027 році \"дуже сильно розвитися\" в напрямку залучення іноземців, наразі їх служить більше тисячі – Півненко",
+      "published_at": "2026-12-18T06:16:07+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:16:07 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У 2027 році Національна гвардія України планує активно масштабувати рекрутинг іноземців через новостворений власний центр, наразі у підрозділах НГУ служать 1800 іноземних бійців, заявив командувач Національної гвардії України генерал-майор Олександр Півненко.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ae0c03f47b751c54",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/18/789246_vid_vechora_rosiyani_atakuvali.html",
+      "title": "Від вечора росіяни атакували Миколаїв, частина міста – без тепла",
+      "published_at": "2026-12-18T06:16:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:16:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Пошкоджені будинки та автомобілі, але люди не постраждали.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "97de8b0dc5977f0a",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4196556-rosiani-za-dobu-vbili-dvoh-i-poranili-vismoh-ziteliv-doneccini.html",
+      "title": "Росіяни за добу вбили двох і поранили вісьмох жителів Донеччини",
+      "published_at": "2026-12-18T06:16:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:16:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські загарбники минулої доби, 17 грудня, вбили двох жителів Донецької області та ще вісьмом людям завдали поранень.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bd89f4ffaba1f6ec",
+      "source_id": "map-883",
+      "source": "20 хвилин. Вінниця",
+      "geography": "regional",
+      "source_region": "vinnytsia",
+      "url": "https://vn.20minut.ua/Podii/18-grudnya--den-viyskovoyi-kontrrozvidki-sbu-istoriya-prikmeti-ta-zabo-12015357.html",
+      "title": "18 грудня — День військової контррозвідки СБУ. Історія, прикмети та заборони",
+      "published_at": "2026-12-18T06:16:00+00:00",
+      "published_raw": "2026-12-18T08:16:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Свято 18 грудня в Україні відзначають День військової контррозвідки СБУ. Це професійне свято людей, які протидіють шпигунству, викривають агентурні мережі ворога, запобігають диверсіям і захищають військову та державну таємницю. Особливого значення їхня робота набула під час повномасштабної війни. Цього дня також згадують контррозвідників, які загинули, виконуючи бойові завдання. У світі 18 грудня відзначають Міжнародний день мігранта.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "178aa2db375a5a29",
+      "source_id": "map-367",
+      "source": "Інтент",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://intent.press/news/war/2026/u-krimu-uviaznili-na-14-rokiv-ukrainskogo-doslidnika-antarktidi",
+      "title": "У Криму ув’язнили на 14 років українського дослідника Антарктиди",
+      "published_at": "2026-12-18T06:15:33+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:33 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "В окупованому Криму засудили до 14 років ув’язнення 71-річного українського морського біолога Леоніда Пшениченова. Переслідування науковця пов’язане з його багаторічною роботою в міжнародній комісії, де він захищав природу Антарктиди в інтересах України.",
+      "categories": [
+        "Антарктида",
+        "Крим",
+        "вирок",
+        "суд"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f98254ad547bef46",
+      "source_id": "map-535",
+      "source": "МОСТ",
+      "geography": "regional",
+      "source_region": "kherson",
+      "url": "https://most.ks.ua/news/url/na-hersonschini-cherez-rosijski-obstrili-poraneni-shestero-ljudej-sered-nih-ditina",
+      "title": "На Херсонщині через російські обстріли поранені шестеро людей, серед них дитина",
+      "published_at": "2026-12-18T06:15:24+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:15:24 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Минулої доби війська РФ обстріляли 32 населені пункти Херсонської області. Внаслідок цих атак поранення дістали шестеро людей, серед них одна дитина. Про це повідомили у Херсонській ОВА. Під російськими дроновими атаками, авіаударами та артилерійськими обстрілами перебували Антонівка, Степанівка, Станіслав, Софіївка, Широка Балка, Дар’ївка, Зарічне, Іванівка, Інгулець, Інгулівка, Лиманець, Микільське, Понятівка, Токарівка, Ульянівка, Федорівка, Чайчине, Ясна [...] Запис На Херсонщині через російські обстріли поранені шестеро людей, серед них дитина спершу з'явиться на Мост .",
+      "categories": [
+        "Новина"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0860cf764f5f203b",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/na-volyni-diyut-grafiky-pogodynnogo-vidklyuchennya-elektroenergiyi-8",
+      "title": "На Волині діють графіки погодинного відключення електроенергії",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Через складну ситуацію в енергосистемі сьогодні, 18 грудня, на території Волинської області будуть застосовуватись заходи обмеження споживання. Про це повідомили на сторінці ПрАТ «Волиньобленерго» у «Фейсбук». Графіки погодинного відключення діють в такому обсязі: підчерга 1.2: 17:00-20:00 підчерга 2.1: 17:00-20:00 підчерга 2.2: 16:00-20:00 підчерга 3.2: 16:00-20:00 підчерга 4.1: 13:30-17:00 підчерга 4.2: 13:30-17:00 підчерга 5.1: 10:00-13:30 підчерга […] The post На Волині діють графіки погодинного відключення електроенергії appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b9442db627b9ebe5",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/byudzhet-2027-bezbaryernyj-prostir-ta-harchuvannya-shkolyariv-u-berestechku-vidbulasya-pozachergova-sesiya-miskoyi-rady",
+      "title": "Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "15 грудня 2026 року відбулася п’ятдесят сьома позачергова сесія Берестечківської міської ради восьмого скликання. Про це повідомляють на сторінці Горохівської громади у “Фейсбук”. Під час засідання депутати розглянули всі питання порядку денного, що стосуються важливих напрямів життєдіяльності та подальшого розвитку Берестечківської міської територіальної громади. Серед основних питань, винесених на розгляд: – внесення змін до бюджету […] The post Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b4a5fca1a0cb7c7c",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/borys-karpus-prozvituvav-pered-meshkanczyamy-novovolynskoyi-gromady-za-2026-rik-ta-vpershe-vruchyv-vidznaku-tvorecz-zmin",
+      "title": "Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін»",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Цього тижня міський голова Борис Карпус звітував перед мешканцями Нововолинської громади про результати роботи за 2026 рік. Про це повідомляють на сторінці Нововолинської міської ради у “Фейсбук”. Першою відбулася зустріч із мешканцями 5-го мікрорайону, а другою – із жителями селища Благодатне. Сьогодні, 17 грудня, міський голова представив звіт у Нововолинському міському палаці культури. Під час […] The post Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін» appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "54ba76e061f24b8e",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/tehnika-dlya-vijskovyh-kontrakt-dlya-kerivnyczi-proliska-ta-premiyi-dyrektoram-pidsumky-zasidannya-majnovoyi-komisiyi-volynrady",
+      "title": "Техніка для військових, контракт для керівниці «Проліска» та премії директорам: підсумки засідання майнової комісії Волиньради",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Участь у засіданні постійної комісії з питань використання майна спільної власності територіальних громад сіл, селищ, міст області також взяли участь депутати, фахівці виконавчого апарату ради та керівники окремих обласних комунальних закладів. Про це повідомляють на сторінці Волиньради у “Фейсбук”. Найперше члени комісії розглянули питання, які потребують сесійного рішення.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d456918129540d43",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/pered-rizdvyano-novorichnymy-svyatamy-ochikuyut-zrostannya-pasazhyropotoku-na-punktah-propusku-volyni",
+      "title": "Перед різдвяно-новорічними святами очікують зростання пасажиропотоку на пунктах пропуску Волині",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Напередодні різдвяно-новорічних свят на українсько-польському кордоні очікують збільшення кількості подорожуючих. Найбільше навантаження прогнозують у автомобільних пунктах пропуску «Ягодин» та «Устилуг». Про це під час брифінгу у Волинській ОВА повідомив заступник начальника штабу – начальник відділу організації прикордонного контролю 6-го прикордонного Волинського загону Віталій Українець. Про це повідомляють на сайті Волинської ОВА.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ec89f4b2f6d71e2b",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/11-rokiv-pidtrymky-ditej-i-rodyn-u-luczku-vidznachyly-richnyczyu-go-shodynka-v-majbutnye",
+      "title": "11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє»",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У четвер, 17 грудня, з нагоди 11-ї річниці заснування громадської організації «Центр розвитку дитини «Сходинка в майбутнє» відбулася партнерська зустріч, яка об’єднала представників влади, громадських організацій, закладів вищої освіти, фахівців, партнерів та однодумців, для яких підтримка дітей і родин є важливою частиною професійної та громадської діяльності. Про це повідомляють на сайті Луцькради. За цими роками […] The post 11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє» appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4fc6cd36e518074c",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/byudzhet-2027-naglyadova-rada-dlya-tmo-ta-knygy-dlya-bibliotek-u-volodymyrskij-miskradi-zasidala-profilna-deputatska-komisiya",
+      "title": "Бюджет-2027, наглядова рада для ТМО та книги для бібліотек: у Володимирській міськраді засідала профільна депутатська комісія",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У середу, 16 грудня, відбулося засідання постійної комісії з питань освіти, науки, культури, туризму, молодіжної політики, спорту і міжнародного співробітництва, на якому розглянули сім питань порядку денного. Про це повідомляють на сайті міста Володимира.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1111a162fe47adcd",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/luchanyn-vladyslav-matviyuk-skorystavsya-derzhavnoyu-programoyu-dlya-prydbannya-zhytla",
+      "title": "Лучанин Владислав Матвіюк скористався державною програмою для придбання житла",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "27-річний лучанин Владислав Матвіюк став власником будинку завдяки державній програмі забезпечення житлом ветеранів війни. Можливість розпочати новий етап життя захисник отримав у межах Політики Героїв, ініційованої Президентом України Володимиром Зеленським. Про це повідомляють на сайті Волинської ОВА. Щороку уряд спрямовує регіонам з державного бюджету, в тому числі Волині, субвенцію на компенсацію за належне житло окремим […] The post Лучанин Владислав Матвіюк скористався державною програмою для придбання житла appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2a7a6e57dc36ab8b",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/u-palaczi-kultury-mista-luczka-vidkryly-vystavku-studentskyh-robit",
+      "title": "У Палаці культури міста Луцька відкрили виставку студентських робіт",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Напередодні різдвяно-новорічних свят у Палаці культури міста Луцька презентували яскраву експозицію «Барви Різдва», яка об’єднала творчі роботи студентів кафедри образотворчого мистецтва Волинського національного університету імені Лесі Українки та Волинського фахового коледжу культури і мистецтв імені І. Ф. Стравінського. Про це повідомляють на сайті Луцькради. В експозиції представлена традиційна різдвяна атрибутика: від солом’яних павуків і яскравих […] The post У Палаці культури міста Луцька відкрили виставку студентських робіт appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "87908d6b564827be",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/u-pyatnyczyu-luczk-proshhatymetsya-iz-zahysnykom-igorem-bonadrukom",
+      "title": "У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком",
+      "published_at": "2026-12-18T06:15:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:15:08 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "В останню дорогу проведуть Ігоря Бондарука, який загинув 28 квітня 2025 року під час виконання бойового завдання поблизу населеного пункту Суха Балка Бахмутського району Донецької області. Про це повідомляють на сайті Луцькради. О 10:10 похоронний кортеж Ігоря Бондарука вирушить від Волинського обласного бюро судово-медичної експертизи, що на вулиці Стефаника, до кафедрального соборі Святої Трійці, де […] The post У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5e67d027ffa3d7c0",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254355.html",
+      "title": "У Нацгвардії не планують \"аудит лідерства\" командирського складу за прикладом ЗСУ – командувач Півненко",
+      "published_at": "2026-12-18T06:14:39+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:14:39 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Командувач Національної гвардії України генерал-майор Олександр Півненко не бачить потреби у проведенні \"аудиту лідерства\" командирського складу за аналогією зі Збройними силами України, наголосивши на високому рівні нинішніх командирів НГУ.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "718354aead160814",
+      "source_id": "rubryka",
+      "source": "Рубрика",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://rubryka.com/2026/12/18/znovu-opynyvsya-pid-atakoyu",
+      "title": "Кримський міст знову опинився під атакою: рух приміських поїздів тимчасово зупинили",
+      "published_at": "2026-12-18T06:14:13+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:14:13 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У ніч проти 18 грудня Кримський (Керченський) міст знову опинився під атакою. Місцеві жителі повідомляють про ракетні удари та можливі пошкодження інфраструктури переправи. У районі Керченської протоки також пролунала серія вибухів. Про це пишуть Telegram-канали Exilenova+ та \"Кримський вітер\" та повідомляє Південна приміська пасажирська компанія, передає Рубрика. За даними моніторингових каналів, у районі мосту зафіксували роботу […] The post Кримський міст знову опинився під атакою: рух приміських поїздів тимчасово зупинили appeared first on Рубрика .",
+      "categories": [
+        "Новини",
+        "Вибухи",
+        "Крим",
+        "Кримський міст",
+        "Міст"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6c0c864780398d34",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/viyskovi/276154-u-natshvardiyi-voiuye-1800-inozemtsiv-z-nykh-blyzko-tysiachi-kolumbiytsi-u-khartiyi",
+      "title": "У Нацгвардії воює понад тисячу іноземців, більшість з них — в «Хартії»",
+      "published_at": "2026-12-18T06:14:00+00:00",
+      "published_raw": "2026-12-18T08:14:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b3d8cb0c31a1f56d",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/viyskovi-hartiji-zachistili-goptivku-u-harkivskiy-oblasti-komanduvach-nacgvardiji-pivnenko-50669130.html",
+      "title": "Військові Хартії зачистили Гоптівку у Харківській області, триває операція на напрямку Козачої Лопані — командувач Нацгвардії",
+      "published_at": "2026-12-18T06:14:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:14:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Сили оборони України зачистили від російських окупантів село Гоптівка у Харківській області та проводять зачистку на напрямку Козачої Лопані, повідомив командувач Національної гвардії України Олександр Півненко на пресконфернції у п’ятницю, 18 грудня, пише Інтерфакс-Україна.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "334ec44695591086",
+      "source_id": "map-1176",
+      "source": "Репортер",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://report.if.ua/viyna/syly-ppo-zneshkodyly-ponad-150-droniv-pid-chas-nichnoyi-ataky",
+      "title": "Сили ППО знешкодили понад 150 дронів під час нічної атаки",
+      "published_at": "2026-12-18T06:13:59+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:13:59 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Зафіксовано влучання засобів повітряного нападу противника на 19 локаціях, а також падіння збитих (уламки) на дев’яти локаціях The post Сили ППО знешкодили понад 150 дронів під час нічної атаки appeared first on \"Репортер\" .",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3ab58eb75a5cd773",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254354.html",
+      "title": "П'ятеро людей постраждали внаслідок атаки РФ на Дніпро та область, пошкоджені будинки, підприємство й інфраструктура – ОВА",
+      "published_at": "2026-12-18T06:12:14+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:12:14 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "П'ятеро людей постраждали внаслідок атаки російських військ на Дніпро та область із застосуванням понад 20 безпілотників і FPV-дронів, повідомив начальник Дніпропетровської обласної військової адміністрації Олександр Ганжа у телеграм-каналі у п'ятницю вранці.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9861bb83064c5679",
+      "source_id": "map-93",
+      "source": "Новини Донбасу",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://novosti.dn.ua/news/412912-rosijska-agresiya-zabrala-zhyttya-shhe-dvoh-myrnyh-zhyteliv-donechchyny",
+      "title": "Російська агресія забрала життя ще двох мирних жителів Донеччини",
+      "published_at": "2026-12-18T06:12:07+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:12:07 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські війська продовжують вбивати мирних жителів Донецької області. Упродовж 17 грудня внаслідок російських атак загинули двоє людей — у Троїцькому та Слов’янську. Ще восьмеро жителів регіону отримали поранення. Про це повідомили в Донецькій обласній військовій адміністрації. За даними ОВА, від початку повномасштабного вторгнення Росія вбила щонайменше 4523 мирних жителів Донеччини. Водночас ця статистика не враховує […]",
+      "categories": [
+        "Новини",
+        "Прифронтовий Донбас",
+        "Прифронтові регіони",
+        "Слов'янськ",
+        "Донецька область"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no",
+        "use": "reference"
+      },
+      "status": "new"
+    },
+    {
+      "id": "48fa7c3d2afcbe5a",
+      "source_id": "map-405",
+      "source": "Район.in.ua",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://rayon.in.ua/news/1124556-povitriani-sili-vnoci-zbili-ta-podavili-153-vorozix-droni-iz-192-zapushhenix",
+      "title": "ППО знешкодила 153 зі 192 дронів над Україною",
+      "published_at": "2026-12-18T06:12:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:12:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У ніч проти 18 грудня російські окупаційні війська здійснили масовану повітряну атаку на Україну, застосувавши 192 безпілотники різних типів. Протиповітряній обороні вдалося знешкодити 153 повітряні цілі.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-input": "no",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "2dd2e9895ab1e00b",
+      "source_id": "map-103",
+      "source": "Inform.zp",
+      "geography": "regional",
+      "source_region": "zaporizhzhia",
+      "url": "https://inform.zp.ua/uk/2026/12/18/411687_u-zaporizhzhi-rosijski-vijska-dvichi-vdaryly-po-ryatuvalnykah-naslidky",
+      "title": "У Запоріжжі російські війська двічі вдарили по рятувальниках: наслідки",
+      "published_at": "2026-12-18T06:12:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:12:00 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Учора, 17 грудня, російські війська двічі за день атакували рятувальників у Запоріжжі, які працювали на місцях попередніх обстрілів. Сообщение У Запоріжжі російські війська двічі вдарили по рятувальниках: наслідки появились сначала на inform.zp.ua .",
+      "categories": [
+        "Суспільство",
+        "Війна Росії з Україною",
+        "Запоріжжя",
+        "Наслідки атаки"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "923b1bb46d40e3f7",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-natshvardiia-dobropillia-infiltratsia-rosiiskyh-viiskovyh/33923246.html",
+      "title": "Командувач Нацгвардії: до Добропілля інфільтрувалися до 50 російських військових",
+      "published_at": "2026-12-18T06:11:48+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:11:48 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Для їх виявлення та знищення українські військові проводили пошукові й штурмові дії, додав командувач",
+      "categories": [
+        "Новини | Суспільство",
+        "Новини",
+        "Новини | Важливі"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8cfa9fd7b86700a2",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254353.html",
+      "title": "Близько 85% полонених нацгвардійців становлять оборонці Маріупольського гарнізону – Півненко",
+      "published_at": "2026-12-18T06:11:37+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:11:37 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Основну масу військовослужбовців НГУ, які наразі перебувають у російському полоні – близько 85%, становлять оборонці маріупольського гарнізону, повідомив командувач Національної гвардії України, генерал-майор Олександр Півненко.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "619aa454df7ac258",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254352.html",
+      "title": "Добропілля повністю зачищене, перевага ворога в силах наразі приблизно 1:4 – командувач НГУ",
+      "published_at": "2026-12-18T06:11:12+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:11:12 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Угруповання військ \"Азов\" (УВ(с) \"Азов\") повністю зачистили місто Добропілля (Донецька обл.) від російських окупантів та взяли ситуацію під контроль, водночас співвідношення сил і засобів на цьому напрямку становить у середньому 1:4 на користь противника, повідомив командувач Національної гвардії України, генерал-майор Олександр Півненко.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6c3363b0fa8e48d3",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/18/novyna/bezpeka/rosiya-vnochi-vypustyla-po-ukrayini-majzhe-200-bezpilotnykiv-skilky-zbyla-ppo",
+      "title": "Росія вночі випустила по Україні майже 200 безпілотників: скільки збила ППО",
+      "published_at": "2026-12-18T06:11:11+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:11:11 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У ніч на 18 грудня росіяни атакували Україну 192 безпілотниками, серед яких 131 реактивний Shahed. Сили ППО знешкодили 153 ворожі дрони, зафіксовано влучання на 19 локаціях.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3a816e3416fbde70",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/18/789244_vchora_armiya_rf_vtratila_1526.html",
+      "title": "Вчора армія РФ втратила 1526 військовослужбовців, 3 засоби ППО та 50 артсистем",
+      "published_at": "2026-12-18T06:09:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:09:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Від початку повномасштабного вторгнення втрати російських військ склали близько 1 693 039 осіб.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b44cb501aeee7df7",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254350.html",
+      "title": "\"Хартія\" зачистила Гоптівку на Харківщині та продовжує зачистку на напрямку Козачої Лопані – командувач Нацгвардії",
+      "published_at": "2026-12-18T06:08:42+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:08:42 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Українські підрозділи станом на сьогодні зачистили від російських окупантів Гоптівку (Харківська обл.), а також проводять зачистку на напрямку Козачої Лопані, повідомив командувач Національної гвардії України, генерал-майор Олександр Півненко.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dd13fa075676a35c",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4196555-rf-z-vecora-atakuvala-dronami-dnipropetrovsinu-patero-postrazdalih.html",
+      "title": "РФ з вечора атакувала дронами Дніпропетровщину - п’ятеро постраждалих",
+      "published_at": "2026-12-18T06:07:56+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:07:56 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Російські загарбники з вечора спрямували по Дніпру та області понад 20 безпілотників, зокрема типу FPV. Постраждали п’ятеро людей, пошкоджень зазнали цивільні об'єкти.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
     {
       "id": "538c1b593d7d3892",
       "source_id": "map-940",
@@ -28,6 +1480,48 @@
       "status": "new"
     },
     {
+      "id": "ac91b8766c56128a",
+      "source_id": "map-1200",
+      "source": "ОстроВ",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://ostro.org/news/syly-oborony-ukrayiny-b-yut-voroga-za-dobu-vtraty-rosijskyh-zagarbnykiv-sklaly-bilshe-nizh-1500-i576217",
+      "title": "Сили оборони України бʼють ворога: за добу втрати російських загарбників склали більше ніж 1500 військових",
+      "published_at": "2026-12-18T06:07:51+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:07:51 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "За минулу добу втрати російських загарбників склали 1526 військових. Про це 18 грудня повідомили у Генеральному штабі ЗСУ. Особовий склад: близько 1 693 039 (+1 526) осіб. Озброєння та військова техніка: Танки: 12 564 (+7); Бойові броньовані машини: 26 342 (+19); Артилерійські системи: 53...",
+      "categories": [
+        "Країна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a0c3d6ef66609c5b",
+      "source_id": "map-577",
+      "source": "Odesa.Online",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa.online/psevdolistonosha-vimanila-u-89-richnoyi-odesitki-16-200-dolariv-ta-200-tisyach-griven",
+      "title": "Псевдолистоноша виманила у 89-річної одеситки 16 200 доларів та 200 тисяч гривень",
+      "published_at": "2026-12-18T06:07:43+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:07:43 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "В Одесі поліцейські затримали 32-річну мешканку Чорноморська, яку підозрюють у шахрайстві щодо 89-річної жінки. Про це повідомили у пресслужбі ГУНП Одещини. Подія сталася днями у Пересипському районі Одеси. За словами потерпілої, на вулиці до неї підійшла незнайомка, яка представилася листоношею, що тимчасово виконує обов’язки основної працівниці поштового зв’язку на час її відпустки. Вона переконала пенсіонерку, що нібито проводиться державний обмін Сообщение Псевдолистоноша виманила у 89-річної одеситки 16 200 доларів та 200 тисяч гривень появились сначала на Новини Одеси - Odesa Online .",
+      "categories": [
+        "Кримінал",
+        "Новини",
+        "Застава",
+        "затримання",
+        "НОВИНИ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "6b3eb602921db16a",
       "source_id": "map-875",
       "source": "Час Чернігівський",
@@ -42,6 +1536,23 @@
       "categories": [
         "Новини"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "655f9fd0c3fafe36",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/viyskovi/276161-u-natshvardiyi-zaiavyly-shcho-povertaiut-z-szch-koznoho-druhoho",
+      "title": "У Нацгвардії заявили, що повертають із СЗЧ «кожного другого»",
+      "published_at": "2026-12-18T06:07:00+00:00",
+      "published_raw": "2026-12-18T08:07:00+02:00",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -203,6 +1714,25 @@
       "status": "new"
     },
     {
+      "id": "52b3c2bf2b80b751",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://biz.nv.ua/ukr/finance/kurs-dolara-yak-zminivsya-kurs-valyut-nbu-18-grudnya-novini-ukrajini-50669128.html",
+      "title": "Курс валют НБУ. Євро падає",
+      "published_at": "2026-12-18T06:04:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:04:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "На 18 грудня Національний банк України встановив офіційний курс гривні до долара США на рівні 45,25 грн/$.",
+      "categories": [
+        "Бізнес/Фінанси"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "2714792bbabe1a09",
       "source_id": "lb",
       "source": "LB.ua",
@@ -273,25 +1803,6 @@
       "status": "new"
     },
     {
-      "id": "dae9a563247754e8",
-      "source_id": "ukrinform",
-      "source": "Укрінформ",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://ukrinform.ua/rubric-regions/4196554-na-hersonsini-za-dobu-cerez-rosijski-ataki-sestero-postrazdalih.html",
-      "title": "На Херсонщині за добу через російські атаки - шестеро постраждалих",
-      "published_at": "2026-12-18T06:01:16+00:00",
-      "published_raw": "Fri, 18 Dec 2026 08:01:16 +0200",
-      "fetched_at": "2026-12-18T06:07:36+00:00",
-      "description": "У Херсонській області упродовж доби внаслідок російської агресії шестеро людей дістали поранення, серед них дитина.",
-      "categories": [
-        "Регіони"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
       "id": "74c68b3de7bd99a1",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -321,6 +1832,25 @@
       "fetched_at": "2026-12-18T06:07:36+00:00",
       "description": "Після інциденту у військовому підрозділі на Петропавлівській Борщагівці в Києві, НГУ перевірила місця розміщення військових та провела службове розслідування",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dae9a563247754e8",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4196554-na-hersonsini-za-dobu-cerez-rosijski-ataki-sestero-postrazdalih.html",
+      "title": "На Херсонщині за добу через російські атаки - шестеро постраждалих",
+      "published_at": "2026-12-18T06:01:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:01:00 +0200",
+      "fetched_at": "2026-12-18T06:07:36+00:00",
+      "description": "У Херсонській області упродовж доби внаслідок російської агресії шестеро людей дістали поранення, серед них дитина.",
+      "categories": [
+        "Регіони"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -379,6 +1909,27 @@
       "status": "new"
     },
     {
+      "id": "39588da5947dc438",
+      "source_id": "map-405",
+      "source": "Район.in.ua",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://rayon.in.ua/news/1124550-sili-oboroni-za-dobu-likviduvali-ponad-pivtori-tisiaci-okupantiv-ta-znishhili-50-artsistem",
+      "title": "ЗСУ за добу знешкодили 1526 окупантів — Генштаб",
+      "published_at": "2026-12-18T06:01:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 08:01:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Минулої доби (17 грудня, - ред.) українські захисники знешкодили ще 1 526 російських військовослужбовців. Загальні бойові втрати ворога в особовому складі від початку повномасштабного вторгнення сягнули близько 1 693 039 осіб.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-input": "no",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
       "id": "d4adc3c15aa062ba",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -408,6 +1959,29 @@
       "fetched_at": "2026-12-18T06:07:36+00:00",
       "description": "У Нацгвардії озвучили плани на 2027 рік: серед них збільшення кількості дронів до мільйона на рік, більша кількість екіпажів БПлА та розвиток мідлстрайків",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "640cfcc1a83ff146",
+      "source_id": "map-1136",
+      "source": "ПАНОРАМА",
+      "geography": "regional",
+      "source_region": "sumy",
+      "url": "https://rama.com.ua/anton-chvojda-z-sum-zaginuv-v-zaporizhzhi",
+      "title": "Антон Чвойда з Сум загинув в Запоріжжі",
+      "published_at": "2026-12-18T06:00:36+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:00:36 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "5 грудня 2026 року у Запоріжжі загинув старший сержант Антон Чвойда з Сум. У війську служив на посаді командира взводозв’язку штурмового спеціалізованого батальйону. Поховали загиблого воїна на Алеї Слави Баранівського кладовища у Сумах. Йому назавжди залишиться 32 роки. Вічна пам’ять і слава Герою!",
+      "categories": [
+        "Новини",
+        "ВІЙНА В УКРАЇНІ-2022",
+        "Місто",
+        "Топновина",
+        "Антон Чвойда Суми загинув"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -484,25 +2058,6 @@
       "fetched_at": "2026-12-18T06:07:36+00:00",
       "description": "",
       "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "c71b541f2a8a9cab",
-      "source_id": "nv",
-      "source": "NV",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://nv.ua/ukr/ukraine/events/ataka-na-krimskiy-mist-vibuhi-ta-robota-ppo-u-krimu-u-nich-na-18-grudnya-50669120.html",
-      "title": "В окупованому Криму пролунала серія вибухів: під ударом був Керченський міст, ймовірно пошкоджено його арку, рух потягів зупинили — що відомо",
-      "published_at": "2026-12-18T06:00:00+00:00",
-      "published_raw": "Fri, 18 Dec 2026 08:00:00 +0200",
-      "fetched_at": "2026-12-18T06:07:36+00:00",
-      "description": "У ніч проти п’ятниці, 18 грудня, в окупованому Криму пролунала серія вибухів. Повідомляється про атаку на Кримський міст та, ймовірно, інші цілі.",
-      "categories": [
-        "Україна/Події"
-      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -659,28 +2214,6 @@
       "status": "new"
     },
     {
-      "id": "1039973e903ca18f",
-      "source_id": "map-289",
-      "source": "МикВісті",
-      "geography": "regional",
-      "source_region": "mykolaiv",
-      "url": "https://nikvesti.com/news/public/328067-hrafik-vidkliuchen-svitla-mykolaievi-18-hrudnia",
-      "title": "Графік і планові відключення світла в Миколаєві на 18 грудня",
-      "published_at": "2026-12-18T05:56:11+00:00",
-      "published_raw": "Fri, 18 Dec 2026 07:56:11 +0200",
-      "fetched_at": "2026-12-18T06:07:36+00:00",
-      "description": "У пʼятницю, 18 грудня, у Миколаєві та області світло вимикатимуть за погодинними графіками. Найдовше, 8 годин, без світла буде черга 6.1. Окремо через планові ремонтні роботи без світла залишаться окремі адреси в Миколаєві.",
-      "categories": [
-        "Суспільство"
-      ],
-      "date_issues": [],
-      "content_signals": {
-        "search": "yes",
-        "ai-train": "no"
-      },
-      "status": "new"
-    },
-    {
       "id": "70af4c3777611428",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -815,7 +2348,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://nv.ua/ukr/world/geopolitics/operaciya-ssha-na-kubi-pidgotovka-ta-sekretnist-planuvannya-viyskovoji-misiji-50669126.html",
-      "title": "США планують потенційну військову операцію на Кубі — CNN",
+      "title": "Топ-командування США розробляє плани можливої військової операції на Кубі - CNN",
       "published_at": "2026-12-18T05:50:00+00:00",
       "published_raw": "Fri, 18 Dec 2026 07:50:00 +0200",
       "fetched_at": "2026-12-18T06:07:36+00:00",
@@ -1163,6 +2696,23 @@
       "status": "new"
     },
     {
+      "id": "30f3cd15b6b5789e",
+      "source_id": "map-1030",
+      "source": "Dnipro.media",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipro-ta-oblast-bilshe-nizh-20-bezpilotnykamy-i-dronamy",
+      "title": "Росіяни атакували Дніпро та область більше ніж 20 безпілотниками і дронами",
+      "published_at": "2026-12-18T05:35:43+00:00",
+      "published_raw": "Fri, 18 Dec 2026 05:35:43 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Внаслідок атаки у Дніпрі постраждали п’ятеро людей, інформацію про постраждалих уточнюють в інших районах області. The post Росіяни атакували Дніпро та область більше ніж 20 безпілотниками і дронами appeared first on Dnipro.media .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "f2a1e8eeb93d3e1a",
       "source_id": "map-960",
       "source": "SPEKA",
@@ -1212,6 +2762,25 @@
       "description": "Ніхто не заважав Москві погодитися на двотижневе замороження бойових дій під час святкувань Нового року та Різдва за обома календарями. Натомість росіяни обмежилися трьома періодами перемир’я по два дні кожен, сказав в ефірі Radio NV політолог, голова Центру аналізу та стратегій Ігор Чаленко.",
       "categories": [
         "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "91881e1edef78f3c",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/18/8068297",
+      "title": "Рух поїздів по Кримському мосту призупинили",
+      "published_at": "2026-12-18T05:32:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 07:32:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Південна приміська пасажирська компанія повідомила про тимчасове припинення руху поїздів між Керчю (ТОТ Крим) і Таманню (РФ) після атаки на Кримський міст.",
+      "categories": [
+        "Новини"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -1570,6 +3139,29 @@
       "status": "new"
     },
     {
+      "id": "8d94f7d6d65ec55c",
+      "source_id": "map-359",
+      "source": "Крим.Реалії",
+      "geography": "regional",
+      "source_region": "crimea",
+      "url": "https://ua.krymr.com/a/vlada-rf-u-krymu-perepysuye-istoriyu-okupovanoho-pivdnya-ukrainy/33922630.html",
+      "title": "«Нові регіони» та «історичні території». Як влада РФ у Криму переписує історію окупованого півдня України",
+      "published_at": "2026-12-18T05:20:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 07:20:00 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "«Нові» окуповані українські території та російська пропаганда",
+      "categories": [
+        "Політика",
+        "Крим",
+        "Україна",
+        "Росія",
+        "Статті"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "42132f032ced4b8f",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -1848,6 +3440,23 @@
       "published_raw": "Fri, 18 Dec 2026 07:05:00 +0200",
       "fetched_at": "2026-12-18T06:07:36+00:00",
       "description": "Про це він розповів у програмі \"Чорна скринька\" в ефірі Еспресо. За словами Портникова, на той час у суспільстві була поширена думка, що Янукович залишиться на посаді президента на два терміни, а українці після досвіду Помаранчевої революції більше не вийдуть на протести. Однак журналіст вважав інакше. \"Мене була надія, що ми це зможемо пережити. Але разом із тим я знав, що діяльність цієї людини призведе до нового повстання\", – розповів Портников. Він пояснив, що вбачав у діяльності Януковича пряму загрозу українській державності.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1a9fd19a6bfe9424",
+      "source_id": "map-1030",
+      "source": "Dnipro.media",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-18-sogodni",
+      "title": "Погода в Дніпрі на п’ятницю, 18 грудня: хмарно, до 0°",
+      "published_at": "2026-12-18T05:03:35+00:00",
+      "published_raw": "Fri, 18 Dec 2026 05:03:35 +0000",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "У Дніпрі 18 грудня хмарно, без істотних опадів, удень близько 0°. The post Погода в Дніпрі на п’ятницю, 18 грудня: хмарно, до 0° appeared first on Dnipro.media .",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -2557,6 +4166,23 @@
       "categories": [
         "Погляди"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "599adefe779256a5",
+      "source_id": "map-340",
+      "source": "Гвара Медіа",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://gwaramedia.com/u-harkovi-pomer-cholovik-yakogo-ponad-21-godinu-shukali-pid-zavalami",
+      "title": "У Харкові помер чоловік, якого понад 21 годину діставали з-під завалів",
+      "published_at": "2026-12-18T04:18:47+00:00",
+      "published_raw": "Fri, 18 Dec 2026 06:18:47 +0200",
+      "fetched_at": "2026-12-18T06:34:48+00:00",
+      "description": "Вранці 17 грудня рятувальники деблокували 57-річного чоловіка, який перебував під завалами після російського ракетного удару по Київському району Харкова. Увечері він помер у лікарні від отриманих травм. Про це повідомив начальник Харківської обласної військової адміністрації Олег Синєгубов. Чоловік перебував під бетонними конструкціями на глибині близько п’яти метрів. Після деблокування його госпіталізували у важкому стані. За даними ДСНС Харківщини, російські війська завдали ракетних ударів по Київському району Харкова вранці 16 грудня.",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -4871,79 +6497,34 @@
   ],
   "errors": [
     {
-      "source": "Dnipro.media",
-      "feed": "https://www.dnipro.media/feed/?post_type=novyny_dnipro",
-      "error": "https://www.dnipro.media/feed/?post_type=novyny_dnipro: HTTP 520 error code: 520"
+      "source": "Суспільне Новини",
+      "feed": "https://suspilne.media/rss/all.rss",
+      "error": "https://suspilne.media/rss/all.rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE "
     },
     {
-      "source": "Bilozerka.info",
-      "feed": "https://bilozerka.info/feed/",
-      "error": "https://bilozerka.info/feed/: [Errno 101] Network is unreachable"
+      "source": "Еспресо",
+      "feed": "https://espreso.tv/rss",
+      "error": "https://espreso.tv/rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <ht"
     },
     {
-      "source": "Thebuchacity",
-      "feed": "https://thebuchacity.com/feed/",
-      "error": "https://thebuchacity.com/feed/: [Errno 101] Network is unreachable"
+      "source": "УР. Чернігів",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g",
+      "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g: HTTP 503 <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *{margin:0;pad"
     },
     {
-      "source": "NGL.media",
-      "feed": "https://ngl.media/feed",
-      "error": "https://ngl.media/feed: HTTP 403 <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+      "source": "Антикризовий медіа-центр",
+      "feed": "https://acmc.ua/feed/",
+      "error": "https://acmc.ua/feed/: Remote end closed connection without response"
+    },
+    {
+      "source": "Еспресо: Біла Церква",
+      "feed": "https://bc.espreso.tv/rss",
+      "error": "https://bc.espreso.tv/rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> "
     },
     {
       "source": "Сихів.Медіа",
       "feed": "https://sykhiv.media/feed",
       "error": "https://sykhiv.media/feed: HTTP 429 <!doctype html><html><head><meta charset=\"utf-8\"><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Verifying if your connection is secure...</title><script type=\"module\">const e=!1;var t=Array.isArray,n=Array.prototype"
-    },
-    {
-      "source": "Махала",
-      "feed": "https://mahala.com.ua/feed/",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "На межі",
-      "feed": "https://mezha.city/feed/",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "ПАНОРАМА",
-      "feed": "https://rama.com.ua/feed/",
-      "error": "https://rama.com.ua/feed/: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> "
-    },
-    {
-      "source": "Свеса.Online",
-      "feed": "https://svesa.online/feed",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "Середина-Буда.City",
-      "feed": "https://buda.city/?feed=rss2",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "Хроніки прикордоння",
-      "feed": "https://hlukhiv.media/feed/",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "Хутір.news",
-      "feed": "https://hutir.news/feed/",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "Ямпіль.INFO",
-      "feed": "https://www.yampil.info/feed",
-      "error": "feed parse error: <unknown>:94:2: mismatched tag"
-    },
-    {
-      "source": "Волинь Оnline",
-      "feed": "https://volynonline.com/feed",
-      "error": "https://volynonline.com/feed: timed out"
-    },
-    {
-      "source": "Перший Запорізький",
-      "feed": "https://1news.zp.ua/feed",
-      "error": "https://1news.zp.ua/feed: timed out"
     }
   ],
   "runs": [
@@ -4958,6 +6539,12 @@
       "fetched": 256,
       "added": 192,
       "errors": 15
+    },
+    {
+      "at": "2026-12-18T06:34:48+00:00",
+      "fetched": 292,
+      "added": 82,
+      "errors": 6
     }
   ]
 }
