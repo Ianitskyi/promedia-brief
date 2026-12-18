@@ -1,9 +1,743 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T21:12:54+00:00",
+  "generated_at": "2026-12-18T00:34:38+00:00",
   "source_count": 125,
-  "item_count": 2888,
+  "item_count": 2928,
   "items": [
+    {
+      "id": "c27cc7dfe389282c",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/WORLD/ponad-2-miljardi-rubliv-na-hodinu-rosija-vstanovila-novij-rekord-vijskovikh-vitrat.html",
+      "title": "Понад 2 мільярди рублів на годину: Росія встановила новий рекорд військових витрат",
+      "published_at": "2026-12-17T21:58:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:58:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Війна обходиться Росії у понад 50 млрд рублів на день.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c0034025b201520b",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/public/328018-selektsiino-henetychnyi-instytut-odesi-zapatentuvav-try-novi-sorty",
+      "title": "Селекційно-генетичний інститут в Одесі запатентував три нові сорти гороху",
+      "published_at": "2026-12-17T21:53:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:53:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Селекційно-генетичний інститут — Національний центр насіннєзнавства та сортовивчення отримав патенти на три нові сорти гороху. Два з них призначені для весняної сівби, ще один — озимий.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "d77fd572857aa348",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/17/789222_okupanti_vdarili_reaktivnimi.html",
+      "title": "Окупанти вдарили реактивними дронами по Кривому Розі",
+      "published_at": "2026-12-17T21:52:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:52:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Пошкоджене промислове підприємство.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cf72680a7839ed37",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/POLITICS/politico-rubio-perestav-vidpovidati-na-dzvinki-zelenskoho.html",
+      "title": "Politico: Рубіо перестав відповідати на дзвінки Зеленського",
+      "published_at": "2026-12-17T21:51:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:51:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Відкрита критика Трампа коштує Києву дорого: Віткофф і Кушнер обурені, а в українській команді через неї розкол, каже анонімне джерело.",
+      "categories": [
+        "Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3a17337edf6db59c",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/ataka-na-kriviy-rig-rosiyskiy-bezpilotnik-vluchiv-u-harchove-pidpriyemstvo-50669107.html",
+      "title": "РФ атакувала шахедами харчове підприємство у Кривому Розі — Вілкул",
+      "published_at": "2026-12-17T21:50:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:50:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Ввечері четверга, 17 грудня, російські війська вдарили реактивними БПЛА по харчовому підприємству у Кривому Розі.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "26c2ac70383ad39c",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/aresht-pidpolkovnika-armiji-ssha-u-britaniji-sproba-shpiguvati-dlya-rf-cherez-poshtu-50669106.html",
+      "title": "Надіслав до посольства РФ листа з пропозицією шпигувати для Москви. У Лондоні заарештували офіцера армії США",
+      "published_at": "2026-12-17T21:47:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:47:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "У Великій Британії заарештували підполковника армії США Брендона Тайнера — після того, як він надіслав звичайною поштою до посольства країни-агресора РФ у Лондоні пропозицію шпигувати на користь Москви.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a73b8a759315c273",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/CULTURE/pobachiti-lavru-po-novomu-u-kijevi-prezentuvali-vistavku-do-975-richchja-pecherskoho-monastirja.html",
+      "title": "Побачити Лавру по-новому: у Києві презентували виставку до 975-річчя Печерського монастиря",
+      "published_at": "2026-12-17T21:46:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:46:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Виставка пропонує поглянути на одну з головних святинь України крізь призму сучасного мистецтва.",
+      "categories": [
+        "Культура"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cbf914029bc7d9c5",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/17/novyna/svit/izrayil-pochav-chastishe-dozvolyaty-eksport-vijskovoyi-texniky-ukrayinu-zmi",
+      "title": "Ізраїль почав частіше дозволяти експорт військової техніки в Україну – ЗМІ",
+      "published_at": "2026-12-17T21:45:54+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:45:54 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Ізраїльське агентство DECA почало частіше видавати ліцензії на продаж військової продукції Україні. Більшість дозволів стосується систем протидії дронам.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "717175ba91eefb9e",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/viyna/276168-rosiiany-atakuvaly-zaporizzia-dronamy-iaki-mayze-ne-chuty-pid-chas-polyotu-flesh",
+      "title": "росіяни атакували Запоріжжя дронами, які майже не чути під час польоту — Флеш",
+      "published_at": "2026-12-17T21:45:00+00:00",
+      "published_raw": "2026-12-17T23:45:00+02:00",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d6adc1293e75f331",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-dnipro-ataka-rf/33923015.html",
+      "title": "У Дніпрі через атаку РФ пошкоджений храм, три людини постраждали – ОВА",
+      "published_at": "2026-12-17T21:43:24+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:43:24 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "«Горять автомобілі на парковці. Пошкоджено храм, адмінбудівлю й вікна в декількох будинках… Чоловіка й жінку госпіталізували до лікарні, ще одному постраждалому допомогу надали на місці», – повідомили у Дніпропетровській ОВА",
+      "categories": [
+        "Новини | Події",
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dc6eb4fd1c5c2f46",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/popscience/rizdvyaniy-supermisyac-24-grudnya-2026-koli-ta-yak-v-ukrajini-pobachiti-nayblizhchu-usi-detali-50668786.html",
+      "title": "Різдвяне шоу в небі. До Землі наближається найяскравіший супермісяць 2026 року",
+      "published_at": "2026-12-17T21:43:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:43:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Напередодні Різдва на небі зійде вражаючий супермісяць. Це буде найближчий до Землі повний Місяць із січня 2018 року. Водночас груднева повня стане найбільшою та найяскравішою у 2026 році.",
+      "categories": [
+        "Техно/Наукпоп"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9a04e5c27c49fba8",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/17/789220_18_grudnya_ukrayini_bez_opadiv.html",
+      "title": "18 грудня в Україні без опадів, вдень повітря прогріється до +7°",
+      "published_at": "2026-12-17T21:43:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:43:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "В більшості областей вночі та вранці туман.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bbc7c5fb640c5f4d",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-world/4196518-kongres-ssa-podolav-veto-trampa-na-zakonoproekt-sodo-materialiv-epstejna.html",
+      "title": "Конгрес США подолав вето Трампа на законопроєкт щодо матеріалів Епштейна",
+      "published_at": "2026-12-17T21:39:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:39:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Обидві палати Конгресу США проголосували в четвер за подолання вето президента Дональда Трампа на законопроєкт про оприлюднення документів у справі сексуального злочинця Джеффрі Епштейна, відтак документ набуде чинності без підпису глави держави.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c6c9fe5b0e4d3a68",
+      "source_id": "map-1119",
+      "source": "Ворскла",
+      "geography": "regional",
+      "source_region": "sumy",
+      "url": "https://vorskla1930.com.ua/zhyttya-prykordonnya/velyka-pysarivka-arkhivne-video-vorskla-peredplata",
+      "title": "Велика Писарівка два роки тому — як газета зберігає історію прикордоння",
+      "published_at": "2026-12-17T21:31:19+00:00",
+      "published_raw": "Thu, 17 Dec 2026 21:31:19 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Архівне відео Великої Писарівки на Сумщині показує, як «Ворскла» доставляла газету читачам у 2024 році. Як підтримати місцеве видання передплатою. Запис Велика Писарівка два роки тому — як газета зберігає історію прикордоння спершу з'явиться на Медіа \"Ворскла\" .",
+      "categories": [
+        "Життя прикордоння"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f6d244d19e76bf58",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4196517-ocilnik-mvs-pidpisav-ugodu-pro-spivpracu-z-miznarodnou-komisieu-z-pitan-zniklih-bezvisti.html",
+      "title": "Очільник МВС підписав угоду про співпрацю з Міжнародною комісією з питань зниклих безвісти",
+      "published_at": "2026-12-17T21:30:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:30:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Уряд України та Міжнародна комісія з питань зниклих безвісти (МКЗБ) підписали угоду про співпрацю, яка має посилити спільну роботу з розшуку зниклих безвісти та ідентифікації загиблих.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "84d2fc80757a3bca",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://sport.nv.ua/ukr/boxing/reyting-bokseriv-nadvazhkoji-vagi-usik-zberig-chempionskiy-status-u-the-ring-50669101.html",
+      "title": "Джошуа піднявся, Ф’юрі впав, Усик зберіг статус чемпіона — як змінився рейтинг The Ring",
+      "published_at": "2026-12-17T21:28:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:28:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Український боксер Олександр Усик, який нещодавно повернувся до тренувань, зберіг статус чемпіона в оновленому рейтингу найкращих надважковаговиків за версією журналу The Ring.",
+      "categories": [
+        "Спорт/Бокс"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7413e77448b0a375",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/17/8068282",
+      "title": "\"Не було обману\": командир \"Скелі\" розповів, чому вдалося зачистити Добропілля",
+      "published_at": "2026-12-17T21:27:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:27:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Командир 425-го полку \"Скеля\" Дмитро Семенюк (\"Водолій\"), чий підрозділ зачищав Добропілля, пояснив, що зачистка була вдалою, бо не було брехні між підрозділами та командуванням.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1ef6ab66d69a0173",
+      "source_id": "radiosvoboda",
+      "source": "Радіо Свобода",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://radiosvoboda.org/a/news-henshtab-front/33923012.html",
+      "title": "Генштаб повідомив про 92 боєзіткнення на фронті за добу",
+      "published_at": "2026-12-17T21:24:01+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:24:01 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "На Куп’янському, Олександрівському, Оріхівському і Придніпровському напрямках війська РФ наступальних дій не проводили, додали в Генштабі",
+      "categories": [
+        "Новини | Події",
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "da234564143f2d19",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/pidtrimka-ukrajini-pislya-viboriv-u-ssha-teylor-vvazhaye-shcho-kongres-mozhe-dolati-veto-trampa-50669099.html",
+      "title": "Хто в США прийматиме рішення щодо України, коли Конгрес контролюватимуть демократи — пояснює Тейлор",
+      "published_at": "2026-12-17T21:24:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:24:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Експосол США в Україні Білл Тейлор пояснив, хто буде приймати рішення щодо України, президент США Дональд Трамп чи Конгрес, більшість у якому від початку січня становитимуть демократи.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9ed3f1fd7a3b8bf7",
+      "source_id": "babel",
+      "source": "Бабель",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://babel.ua/news/132578-ukrajina-mozhlivo-y-micno-trimayetsya-na-poli-boyu-ale-na-vnutrishnomu-fronti-ne-vse-garazd-svitovi-media-pro-viynu-17-grudnya",
+      "title": "«Україна, можливо, й міцно тримається на полі бою, але на внутрішньому фронті не все гаразд». Світові медіа про війну 17 грудня",
+      "published_at": "2026-12-17T21:23:23+00:00",
+      "published_raw": "Thu, 17 Dec 26 23:23:23 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e898a9cc32e53212",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-culture/4196516-u-vinnici-ta-zitomiri-viznacili-peremozciv-arhitekturnogo-konkursu-fata-morgana-j-prezentuvali-koncepciu-novogo-muzeu.html",
+      "title": "У Вінниці та Житомирі визначили переможців архітектурного конкурсу Fata Morgana",
+      "published_at": "2026-12-17T21:21:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:21:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "У Вінниці визначили переможців архітектурного конкурсу Fata Morgana, а у Житомирі презентували концепцію музею сучасного мистецтва.",
+      "categories": [
+        "Культура"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c56554308e2d0665",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1254315.html",
+      "title": "Сибіга та глава МЗС Латвії відвідали Чернігівщину й оглянули передані регіону мобільні укриття",
+      "published_at": "2026-12-17T21:20:35+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:20:35 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Міністр закордонних справ України Андрій Сибіга відвідав Чернігівську область разом із міністром закордонних справ Латвії Гіртсом Яунземсом, який перебуває з першим візитом в Україні, повідомило Міністерство закордонних справ України у Телеграм у четвер.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2ee9332ac642ad6f",
+      "source_id": "map-940",
+      "source": "Букви",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://bukvy.org/yes-zaprovadyv-sanktsiyi-proty-rosijskogo-oligarha-yakyj-oplatyv-vesillya-syna-trampa",
+      "title": "ЄС запровадив санкції проти російського олігарха, який оплатив весілля сина Трампа",
+      "published_at": "2026-12-17T21:18:25+00:00",
+      "published_raw": "Thu, 17 Dec 2026 21:18:25 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Європейський Союз запровадив санкції проти російського бізнесмена Умара Кремльова, який профінансував весілля Дональда Трампа-молодшого та Беттіни Андерсен на Багамах. Запис ЄС запровадив санкції проти російського олігарха, який оплатив весілля сина Трампа спершу з'явиться на Букви .",
+      "categories": [
+        "Новини",
+        "західні санкції проти рф",
+        "Трамп",
+        "Умар Кремльов"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "513694497a5d4413",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/popscience/bakteriya-z-arktiki-zhivitsya-acetonom-i-poglinaye-vuglec-50669034.html",
+      "title": "Незвичайна стратегія виживання. В Арктиці знайшли бактерію, що живиться ацетоном і поглинає CO₂",
+      "published_at": "2026-12-17T21:17:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:17:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "У Північному Льодовитому океані виявили бактерію з незвичним способом отримання енергії та вуглецю. Вона споживає органічну речовину ацетон, поглинає вуглекислий газ і, можливо, отримує додаткову енергію від сонячного світла.",
+      "categories": [
+        "Техно/Наукпоп"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "77e3677731d2f198",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/society/2026/12/17/789218_17-richnomu_harkivyaninu.html",
+      "title": "17-річному харків'янину повідомили про підозру в підпалі автівок на замовлення",
+      "published_at": "2026-12-17T21:17:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:17:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Його дії координував куратор в Telegram, який представився співробітником СБУ.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0240f0fe6961878f",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-world/4196436-estonia-zaboronila-kupuvati-zitlo-gromadanam-rosii-ta-bilorusi.html",
+      "title": "Естонія заборонила купувати житло громадянам Росії та Білорусі",
+      "published_at": "2026-12-17T21:17:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:17:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Уряд Естонії затвердив нормативні акти, які забороняють громадянам Росії та Білорусі, котрі не мають посвідок на довгострокове проживання в Естонії, отримувати у власність нерухомість у країні.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "27a64fd605f1968b",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/war/atakovano-vijskovij-aerodrom-lipetsk-2-u-rosiji.html",
+      "title": "Атаковано військовий аеродром «Липецьк-2» у Росії",
+      "published_at": "2026-12-17T21:16:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:16:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Місцеві жителі чули серію вибухів, а губернатор Липецької області оголосив червоний рівень загрози через безпілотники.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "592b8e67817f99d0",
+      "source_id": "map-899",
+      "source": "Громада. Груп",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://gromada.group/news/all/kp-blagoustrij-mista-izyuma-otrimav-novu-tehniku-dlya-remontu-ta-chishennya-dorig",
+      "title": "КП \"Благоустрій міста Ізюма\" отримав нову техніку для ремонту та чищення доріг",
+      "published_at": "2026-12-17T21:15:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:15:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "КП \"Благоустрій міста Ізюма\" отримав нову техніку для чистки доріг",
+      "categories": [
+        "Всi новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "87908d6b564827be",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/u-pyatnyczyu-luczk-proshhatymetsya-iz-zahysnykom-igorem-bonadrukom",
+      "title": "У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T16:33:52+00:00",
+      "description": "В останню дорогу проведуть Ігоря Бондарука, який загинув 28 квітня 2025 року під час виконання бойового завдання поблизу населеного пункту Суха Балка Бахмутського району Донецької області. Про це повідомляють на сайті Луцькради. О 10:10 похоронний кортеж Ігоря Бондарука вирушить від Волинського обласного бюро судово-медичної експертизи, що на вулиці Стефаника, до кафедрального соборі Святої Трійці, де […] The post У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3c56e5f0f7026fb8",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/na-vijni-zagynuv-geroj-iz-zymnivskoyi-gromady",
+      "title": "На війні загинув Герой із Зимнівської громади",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T16:33:52+00:00",
+      "description": "Повідомили про загибель жителя села Селець, Захисника України Матвіюка Сергія Анатолійовича, 14 серпня 1983 року народження. Про це повідомляють на сторінці Зимнівської громади у “Фейсбук”. Сергій, який вважався зниклим безвісти, загинув 11 грудня 2026 року під час виконання бойового завдання поблизу населеного пункту Андріївка-Клевцове Волноваського району Донецької області, залишаючись вірним військовій присязі та Українському народу. […] The post На війні загинув Герой із Зимнівської громади appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b9442db627b9ebe5",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/byudzhet-2027-bezbaryernyj-prostir-ta-harchuvannya-shkolyariv-u-berestechku-vidbulasya-pozachergova-sesiya-miskoyi-rady",
+      "title": "Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "15 грудня 2026 року відбулася п’ятдесят сьома позачергова сесія Берестечківської міської ради восьмого скликання. Про це повідомляють на сторінці Горохівської громади у “Фейсбук”. Під час засідання депутати розглянули всі питання порядку денного, що стосуються важливих напрямів життєдіяльності та подальшого розвитку Берестечківської міської територіальної громади. Серед основних питань, винесених на розгляд: – внесення змін до бюджету […] The post Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b4a5fca1a0cb7c7c",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/borys-karpus-prozvituvav-pered-meshkanczyamy-novovolynskoyi-gromady-za-2026-rik-ta-vpershe-vruchyv-vidznaku-tvorecz-zmin",
+      "title": "Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін»",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "Цього тижня міський голова Борис Карпус звітував перед мешканцями Нововолинської громади про результати роботи за 2026 рік. Про це повідомляють на сторінці Нововолинської міської ради у “Фейсбук”. Першою відбулася зустріч із мешканцями 5-го мікрорайону, а другою – із жителями селища Благодатне. Сьогодні, 17 грудня, міський голова представив звіт у Нововолинському міському палаці культури. Під час […] The post Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін» appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "54ba76e061f24b8e",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/tehnika-dlya-vijskovyh-kontrakt-dlya-kerivnyczi-proliska-ta-premiyi-dyrektoram-pidsumky-zasidannya-majnovoyi-komisiyi-volynrady",
+      "title": "Техніка для військових, контракт для керівниці «Проліска» та премії директорам: підсумки засідання майнової комісії Волиньради",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "Участь у засіданні постійної комісії з питань використання майна спільної власності територіальних громад сіл, селищ, міст області також взяли участь депутати, фахівці виконавчого апарату ради та керівники окремих обласних комунальних закладів. Про це повідомляють на сторінці Волиньради у “Фейсбук”. Найперше члени комісії розглянули питання, які потребують сесійного рішення.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d456918129540d43",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/pered-rizdvyano-novorichnymy-svyatamy-ochikuyut-zrostannya-pasazhyropotoku-na-punktah-propusku-volyni",
+      "title": "Перед різдвяно-новорічними святами очікують зростання пасажиропотоку на пунктах пропуску Волині",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "Напередодні різдвяно-новорічних свят на українсько-польському кордоні очікують збільшення кількості подорожуючих. Найбільше навантаження прогнозують у автомобільних пунктах пропуску «Ягодин» та «Устилуг». Про це під час брифінгу у Волинській ОВА повідомив заступник начальника штабу – начальник відділу організації прикордонного контролю 6-го прикордонного Волинського загону Віталій Українець. Про це повідомляють на сайті Волинської ОВА.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ec89f4b2f6d71e2b",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/11-rokiv-pidtrymky-ditej-i-rodyn-u-luczku-vidznachyly-richnyczyu-go-shodynka-v-majbutnye",
+      "title": "11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє»",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "У четвер, 17 грудня, з нагоди 11-ї річниці заснування громадської організації «Центр розвитку дитини «Сходинка в майбутнє» відбулася партнерська зустріч, яка об’єднала представників влади, громадських організацій, закладів вищої освіти, фахівців, партнерів та однодумців, для яких підтримка дітей і родин є важливою частиною професійної та громадської діяльності. Про це повідомляють на сайті Луцькради. За цими роками […] The post 11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє» appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4fc6cd36e518074c",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/byudzhet-2027-naglyadova-rada-dlya-tmo-ta-knygy-dlya-bibliotek-u-volodymyrskij-miskradi-zasidala-profilna-deputatska-komisiya",
+      "title": "Бюджет-2027, наглядова рада для ТМО та книги для бібліотек: у Володимирській міськраді засідала профільна депутатська комісія",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "У середу, 16 грудня, відбулося засідання постійної комісії з питань освіти, науки, культури, туризму, молодіжної політики, спорту і міжнародного співробітництва, на якому розглянули сім питань порядку денного. Про це повідомляють на сайті міста Володимира.",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1111a162fe47adcd",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/luchanyn-vladyslav-matviyuk-skorystavsya-derzhavnoyu-programoyu-dlya-prydbannya-zhytla",
+      "title": "Лучанин Владислав Матвіюк скористався державною програмою для придбання житла",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "27-річний лучанин Владислав Матвіюк став власником будинку завдяки державній програмі забезпечення житлом ветеранів війни. Можливість розпочати новий етап життя захисник отримав у межах Політики Героїв, ініційованої Президентом України Володимиром Зеленським. Про це повідомляють на сайті Волинської ОВА. Щороку уряд спрямовує регіонам з державного бюджету, в тому числі Волині, субвенцію на компенсацію за належне житло окремим […] The post Лучанин Владислав Матвіюк скористався державною програмою для придбання житла appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2a7a6e57dc36ab8b",
+      "source_id": "map-1020",
+      "source": "Волинь Оnline",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://volynonline.com/u-palaczi-kultury-mista-luczka-vidkryly-vystavku-studentskyh-robit",
+      "title": "У Палаці культури міста Луцька відкрили виставку студентських робіт",
+      "published_at": "2026-12-17T21:14:07+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:14:07 +0200",
+      "fetched_at": "2026-12-17T21:12:54+00:00",
+      "description": "Напередодні різдвяно-новорічних свят у Палаці культури міста Луцька презентували яскраву експозицію «Барви Різдва», яка об’єднала творчі роботи студентів кафедри образотворчого мистецтва Волинського національного університету імені Лесі Українки та Волинського фахового коледжу культури і мистецтв імені І. Ф. Стравінського. Про це повідомляють на сайті Луцькради. В експозиції представлена традиційна різдвяна атрибутика: від солом’яних павуків і яскравих […] The post У Палаці культури міста Луцька відкрили виставку студентських робіт appeared first on Волинь Online .",
+      "categories": [
+        "Луцьк",
+        "Волинь"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
     {
       "id": "61f5fcd59a326b7b",
       "source_id": "map-875",
@@ -212,6 +946,25 @@
       "status": "new"
     },
     {
+      "id": "85632b29cdfbb386",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/politics/mirna-ugoda-ukrajina-ta-rosiya-ymovirnist-mensha-za-25-za-ocinkoyu-the-economist-50669100.html",
+      "title": "«Він одержимий Україною». Журналіст The Economist пояснив, чому Путін може не погодитися на мир",
+      "published_at": "2026-12-17T21:10:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 23:10:00 +0200",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Журналіст британського видання The Economist Олівер Керрол оцінює ймовірність укладення мирної угоди між Україною та Росією як таку, що становить менш ніж 25%. На його думку, навіть якщо президенту РФ Володимиру Путіну запропонують домовленості, які можна було б узяти за основу мирного врегулювання, це не гарантує згоди російського лідера.",
+      "categories": [
+        "Україна/Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "186e902e47dea183",
       "source_id": "ukrinform",
       "source": "Укрінформ",
@@ -411,6 +1164,29 @@
       "fetched_at": "2026-12-17T21:12:54+00:00",
       "description": "Головні новини четверга, 17 грудня, – Євросоюз ухвалив 22-й пакет санкцій проти росії, а уряд змінив порядок бронювання від мобілізації.",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "223bc9ae6c6fe1cb",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/na-doniechchini-proliska-vikonuie-vantazhnu-ievakuatsiiu-rodin-z-ditmi-razom-iz-riechami-ta-tvarinami",
+      "title": "На Донеччині Проліска виконує спеціальну вантажну евакуацію для родин з дітьми разом із речами та тваринами",
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 21:00:00 GMT",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "На Донеччині триває евакуація родин з дітьми. Місія \"Проліс",
+      "categories": [
+        "Війна з РФ",
+        "Суспільство",
+        "Війна",
+        "росія",
+        "Евакуація"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -690,206 +1466,6 @@
       "description": "Відомо про одного постраждалого.",
       "categories": [
         "Суспільство"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "87908d6b564827be",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/u-pyatnyczyu-luczk-proshhatymetsya-iz-zahysnykom-igorem-bonadrukom",
-      "title": "У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T16:33:52+00:00",
-      "description": "В останню дорогу проведуть Ігоря Бондарука, який загинув 28 квітня 2025 року під час виконання бойового завдання поблизу населеного пункту Суха Балка Бахмутського району Донецької області. Про це повідомляють на сайті Луцькради. О 10:10 похоронний кортеж Ігоря Бондарука вирушить від Волинського обласного бюро судово-медичної експертизи, що на вулиці Стефаника, до кафедрального соборі Святої Трійці, де […] The post У п’ятницю Луцьк прощатиметься із захисником Ігорем Бонадруком appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "3c56e5f0f7026fb8",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/na-vijni-zagynuv-geroj-iz-zymnivskoyi-gromady",
-      "title": "На війні загинув Герой із Зимнівської громади",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T16:33:52+00:00",
-      "description": "Повідомили про загибель жителя села Селець, Захисника України Матвіюка Сергія Анатолійовича, 14 серпня 1983 року народження. Про це повідомляють на сторінці Зимнівської громади у “Фейсбук”. Сергій, який вважався зниклим безвісти, загинув 11 грудня 2026 року під час виконання бойового завдання поблизу населеного пункту Андріївка-Клевцове Волноваського району Донецької області, залишаючись вірним військовій присязі та Українському народу. […] The post На війні загинув Герой із Зимнівської громади appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "b9442db627b9ebe5",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/byudzhet-2027-bezbaryernyj-prostir-ta-harchuvannya-shkolyariv-u-berestechku-vidbulasya-pozachergova-sesiya-miskoyi-rady",
-      "title": "Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "15 грудня 2026 року відбулася п’ятдесят сьома позачергова сесія Берестечківської міської ради восьмого скликання. Про це повідомляють на сторінці Горохівської громади у “Фейсбук”. Під час засідання депутати розглянули всі питання порядку денного, що стосуються важливих напрямів життєдіяльності та подальшого розвитку Берестечківської міської територіальної громади. Серед основних питань, винесених на розгляд: – внесення змін до бюджету […] The post Бюджет-2027, безбар’єрний простір та харчування школярів: у Берестечку відбулася позачергова сесія міської ради appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "b4a5fca1a0cb7c7c",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/borys-karpus-prozvituvav-pered-meshkanczyamy-novovolynskoyi-gromady-za-2026-rik-ta-vpershe-vruchyv-vidznaku-tvorecz-zmin",
-      "title": "Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін»",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "Цього тижня міський голова Борис Карпус звітував перед мешканцями Нововолинської громади про результати роботи за 2026 рік. Про це повідомляють на сторінці Нововолинської міської ради у “Фейсбук”. Першою відбулася зустріч із мешканцями 5-го мікрорайону, а другою – із жителями селища Благодатне. Сьогодні, 17 грудня, міський голова представив звіт у Нововолинському міському палаці культури. Під час […] The post Борис Карпус прозвітував перед мешканцями Нововолинської громади за 2026 рік та вперше вручив відзнаку «Творець змін» appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "54ba76e061f24b8e",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/tehnika-dlya-vijskovyh-kontrakt-dlya-kerivnyczi-proliska-ta-premiyi-dyrektoram-pidsumky-zasidannya-majnovoyi-komisiyi-volynrady",
-      "title": "Техніка для військових, контракт для керівниці «Проліска» та премії директорам: підсумки засідання майнової комісії Волиньради",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "Участь у засіданні постійної комісії з питань використання майна спільної власності територіальних громад сіл, селищ, міст області також взяли участь депутати, фахівці виконавчого апарату ради та керівники окремих обласних комунальних закладів. Про це повідомляють на сторінці Волиньради у “Фейсбук”. Найперше члени комісії розглянули питання, які потребують сесійного рішення.",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "d456918129540d43",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/pered-rizdvyano-novorichnymy-svyatamy-ochikuyut-zrostannya-pasazhyropotoku-na-punktah-propusku-volyni",
-      "title": "Перед різдвяно-новорічними святами очікують зростання пасажиропотоку на пунктах пропуску Волині",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "Напередодні різдвяно-новорічних свят на українсько-польському кордоні очікують збільшення кількості подорожуючих. Найбільше навантаження прогнозують у автомобільних пунктах пропуску «Ягодин» та «Устилуг». Про це під час брифінгу у Волинській ОВА повідомив заступник начальника штабу – начальник відділу організації прикордонного контролю 6-го прикордонного Волинського загону Віталій Українець. Про це повідомляють на сайті Волинської ОВА.",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "ec89f4b2f6d71e2b",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/11-rokiv-pidtrymky-ditej-i-rodyn-u-luczku-vidznachyly-richnyczyu-go-shodynka-v-majbutnye",
-      "title": "11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє»",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "У четвер, 17 грудня, з нагоди 11-ї річниці заснування громадської організації «Центр розвитку дитини «Сходинка в майбутнє» відбулася партнерська зустріч, яка об’єднала представників влади, громадських організацій, закладів вищої освіти, фахівців, партнерів та однодумців, для яких підтримка дітей і родин є важливою частиною професійної та громадської діяльності. Про це повідомляють на сайті Луцькради. За цими роками […] The post 11 років підтримки дітей і родин: у Луцьку відзначили річницю ГО «Сходинка в майбутнє» appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "4fc6cd36e518074c",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/byudzhet-2027-naglyadova-rada-dlya-tmo-ta-knygy-dlya-bibliotek-u-volodymyrskij-miskradi-zasidala-profilna-deputatska-komisiya",
-      "title": "Бюджет-2027, наглядова рада для ТМО та книги для бібліотек: у Володимирській міськраді засідала профільна депутатська комісія",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "У середу, 16 грудня, відбулося засідання постійної комісії з питань освіти, науки, культури, туризму, молодіжної політики, спорту і міжнародного співробітництва, на якому розглянули сім питань порядку денного. Про це повідомляють на сайті міста Володимира.",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "1111a162fe47adcd",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/luchanyn-vladyslav-matviyuk-skorystavsya-derzhavnoyu-programoyu-dlya-prydbannya-zhytla",
-      "title": "Лучанин Владислав Матвіюк скористався державною програмою для придбання житла",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "27-річний лучанин Владислав Матвіюк став власником будинку завдяки державній програмі забезпечення житлом ветеранів війни. Можливість розпочати новий етап життя захисник отримав у межах Політики Героїв, ініційованої Президентом України Володимиром Зеленським. Про це повідомляють на сайті Волинської ОВА. Щороку уряд спрямовує регіонам з державного бюджету, в тому числі Волині, субвенцію на компенсацію за належне житло окремим […] The post Лучанин Владислав Матвіюк скористався державною програмою для придбання житла appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
-      ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "2a7a6e57dc36ab8b",
-      "source_id": "map-1020",
-      "source": "Волинь Оnline",
-      "geography": "regional",
-      "source_region": "volyn",
-      "url": "https://volynonline.com/u-palaczi-kultury-mista-luczka-vidkryly-vystavku-studentskyh-robit",
-      "title": "У Палаці культури міста Луцька відкрили виставку студентських робіт",
-      "published_at": "2026-12-17T20:45:48+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:45:48 +0200",
-      "fetched_at": "2026-12-17T21:12:54+00:00",
-      "description": "Напередодні різдвяно-новорічних свят у Палаці культури міста Луцька презентували яскраву експозицію «Барви Різдва», яка об’єднала творчі роботи студентів кафедри образотворчого мистецтва Волинського національного університету імені Лесі Українки та Волинського фахового коледжу культури і мистецтв імені І. Ф. Стравінського. Про це повідомляють на сайті Луцькради. В експозиції представлена традиційна різдвяна атрибутика: від солом’яних павуків і яскравих […] The post У Палаці культури міста Луцька відкрили виставку студентських робіт appeared first on Волинь Online .",
-      "categories": [
-        "Луцьк",
-        "Волинь"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -1310,8 +1886,8 @@
       "source_region": null,
       "url": "https://zn.ua/ukr/usa/holovnij-bil-dlja-biloho-domu-tramp-zvilniv-zastupnitsju-postpreda-ssha-pri-oon-pislja-huchnoho-konfliktu.html",
       "title": "«Головний біль» для Білого дому: Трамп звільнив заступницю постпреда США при ООН після гучного конфлікту",
-      "published_at": "2026-12-17T20:30:05+00:00",
-      "published_raw": "Thu, 17 Dec 2026 22:30:05 +0200",
+      "published_at": "2026-12-17T20:30:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 22:30:00 +0200",
       "fetched_at": "2026-12-17T21:12:54+00:00",
       "description": "Теммі Брюс звинувачувала свого керівника Майкла Волтца в переслідуванні, а тепер обіцяє розповісти власну версію подій.",
       "categories": [
@@ -2308,6 +2884,29 @@
       "fetched_at": "2026-12-17T21:12:54+00:00",
       "description": "У Миколаїській області 18 грудня діятимуть графіки погодинних відключень електроенергії. Обмеження електропостачання триватимуть протягом доби.",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "66e1ce022f8926ba",
+      "source_id": "rubryka",
+      "source": "Рубрика",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://rubryka.com/2026/12/17/novyj-abo-vidnovlenyj-iphone-yaki-parametry-porivnyaty-pered-pokupkoyu",
+      "title": "Новий або відновлений iPhone: які параметри порівняти перед покупкою",
+      "published_at": "2026-12-17T20:05:24+00:00",
+      "published_raw": "Thu, 17 Dec 2026 20:05:24 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Новий iPhone приваблює станом пристрою та передбачуваною історією експлуатації. Відновлена модель може коштувати дешевше, але підсумкова цінність залежить від того, хто та як її перевіряв, які деталі замінили та на яких умовах діє гарантія. Давайте розберемося, який купити iPhone 18 Pro Max – новий чи відновлений. Що продавець називає відновленим iPhone? Під словом «відновлений» можуть […] The post Новий або відновлений iPhone: які параметри порівняти перед покупкою appeared first on Рубрика .",
+      "categories": [
+        "Новини",
+        "техніка",
+        "Технології",
+        "Apple",
+        "iPhone"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -4367,6 +4966,29 @@
       "status": "new"
     },
     {
+      "id": "c34b11dcf460df17",
+      "source_id": "rubryka",
+      "source": "Рубрика",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://rubryka.com/2026/12/17/idealnyj-podarunok-bez-ryzyku-yak-unyknuty-pidrobok-pid-chas-vyboru-lyuksovoyi-parfumeriyi",
+      "title": "Ідеальний подарунок без ризику: як уникнути підробок під час вибору люксової парфумерії",
+      "published_at": "2026-12-17T19:15:37+00:00",
+      "published_raw": "Thu, 17 Dec 2026 19:15:37 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Вишуканий флакон, захоплива історія аромату, елегантне паковання — люксова парфумерія здатна перетворити звичайний подарунок на незабутній знак уваги. Проте за привабливою пропозицією іноді приховується підробка, яка не має нічого спільного з оригінальним творінням парфумерного дому. Як вибрати справжній аромат, не потрапити на гачок шахраїв і подарувати близькій людині саме ті емоції, на які вона заслуговує? Репутація […] The post Ідеальний подарунок без ризику: як уникнути підробок під час вибору люксової парфумерії appeared first on Рубрика .",
+      "categories": [
+        "Новини",
+        "косметика",
+        "подарунки",
+        "Суспільство",
+        "PROMOTED"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "3b0ffcc890f50519",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -4705,8 +5327,8 @@
         "Новини",
         "Франківські новини",
         "Біжучий рядок",
-        "Фото",
-        "Освіта"
+        "Освіта",
+        "Фото"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -8387,6 +9009,29 @@
       "status": "new"
     },
     {
+      "id": "594f8c0fab042def",
+      "source_id": "rubryka",
+      "source": "Рубрика",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://rubryka.com/2026/12/17/v-payme-poyavylsya-payme-travel-servys-poyska-y-sravnenyya-avyabyletov",
+      "title": "В payme появился payme travel, сервис поиска и сравнения авиабилетов",
+      "published_at": "2026-12-17T17:57:33+00:00",
+      "published_raw": "Thu, 17 Dec 2026 17:57:33 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Самолёт набирает высоту, и два соседа по креслу выясняют, кто сколько заплатил. Один отдал за билет заметно меньше другого, хотя рейс, дата и класс у них одинаковые. Разговор заканчивается вопросом, на который у большинства нет ответа: почему авиабилеты на один и тот же рейс стоят по-разному? Ответ связан с тем, как авиакомпании продают места, и […] The post В payme появился payme travel, сервис поиска и сравнения авиабилетов appeared first on Рубрика .",
+      "categories": [
+        "Новини",
+        "Економіка",
+        "туризм",
+        "PROMOTED",
+        "Узбекистан"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "60b07134426a4006",
       "source_id": "ukrinform",
       "source": "Укрінформ",
@@ -11729,6 +12374,29 @@
       "description": "",
       "categories": [
         "Харків"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1587f136d2e655af",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/vorogh-vikoristovuie-taktiku-maskuvannia-na-pokrovskomu-napriamku-alie-tsie-nie-riatuie-iogho-vid-znishchiennia",
+      "title": "Ворог використовує тактику маскування на Покровському напрямку, але це не рятує його від знищення",
+      "published_at": "2026-12-17T16:40:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 16:40:00 GMT",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "На Покровському напрямку ворог використовує засоби маску",
+      "categories": [
+        "Війна з РФ",
+        "Донецька область",
+        "Війна",
+        "росія",
+        "Покровський напрямок"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -15160,6 +15828,29 @@
       "description": "Унаслідок російського удару на газовидобувному об'єкті Групи «Нафтогаз» у Харківській області виникла пожежа. Роботу підприємства призупинили, фахівці оцінюють масштаби пошкоджень",
       "categories": [
         "Всi новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "145b139ff4ebdf44",
+      "source_id": "map-397",
+      "source": "Східний Варіант",
+      "geography": "regional",
+      "source_region": "donetsk",
+      "url": "https://v-variant.com.ua/vorogh-namaghaietsia-naroshchuvati-nastupalni-diyi-na-dobropilskomu-napriamku-miekhanizovani-shturmi-bulo-provalieno",
+      "title": "Ворог намагається нарощувати наступальні дії на Добропільському напрямку: механізовані штурми було провалено",
+      "published_at": "2026-12-17T15:48:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 15:48:00 GMT",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "З погіршенням погодних умов противник намагається нарощу",
+      "categories": [
+        "Війна з РФ",
+        "Події",
+        "Донецька область",
+        "Добропільський напрямок",
+        "Війна"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -18645,6 +19336,29 @@
       "status": "new"
     },
     {
+      "id": "afb58d3900f4881b",
+      "source_id": "map-912",
+      "source": "MediaPort",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://mediaport.ua/kukhnia-staroho-kharkova-stravy-na-sviatvechir-ta-rizdvo",
+      "title": "«Кухня старого Харкова»: страви на Святвечір та Різдво",
+      "published_at": "2026-12-17T15:00:15+00:00",
+      "published_raw": "Thu, 17 Dec 2026 15:00:15 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Наближаються Святий вечір і Різдво, головні свята кожної української християнської родини. У старому Харкові, як і по всій Слобідщині, до них готувалися заздалегідь й усі: від малечі до старих, від найбіднішої родини до найзаможніших багатіїв. Яким був традиційний святковий стіл у харківців і чи дій",
+      "categories": [
+        "Думки",
+        "Історія",
+        "Публікації",
+        "Усі тексти",
+        "історія"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "5b4480c4d542927d",
       "source_id": "map-535",
       "source": "МОСТ",
@@ -18981,6 +19695,29 @@
         "банк крові",
         "донор одеса",
         "донори крові"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "fa80c331388eb974",
+      "source_id": "map-912",
+      "source": "MediaPort",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://mediaport.ua/u-lozoviy-zapratsiuvaly-bezkoshtovni-marshrutky-na-skilky-vystachyt-hroshey",
+      "title": "У Лозовій запрацювали безкоштовні маршрутки: на скільки вистачить грошей",
+      "published_at": "2026-12-17T14:57:48+00:00",
+      "published_raw": "Thu, 17 Dec 2026 14:57:48 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Від 17 грудня у Лозовій та прилеглих населених пунктах запровадили безкоштовний проїзд у маршрутках. Програма охоплює 15 маршрутів у 20-кілометровій зоні навколо міста. Кошти, які Лозівська громада виділила з місцевого бюджету, мають покрити перевезення до кінця 2026 року. Надалі програма залежатиме",
+      "categories": [
+        "Усі тексти",
+        "війна",
+        "Лозова",
+        "маршрутки",
+        "Сергій Зеленський"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -30585,6 +31322,27 @@
       "status": "new"
     },
     {
+      "id": "e7b252a4643d235a",
+      "source_id": "map-912",
+      "source": "MediaPort",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://mediaport.ua/u-likarni-pomer-zhytel-zolochivskoi-hromady-poranenyy-udarom-fpv-drona",
+      "title": "У лікарні помер житель Золочівської громади, поранений ударом FPV-дрона",
+      "published_at": "2026-12-17T11:40:37+00:00",
+      "published_raw": "Thu, 17 Dec 2026 11:40:37 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Механізатор Микола Рябуха дістав тяжкого поранення 15 грудня, врятувати його лікарі не змогли. Як повідомили в Золочівській селищній раді, Миколі Рябусі було 33 роки, він родом із села Писарівка Золочівської громади. «З дитинства був дотепним та допитливим, любив автомобілі, техніку та рідну землю,",
+      "categories": [
+        "Усі тексти",
+        "війна",
+        "Золочівська громада"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "04ced65426cdda89",
       "source_id": "map-1154",
       "source": "Bilozerka.info",
@@ -32835,6 +33593,25 @@
       "fetched_at": "2026-12-17T16:33:52+00:00",
       "description": "Кількість школярів з ТОТ, які навчаються в українській системі освіти, скоротилася з 98 тисяч до 33 тисяч. Що ще показало дослідження?",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0628006034e13a30",
+      "source_id": "map-912",
+      "source": "MediaPort",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://mediaport.ua/kharkiv-posiv-22-e-mistse-v-reytynhu-vidkrytosti-mist",
+      "title": "Харків посів 22-е місце в рейтингу відкритості міст",
+      "published_at": "2026-12-17T10:53:46+00:00",
+      "published_raw": "Thu, 17 Dec 2026 10:53:46 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "Грмоадська організація Transparency International Ukraine оцінила відкритість 50 міст України. Результати опублікували на сайті Transparent Cities («Прозорі міста»). Торік проводили пілотне дослідження, оцінюючи 11 міст. Цьогоріч охопили 50 — прифронтових і тилових. «Від відкритості міської ради з",
+      "categories": [
+        "Усі тексти"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -37851,6 +38628,27 @@
         "Коломийський район",
         "василь томенчук",
         "новини івано-франківська"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "474a4dad8773c26f",
+      "source_id": "map-912",
+      "source": "MediaPort",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://mediaport.ua/dlia-45-hromad-kharkivshchyny-pidhotuvaly-bezbar-ierni-marshruty",
+      "title": "Для 45 громад Харківщини підготували безбар’єрні маршрути",
+      "published_at": "2026-12-17T09:27:16+00:00",
+      "published_raw": "Thu, 17 Dec 2026 09:27:16 +0000",
+      "fetched_at": "2026-12-18T00:34:38+00:00",
+      "description": "У громадах області впроваджують Національну стратегію зі створення безбар’єрного простору. Про це повідомили в Харківській обладміністрації. Нині в регіоні ведуть сім флагманських проєктів Нацстратегії. Йдеться про такі напрямки: підтримка сімей із дітьми; розвиток системи догляду за переселенцями",
+      "categories": [
+        "Усі тексти",
+        "інклюзія",
+        "Харківська область"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -56104,6 +56902,12 @@
       "fetched": 1814,
       "added": 707,
       "errors": 3
+    },
+    {
+      "at": "2026-12-18T00:34:38+00:00",
+      "fetched": 1550,
+      "added": 40,
+      "errors": 5
     }
   ]
 }
