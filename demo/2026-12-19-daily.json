@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-19",
+  "variant": "daily",
+  "audio": "demo/2026-12-19-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 79.51,
+  "asr_mean_cer": 0.03,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "907e7bc882483ed9b44ee4f9bc04c96dffe7b5b6aa15d43f7008cd9e9a62475d",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-19-daily/intro.mp3",
+      "duration_sec": 10.91,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок суботи дев'ятнадцятого грудня: атака на Керченський міст та відкриття всіх переговорних кластерів щодо вступу до ЄС."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "audio": "demo/2026-12-19-daily/story-1.mp3",
+      "duration_sec": 23.75,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "crimea"
+      ],
+      "text": [
+        "У ніч на 18 грудня дрони та ракети атакували Керченський міст.",
+        "Рух поїздів мостом зупиняли, потім російський перевізник заявив про його відновлення.",
+        "Віцепрем'єр Росії Марат Хуснуллін заявив, що критичної шкоди мосту не завдали.",
+        "Україна вже уражала міст 8 жовтня 2022 року і 17 липня 2023 року."
+      ],
+      "sources": [
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-krym-vidnovlennya-rukhu-poyizdiv-kerchenskyy-krymskyy-mist/33923423.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-vidnovlennja-ruhu-kerchenskym-mostom/33923448.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-krimskiy-mist-vibuhi-ta-robota-ppo-u-krimu-u-nich-na-18-grudnya-50669120.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467344-do-kinca-roku-mozemo-peretvoriti-zaliznicnij-mist-na-pidvodnij-andrusenko-pro-udar-po-mostu-cerez-kercensku-protoku"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-krym-masovana-ataka-zaliznychnyy-rukh-kerchenskym-mostom-perekryly/33923266.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kerchenskyi-mist-ataka/33923691.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-krimskiy-mist-vibuhi-ta-robota-ppo-u-krimu-u-nich-na-18-grudnya-50669120.html"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/kerchenskyy-mist-nova-ataka-/33923668.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467344-do-kinca-roku-mozemo-peretvoriti-zaliznicnij-mist-na-pidvodnij-andrusenko-pro-udar-po-mostu-cerez-kercensku-protoku"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-tse-udar-po-rosiyskomu-politikumu-rizhenko-pro-naslidki-novoi-ataki-na-kerchenskiy-mist"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/18/ataka-na-kerchenskyy-mist-viyskovyy-ekspert-pro-zavdannia-ta-naslidky-udariv"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/kerchenskyy-mist-nova-ataka-/33923668.html"
+        },
+        {
+          "name": "Інтент",
+          "url": "https://intent.press/news/war/2026/nichna-ataka-na-kerchenskii-mist-zupinila-rukh-potiagiv-cherez-protoku"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467344-do-kinca-roku-mozemo-peretvoriti-zaliznicnij-mist-na-pidvodnij-andrusenko-pro-udar-po-mostu-cerez-kercensku-protoku"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Кластери ЄС",
+      "audio": "demo/2026-12-19-daily/story-2.mp3",
+      "duration_sec": 20.66,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "crimea"
+      ],
+      "text": [
+        "Україна відкрила всі 6 переговорних кластерів щодо вступу до Євросоюзу.",
+        "Останні 2 кластери 18 грудня в Брюсселі одностайно погодили 27 держав-членів.",
+        "Вони охоплюють транспорт, енергетику, довкілля та сільське господарство."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/europa/276179-yes-vidkryv-ukrayini-vsi-shist-perehovornykh-klasteriv-shchodo-vstupu"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/18/ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-pro-vstup-do-yes"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-yes-kachka-perehovorni-klastery-vidkryttya/33923355.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132597-ukrajini-vidkrili-vsi-shist-peregovornih-klasteriv-pro-vstup-do-yevrosoyuzu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/news/2026/12/18/789308_ukrayina_ies_ofitsiyno_vidkrili.html"
+        },
+        {
+          "name": "Море людей",
+          "url": "https://moreliudei.media/teksty/usi-shist-perehovornykh-klasteriv-shchodo-vstupu-ukrayiny-do-yes"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/18/8068331"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/yes-vidkryv-usi-shist-perehovornykh-klasteriv-shchodo-vstupu-ukrainy"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15330-yevrosoyuz-ofitsiyno-vidkryv-usi-shist-perehovornykh-klasteriv-shchodo-vstupu-ukrayiny"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/18/novyna/polityka/yevrosoyuz-vidkryv-dva-ostanni-perehovorni-klastery-shhodo-vstupu-ukrayiny"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-yes-perehovory-z-ukrayinoyu-klastery/33923397.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/ukrayini-odnogolosno-vidkryly-vsi-shist-peregovornyh-klasteriv-dlya-vstupu-do-yes-i576252"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313666-es-vidkriv-usi-peregovorni-klasteri-shchodo-vstupu-ukrayini"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/ukrayini-vidkryly-vsi-6-peregovornyh-klasteriv-shhodo-vstupu-do-yes"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kos-vstup-moldovy-do-es/33923459.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/328093-yes-vidkryv-usi-6-perehovornykh-klasteriv-shchodo-vstupu-ukrainy"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/analitika/yevropejskij-proriv-yak-ukrayina-zlamala-veto-proklyattya-na-shlyahu-do-yes-sho-dali"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/18/pidsumky/ataka-kerchenskyj-mist-ta-vidkryttya-dvox-ostannix-perehovornyx-klasteriv-yes.-holovne-den"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-krimskiy-mist-vibuhi-ta-robota-ppo-u-krimu-u-nich-na-18-grudnya-50669120.html"
+        },
+        {
+          "name": "Море людей",
+          "url": "https://moreliudei.media/teksty/krymskyy-mist-znovu-atakuvaly-urazheno-avtomobilnu-ta-zaliznychnu"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328087-krymskyi-mist-znovu-atakuvaly-raketamy-dronamy-rukh-transportu"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-19-daily/morning.mp3",
+      "duration_sec": 10.58,
+      "text": [
+        "О восьмій ранку в Києві — плюс 2 градуси, хмарно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 25 копійок, євро — 48 гривень 43 копійки."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-19-daily/outro.mp3",
+      "duration_sec": 7.41,
+      "text": [
+        "Це був BRIEF станом на ранок суботи дев'ятнадцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
