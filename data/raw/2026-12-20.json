@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T06:18:43+00:00",
-  "source_count": 42,
-  "item_count": 203,
+  "generated_at": "2026-12-20T06:25:37+00:00",
+  "source_count": 43,
+  "item_count": 208,
   "items": [
     {
       "id": "aff2cecd8f1cebe2",
@@ -12,12 +12,103 @@
       "source_region": "chernihiv",
       "url": "https://cntime.cn.ua/banderol-vdaryla-v-dakh-budynku-olhy-mitko-article",
       "title": "«Бандероль» вдарила в дах будинку Ольги Мітько",
-      "published_at": "2026-12-20T06:18:02+00:00",
-      "published_raw": "Sun, 20 Dec 2026 08:18:02 +0200",
+      "published_at": "2026-12-20T06:25:01+00:00",
+      "published_raw": "Sun, 20 Dec 2026 08:25:01 +0200",
       "fetched_at": "2026-12-19T22:08:05+00:00",
       "description": "",
       "categories": [
         "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "48793d05a3047a5f",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-ato/4197150-na-mikolaivsini-armia-rf-minuloi-dobi-atakuvala-dvi-gromadi-dvoe-poranenih.html",
+      "title": "На Миколаївщині армія РФ минулої доби атакувала дві громади, двоє поранених",
+      "published_at": "2026-12-20T06:24:31+00:00",
+      "published_raw": "Sun, 20 Dec 2026 08:24:31 +0200",
+      "fetched_at": "2026-12-20T06:25:37+00:00",
+      "description": "На Миколаївщині армія РФ минулої доби атакувала дві громади, двоє людей поранені.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "eb1dc188490658fe",
+      "source_id": "map-883",
+      "source": "20 хвилин. Вінниця",
+      "geography": "regional",
+      "source_region": "vinnytsia",
+      "url": "https://vn.20minut.ua/Podii/sogodni-vitayte-antona-ta-ivana-istoriya-prikmeti-y-zaboroni-20-grudny-12015359.html",
+      "title": "Сьогодні вітайте Антона та Івана: історія, прикмети й заборони 20 грудня",
+      "published_at": "2026-12-20T06:24:00+00:00",
+      "published_raw": "2026-12-20T08:24:00+02:00",
+      "fetched_at": "2026-12-20T06:25:37+00:00",
+      "description": "Свято Напередодні Різдва у світі згадують про взаємодопомогу, єдність і важливість підтримки одне одного. 20 грудня відзначають Міжнародний день солідарності людей, проголошений Генеральною Асамблеєю ООН у 2005 році. Його мета — нагадати, що спільними зусиллями можна долати бідність, нерівність і суспільні проблеми. Особливу увагу цього дня приділяють взаємній підтримці людей і співпраці між країнами. Також 20 грудня згадують Ігровий день — неформальну дату, присвячену різним видам ігор: настільним, комп’ютерним, рухливим та інтелектуальним.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "df35b1ce2a029bf1",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/countries/avianosec-george-washington-yak-pracyuye-simvol-mogutnosti-ssha-shcho-ne-potrebuye-dozapravki-25-rokiv-50662808.html",
+      "title": "Непереможна фортеця. Як живе команда американського авіаносця George Washington, що може не заходити в порти хоч 25 років",
+      "published_at": "2026-12-20T06:23:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 08:23:00 +0200",
+      "fetched_at": "2026-12-20T06:25:37+00:00",
+      "description": "Авіаносець George Washington, що має два ядерні реактори і 90 винищувачів на борту, став одним із символів могутності США — що відбувається на цьому «плавучому місті».",
+      "categories": [
+        "Світ/Країни"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a083534fe2437eb2",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/20/novini-harkova-20-grudnya-2026-roku-golovne-za-den",
+      "title": "Новини Харкова 20 грудня 2026 року – головне за день",
+      "published_at": "2026-12-20T06:19:33+00:00",
+      "published_raw": "Sun, 20 Dec 2026 06:19:33 +0000",
+      "fetched_at": "2026-12-20T06:18:43+00:00",
+      "description": "Основні новини доби – у хроніці МГ “Об’єктив”. Семи ударів дронами завдали росіяни по Основ’янському...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "79a244d3b295616e",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://sport.nv.ua/ukr/boxing/video-yak-dmitro-lovchinskiy-peremig-pavela-sura-na-vechori-boksu-usika-u-lvovi-50669586.html",
+      "title": "«Я був кращим». Український нокаутер заговорив про чемпіонство світу після яскравої перемоги над 44-річним чехом у Львові — відео",
+      "published_at": "2026-12-20T06:17:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 08:17:00 +0200",
+      "fetched_at": "2026-12-20T06:25:37+00:00",
+      "description": "У суботу, 19 грудня, у Львові відбувся вечір боксу Rising Stars III: Constellation, який організувала промоутерська компанія Олександра Усика — Usyk 17 Promotions.",
+      "categories": [
+        "Спорт/Бокс"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -276,6 +367,27 @@
       ],
       "date_issues": [],
       "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "730af4de38ab8350",
+      "source_id": "map-405",
+      "source": "Район.in.ua",
+      "geography": "regional",
+      "source_region": "volyn",
+      "url": "https://rayon.in.ua/news/1124920-rosiia-atakuvala-ukrayinu-311-udarnimi-dronami-ppo-zbila-ta-podavila-230-bezpilotnikiv",
+      "title": "ППО знешкодила 230 із 311 дронів під час атаки на Україну",
+      "published_at": "2026-12-20T06:15:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 08:15:00 +0200",
+      "fetched_at": "2026-12-20T06:25:37+00:00",
+      "description": "У ніч проти 20 грудня Росія атакувала Україну 311 ударними БпЛА. Українська ППО збила та подавила 230 дронів, зафіксували влучання на 12 локаціях.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-input": "no",
+        "ai-train": "no"
+      },
       "status": "new"
     },
     {
@@ -711,11 +823,11 @@
       "geography": "regional",
       "source_region": "ivano-frankivsk",
       "url": "https://pik.net.ua/2026/12/20/u-zaporizhzhi-vnaslidok-rosijskyh-aviaudariv-zagynuly-troye-lyudej-shhe-20-postrazhdaly-foto",
-      "title": "У Запоріжжі внаслідок російських авіаударів загинули троє людей, ще 20 постраждали (ФОТО)",
+      "title": "У Запоріжжі внаслідок російських авіаударів загинули троє людей, ще 20 постраждали (ФОТО, ДОПОВНЕННЯ)",
       "published_at": "2026-12-20T06:00:00+00:00",
       "published_raw": "Sun, 20 Dec 2026 06:00:00 +0000",
       "fetched_at": "2026-12-20T06:18:43+00:00",
-      "description": "У Запоріжжі внаслідок російських авіаударів загинули троє людей, ще 20 отримали травми. Про це повідомили у Державній службі України з […]",
+      "description": "Уламки пошкодили житлові будинки.",
       "categories": [
         "Війна",
         "атака",
@@ -1441,23 +1553,6 @@
       "categories": [
         "Бізнес/Економіка"
       ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "a083534fe2437eb2",
-      "source_id": "map-685",
-      "source": "Об'єктив Новини",
-      "geography": "regional",
-      "source_region": "kharkiv",
-      "url": "https://objectiv.tv/uk/objectively/2026/12/20/novini-harkova-20-grudnya-2026-roku-golovne-za-den",
-      "title": "Новини Харкова 20 грудня 2026 року – головне за день",
-      "published_at": "2026-12-20T05:18:33+00:00",
-      "published_raw": "Sun, 20 Dec 2026 05:18:33 +0000",
-      "fetched_at": "2026-12-20T06:18:43+00:00",
-      "description": "Основні новини доби – у хроніці МГ “Об’єктив”. Семи ударів дронами завдали росіяни по Основ’янському...",
-      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -3838,9 +3933,19 @@
   ],
   "errors": [
     {
+      "source": "Суспільне Новини",
+      "feed": "https://suspilne.media/rss/all.rss",
+      "error": "https://suspilne.media/rss/all.rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE "
+    },
+    {
       "source": "Еспресо",
       "feed": "https://espreso.tv/rss",
       "error": "https://espreso.tv/rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <ht"
+    },
+    {
+      "source": "Антикризовий медіа-центр",
+      "feed": "https://acmc.ua/feed/",
+      "error": "https://acmc.ua/feed/: Remote end closed connection without response"
     },
     {
       "source": "Militarnyi",
@@ -3871,6 +3976,12 @@
       "fetched": 197,
       "added": 161,
       "errors": 3
+    },
+    {
+      "at": "2026-12-20T06:25:37+00:00",
+      "fetched": 177,
+      "added": 5,
+      "errors": 5
     }
   ]
 }
