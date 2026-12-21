@@ -1,0 +1,1069 @@
+{
+  "date": "2026-12-21",
+  "kind": "spoken",
+  "made_at": "2026-12-21T06:18:39+00:00",
+  "approved_sha256": "39e5f8339175755b3bda75592fae0daa2309e945ca277bef84e1a56f73281151",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок понеділка двадцять першого грудня: ураження Керченського мосту та удари по Запоріжжю."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "Сили оборони уразили залізничну частину Керченського мосту і зробили її непридатною для перевезень."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "За даними Генштабу, зафіксували понад 20 влучань, зокрема по арці."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "Рух поїздів мостом зупинили."
+        },
+        {
+          "id": "story-1-s4",
+          "kind": "story",
+          "text": "Цей міст Росія збудувала незаконно після окупації Криму."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "0906b3c7452b586d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html",
+          "title": "Сили оборони уразили залізничну частину Керченського мосту - Генштаб",
+          "published_at": "2026-12-20T13:07:00+00:00"
+        },
+        {
+          "item_id": "1d410f6a717ba97b",
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/bilshe-ne-prydatna-dlia-perevezen-syly-oborony-urazyly-zaliznychnu-chastynu-krymskoho-mostu",
+          "title": "Більше не придатна для перевезень: Сили оборони уразили залізничну частину Кримського мосту",
+          "published_at": "2026-12-20T13:15:00+00:00"
+        },
+        {
+          "item_id": "f78a54182ab919e7",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/krymskyj-mist-zaznav-ponad-20-vluchan-henshtab",
+          "title": "Кримський міст зазнав понад 20 влучань, – Генштаб",
+          "published_at": "2026-12-20T13:20:06+00:00"
+        },
+        {
+          "item_id": "809fad570eac9c0f",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/20/8068610",
+          "title": "Залізнична частина Кримського мосту непридатна для перевезень після нічної атаки – Генштаб",
+          "published_at": "2026-12-20T13:21:00+00:00"
+        },
+        {
+          "item_id": "d243470de02400eb",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/20/zrobyly-ii-neprydatnoiu-dlia-perevezen-u-henshtabi-rozpovily",
+          "title": "Зробили її непридатною для перевезень: у Генштабі розповіли подробиці ураження залізничної частини Керченського мосту",
+          "published_at": "2026-12-20T13:23:33+00:00"
+        },
+        {
+          "item_id": "020d81a2fa81bfa6",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/syly-oborony-rozpovily-pro-bahatoetapnu-speczoperacziyu-urazhennya-krymskoho-mosta",
+          "title": "Сили оборони розповіли про багатоетапну спецоперацію з ураження Кримського мосту",
+          "published_at": "2026-12-20T13:24:32+00:00"
+        },
+        {
+          "item_id": "cb9263864d2f724e",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/sili-oboroni-ukrayini-urazili-zaliznichnu-chastinu-mostu-chieriez-kierchiensku-protoku",
+          "title": "Сили оборони України уразили залізничну частину мосту через Керченську протоку: сполучення з тимчасово окупованим Кримом повністю зупинено",
+          "published_at": "2026-12-20T13:30:00+00:00"
+        },
+        {
+          "item_id": "b00ee60c3cb7d633",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/zaliznichna-chastina-kerchenskogo-mostu-stala-nepridatnoju-dlja-perevezen-pislja-udaru-sil-oboroni-genshtab",
+          "title": "Залізнична частина Керченського мосту стала непридатною для перевезень після удару Сил оборони – Генштаб",
+          "published_at": "2026-12-20T13:34:55+00:00"
+        },
+        {
+          "item_id": "52dc6f254a0435bb",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-krym-mist-henshtab-zsu/33924493.html",
+          "title": "Сили оборони уразили залізничну частину мосту через Керченську протоку – Генштаб",
+          "published_at": "2026-12-20T13:35:00+00:00"
+        },
+        {
+          "item_id": "b39426019496b0a3",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/20/zaliznichna-chastina-krimskogo-mostu-nepridatna-dlya-perevezen-genshtab-zsu",
+          "title": "Залізнична частина Кримського мосту непридатна для перевезень – Генштаб ЗСУ",
+          "published_at": "2026-12-20T13:35:57+00:00"
+        },
+        {
+          "item_id": "44fa2c7268347719",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen",
+          "title": "Сили оборони підтвердили масовану атаку на Кримський міст. Його залізнична частина тепер непридатна для перевезень",
+          "published_at": "2026-12-20T13:36:30+00:00"
+        },
+        {
+          "item_id": "e3b29475c80b6b9b",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen",
+          "title": "Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень",
+          "published_at": "2026-12-20T13:42:14+00:00"
+        },
+        {
+          "item_id": "97cb63288e146ad7",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno",
+          "title": "Сили оборони України уразили залізничну частину мосту через Керченську протоку, рух через нього зупинено",
+          "published_at": "2026-12-20T13:46:41+00:00"
+        },
+        {
+          "item_id": "0beaa721ae5bc865",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu",
+          "title": "Потяги не проїдуть: Сили оборони уразили міст в Криму",
+          "published_at": "2026-12-20T14:07:07+00:00"
+        },
+        {
+          "item_id": "b861265c3090dade",
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html",
+          "title": "Генштаб ЗСУ: залізнична частина мосту через Керченську протоку стала непридатною для перевезень",
+          "published_at": "2026-12-20T14:56:40+00:00"
+        },
+        {
+          "item_id": "2316e67f95835445",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta",
+          "title": "ЗСУ завдали ударів по залізничній частині Кримського моста",
+          "published_at": "2026-12-20T15:14:48+00:00"
+        },
+        {
+          "item_id": "0ffff826356ed31c",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413344-zafiksovano-20-vluchan-po-kerchenskomu-mostu-genshtab",
+          "title": "По Керченському мосту зафіксовано 20 влучань — Генштаб",
+          "published_at": "2026-12-20T15:40:01+00:00"
+        },
+        {
+          "item_id": "533b89a97b409a57",
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/syly-oborony-ukrayiny-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu",
+          "title": "Сили оборони України уразили залізничну частину Керченського мосту",
+          "published_at": "2026-12-20T16:00:28+00:00"
+        },
+        {
+          "item_id": "3bb33ac39fb6d59b",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly",
+          "title": "Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили",
+          "published_at": "2026-12-20T13:27:26+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a5cb2a21bda72d19",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124965-jevgenii-xmara-anonsuvav-novi-udari-po-krimskomu-mostu",
+          "title": "Євгеній Хмара анонсував нові удари по Кримському мосту",
+          "published_at": "2026-12-20T17:21:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7f74df5543501254",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo",
+          "title": "На Керченському мосту вночі лунали вибухи: що відомо",
+          "published_at": "2026-12-20T08:28:39+00:00",
+          "related": true
+        },
+        {
+          "item_id": "25d98ffa80d434f7",
+          "name": "Букви",
+          "url": "https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy",
+          "title": "В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами",
+          "published_at": "2026-12-20T13:17:28+00:00",
+          "related": true
+        },
+        {
+          "item_id": "04fa1de68a680881",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist",
+          "title": "Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст",
+          "published_at": "2026-12-20T10:59:45+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0ab39d230e3e6cbe",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html",
+          "title": "Понад 200 дронів та ракет атакували Кримський міст: що відомо",
+          "published_at": "2026-12-20T09:04:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ce524ca0657ee5c9",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/masovana-ataka-v-nich-na-20-hrudnja-rukh-pojizdiv-krimskim-mostom-zupinili-na-neviznachenij-termin.html",
+          "title": "Масована атака в ніч на 20 грудня: рух поїздів Кримським мостом зупинили на невизначений термін",
+          "published_at": "2026-12-20T21:06:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a3c21b5301e8a3c9",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328171-nichnoi-ataky-krymskyi-mist-zupynyly-rukh-prymiskykh-potiahiv",
+          "title": "Після нічної атаки на Кримський міст зупинили рух приміських потягів",
+          "published_at": "2026-12-20T08:23:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "e478ef50e19851d4",
+          "name": "Галка",
+          "url": "https://galka.if.ua/drony-atakuvaly-krymskyy-mist-rukh-potiahiv-mizh-kerchiu-i-tamanniu-zupynyly-video",
+          "title": "Дрони атакували Кримський міст: рух потягів між Керчю і Таманню зупинили (ВІДЕО)",
+          "published_at": "2026-12-20T07:31:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0906b3c7452b586d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html",
+          "title": "Сили оборони уразили залізничну частину Керченського мосту - Генштаб",
+          "published_at": "2026-12-20T13:07:00+00:00"
+        },
+        {
+          "item_id": "1d410f6a717ba97b",
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/bilshe-ne-prydatna-dlia-perevezen-syly-oborony-urazyly-zaliznychnu-chastynu-krymskoho-mostu",
+          "title": "Більше не придатна для перевезень: Сили оборони уразили залізничну частину Кримського мосту",
+          "published_at": "2026-12-20T13:15:00+00:00"
+        },
+        {
+          "item_id": "f78a54182ab919e7",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/krymskyj-mist-zaznav-ponad-20-vluchan-henshtab",
+          "title": "Кримський міст зазнав понад 20 влучань, – Генштаб",
+          "published_at": "2026-12-20T13:20:06+00:00"
+        },
+        {
+          "item_id": "809fad570eac9c0f",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/20/8068610",
+          "title": "Залізнична частина Кримського мосту непридатна для перевезень після нічної атаки – Генштаб",
+          "published_at": "2026-12-20T13:21:00+00:00"
+        },
+        {
+          "item_id": "d243470de02400eb",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/20/zrobyly-ii-neprydatnoiu-dlia-perevezen-u-henshtabi-rozpovily",
+          "title": "Зробили її непридатною для перевезень: у Генштабі розповіли подробиці ураження залізничної частини Керченського мосту",
+          "published_at": "2026-12-20T13:23:33+00:00"
+        },
+        {
+          "item_id": "020d81a2fa81bfa6",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/syly-oborony-rozpovily-pro-bahatoetapnu-speczoperacziyu-urazhennya-krymskoho-mosta",
+          "title": "Сили оборони розповіли про багатоетапну спецоперацію з ураження Кримського мосту",
+          "published_at": "2026-12-20T13:24:32+00:00"
+        },
+        {
+          "item_id": "cb9263864d2f724e",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/sili-oboroni-ukrayini-urazili-zaliznichnu-chastinu-mostu-chieriez-kierchiensku-protoku",
+          "title": "Сили оборони України уразили залізничну частину мосту через Керченську протоку: сполучення з тимчасово окупованим Кримом повністю зупинено",
+          "published_at": "2026-12-20T13:30:00+00:00"
+        },
+        {
+          "item_id": "b00ee60c3cb7d633",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/zaliznichna-chastina-kerchenskogo-mostu-stala-nepridatnoju-dlja-perevezen-pislja-udaru-sil-oboroni-genshtab",
+          "title": "Залізнична частина Керченського мосту стала непридатною для перевезень після удару Сил оборони – Генштаб",
+          "published_at": "2026-12-20T13:34:55+00:00"
+        },
+        {
+          "item_id": "52dc6f254a0435bb",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-krym-mist-henshtab-zsu/33924493.html",
+          "title": "Сили оборони уразили залізничну частину мосту через Керченську протоку – Генштаб",
+          "published_at": "2026-12-20T13:35:00+00:00"
+        },
+        {
+          "item_id": "b39426019496b0a3",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/20/zaliznichna-chastina-krimskogo-mostu-nepridatna-dlya-perevezen-genshtab-zsu",
+          "title": "Залізнична частина Кримського мосту непридатна для перевезень – Генштаб ЗСУ",
+          "published_at": "2026-12-20T13:35:57+00:00"
+        },
+        {
+          "item_id": "44fa2c7268347719",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen",
+          "title": "Сили оборони підтвердили масовану атаку на Кримський міст. Його залізнична частина тепер непридатна для перевезень",
+          "published_at": "2026-12-20T13:36:30+00:00"
+        },
+        {
+          "item_id": "e3b29475c80b6b9b",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen",
+          "title": "Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень",
+          "published_at": "2026-12-20T13:42:14+00:00"
+        },
+        {
+          "item_id": "97cb63288e146ad7",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno",
+          "title": "Сили оборони України уразили залізничну частину мосту через Керченську протоку, рух через нього зупинено",
+          "published_at": "2026-12-20T13:46:41+00:00"
+        },
+        {
+          "item_id": "0beaa721ae5bc865",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu",
+          "title": "Потяги не проїдуть: Сили оборони уразили міст в Криму",
+          "published_at": "2026-12-20T14:07:07+00:00"
+        },
+        {
+          "item_id": "b861265c3090dade",
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html",
+          "title": "Генштаб ЗСУ: залізнична частина мосту через Керченську протоку стала непридатною для перевезень",
+          "published_at": "2026-12-20T14:56:40+00:00"
+        },
+        {
+          "item_id": "2316e67f95835445",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta",
+          "title": "ЗСУ завдали ударів по залізничній частині Кримського моста",
+          "published_at": "2026-12-20T15:14:48+00:00"
+        },
+        {
+          "item_id": "0ffff826356ed31c",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413344-zafiksovano-20-vluchan-po-kerchenskomu-mostu-genshtab",
+          "title": "По Керченському мосту зафіксовано 20 влучань — Генштаб",
+          "published_at": "2026-12-20T15:40:01+00:00"
+        },
+        {
+          "item_id": "533b89a97b409a57",
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/syly-oborony-ukrayiny-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu",
+          "title": "Сили оборони України уразили залізничну частину Керченського мосту",
+          "published_at": "2026-12-20T16:00:28+00:00"
+        },
+        {
+          "item_id": "3bb33ac39fb6d59b",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly",
+          "title": "Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили",
+          "published_at": "2026-12-20T13:27:26+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7f74df5543501254",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo",
+          "title": "На Керченському мосту вночі лунали вибухи: що відомо",
+          "published_at": "2026-12-20T08:28:39+00:00",
+          "related": true
+        },
+        {
+          "item_id": "25d98ffa80d434f7",
+          "name": "Букви",
+          "url": "https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy",
+          "title": "В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами",
+          "published_at": "2026-12-20T13:17:28+00:00",
+          "related": true
+        },
+        {
+          "item_id": "04fa1de68a680881",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist",
+          "title": "Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст",
+          "published_at": "2026-12-20T10:59:45+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0ab39d230e3e6cbe",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html",
+          "title": "Понад 200 дронів та ракет атакували Кримський міст: що відомо",
+          "published_at": "2026-12-20T09:04:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "046cc0093c6eb04e",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255198.html",
+          "title": "Після удару ЗСУ окупаційна влада зупинила залізничний рух Керченським мостом",
+          "published_at": "2026-12-20T09:31:48+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c6ca05a72cb80184",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124931-ponad-200-droniv-i-raket-okupanti-zaiavili-pro-novu-ataku-na-kercenskii-mist",
+          "title": "На Керченському мосту зупинили рух через атаку",
+          "published_at": "2026-12-20T09:00:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-020d81a2fa81bfa6",
+        "regional-c-020d81a2fa81bfa6"
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удари по Запоріжжю",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "У Запоріжжі 20 грудня внаслідок російських ударів загинули 5 людей."
+        },
+        {
+          "id": "story-2-s2",
+          "kind": "story",
+          "text": "Щонайменше 9 дістали поранення, повідомили в міській владі."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "30605ddeb081066c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1467746-vijska-rf-zavdali-ponad-750-udariv-po-zaporizkij-oblasti-za-dobu-cetvero-zagiblih-65-poranenih-sered-nih-dvoe-ditej",
+          "title": "Війська РФ завдали понад 750 ударів по Запорізькій області за добу: четверо загиблих, 65 поранених, серед них двоє дітей",
+          "published_at": "2026-12-20T06:10:19+00:00"
+        },
+        {
+          "item_id": "563c2c21c5443977",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255179.html",
+          "title": "В Запоріжжі за добу загинули 4 людини, 65 поранені – ДСНС",
+          "published_at": "2026-12-20T06:32:47+00:00"
+        },
+        {
+          "item_id": "074a4409b1e573d7",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/20/789718_zaporizhzhi_rayoni_vnaslidok.html",
+          "title": "У Запоріжжі та районі внаслідок російських атак загинули четверо людей, ще 65 поранені",
+          "published_at": "2026-12-20T06:35:00+00:00"
+        },
+        {
+          "item_id": "6848e9b744f5fac9",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-zaporizhzhi-cherez-rosiyski-obstrily-zahynuly-4-liudey-shche-65-otrymaly-poranennia-politsiia",
+          "title": "На Запоріжжі через російські обстріли загинули 4 людей, ще 65 — поранені, — поліція",
+          "published_at": "2026-12-20T07:50:26+00:00"
+        },
+        {
+          "item_id": "0659dd8741a92850",
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/20/u-zaporizhzhi-ta-peredmisti-vnaslidok-rosijskykh-obstriliv-zahynuly-chetvero-liudej-shche-65-otrymaly-poranennia",
+          "title": "У Запоріжжі та передмісті внаслідок російських обстрілів загинули четверо людей, ще 65 отримали поранення",
+          "published_at": "2026-12-20T08:20:50+00:00"
+        },
+        {
+          "item_id": "8fb717579578b7dd",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197185-u-zaporizzi-vnaslidok-dronovogo-udaru-zaginuli-dvoe-ludej.html",
+          "title": "У Запоріжжі внаслідок дронового удару загинули двоє людей",
+          "published_at": "2026-12-20T08:58:00+00:00"
+        },
+        {
+          "item_id": "7b23003855fcd0d5",
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/chotyry-zagyblyh-i-65-poranenyh-cherez-rosijski-ataky-na-sim-regioniv",
+          "title": "Чотири загиблих і 65 поранених через російські атаки на сім регіонів",
+          "published_at": "2026-12-20T09:19:18+00:00"
+        },
+        {
+          "item_id": "bf188b27790ad3fa",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/u-zaporizhzhi-lyshe-za-dobu-vid-udariv-rf-postrazhdaly-65-lyudej-troye-zagynuly-foto",
+          "title": "У Запоріжжі лише за добу від ударів РФ постраждали 65 людей, троє — загинули, — ФОТО",
+          "published_at": "2026-12-20T09:37:52+00:00"
+        },
+        {
+          "item_id": "4a13a85026d3fd42",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/rosiyany-znovu-atakuvaly-zaporizhzhya-zahynuly-dvoye-lyudej",
+          "title": "Росіяни знову атакували Запоріжжя: загинули двоє людей",
+          "published_at": "2026-12-20T09:51:07+00:00"
+        },
+        {
+          "item_id": "b64aec853aba7dcb",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/zranku-rosiiany-obstrilialy-zaporizhzhia-u-vlasnomu-avto-zahynuly-dvoie-liudey",
+          "title": "Зранку росіяни обстріляли Запоріжжя: у власному авто загинули двоє людей",
+          "published_at": "2026-12-20T09:56:50+00:00"
+        },
+        {
+          "item_id": "248836ed15e84e76",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-zaporizhzhi-ta-harkovi-za-dva-dni-pid-rosijskymy-udaramy-zagynulo-6-lyudej-shhe-77-poraneno-i576399",
+          "title": "У Запоріжжі та Харкові за два дні під російськими ударами загинуло 6 людей, ще 77 поранено",
+          "published_at": "2026-12-20T10:13:35+00:00"
+        },
+        {
+          "item_id": "ecb7867077ececc2",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-ataka-rosiya/33924432.html",
+          "title": "Зеленський: Росія атакувала сім регіонів України, у Запоріжжі без світла понад 40 тисяч родин",
+          "published_at": "2026-12-20T10:20:00+00:00"
+        },
+        {
+          "item_id": "fbb9165f8eb82fe1",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/unaslidok-rankovoho-obstrilu-zaporizhzhia-zahynuly-dvoie-liudei-shche-odna-liudyna-poranena",
+          "title": "Унаслідок ранкового обстрілу Запоріжжя загинули двоє людей, ще одна людина поранена",
+          "published_at": "2026-12-20T10:51:46+00:00"
+        },
+        {
+          "item_id": "ee3e295c3ee09671",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124925-rosiiski-obstrili-zaporizzia-za-dobu-zaginuli-cetvero-liudei-65-poraneni",
+          "title": "Обстріли Запоріжжя: четверо загиблих, 65 постраждалих",
+          "published_at": "2026-12-20T11:00:00+00:00"
+        },
+        {
+          "item_id": "9f598719ed413279",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-dronami-na-zaporizhzhya-dvoye-zagiblih-ta-ye-poraneni-ta-ruynuvannya-50669624.html",
+          "title": "Росія завдала удару дронами по Запоріжжю, двоє людей загинули у власному автомобілі",
+          "published_at": "2026-12-20T13:14:00+00:00"
+        },
+        {
+          "item_id": "dd062ca34f105669",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/rosiiany-obstrilialy-zaporizhzhia-zahynuly-p-iatero-liudej",
+          "title": "Росіяни обстріляли Запоріжжя: загинули п’ятеро людей",
+          "published_at": "2026-12-20T14:24:23+00:00"
+        },
+        {
+          "item_id": "fce4b3a5ddb28ea4",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197276-u-zaporizzi-za-den-vnaslidok-obstriliv-zaginuli-patero-ludej-devatero-poraneni.html",
+          "title": "У Запоріжжі за день внаслідок обстрілів загинули п’ятеро людей, дев'ятеро поранені",
+          "published_at": "2026-12-20T15:20:00+00:00"
+        },
+        {
+          "item_id": "e1892b3462c84329",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/obstril-zaporizhzhya-20-grudnya-zagynuly-p-yatero-lyudej-shhonajmenshe-dev-yatero-poraneni-i576436",
+          "title": "Обстріл Запоріжжя 20 грудня: загинули п’ятеро людей, щонайменше дев’ятеро поранені",
+          "published_at": "2026-12-20T17:24:29+00:00"
+        },
+        {
+          "item_id": "6490e07a2f429f8d",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/dvi-hodini-pid-udarami-u-zaporizhzhi-zahibli-j-poraneni.html",
+          "title": "Дві години під ударами: у Запоріжжі загиблі й поранені",
+          "published_at": "2026-12-20T18:02:00+00:00"
+        },
+        {
+          "item_id": "6ca9e40896b5b250",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197313-u-zaporizzi-vnaslidok-rosijskih-atak-postrazdali-se-cetvero-ludej.html",
+          "title": "У Запоріжжі внаслідок російських атак постраждали ще четверо людей",
+          "published_at": "2026-12-20T19:30:00+00:00"
+        },
+        {
+          "item_id": "4dd36de9754c8480",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124964-u-zaporizzi-gorili-torgovelni-pavilioni-pislia-ataki-rf-je-zagibli",
+          "title": "У Запоріжжі через атаку РФ загинули двоє людей",
+          "published_at": "2026-12-20T20:00:00+00:00"
+        },
+        {
+          "item_id": "d1da54fea54c4ad3",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataki-na-zaporizhzhya-za-den-u-misti-zaginuli-5-lyudey-i-buli-poraneni-13-sered-nih-ditina-50669677.html",
+          "title": "У Запоріжжі протягом дня внаслідок російських обстрілів загинули п’ятеро людей і 15 були поранені",
+          "published_at": "2026-12-20T20:38:00+00:00"
+        },
+        {
+          "item_id": "818e7d7a80ac4b13",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255260.html",
+          "title": "Внаслідок атак на Запоріжжя ввечері поранені ще четверо людей",
+          "published_at": "2026-12-20T19:48:18+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6ddcf9438d26b976",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/20/789852_zaporizhzhi_vnaslidok_ataki.html",
+          "title": "У Запоріжжі внаслідок атаки Росії поранена 11-річна дитина і двоє дорослих",
+          "published_at": "2026-12-20T18:06:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "e388e633131bd885",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhia-sered-poranenyh-11-richna-divchynka/33924556.html",
+          "title": "Кількість поранених у Запоріжжі зросла, серед них 11-річна дівчинка",
+          "published_at": "2026-12-20T17:48:06+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-0659dd8741a92850"
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "include": true,
+      "sentences": [
+        {
+          "id": "morning-s1",
+          "kind": "morning",
+          "text": "О восьмій ранку в Києві — 0 градусів, туман."
+        },
+        {
+          "id": "morning-s2",
+          "kind": "morning",
+          "text": "Офіційний курс Нацбанку: долар — 45 гривень 22 копійки, євро — 48 гривень 46 копійок."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "title": "О восьмій ранку в Києві — 0 градусів, туман."
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates",
+          "title": "Офіційний курс Нацбанку: долар — 45 гривень 22 копійки, євро — 48 гривень 46 копійок."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок понеділка двадцять першого грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "30605ddeb081066c": "Війська РФ завдали понад 750 ударів по Запорізькій області за добу: четверо загиблих, 65 поранених, серед них двоє дітей. 19 грудня армія РФ завдала 755 ударів по 47 населених пунктах Запорізької області: четверо людей загинули, ще 65, серед яких двоє дітей, дістали поранення",
+    "563c2c21c5443977": "В Запоріжжі за добу загинули 4 людини, 65 поранені – ДСНС. В Запоріжжі за добу внаслідок російських обстрілів загинули 4 людини, ще 65 поранені, серед них двоє дітей, повідомляє Державна служба України з надзвичайних ситуацій.",
+    "074a4409b1e573d7": "У Запоріжжі та районі внаслідок російських атак загинули четверо людей, ще 65 поранені. За добу в Запоріжжі та передмісті виникло 11 пожеж, зокрема горіли автомобілі та житлові будинки.",
+    "6848e9b744f5fac9": "На Запоріжжі через російські обстріли загинули 4 людей, ще 65 — поранені, — поліція. На Запоріжжі внаслідок російських обстрілів загинули четверо людей, ще 65 — отримали поранення. Загалом минулої доби ворог скерував по місту та області 604 БпЛА, здійснив 22 авіаційні атаки та 129 разів обстріляв населені пункти з артилерії. Про це повідомили у Національній поліції. За даними правоохоронців, у Запоріжжі внаслідок авіаційних та дронових ударів загинули двоє чоловіків,... Запис На Запоріжжі через російські обстріли загинули 4 людей, ще 65 — поранені, — поліція спершу з'явиться на Громадське радіо .",
+    "0659dd8741a92850": "У Запоріжжі та передмісті внаслідок російських обстрілів загинули четверо людей, ще 65 отримали поранення. За добу в Запоріжжі та прилеглих населених пунктах внаслідок російських атак загинули четверо людей, ще 65 дістали поранення. Серед постраждалих — двоє дітей. Також через обстріли виникли пожежі в житлових будинках, господарських спорудах та автомобілях. За інформацією рятувальників, упродовж доби в Запоріжжі та передмісті зафіксували 11 пожеж. В обласному центрі надзвичайники загасили 11 легкових автомобілів, […]",
+    "8fb717579578b7dd": "У Запоріжжі внаслідок дронового удару загинули двоє людей. У Запоріжжі внаслідок російського обстрілу загинули двоє людей.",
+    "7b23003855fcd0d5": "Чотири загиблих і 65 поранених через російські атаки на сім регіонів. У ніч проти 20 грудня російські війська атакували сім регіонів України дронами, авіабомбами і ракетами. За попередніми даними, загинули чотири людини, поранені 65, серед них двоє дітей. The post Чотири загиблих і 65 поранених через російські атаки на сім регіонів appeared first on Dnipro.media .",
+    "bf188b27790ad3fa": "У Запоріжжі лише за добу від ударів РФ постраждали 65 людей, троє — загинули, — ФОТО. Минулої доби, 19 грудня, у Запоріжжі внаслідок авіаційних та дронових ударів загинули двоє чоловіків 41 і 63 років, а також 60-річна жінка. Ще 65 людей отримали поранення різного ступеня тяжкості, серед них є двоє дітей.... The post У Запоріжжі лише за добу від ударів РФ постраждали 65 людей, троє — загинули, — ФОТО first appeared on Перший Запорізький .",
+    "4a13a85026d3fd42": "Росіяни знову атакували Запоріжжя: загинули двоє людей. У неділю, 20 грудня, російські війська знову атакували Запоріжжя. Внаслідок обстрілів загинули двоє людей, ще четверо дістали поранень.",
+    "b64aec853aba7dcb": "Зранку росіяни обстріляли Запоріжжя: у власному авто загинули двоє людей. Сьогодні зранку, 20 грудня, російські окупанти обстріляли Запоріжжя. Загинули двоє людей, ще одна — поранена. Про це повідомили у ДСНС. Там розповіли, що внаслідок російської атаки під час руху у власній автівці загинули двоє людей. Ще одна — поранена, їй надають необхідну медичну допомогу. Крім того, через ворожий удар виникла пожежа на другому поверсі навчального... Запис Зранку росіяни обстріляли Запоріжжя: у власному авто загинули двоє людей спершу з'явиться на Громадське радіо .",
+    "248836ed15e84e76": "У Запоріжжі та Харкові за два дні під російськими ударами загинуло 6 людей, ще 77 поранено. Протягом 19 та 20 грудня росіяни атакували цивільну інфраструктуру Запоріжжя та області, застосовуючи БпЛА та авіабомби різних типів, повідомляє Телеграм-канал обласної прокуратури. \"Унаслідок ворожих ударів протягом 19 грудня загинуло четверо людей, ще щонайменше 65 осіб дістали поранень....",
+    "ecb7867077ececc2": "Зеленський: Росія атакувала сім регіонів України, у Запоріжжі без світла понад 40 тисяч родин. «Лише за минулу добу там загинули чотири людини й 65 поранені, серед них двоє дітей. Мої співчуття рідним та близьким»",
+    "fbb9165f8eb82fe1": "Унаслідок ранкового обстрілу Запоріжжя загинули двоє людей, ще одна людина поранена. The post Унаслідок ранкового обстрілу Запоріжжя загинули двоє людей, ще одна людина поранена appeared first on Фарватер. Схід .",
+    "ee3e295c3ee09671": "Обстріли Запоріжжя: четверо загиблих, 65 постраждалих. Унаслідок російських обстрілів Запоріжжя та передмістя за добу загинули четверо людей, 65 отримали поранення, серед них двоє дітей. Рятувальники ліквідували 11 пожеж.",
+    "9f598719ed413279": "Росія завдала удару дронами по Запоріжжю, двоє людей загинули у власному автомобілі. У неділю, 20 грудня, російські війська атакували Запоріжжя безпілотниками. Унаслідок обстрілу загинули троє людей, у тому числі чоловік і жінка, які перебували у власному автомобілі. Ще четверо людей дістали поранення.",
+    "dd062ca34f105669": "Росіяни обстріляли Запоріжжя: загинули п’ятеро людей. Уранці та вдень 20 грудня російські війська атакували Запоріжжя. Загалом унаслідок цих ударів загинули п’ятеро людей, ще семеро дістали поранення. Про це повідомили у ДСНС. Удень ворог упродовж двох годин завдавав комбінованих ударів по обласному центру. Через це загинули троє людей, ще шестеро поранені – їм надають необхідну медичну допомогу. Кількість постраждалих уточнюється. За різними … Continue reading Росіяни обстріляли Запоріжжя: загинули п’ятеро людей →",
+    "fce4b3a5ddb28ea4": "У Запоріжжі за день внаслідок обстрілів загинули п’ятеро людей, дев'ятеро поранені. У Запоріжжі 20 грудня внаслідок російських ударів загинули п’ятеро людей, щонайменше дев’ятеро дістали поранення.",
+    "e1892b3462c84329": "Обстріл Запоріжжя 20 грудня: загинули п’ятеро людей, щонайменше дев’ятеро поранені. \"20 грудня внаслідок російських ударів по Запоріжжю загинули п’ятеро людей. Щонайменше дев’ятеро дістали поранень. Троє людей загинули після ударів по Вознесенівському та Хортицькому районах, ще двоє — у Дніпровському...\" - повідомила в.о голови Запорізької місткради Регіна...",
+    "6490e07a2f429f8d": "Дві години під ударами: у Запоріжжі загиблі й поранені. У неділю внаслідок ударів загинули п’ятеро запоріжців. Ще восьмеро людей зазнали травм.",
+    "6ca9e40896b5b250": "У Запоріжжі внаслідок російських атак постраждали ще четверо людей. У Запоріжжі через ворожі атаки дістали поранення ще четверо людей.",
+    "4dd36de9754c8480": "У Запоріжжі через атаку РФ загинули двоє людей. У Запоріжжі внаслідок російської атаки на лівобережну частину Дніпровського району загинули двоє людей, ще троє дістали поранення",
+    "d1da54fea54c4ad3": "У Запоріжжі протягом дня внаслідок російських обстрілів загинули п’ятеро людей і 15 були поранені. Протягом дня 20 грудня у місті Запоріжжя внаслідок російських атак загинули п’ятеро людей і ще 15 були поранені. Одна з постраждалих — 11-річна дівчинака.",
+    "818e7d7a80ac4b13": "Внаслідок атак на Запоріжжя ввечері поранені ще четверо людей. Внаслідок російських атак на Запоріжжя ввечері неділі поранені четверо людей, повідомив начальник Запорізької ОВА Михайло Семікін.",
+    "6ddcf9438d26b976": "У Запоріжжі внаслідок атаки Росії поранена 11-річна дитина і двоє дорослих. Ворог атакував Вознесенівський район.",
+    "e388e633131bd885": "Кількість поранених у Запоріжжі зросла, серед них 11-річна дівчинка. Раніше ДСНС повідомила про вісьмох поранених внаслідок ударів РФ по Запоріжжю протягом дня",
+    "0906b3c7452b586d": "Сили оборони уразили залізничну частину Керченського мосту - Генштаб. Сили оборони України уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень.",
+    "1d410f6a717ba97b": "Більше не придатна для перевезень: Сили оборони уразили залізничну частину Кримського мосту. The post Більше не придатна для перевезень: Сили оборони уразили залізничну частину Кримського мосту appeared first on #ШОТАМ . Українські військові уразили залізничну частину Кримського мосту через Керченську протоку та зробили її непридатною для перевезень. Про це повідомили у Генеральному штабі ЗСУ. Ударів зазнала залізнична частина споруди, зокрема її арка. Загалом зафіксували понад 20 влучань. Кілька ракет FP-5 «Фламінго» влучили безпосередньо в місце з’єднання колони арки з мостом. За даними Генштабу, це одна з […]",
+    "f78a54182ab919e7": "Кримський міст зазнав понад 20 влучань, – Генштаб. Сили оборони України уразили залізничну частину Кримського мосту та зробили її непридатною для перевезень. Загалом зафіксували понад 20 влучань. Про це повідомили у Генштабі. Операція була багатоетапною. Над її плануванням і реалізацією скоординовано працювали ЦСО «Альфа» СБУ, СБС, ГУР, ССО, СЗРУ, ВМС та РВіА ЗСУ. У Генштабі зазначили, що злагоджена робота дозволила досягти результату попри … Continue reading Кримський міст зазнав понад 20 влучань, – Генштаб →",
+    "809fad570eac9c0f": "Залізнична частина Кримського мосту непридатна для перевезень після нічної атаки – Генштаб. ",
+    "d243470de02400eb": "Зробили її непридатною для перевезень: у Генштабі розповіли подробиці ураження залізничної частини Керченського мосту. Сили оборони України уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень. Про це повідомила пресслужба Генерального штабу Збройних сил України. “Сили оборони України провели багатоетапну спецоперацію з ураження моста через Керченську протоку. Над плануванням і реалізацією задуму скоординовано працювали ЦСО «Альфа» СБУ, СБС, ГУР, ССО, СЗРУ, ВМС та РВіА. Кожна […] The post Зробили її непридатною для перевезень: у Генштабі розповіли подробиці ураження залізничної частини Керченського мосту first appeared on Новинарня .",
+    "020d81a2fa81bfa6": "Сили оборони розповіли про багатоетапну спецоперацію з ураження Кримського мосту. Сили оборони України провели спецоперацію проти Кримського мосту. Зафіксували понад 20 влучань по залізничній частині споруди.",
+    "cb9263864d2f724e": "Сили оборони України уразили залізничну частину мосту через Керченську протоку: сполучення з тимчасово окупованим Кримом повністю зупинено. Сили оборони України продовжують ураження ворожих цілей. П",
+    "b00ee60c3cb7d633": "Залізнична частина Керченського мосту стала непридатною для перевезень після удару Сил оборони – Генштаб. Після удару Сил оборони України у ніч проти 20 грудня залізнична частина Керченського мосту стала непридатною для перевезень. Наразі сполучення з окупованим Кримом повністю зупинилося. Про це повідомив Генеральний штаб ЗСУ. Військові зафіксували понад 20 влучань по залізничній частині мосту, зокрема по його арці. Стверджується, що кілька ракет FP-5 «Фламінго» влучили у місце, де колона [...] Запис Залізнична частина Керченського мосту стала непридатною для перевезень після удару Сил оборони – Генштаб спершу з'явиться на Мост .",
+    "52dc6f254a0435bb": "Сили оборони уразили залізничну частину мосту через Керченську протоку – Генштаб. За даними Генштабу, ударів зазнала залізнична частина споруди, зокрема її арка. Загалом зафіксовано понад 20 влучань",
+    "b39426019496b0a3": "Залізнична частина Кримського мосту непридатна для перевезень – Генштаб ЗСУ. Генштаб ЗСУ 20 грудня прокоментував результати чергової атаки на Кримський міст. Ударів по конструкції завдавали...",
+    "44fa2c7268347719": "Сили оборони підтвердили масовану атаку на Кримський міст. Його залізнична частина тепер непридатна для перевезень. ",
+    "e3b29475c80b6b9b": "Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень. Сили оборони України уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень. Про це у неділю 20 грудня повідомили у Генеральному штабі ЗСУ. Там розповіли, що Сили оборони України провели багатоетапну спецоперацію з ураження незаконно збудованого росіянами мосту через Керченську протоку: «Над плануванням і реалізацією задуму скоординовано працювали ЦСО «Альфа» СБУ,... Запис Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень спершу з'явиться на Громадське радіо .",
+    "97cb63288e146ad7": "Сили оборони України уразили залізничну частину мосту через Керченську протоку, рух через нього зупинено. Сили оборони України провели багатоетапну спецоперацію та уразили залізничну частину Керченського мосту. За даними військових, зафіксували понад 20 влучань, зокрема по арці, опорі та стику конструкцій",
+    "0beaa721ae5bc865": "Потяги не проїдуть: Сили оборони уразили міст в Криму. Сили оборони обстріляли залізничну частину мосту через Керченську протоку. Нині потяги не можуть там курсувати. Цю інформацію підтверджує…",
+    "b861265c3090dade": "Генштаб ЗСУ: залізнична частина мосту через Керченську протоку стала непридатною для перевезень. Удари припали по залізничній частині споруди, у тому числі її арці.",
+    "2316e67f95835445": "ЗСУ завдали ударів по залізничній частині Кримського моста. Сили оборони України провели багатоетапну спецоперацію з ударів по Кримському мосту. Його залізнична частина стала непридатною для перевезень.",
+    "0ffff826356ed31c": "По Керченському мосту зафіксовано 20 влучань — Генштаб. Сили оборони України провели багатоетапну спецоперацію з ураження Керченського (Кримського) мосту. Загалом зафіксовано понад 20 влучань. Про це повідомив Генштаб. Ударів зазнала залізнична частина споруди, зокрема її арка. Декілька ракет FP-5 «Фламінго» влучили безпосередньо у місце, де колона арки стикується з мостом (так звана зона амортизатора). Це одна із найуразливіших ланок конструкції, куди і планувався […]",
+    "533b89a97b409a57": "Сили оборони України уразили залізничну частину Керченського мосту. Також уразили засоби ППО противника, зокрема комплекси «Панцир» та С-400 The post Сили оборони України уразили залізничну частину Керченського мосту appeared first on \"Репортер\" .",
+    "3bb33ac39fb6d59b": "Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили. The post Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили appeared first on Фарватер. Схід .",
+    "a5cb2a21bda72d19": "Євгеній Хмара анонсував нові удари по Кримському мосту. Міністр оборони України Євгеній Хмара анонсував нові удари по незаконному мосту через Керченську протоку.",
+    "7f74df5543501254": "На Керченському мосту вночі лунали вибухи: що відомо. У районі Керченського мосту — незаконно збудованого росіянами — у ніч на 20 грудня лунали вибухи. Рух транспорту призупинено. Також, попередньо, у Керчі окупованого Криму горить нафтобаза. Окупаційний голова Криму Сергій Аксьонов підтвердив атаку по мосту та призупинення руху поїздів і електричок. «Ворог вкотре атакував Кримський міст. Загалом противник випустив понад 200 дронів і ракет.... Запис На Керченському мосту вночі лунали вибухи: що відомо спершу з'явиться на Громадське радіо .",
+    "25d98ffa80d434f7": "В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами. У ніч на 20 грудня Сили оборони знову атакували Кримський міст. Інформацію підтвердив так званий \"глава\" Криму Сергій Аксьонов. Запис В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами спершу з'явиться на Букви .",
+    "04fa1de68a680881": "Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст. The post Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст appeared first on Фарватер. Схід .",
+    "0ab39d230e3e6cbe": "Понад 200 дронів та ракет атакували Кримський міст: що відомо. Під удар також потрапила нафтобаза.",
+    "ce524ca0657ee5c9": "Масована атака в ніч на 20 грудня: рух поїздів Кримським мостом зупинили на невизначений термін. Після атаки зафіксували понад 20 влучань.",
+    "a3c21b5301e8a3c9": "Після нічної атаки на Кримський міст зупинили рух приміських потягів. Вночі 20 грудня Кримський міст знову атакували дронами та ракетами. Після атаки рух транспорту мостом зупинили.",
+    "e478ef50e19851d4": "Дрони атакували Кримський міст: рух потягів між Керчю і Таманню зупинили (ВІДЕО). Уночі 20 грудня Кримський (Керченський) міст атакували дронами та ракетами. Через це тимчасово призупинили рух приміських потягів між Керчю та Таманню в обидва боки. Про це пише “Галка” з посиланням... The post Дрони атакували Кримський міст: рух потягів між Керчю і Таманню зупинили (ВІДЕО) appeared first on Galka.if.ua .",
+    "d4211dfaab206cf2": "На Херсонщині через обстріли пошкоджено житло і газопровід, є загиблий. Минулої доби на Херсонщині внаслідок дронових атак, авіаударів та артилерійських обстрілів загинула одна людина. Про це начальник Херсонської ОВА Олександр Прокудін написав у своєму Telegram-каналі. Під обстрілами перебували Антонівка, Берислав, Урожайне, Костирка, Золота Балка, Новомиколаївка, Нововоронцовка, Понятівка, Білозерка, Дніпровське, Кізомис, Станіслав, Олександрівка, Софіївка, Широка Балка, Новодмитрівка, Веселе, Львове, Миколаївка, Михайлівка, Одрадокам’янка та Херсон.",
+    "b83c6f84a593a17f": "За добу через обстріли росіян на Херсонщині одна людина загинула. Російські окупанти продовжують масовано обстрілювати Херсон та інші населені пункти правобережжя області. Ворог цілеспрямовано завдає ударів по житлових будинках та обʼєктах цивільної інфраструктури. На жаль, минулої доби через російську агресію серед мирних жителів знову є жертви. Про це повідомляє Олександр Прокудін, голова Херсонської ОВА. Минулої доби під ворожими дроновими атаками, авіаційними ударами та артилерійськими обстрілами перебували... The post За добу через обстріли росіян на Херсонщині одна людина загинула appeared first on IPC Південь .",
+    "954aaf3e66e4c23a": "На Херсонщині за добу росіяни пошкодили вісім житлових будинків та медзаклад: є загибла. Минулої доби, 19 грудня, під російськими ударами перебував 21 населений пункт Херсонщини. Внаслідок атак пошкоджено житлові будинки, соціальні об’єкти та газопровід – у Херсоні загинула людина. Як повідомив начальник Херсонської…",
+    "2550873e21a7dd75": "У Херсоні через російські обстріли загинула людина, пошкоджені будинки та лікарня. Упродовж минулої доби, 19 грудня, росіяни обстрілювали Херсон. Внаслідок атак загинула людина. Також пошкоджені житлові будинки, лікаря, адміністративна будівля та газопровід.",
+    "0b4af078954764b1": "На Херсонщині минулої доби внаслідок обстрілів загинула людина, є пошкодження цивільної інфраструктури. На Херсонщині внаслідок обстрілів РФ загинула людина, є суттєві пошкодження житла, газогону, лікарень, автомобілів тощо.",
+    "f419b2cc56ce91fe": "Через обстріли Херсонщини пошкоджені лікарні й адмінбудівля. Минулої доби російські військові обстрілювали населені пункти Херсонщини з артилерії та атакували безпілотниками. Пошкоджень зазнали житлові будинки, медичні заклади та адміністративна будівля.",
+    "fd91d4dd73eb8986": "Окупована частина Херсонщини залишилася без світла через збій в енергосистемі. Тимчасово окупована територія Херсонської області залишилася без електропостачання через технологічне порушення в енергосистемі. Про це повідомило окупаційне підприємство «Херсоненерго». Також без світла залишився тимчасово окупований Крим. Інформації про терміни відновлення електроенергії наразі немає. Запис Окупована частина Херсонщини залишилася без світла через збій в енергосистемі спершу з'явиться на Мост .",
+    "b4ff11d24cd1e2ed": "Окуповане лівобережжя Херсонщини залишилося без світла. На тимчасово окупованій частині Херсонської області 20 грудня сталося аварійне відключення світла через технологічне порушення в енергосистемі.",
+    "a2f5fbff9b1bf09f": "Окупована Херсонщина та Крим залишилися без світла. На тимчасово окупованій території Херсонської області та в Криму 20 грудня почалися масштабні перебої з електропостачанням. Російська окупаційна влада пояснює їх аварією в енергосистемі.",
+    "60605df61e37c66d": "Весь окупований Крим залишився без світла після нічної атаки: введено «особливий режим». Весь окупований Крим у неділю, 20 грудня, залишився без світла після нічної атаки. Окупаційна влада заявила про \"аварію в енергосистемі\", повідомляє Крымский ветер.",
+    "9904745e249cb16d": "Держсекретар США Рубіо заявив, що Україна й Росія не готові до укладення остаточної угоди про завершення війни. \"Не думаю, що можу заявити про їхню (України й Росії. - \"ОстроВ\") готовність укласти остаточну угоду, яка покладе край війні. Я вважаю, що в цьому плані ще є над чим попрацювати\", - сказав Держсекретар США Марко Рубіо Рубіо в інтерв’ю Fox News, оприлюдненому 20 грудня. Крім того, він назвав...",
+    "58f183bd731ef22a": "Рубіо вважає, що Україна та РФ ще не готові укласти остаточну угоду про припинення війни. Рубіо назвав святкові перемир'я та обмін полоненими між Україною та РФ позитивними результатами зусиль Трампа, однак наголосив, що між країнами досі мають суттєві розбіжності щодо умов завершення війни",
+    "58ed61b14e7923e0": "Рубіо заявив, що Росія та Україна поки не готові до остаточної угоди про завершення війни. Держсекретар США вважає, що між Києвом і Москвою досі залишаються суттєві розбіжності щодо умов припинення війни.",
+    "4423d831832cfc87": "Рубіо вважає, що Україна та Росія поки не готові до фінальної угоди. Державний секретар США Марко Рубіо вважає, що Україна та Росія поки не готові до укладення фінальної угоди про завершення війни, оскільки між сторонами все ще існує розбіжність.",
+    "f12c58514b38e67b": "Рубіо заявив, що Україна та росія поки не готові до укладення мирної угоди. Державний секретар США Марко Рубіо вважає, що Україна та росія поки не готові до укладення остаточної угоди про завершення війни",
+    "daeec773af4ce3ae": "Рубіо каже, що Україна і Росія «поки не готові» укласти мирну угоду. Рубіо назвав обмін полоненими «хорошою новиною»",
+    "c8dfc47dcc9aa5ab": "Рубіо поки не готовий говорити про готовність України та росії до мирної угоди. Ірта-fax - Інформаційний портал Державний секретар США Марко Рубіо заявив, що поки не готовий стверджувати, що Україна та росія готові укласти остаточну мирну угоду. Денис Молотов",
+    "0a526079ebf06dae": "Тиша на свята, а не мир: Рубіо охолодив очікування від перемир’я. Держсекретар США не бачить готовності сторін до остаточної угоди, а сторони досі по-різному бачать фінал війни.",
+    "5759a073654f43a5": "У першій половині грудня Росія втратила на війні в Україні понад 26 тисяч військових, — Зеленський. Протягом першої половини грудня підрозділи Сил оборони України на фронті здійснили понад 26 тисяч уражень російських окупантів. Про це повідомив президент Володимир Зеленський у зверненні 20 грудня. “Станом на першу половину грудня у всіх підрозділів Сил оборони на фронті вже було більш як 26 тисяч уражень окупантів, і це тільки з відеопідтвердженнями. Тобто на кінець місяця […] The post У першій половині грудня Росія втратила на війні в Україні понад 26 тисяч військових, — Зеленський first appeared on Новинарня .",
+    "a27e0210d62d5881": "Європейські розвідки почали приховувати від США частину розвідданих про війну в Україні – WSJ. Через недовіру до політики Дональда Трампа європейські спецслужби обмежили обмін розвідданими зі США та приховують інформацію про окремі українські операції.",
+    "2c51230f1184ea94": "Війна Росії проти України. Всі новини на цей час. Радіо Свобода веде цей блог із 24 лютого 2022 року",
+    "307e9f2aa8372ebb": "Графіки відключень у понеділок діятимуть у більшості областей. У більшості областей України у понеділок, 21 грудня, цілодобово діятимуть планові відключення електроенергії.",
+    "1ad7572d65bb43ef": "21 грудня у більшості областей цілодобово діятимуть планові відключення електроенергії, — «Укренерго». Завтра, 21 грудня, у більшості областей України цілодобово діятимуть планові відключення електроенергії. Про це повідомили в НЕК «Укренерго». Протягом доби діятимуть такі обмеження: для промисловості — графіки обмеження потужності; ⁠для всіх категорій споживачів — графіки погодинних відключень (від 0.5 до 3.5 черг). «Причина — наслідки ворожих атак на енергосистему. Енергетики роблять усе можливе, щоб якнайшвидше... Запис 21 грудня у більшості областей цілодобово діятимуть планові відключення електроенергії, — «Укренерго» спершу з'явиться на Громадське радіо .",
+    "c93f0433049bf01b": "У понеділок у більшості областей цілодобово діятимуть планові відключення свтла. Причина відключень - наслідки ворожих атак на енергосистему.",
+    "093807ce893facb3": "Укренерго повідомило, як відключатимуть світло 21 грудня. У понеділок, 21 грудня, у більшості областей України цілодобово діятимуть планові відключення електроенергії. Запис Укренерго повідомило, як відключатимуть світло 21 грудня спершу з'явиться на Букви .",
+    "cd148f5c61b33d92": "На Дніпропетровщині 21 грудня діють погодинні графіки відключень світла. На Дніпропетровщині та у частині регіонів України 21 грудня діють обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовуються протягом доби. Ситуація може змінюватися, повідомили в «Укренерго»",
+    "2a308cd2d39a59f3": "В Одесі після аварії на обладнанні енергетики повернули світло майже 30 тисячам родин. У Київському районі міста без електропостачання залишаються ще близько 8 тисяч осель.",
+    "32e387ec23715c38": "В Одесі через аварію без світла залишаються 8 тисяч осель (оновлено). За минулу добу енергетики повернули світло 28,1 тисячі клієнтів у Київському районі Одеси, які залишилися без електропостачання через аварію на обладнанні. Як повідомляє ДТЕК Одеські електромережі, станом на 12:00 20 грудня без світла залишаються ще 8 тисяч осель. Наразі тривають монтаж та випробування кабельних ліній. У міру готовності обладнання фахівці поступово відновлюють електропостачання споживачам. «Робота важка, однак енергетики працюють і Сообщение В Одесі через аварію без світла залишаються 8 тисяч осель (оновлено) появились сначала на Новини Одеси - Odesa Online .",
+    "048d5aeae30ccba1": "До домівок одеситів повернулося світло. Завдяки титанічним зусиллям енергетиків ДТЕК вдалося повернути світло в оселі всіх 75 тис. родин Київського району Одеси, що залишилися тимчасово без світла через аварію на обладнанні. За дві доби бригади демонтували пошкоджене обладнання, проклали, змонтували й ввели в роботу 4,5 тис. метрів нового кабелю вагою 14 тонн. Битва за світло триває!",
+    "66798a60cf1e287a": "У частині Одеси та двох районів області 21 грудня відключать світло. У понеділок, 21 грудня, енергетики проведуть невідкладні ремонти обладнання, у зв’язку з чим тимчасово припинять електропостачання в частині Білгород-Дністровського та Болградського районів області, а також Пересипського району Одеси. Про це повідомили у ДТЕК Одеські електромережі. Роботи триватимуть з 08:00 до 17:00. У разі оголошення повітряної тривоги терміни можуть бути подовжені. Перевірити інформацію щодо відключень за своєю адресою можна: у чат-боті Сообщение У частині Одеси та двох районів області 21 грудня відключать світло появились сначала на Новини Одеси - Odesa Online .",
+    "7951017b4309f1ca": "Пішла з дому ще 15 грудня і не повернулася: в Одесі розшукують 14-річну дівчину (ОНОВЛЕНО: дівчину знайшли). Правоохоронці встановлюють місцезнаходження 14-річної Марії Н., яка 15 грудня пішла з дому у Приморському районі Одеси та досі не повернулась. Про це повідомили у пресслужбі ГУНП Одещини. Прикмети: зріст 162 см, худорлявої статури, світле волосся, блакитні очі. Була одягнена у чорні черевики, спідницю, чорну куртку. При собі мала коричневу сумку.",
+    "408b23f77234709f": "Ле Пен заявила, що в разі її перемоги Франція продовжить постачати Україні оборонне озброєння. Кандидатка у президенти Франції від ультраправих Марін Ле Пен заявила, що в разі її перемоги Франція продовжить постачати оборонне озброєння та проводити підготовку українських військових.",
+    "4e222f7754afef46": "Кандидатка в президенти Франції пообіцяла продовжити постачання зброї Україні. Марін Ле Пен заявила про підтримку суверенітету України та готовність продовжувати постачання зброї, гуманітарну допомогу й підготовку військових.",
+    "ea4cfd2ae8eaac08": "Марін Ле Пен запевнила, що в разі її перемоги на виборах Франція продовжить постачати Україні зброю. ",
+    "c5dbc26937e8240b": "Франція постачатиме зброю і гумдопомогу Україні та навчатиме ЗСУ — Ле Пен. Водночас лідерка ультраправого «Національного об'єднання» Марін Ле Пен зазначила, що Франція перебуває на межі дефолту, й, мовляв, фінансова ситуація в країні «набагато серйозніша, ніж багато хто усвідомлює»",
+    "d79a620cabd7de11": "Зброя — так, гроші — ні: що Ле Пен обіцяє Україні в разі перемоги. Кандидатка пояснює відмову від фінансування бюджетною кризою, хоча допомога Києву становить менш як 2% державних видатків Франції.",
+    "aa5f18898b5439ef": "Ле Пен заявила, що війна росії проти України має завершитися переговорами на найкращих для Києва умовах. Кандидатка в президенти Франції від ультраправого \"Національного об'єднання\" Марін Ле Пен вважає, що завершити російсько-українську війну можна лише дипломатичним шляхом. Водночас вона заявила про готовність продовжувати військову й гуманітарну допомогу Україні, але не гарантувати нових траншів фінансової підтримки. Про це вона сказала в інтерв'ю телеканалу LCP, пише Рубрика. Ле Пен стверджувала, що навіть у тому […] The post Ле Пен заявила, що війна росії проти України має завершитися переговорами на найкращих для Києва умовах appeared first on Рубрика .",
+    "9115f0d5de21a36a": "Ле Пен заявила, що продовжить постачати Україні зброю у разі обрання президенткою Франції. Кандидатка у президенти Франції від ультраправого «Національного об’єднання» Марін Ле Пен заявила, що в разі приходу до влади продовжить постачати Україні зброю, надавати гуманітарну допомогу та навчати українських військових.",
+    "37b3b84b547d044a": "Ле Пен розповіла, яку допомогу Франція надаватиме Україні в разі її перемоги на виборах. Марін Ле Пен заявила, що Франція не зможе давати нові фінансові обіцянки Україні через складну економічну ситуацію, проте військова й гуманітарна підтримка триватиме.",
+    "8b8da58b054b7e46": "Завод з виробництва вибухівки у Сербії був серед потенційних цілей Росії - Bloomberg. Завод з виробництва вибухівки в Сербії, який нещодавно майже повністю знищив вибух, перебував у списку потенційних цілей російської розвідки.",
+    "d37531f1fa46d506": "Bloomberg: російська розвідка розглядала сербський завод вибухівки як потенційну ціль. Підприємство Prva Iskra майже повністю знищила серія вибухів, унаслідок яких загинули 16 людей.",
+    "0ff6f7b6519271b5": "Зруйнований завод у Сербії був у списку потенційних цілей російської розвідки – Bloomberg. Сербський оборонний завод Prva Iskra, який зазнав масштабних руйнувань внаслідок вибухів 12 грудня, перебував у списку потенційних цілей російської розвідки.",
+    "73de517f22c63cf6": "Завод Prva Iskra, що вибухнув у Сербії, міг бути у списку потенційних цілей РФ — Bloomberg. Сербський завод Prva Iskra, де внаслідок вибуху загинули 16 людей, міг бути у списку потенційних цілей російської військової розвідки.",
+    "11ef25721746e19e": "Завод у Сербії, який знищив вибух, був серед потенційних цілей рф – Bloomberg. Унаслідок вибухів сербський завод із виробництва боєприпасів Prva Iskra втратив приблизно 80% своїх потужностей",
+    "af8286efc559adea": "Вибухи на заводі Prva Iskra в Сербії: підприємство було у списку потенційних цілей розвідки РФ — Bloomberg. Сербська влада розглядає кілька можливих причин вибухів на заводі Prva Iskra.",
+    "257b558b4741feaf": "На Чернігівщині через російську атаку знеструмлено близько 124 тисяч абонентів. Унаслідок російської атаки на об'єкт електропостачання 20 грудня без світла залишилися близько 124 тисяч абонентів у Ніжинському та Прилуцькому районах Чернігівської області.",
+    "02366d2d10dbb1a5": "Понад 400 тисяч поїздок за три дні: як у Чернігові працює безоплатний проїзд. ",
+    "cf1aae7fcc6893d1": "На Чернігівщині знеструмлені понад 120 тисяч абонентів через російський удар – обленерго. В обленерго додали, що енергетики приступлять до виконання аварійно-відновлювальних робіт, як тільки дозволить безпекова ситуація",
+    "d77ffb208bbaa8de": "Внаслідок атаки на енергооб'єкт на Чернігівщині знеструмлено понад 100 тис. абонентів – обленерго. Внаслідок російської атаки на об'єкт електропостачання в двох районах Чернігівської області знеструмлено понад 100 тис.",
+    "f62ea1bfd5b69d6b": "Окупаційна влада заявила про блекаут у Криму. Тимчасово окупований Крим залишився без електропостачання через аварію в системі.",
+    "70c8bd371b974641": "В окупованому Криму стався блекаут. Електропостачання обмежили на всьому півострові.",
+    "db4d7f050cf82099": "Окупанти заявили про блекаут в Криму. Обмеження електропостачання охопило Крим через аварію в енергосистемі. Постраждали Джанкой, Севастополь, Євпаторія та Керч.",
+    "bb8297c24b590767": "В окупованому Росією Криму стався блекаут. Через відсутність електрики в Євпаторії зупинили рух трамваїв, повідомила російська міська адміністрація",
+    "99434ea19d76f380": "В окупованому Криму заявили про масштабний блекаут. На території окупованого Криму 20 грудня заявили про масштабне відключення електроенергії через аварію в енергосистемі.",
+    "61089f71fce0613c": "Україна отримала ще одну систему IRIS-T від Німеччини - Зеленський. Сьогодні Україна отримала ще одну систему ППО- IRIS-T від Німеччини.",
+    "cc6d1d0a4b9b5717": "Україна отримала від Німеччини ще одну систему ППО IRIS-T — Зеленський. Про це він повідомив під час звернення 20 грудня. Президент додав, що українські позиції на фронті — це головна опора України в дипломатії та в усіх перемовинах про гарантії безпеки й про мир",
+    "c2cd422c4d6d29ea": "Україна отримала ще одну Iris-T – Зеленський. Президент Зеленський повідомив, що 20 грудня ППО України посилена системою Iris-T від Німеччини.",
+    "714aba827868bf9b": "Україна отримала від Німеччини ще одну систему ППО IRIS-T. Нова система ППО IRIS-T уже прибула в Україну в межах домовленостей із Німеччиною. Зеленський подякував партнерам за підтримку української протиповітряної оборони.",
+    "fd38baa0dea0a706": "Зеленський: Україна отримала від Німеччини ще одну систему ППО IRIS-T. ",
+    "12125b5151f65d37": "Україна отримала від Німеччини ще одну систему ППО IRIS-T, — Зеленський. Україна отримала від Німеччини ще одну систему протиповітряної оборони IRIS-T. Про це під час звернення 20 грудня сказав президент Володимир Зеленський, передає ОП. «І сьогодні зайшла ще одна система ППО від німецьких наших партнерів, про яку ми домовились, — IRIS-T. Додаємо нашому захисту», — зазначив Зеленський. Він також повідомив, що сьогодні була доповідь з Брюсселю... Запис Україна отримала від Німеччини ще одну систему ППО IRIS-T, — Зеленський спершу з'явиться на Громадське радіо .",
+    "afb66f83825bc4ad": "Україна отримала від Німеччини ще одну систему протиповітряної оборони IRIS-T. Президент Володимир Зеленський подякував партнерам за допомогу.",
+    "bdcc0550468dac5c": "Україна отримала ще одну систему ППО IRIS-T. Сьогодні Україна отримала ще одну систему протиповітряної оборони IRIS-T від Німеччини. Про це в неділю, 20 грудня, повідомив президент Володимир Зеленський у відеозверненні. “Сьогодні зайшла ще одна система ППО від німецьких наших партнерів, про яку ми домовились, — IRIS-T. Додаємо нашому захисту”, — сказав Зеленський. Він також вкотре подякував усім, хто допомагає Україні. “Дякую кожному, хто […] The post Україна отримала ще одну систему ППО IRIS-T first appeared on Новинарня .",
+    "1d5e6aff187a60b0": "Зеленський заявив, що Україна отримала ще одну пускову IRIS-T. Президент України Володимир Зеленський під час відеозвернення повідомив, що Україна отримала ще одну пускову IRIS-T.",
+    "1dbf2ebbe42618bc": "В Україну зайшла ще одна німецька система ППО IRIS-T – Зеленський. Президент України також повідомив, що вже цього тижня очікуються нові транші фінансової допомоги на оборонні потреби та підтримку державного бюджету",
+    "8c367730dbe4c294": "Україна отримала від Німеччини ще одну систему ППО IRIS-T. Також від ЄС цього тижня очікує майже €10 млрд — Зеленський. ",
+    "b0e739731ef4cfee": "Зеленський повідомив про отримання Україною ще однієї протиповітряної системи – IRIS-T. Голова держави очікує на нові транші оборонної та бюджетної допомоги Україні протягом тижня",
+    "f1f407d14066eebd": "Зеленський: Україна отримала від Німеччини ще одну систему ППО IRIS-T, а від ЄС цього тижня очікує майже €10 млрд. ",
+    "31435a3840f5e546": "Україна отримала сьогодні ще одну систему ППО - Зеленський. \"І сьогодні зайшла ще одна система ППО від німецьких наших партнерів, про яку ми домовились, – IRIS-T. Додаємо нашому захисту\", - повідомив 20 грудня президент України Володимир Зеленський. Раніше міністр оборони Німеччини Борис Пісторіус на зустрічі представників країн ЄС у Брюсселі 17...",
+    "0dae63627e3f7faa": "Україна отримала ще одну IRIS-T та чекає на майже 10 млрд євро від ЄС. В Україну 20 грудня прибула ще одна система протиповітряної оборони IRIS-T від Німеччини. Також уже цього тижня держава очікує на нові транші фінансової підтримки від Євросоюзу на 9,85 млрд євро. Про це повідомив президент Володимир Зеленський у своєму зверненні. За словами глави держави, посилення української ППО відбулося в межах попередніх домовленостей із німецькими партнерами. «І … Continue reading Україна отримала ще одну IRIS-T та чекає на майже 10 млрд євро від ЄС →",
+    "3865050ea800c1eb": "Україна отримала від Німеччини ще одну систему ППО IRIS-T. Україна отримала від німецьких партнерів ще одну систему протиповітряної оборони IRIS-T. Також найближчим часом очікує нові транші фінансової допомоги від Євросоюзу.",
+    "261c267cc3fdc63b": "Сибіга привітав ратифікацію Німеччиною Конвенції про створення Міжнародної комісії з претензій для України. Німеччина ратифікувала Конвенцію про створення Міжнародної комісії з претензій для України, потрібні ще лише 10 ратифікацій для запуску.",
+    "3b9b67c1e6c77445": "У Німеччині три автомобілі зіткнулися з двома автобусами: 10 постраждалих. У поліції припускають, що аварію спричинили незаконні перегони.",
+    "b2882c5d3ef2e41b": "Смертельна ДТП на Волині: правоохоронцю, який у стані сп’яніння спричинив аварію, повідомили про підозру. 41-річному правоохоронцю повідомили про підозру у зв’язку зі смертельною ДТП, яка сталася ввечері 18 грудня, в селі Рованці Луцького району. Про це повідомили на сторінці Офісу Генерального прокурора у «Фейсбук». За даними слідства, підполковник у стані алкогольного сп’яніння керував автомобілем Volkswagen. На повороті праворуч на вулиці Об’їзній він виїхав на смугу зустрічного руху та не […] The post Смертельна ДТП на Волині: правоохоронцю, який у стані сп’яніння спричинив аварію, повідомили про підозру appeared first on Волинь Online .",
+    "18d87a81fa4b96ce": "Смертельна ДТП на Волині: суд арештував підполковника СБУ. Луцький міськрайонний суд 20 грудня обрав запобіжний захід у вигляді арешту без можливості внесення застави підполковнику СБУ, що у стані алкогольного сп'яніння вчинив смертельне ДТП на Волині.",
+    "eba88764a9f87dc5": "Суд взяв під варту підполковника СБУ, якого підозрюють у смертельній ДТП на Волині. У неділю, 20 грудня, Луцький міськрайонний суд взяв під варту 41-річного підполковника СБУ, якого підозрюють у скоєнні смертельної ДТП на Волині у стані алкогольного сп'яніння.",
+    "0fb00463e88e38bf": "На Волині взяли під варту підполковника, підозрюваного у смертельній ДТП. 41-річного правоохоронця триматимуть під вартою до 15 лютого 2027 року без права внесення застави.",
+    "e4a0cc4585d8e37b": "Підполковника, який скоїв смертельну ДТП на Волині, взяли під варту без права застави – ДБР. За клопотанням слідчих Державного бюро розслідувань Луцький міськрайонний суд обрав запобіжний захід у вигляді тримання під вартою без можливості внесення застави правоохоронцю, що у стані алкогольного сп'яніння вчинив смертельне ДТП на Волині, повідомляє ДБР у неділю.",
+    "eafa7085aef8fc0b": "Колишнього підполковника СБУ, якого підозрюють у п'яній ДТП із жертвою, відправили в СІЗО без права на заставу. ",
+    "4995d158aebb015b": "Підозрюваного в смертельній ДТП на Волині підполковника СБУ взяли під варту без права внесення застави. Підполковника СБУ, якого підозрюю в смертельній ДТП у нетверезому стані взяли під варту без права внесення застави — реакція Служби безпеки України",
+    "c2b027100db545c2": "Суд арештував підполковника СБУ, якого звинувачують у скоєнні смертельної ДТП на Волині. Луцький міськрайонний суд у неділю, 20 грудня, відправив підполковника Служби безпеки України під варту без права внесення застави. Чоловіка підозрюють у скоєнні смертельної ДТП на Волині в стані алкогольного сп’яніння, повідомили у Державному бюро розслідувань.",
+    "8dd2b248a93952a4": "Підполковника СБУ, якого підозрюють у смертельній ДТП на Волині, взяли під варту без права на заставу. ",
+    "876ad87d99cfd4b9": "Смертельна ДТП на Волині: підполковника СБУ взяли під варту без права застави. Ірта-fax - Інформаційний портал Луцький міськрайонний суд у неділю, 20 грудня, обрав запобіжний захід 41-річному підполковнику Служби безпеки України. Його підозрюють у спричиненні смертельної ДТП у селі Рованці Луцького району. Денис Молотов",
+    "d6252936731229c8": "Смертельна ДТП на Волині: підозрюваного правоохоронця взяли під варту без права застави. Суд обрав запобіжний захід правоохоронцю, якого підозрюють у вчиненні в стані сп’яніння смертельної аварії на Волині. Про це повідомили в Офісі генерального прокурора. Там розповіли, що 20 грудня за клопотанням прокурорів Волинської спеціалізованої прокуратури у сфері оборони Західного регіону Луцький міськрайонний суд обрав 41-річному підполковнику запобіжний захід у вигляді тримання під вартою до 15 лютого... Запис Смертельна ДТП на Волині: підозрюваного правоохоронця взяли під варту без права застави спершу з'явиться на Громадське радіо .",
+    "56f18be8fb22062c": "На Волині підполковника, який у стані сп’яніння спричинив смертельну ДТП, взяли під варту. The post На Волині підполковника, який у стані сп’яніння спричинив смертельну ДТП, взяли під варту appeared first on Фарватер. Схід .",
+    "601f0dca4e65d264": "Смертельна аварія у Волинській області: підполковника СБУ взяли під варту. Правоохоронець не визнає, що керував автомобілем у стані алкогольного сп’яніння.",
+    "2e72577e98148165": "Смертельна ДТП на Волині: суд обрав запобіжний захід підполковнику СБУ. Луцький міськрайонний суд узяв під варту без права внесення застави 41-річного підполковника, підозрюваного у смертельній аварії на Волині. Такий запобіжний захід діятиме до 15 лютого 2027 року. Про це повідомили в Офісі генпрокурора. Фото: скриншот із відео телекомпанії «Аверс» Аварія сталася ввечері 18 грудня в селі Рованці Луцького району. За даними слідства, правоохоронець за кермом … Continue reading Смертельна ДТП на Волині: суд обрав запобіжний захід підполковнику СБУ →",
+    "52876e664ba19fc7": "Суд арештував ексспівробітника СБУ, підозрюваного у смертельній ДТП на Волині. Підозрюваному у смертельній ДТП у Волинській області, що сталася 18 грудня, колишньому співробітнику СБУ обрали запобіжний захід - тримання під вартою без визначення розміру застави строком до 15 лютого 2027 року.",
+    "613afceee48acbfa": "СБУ звільнила співробітника, підозрюваного у скоєнні смертельної ДТП на Волині. Служба безпеки України звільнила співробітника, підозрюваного у скоєнні смертельної аварії у Рованцях Луцького району 18 грудня. За інформацією правоохоронців, підполковник виїхав на зустрічну смугу, де зіткнувся з іншим авто, через […] The post СБУ звільнила співробітника, підозрюваного у скоєнні смертельної ДТП на Волині first appeared on Центр журналістських розслідувань «Сила правди» .",
+    "8853afaa4bac5fa1": "У Латвії відмовляються від заводу Rheinmetall. Експрем'єрка розповіла, як на плани компанії вплинули українці. ",
+    "6c9d8705688cbf4a": "Не зійшлися в умовах інвестицій та баченні майбутнього: у Латвії зупинять проєкт будівництва заводу Rheinmetall. У сусідній Литві будівництво ідентичного заводу Rheinmetall триває за графіком.",
+    "d1dae53f645e7008": "Міноборони Латвії хоче відмовитися від заводу Rheinmetall, що мав би виробляти снаряди на 300 мільйонів євро на рік. Латвійське міністерство оборони до Різдва попросить уряд припинити проєкт. За словами експрем'єрки Сіліні, Rheinmetall змінив умови, оскільки ринок змінився",
+    "53e1b6acf80a44e5": "Латвія може відмовитися від спільного з Rheinmetall заводу снарядів на €300 млн на рік. Міністерство оборони Латвії планує звернутися до уряду з проханням припинити проєкт будівництва спільного з німецьким оборонним концерном Rheinmetall заводу артилерійських боєприпасів. Підприємство мало виробляти снаряди для експорту на 300 млн євро щороку та розпочати роботу не пізніше осені 2027 року.",
+    "26e4c4c39e62917c": "Дружина Медведчука Марченко стала громадянкою Росії. Колишня телеведуча Оксана Марченко стала громадянкою РФ у вересні 2023 року. Російські паспорти також мають обоє її дітей.",
+    "41ed69e41fc3a9e0": "«Слідство. Інфо»: дружина Медведчука Оксана Марченко отримала громадянство РФ. Її доньці Дар’ї видали паспорт РФ у 2025 році.",
+    "e6b836400a96cf2f": "Дружина Медведчука Оксана Марченко отримала російське громадянство. Дружина обвинуваченого у державній зраді проросійського політика і кума російського диктатора Віктора Медведчука Оксана Марченко у вересні 2023 року отримала російський паспорт.",
+    "fa16871d2bb29511": "Оксана Марченко отримала російський паспорт, – ЗМІ. Колишня українська телеведуча та дружина обвинуваченого у державній зраді Віктора Медведчука Оксана Марченко отримала громадянство росії. Про це повідомляє «Слідство. Інфо» з посиланням на дані федеральної податкової служби рф. За отриманою інформацією, 53-річна Марченко отримала російський паспорт 22 вересня 2023 року – ще до того, як громадянкою рф у 2025 році стала її спільна з Медведчуком … Continue reading Оксана Марченко отримала російський паспорт, – ЗМІ →",
+    "467ea9b55f67f5b6": "Дружина Медведчука Оксана Марченко отримала російський паспорт — «Слідство. Інфо». ",
+    "55e8cacceeadab9e": "Дружина Медведчука Оксана Марченко отримала паспорт РФ. Колишня українська телеведуча Оксана Марченко, дружина обвинуваченого в державній зраді проросійського політика Віктора Медведчука, отримала громадянство Росії. Російський паспорт їй видали ще у вересні 2023 року. Запис Дружина Медведчука Оксана Марченко отримала паспорт РФ спершу з'явиться на Букви .",
+    "d74653e6231de9d9": "Дружина Віктора Медведчука Оксана Марченко отримала паспорт РФ — «Слідство. Інфо». 53-річна жінка отримала російський паспорт ще 22 вересня 2023 року — до того, як громадянкою РФ у 2025-му стала її спільна з Медведчуком донька і похресниця очільника Кремля Володимира Путіна Дар'я",
+    "cdd8c55f0b1cc776": "Відзавтра проїзд у комунальному транспорті Києва буде безоплатним. Від понеділка, 21 грудня, проїзд у комунальному транспорті Києва буде безоплатним, пільговий період діятиме до 15 квітня 2027 року в межах державної програми \"Державні маршрути підтримки\", інформує КМДА у телеграм-каналі у неділю.",
+    "a7efd2909c2d2c90": "У Києві з 21 грудня запроваджується безоплатний проїзд у громадському транспорті. У Києві, з понеділка, 21 грудня, проїзд у комунальному громадському транспорті Києва буде безоплатним для всіх пасажирів в межах державної програми \"Державні маршрути підтримки\".",
+    "9c3f8abe4bb3f2d4": "Безоплатний комунальний транспорт Києва: що буде з придбаними поїздками і проїзними. З понеділка, 21 грудня, проїзд у комунальному транспорті Києва буде безоплатним. Пільговий період діятиме до 15 квітня 2027 року в межах державної програми «Державні маршрути підтримки»",
+    "ed8562265b4fc2c4": "Відзавтра проїзд у комунальному транспорті Києва буде безоплатним. Уже відзавтра, 21 грудня, проїзд у комунальному громадському транспорті Києва буде безоплатним для всіх пасажирів. Запис Відзавтра проїзд у комунальному транспорті Києва буде безоплатним спершу з'явиться на Букви .",
+    "8f4d8a892a8dc044": "У Києві з 21 грудня запроваджують безоплатний проїзд у комунальному транспорті, – КМДА. Пільговий період триватиме до 15 квітня 2027 року.",
+    "7ba29dad73ad79fa": "Із 21 грудня у комунальному транспорті столиці діятиме безоплатний проїзд – КМДА. Безоплатний проїзд не поширюється на маршрутні таксі і міську кільцеву електричку",
+    "2b1839bf4e07323a": "Безоплатний проїзд у Києві з 21 грудня: у КМДА пояснили, що буде з купленими поїздками та грудневими проїзними. Уже від завтра, 21 грудня, проїзд у комунальному громадському транспорті Києва буде безоплатним для всіх пасажирів. Про це нагадують у Департаменті транспортної інфраструктури, передає КМДА. «Це стосується всіх видів комунального громадського транспорту столиці: метрополітену, автобусів, тролейбусів, трамваїв і фунікулера. Безоплатний проїзд не поширюється на маршрутні таксі та міську кільцеву електричку», — йдеться у повідомленні. Безоплатний...",
+    "5983c051137e445d": "Із 21 грудня у Києві маршрутки та міська електричка не курсуватимуть у режимі безоплатного проїзду. Натомість, проїзд у метро, комунальних автобусах, тролейбусах, трамваях і фунікулері Києва буде безоплатним",
+    "24fd27517b2312f4": "У Києві роз'яснили, як працюватиме безоплатний проїзд з 21 грудня та що буде з проїзними. У КМДА пояснили, як працюватиме безоплатний проїзд у Києві до 15 квітня 2027 року. Невикористані поїздки збережуться, а грудневі проїзні діятимуть до 30 квітня.",
+    "8bda5a8b25583e4f": "Сенат США підтримав пакет обмежень на продаж Китаю чипів і обладнання для ШІ — Bloomberg. Палата представників розгляне пакет за прискореною процедурою, яка вимагає двох третин голосів.",
+    "564677f1e2784652": "Сенат США ухвалив пакет заходів, який має обмежити доступ Китаю до чипів для ШІ. Пакет має завадити Nvidia та іншим виробникам продавати Китаю чипи рівня Blackwell. Палата представників розраховує розглянути його 21 грудня",
+    "f69e4481b03d9f8d": "Сенат США ухвалив пакет законів, який обмежує доступ Китаю до чипів ШІ. Новий пакет експортного контролю США забороняє продаж передових чипів Nvidia та обладнання ASML Китаю. Очікується розгляд у Палаті представників.",
+    "ca00127af7ace9d5": "Сенат США схвалив пакет обмежень на постачання передових ШІ-чипів до Китаю. Сенат США одностайно ухвалив пакет заходів експортного контролю, спрямованих на обмеження доступу Китаю до передових чипів та обладнання для штучного інтелекту. Палата представників планує розглянути документ 21 грудня за прискореною процедурою.",
+    "9e6c6e7f030580e3": "Сенат США ухвалив пакет законів про експортний контроль чипів для ШІ, спрямований проти Китаю – ЗМІ. Сенат США одноголосно ухвалив пакет законів про експортний контроль щодо передових чипів і обладнання для штучного інтелекту, який має обмежити доступ Китаю до цих технологій, повідомляє Bloomberg.",
+    "55a3ff005736bf2b": "Японія схвалила оборонний план на $410 млрд за підтримки США та Європи: Китай, Росія та КНДР виступили проти. Токіо врахувало досвід війни Росії проти України, щоб підготуватися до тривалих конфліктів.",
+    "6f672f13a9b81c81": "До 5 градусів тепла вдень: прогноз погоди у Харкові та області на 20 грудня. На Харківщині 20 грудня буде хмарно, місцями очікується туман. Удень температура повітря становитиме 0–5° тепла.",
+    "a5d673cb09f50be7": "Туман, ожеледь та ожеледиця: якою буде погода на Харківщині на початку тижня. Якою буде погода на Харківщині 21, 22 та 23 грудня. Синоптики прогнозують тумани, ожеледицю на дорогах, без істотних опадів та до 5° тепла вдень",
+    "d219eaa9986c5c60": "Туман та ожеледь: прогноз погоди в Харкові та області на 21 грудня. У понеділок, 21 грудня, в Харківській області утримається “напівзимова” погода: вночі температура коливатиметься близько 0°...",
+    "f0bba9b56238e8d0": "Шестеро дітей постраждали в Харкові внаслідок обстрілів за добу. 14 людей постраждали в області за добу внаслідок російських обстрілів. Майже всі — у Харкові. Також ворог обстріляв…",
+    "0cca9acea33fe170": "Погода у Харкові та області на 21 грудня — прогноз синоптиків. Синоптики очікують туман.",
+    "a300d406724d83d1": "Якою буде погода у Харкові та області на початку тижня. Густий туман та плюсова температура вдень очікують містян та мешканців області.",
+    "60db7b37db584c58": "Дев’ята Національна премія кінокритиків \"Кіноколо\": оголошено переможців. Названо найкращий повнометражний ігровий фільм.",
+    "8dd726cf2ae0f466": "«За Перемогу!», «Сліди», «Відкритий світ»: премія кінокритиків «Кіноколо» оголосила переможців 2026 року. Рекордсменом за кількістю нагород стала кінострічка «За Перемогу!» Валентина Васяновича. Вона отримала чотири відзнаки, зокрема, найкращий повнометражний ігровий фільм, найкраща режисура та найкращий сценарій",
+    "b40504e0869d3aa4": "На «Кіноколі» переміг фільм «Сліди» про насильство в окупації, зокрема на Херсонщині. Дев'ята Національна премія кінокритиків «Кіноколо» оголосила переможців 2026 року. Серед них «Сліди» про шістьох жінок, зокрема з Херсонщини, які пережили полон, сексуальне насильство та тортури під час повномасштабного вторгнення Росії в Україну.",
+    "d5f873e134078551": "У Харкові дрон атакував Основ’янський район: 12 постраждалих. Серед постраждалих — п’ятеро дітей, один дорослий дістав вибухове поранення. Сім ударів пошкодили понад 50 приватних будинків та цивільну інфраструктуру.",
+    "39d60554bd9b4bfb": "Росія вдарила по Харкову дронами: 12 постраждалих, серед них п’ятеро дітей – влада. Терехов зазначив, що внаслідок ударів пошкоджено понад 50 приватних житлових будинків і об’єкти цивільної інфраструктури",
+    "69dbb3a84cc604a2": "Унаслідок ворожої атаки на Харків постраждали 12 людей, серед них — діти. 20 грудня рф вдарила по Основ’янському районі Харкова, внаслідок чого постраждали 12 людей, пише КУРС з посиланням на міського голову Харкова Ігоря Терехова. Внаслідок семи ворожих ударів пошкодились понад 50 приватних житлових будинків та об’єкти цивільної інфраструктури. Медичну допомогу надали 12 людям, серед яких п’ятеро дітей. У постраждалих, зокрема в усіх дітей, – гостра реакція […]",
+    "55bec0b8e0bd8553": "12 постраждалих і понад 50 пошкоджених домів: у Харкові усувають наслідки удару. Російська армія на світанку 20 грудня атакувала Основ’янський район Харкова — постраждали 12 людей, понад 50 житлових будинків пошкоджено. Як повідомляє Харківська обласна прокуратура, близько 04:20 російські військові завдали по Харкову ударів чотирма безпілотниками — за попередніми даними, т",
+    "9dbf8e75644ec6dd": "Шестеро дітей постраждали внаслідок ударів по Харкову: пошкоджені будинки та авто (фото). У Харкові внаслідок російських атак поранень зазнали троє людей — двоє чоловіків і жінка. Ще 10 жителів, серед яких діти, отримали гостру реакцію на стрес.",
+    "331d204b029bce80": "Начальник Слов’янської МВА закликає батьків із дітьми евакуюватися: \"Єдиний спосіб виїхати безпечно - 24 грудня\". Начальник Слов’янської МВА Вадим Лях повернувся до міста після відрядження та розповів про складнощі пересування дорогами громади, повідомляє Телеграм-канал міської військової адміністрації. «Виїжджати було важко. Але в’їжджати у місто через тиждень було ще складніше. По-перше,...",
+    "be9ca7c12c02fff8": "Лях закликав родини з дітьми евакуюватися з громади на початку перемирʼя, 24 грудня. У Словʼянську на Донеччині складна безпекова ситуація. Мар",
+    "fd84dc4b4ec197c6": "«Єдиний спосіб виїхати безпечно — 24 грудня, коли почнеться перемир’я»: начальник Слов’янської МВА закликає батьків із дітьми евакуюватися. Російські війська продовжують тероризувати Слов’янськ, ускладнюючи життя місцевих жителів та пересування дорогами громади. На тлі постійної небезпеки начальник МВА Вадим Лях закликав родини з дітьми, які досі залишаються у місті, якнайшвидше евакуюватися через загрозу російських атак.",
+    "dfc8d741a19363be": "“Єдиний спосіб безпечно виїхати — 24 грудня”: влада Словʼянська закликає родини з дітьми евакуюватися під час “перемирʼя”. Влада Словʼянська закликає родини з дітьми евакуюватися з громади під час режиму припинення вогню, про який Україна та Росія домовилися на кінець 2026 року. Там кажуть, що єдиний проміжок безпечно виїхати, — 24 грудня. Про це повідомив очільник Словʼянської міської військової адміністрації Вадим Лях. За…",
+    "63ac4d7bb20899b0": "Батьків із дітьми закликають евакуюватися зі Слов’янська. ️Начальник Слов’янської міської військової адміністрації Вадим Лях закликав батьків із дітьми евакуюватися, коли розпочнеться різдвяне перемир’я.",
+    "306eca1ef6fea34e": "У Слов’янську закликали батьків із дітьми евакуюватися під час різдвяного перемир’я. За словами начальника МВА Вадима Ляха, безпечно виїхати родини зможуть 24 грудня, коли має розпочатися перемир’я.",
+    "0658c86c8617c500": "«Єдиний спосіб виїхати безпечно — 24 грудня»: Лях закликав родини з дітьми евакуюватися зі Слов’янська. Начальник Словʼянської МВА Вадим Лях закликав родини з дітьми евакуюватися з громади. Про це він написав на своїй сторінці у Facebook. «Тому зараз звертаюся до батьків з дітьми, які ще залишаються у громаді. Збирайте речі. Єдиний спосіб виїхати безпечно для вас — це буде 24 грудня, коли почнеться перемирʼя», — написав він. Лях повідомив, що […]",
+    "d9e874e8aecda905": "Мер Слов’янська закликав батьків із дітьми готуватися до евакуації 24 грудня. «Збирайте речі. Єдиний спосіб виїхати безпечно для вас – це буде 24 грудня, коли почнеться перемир’я»",
+    "118456be47cd5c78": "“Єдиний спосіб виїхати безпечно — 24 грудня”: Лях закликав батьків із дітьми евакуюватися зі Слов’янська. Начальник Слов’янської міської військової адміністрації Вадим Лях закликав родини з дітьми, які досі залишаються у громаді, готуватися до евакуації. Відповідне відеозвернення він опублікував у неділю, 20 грудня. “Повернувся у місто після відрядження. Що хочу сказати. Виїжджати було важко. Але вʼїжджати у місто через тиждень було ще складніше. По-перше, це квест. Потрібно вибрати шлях, яким будеш рухатися. […] The post “Єдиний спосіб виїхати безпечно — 24 грудня”: Лях закликав батьків із дітьми евакуюватися зі Слов’янська first appeared on Новинарня .",
+    "72b04b03e6a0cb25": "На Донеччині за добу загинули двоє людей, ще п’ятеро дістали поранення (доповнено). Російські обстріли забрали життя жителів Дружківки та Адамівки.",
+    "75bd69280134c152": "На Донеччині за добу загинули дві людини. За 19 грудня від російських обстрілів загинуло двоє жителів Донеччини. Про це повідомив начальник ОВА Вадим Філашкін. Люди загинули у Дружківці та Адамівці. Ще п’ятеро людей отримали поранення, у тому числі у Краматорську — чотири, у селі Хрестище — одна. Від початку повномасштабної війни на Донеччині загинули 4529 людей, дістали поранення — 11167. Загальну кількість […]",
+    "580241203d7b083c": "На Донеччині за добу росіяни вбили двох цивільних, п'ятеро отримали поранення. На Донеччині 19 грудня росіяни вбили двох жителів у Дружківці та Адамівці, ще п'ятеро людей отримали поранення.",
+    "3195c5d4167c0e03": "Двоє людей загинули, ще 5 постраждали: наслідки ворожих атак на Донеччині. Під вогнем перебували 11 населених пунктів: міста Дружківка, Краматорськ, Слов’янськ, селища Черкаське, Шабельківка, села Адамівка, Майдан, Мирне, Олександрівка, Прилісне, Хрестище.",
+    "8504415f8dd09537": "Росіяни вбили двох людей на Донеччині за добу: під ударами були Краматорськ, Слов’янськ і Дружківка. За 19 грудня поліція задокументувала 1 292 російські удари по лінії фронту та житловому сектору Донеччини. Загинули двоє цивільних, ще п’ятеро людей дістали поранення. Про це повідомляють Вчасні Новини з посиланням на пресслужбу поліції Донеччини. Під вогнем перебували 11 населених пунктів області: Дружківка, Краматорськ, Слов’янськ, Черкаське, Шабельківка, Адамівка, Майдан, Мирне, Олександрівка, Прилісне та Хрестище. В […]",
+    "593d04200a4d36fd": "Дві людини загинули, ще пʼятеро — поранені через удари Росії: як минула доба 19 грудня на Донеччині (ЗВЕДЕННЯ). Майже 1,3 тисячі ударів завдали війська країни-агресорки по житлових кварталах та лінії фронту підконтрольної частини Донецької області упродовж доби 19 грудня. Через ці атаки загинули двоє людей, ще пʼятеро зазнали поранень. Жертвами окупантів були цивільні в Адамівці, Дружківці та Краматорську. Більше про ситуацію в регіоні…",
+    "15b18752a1c34a86": "На Донеччині за добу внаслідок російських атак загинули двоє людей, ще п’ятеро поранені. The post На Донеччині за добу внаслідок російських атак загинули двоє людей, ще п’ятеро поранені appeared first on Фарватер. Схід .",
+    "e49d23b2cf74aee5": "Внаслідок ворожих обстрілів на Донеччині дві людини загинуло і 5 постраждало. Ворог продовжує атакувати Донецьку область. Є руйнування і",
+    "098108913e37ece9": "Втрати Волині: на Донеччині полягли ще троє військовослужбовців. Під час виконання бойових завдань у Донецькій області загинули ще троє військовослужбовців з Волині: Олег Нижник, Руслан Макарчук і Микола Трубій",
+    "83abb585dc83dfa8": "Росіяни 23 рази обстріляли Донеччину, двоє людей загинули, 5 поранені. Російські окупанти за добу 23 рази обстріляли населені пункти Донеччини, повідомляє очільник Донецької обласної військової адміністрації Вадим Філашкін.",
+    "ab441be1ee6e3a37": "Росіяни завдали по Донеччині за добу понад 1200 ударів: двоє людей загинули, 5 постраждали. За 19 грудня поліція зафіксувала 1292 удари по лінії фронту та житловому сектору області. Під вогнем перебували 11 населених пунктів. Руйнувань зазнали 25 цивільних об’єктів, з них 10 житлових будинків, повідомляє 20 грудня у Телеграм поліція Донеччини. ▪️Внаслідок атаки FPV-дронів в...",
+    "05f8675303eb5bf0": "Війська росіян атакували Донеччину: є загиблі та поранені (фото). Війська рф 19 грудня обстріляли 11 населених пунктів Донеччини. Внаслідок ударів двоє людей загинули, ще п’ятеро дістали поранення. Ворог пошкодив 10 житлових будинків Запис Війська росіян атакували Донеччину: є загиблі та поранені (фото) спершу з'явиться на Антикризовий медіа-центр .",
+    "f0e0fec9ecb60a9b": "РФ масовано атакувала південь Одещини: пошкоджено котельню дитячого санаторію та магазин. Російські війська здійснили масовану атаку на південь Одеської області. Внаслідок ворожих ударів у Білгород-Дністровському районі пошкоджено котельню на території дитячого санаторію, який не функціонує, та будівлю непрацюючого магазину Про це повідомили голова Одеської ОВА Олег Кіпер та пресслужба ДСНС. На обох об’єктах виникли пожежі. У ДСНС зазначили, що гасіння пожеж ускладнювалося повторними повітряними тривогами.",
+    "17a9f14e0538450d": "Унаслідок масованої атаки РФ по півдню Одещини пошкоджені котельня дитячого санаторію та магазин. За попередніми даними, постраждалих немає.",
+    "1025f10bf42e01f0": "На Одещині через удари ворога пошкоджено котельню на території дитячого санаторію та будівлю магазину. Ворог здійснив масовану атаку півдня Одещини, внаслідок ударів пошкоджено котельню на території дитячого санаторію та будівлю магазину, повідомив очільник Одеської обласної військової адміністрації (ОВА) Олег Кіпер у телеграм-каналі.",
+    "287ad247413452fb": "Росія атакувала Білгород-Дністровський район: пошкоджено дитячий санаторій та магазин. Російські війська здійснили чергову масовану атаку на південь Одещини. Внаслідок ворожих ударів у Білгород-Дністровському районі пошкоджено котельню на території дитячого санаторію, будівлю магазину та АЗС. На усіх об’єктах виникли пожежі. Про це повідомляє інтернет-видання «Махала» з посиланням на ГУ ДСНС України в Одеській області та начальника Одеської ОВА Олега Кіпера. За інформацією рятувальників, дитячий санаторій […] Запис Росія атакувала Білгород-Дністровський район: пошкоджено дитячий санаторій та магазин спершу з'явиться на Махала .",
+    "23283ed8d3a1837e": "На Одещині внаслідок масованої атаки пошкоджено котельню дитячого санаторію. Південь Одеської області сьогодні зазнав масованої російської атаки. Під ворожими ударами опинилися котельня на території дитячого санаторію та будівля магазину. Внаслідок атаки виникли пожежі. Про це повідомив начальник Одеської обласної…",
+    "7b1229b98403f139": "На Одещині внаслідок російської атаки пошкоджені котельня та магазин. У Білгород-Дністровському районі внаслідок російської атаки пошкоджені котельня дитячого санаторію та будівля магазину. Пожежі ліквідували, травмованих немає.",
+    "359b781f01f9c43a": "Війська РФ атакували Одещину - пошкоджені дитячий санаторій та магазин. Російські загарбники атакували південь Одещини, пошкоджені дитячий санаторій та магазин.",
+    "108c44f66030069b": "Внаслідок атаки на Одещині загорілися дитячий санаторій та магазин. У Білгород-Дністровському районі Одеської області внаслідок російської атаки пошкоджено котельню на території дитячого санаторію та будівлю магазину. На обох об’єктах виникли пожежі.",
+    "0f721f1058fd130d": "Росіяни атакували південь Одещини: пошкоджені дитячий санаторій і магазин. The post Росіяни атакували південь Одещини: пошкоджені дитячий санаторій і магазин appeared first on Фарватер. Схід .",
+    "63b83c8c71dc47e7": "Кіпер: Росія масовано атакувала південь Одещини, пошкоджені дитячий санаторій і магазин. «Пожежі, що виникли, рятувальники оперативно ліквідували. За попередньою інформацією, постраждалих немає»",
+    "6a9c07303a54ba04": "Росія завдала масованого удару по півдню Одещині: пошкоджені котельня, дитячий санаторій і магазин. Російські війська здійснили масовану атаку по півдню Одеської області, завдавши руйнувань. Про це в неділю, 20 січня, повідомив голова Одеської ОВА Олег Кіпер. Внаслідок ворожих ударів пошкоджено котельню на території дитячого санаторію та будівлю магазину. Пожежі, що виникли, рятувальники оперативно ліквідували. За попередньою інформацією, постраждалих немає. На місці працюють всі відповідні служби. The post Росія завдала масованого удару по півдню Одещині: пошкоджені котельня, дитячий санаторій і магазин first appeared on Новинарня .",
+    "6e1943cc49177e66": "Сьогодні РФ масовано атакувала південь Одещини. Внаслідок ворожих ударів пошкоджено котельню на території дитячого санаторію та будівлю магазину. Пожежі, що виникли, рятувальники оперативно ліквідували. За попередньою інформацією, постраждалих немає. На місці працюють всі відповідні служби.",
+    "f1ac0258e85bfa80": "На Одещині окупанти атакували котельню в дитячому санаторії. Російські війська атакували південь Одещини. У Білгород-Дністровському районі пошкоджена котельня на території дитячого санаторію та будівля магазину.",
+    "30f1e4e2ed75a6c3": "Через російську атаки на Одещині пошкоджено вантажівку, є поранений. Російський безпілотник 19 грудня атакував Одеську область. Внаслідок удару пошкоджено вантажний автомобіль, постраждав чоловік.",
+    "558a1db42b0c24ab": "Як Росія змінювала засоби атак та цілі на Одещині протягом 2026 року. Реактивні дрони, удари по портах і залізниці, модернізація «Бандеролей»: військові експерти пояснили, як змінювалися російські атаки на Одещину у 2026 році.",
+    "a0a615d39e678b65": "Російська армія вдарила по півдню Одещини. Ввечері 19 грудня російська армія вчергове атакувала Одещину безпілотниками. Про це повідомив начальник Одеської ОВА Олег Кіпер. Внаслідок атаки російського безпілотника пошкоджено вантажний автомобіль. Пожежу, що виникла, оперативно ліквідували рятувальники. За попередніми даними, постраждав один чоловік. Він отримав осколкове поранення. Медики надали йому усю необхідну допомогу. Запис Російська армія вдарила по півдню Одещини спершу з'явиться на Махала .",
+    "6110d6fc41c84bfd": "Майже 20 атак на Нікопольщину: зруйновані житлові будинки, виникли пожежі. Російські війська майже 20 разів атакували Нікопольщину FPV-дронами та артилерією. Зруйновано житлові будинки, господарські споруди і гараж, виникли пожежі, інформацію про постраждалих уточнюють. The post Майже 20 атак на Нікопольщину: зруйновані житлові будинки, виникли пожежі appeared first on Dnipro.media .",
+    "f87ed285a96f7151": "Майже 20 ударів FPV-дронами та артилерією: війська РФ атакували Нікопольський район Дніпропетровщини. Протягом дня 20 грудня російські війська завдали майже 20 ударів FPV-дронами та артилерією по Нікопольському району Дніпропетровщини. Внаслідок атак сталися пожежі, також є пошкодження цивільної інфраструктури",
+    "042df987e6eefeea": "Російські війська майже 20 разів атакували Нікопольщину: пошкоджено будинки та автомобілі. The post Російські війська майже 20 разів атакували Нікопольщину: пошкоджено будинки та автомобілі appeared first on Місто і річка .",
+    "395996f6fd1c26a7": "Росіяни майже 20 разів атакували Нікопольщину, зруйновано житловий будинок. Упродовж неділі росіяни майже 20 разів атакували Нікопольщину FPV-дронами та артилерією, повідомив начальник Дніпропетровської ОВА Олександр Ганжа.",
+    "3536490b97c2dd75": "Війська РФ упродовж дня майже два десятки разів атакували Нікопольський район. Російські війська упродовж дня в неділю, 20 грудня, майже 20 разів атакували Нікопольський район Дніпропетровської області FPV-дронами та артилерією.",
+    "c427ef08e5d182c7": "Росіяни майже 20 разів атакували Нікопольщину FPV-дронами та артилерію. Зруйновано житловий будинок, господарські споруди та гараж",
+    "bad88f1ba05dc7e7": "РФ атакувала Нікопольщину, Синельниківщину та Самар: які наслідки. У ніч на 21 грудня війська РФ атакували три райони Дніпропетровщини безпілотниками та FPV-дронами. Пошкоджені приватні будинки й підприємство",
+    "7d511c211312a8b8": "Вночі росіяни атакували три райони на Дніпропетровщині. У ніч проти 21 грудня російські війська атакували Нікопольський, Синельниківський райони та місто Самар безпілотниками та FPV-дронами. За попередніми даними, люди не постраждали. The post Вночі росіяни атакували три райони на Дніпропетровщині appeared first on Dnipro.media .",
+    "9f441365c9e84bad": "Хмарно та до плюс 10 градусів: якою буде погода у Чернівцях та області 20 грудня. У неділю, 20 грудня, у Чернівцях синоптики прогнозують хмарну погоду без опадів.",
+    "a8466f6179d5186c": "Туман та ожеледиця: якою буде погода у Чернівцях та області 21 грудня. У понеділок, 21 грудня, у Чернівецькій області буде хмарно з проясненням. Також вночі та першій половині дня прогнозують туман та ожеледицю на дорогах",
+    "ae61a398bafa2e6b": "Якою буде погода на Буковині 21 грудня. У понеділок, 21 грудня, у Чернівецькій області очікується хмарна погода з проясненнями. Істотних опадів протягом доби не очікується. Про це пише С4 з посиланням на Чернівецький обласний центр з гідрометеорології. Уночі температура повітря коливатиметься у межах від -2° до +3°, місцями до 4° морозу. Удень стовпчики термометра показуватимуть від 2-7° тепла. Також синоптики попереджають буковинців […]",
+    "f415c0fc2dc47e15": "У Чернівцях Mercedes врізався в електроопору, 24-річного пасажира госпіталізували. ДТП у Чернівцях на Руській: 20-річний водій Mercedes розбив авто об електроопору",
+    "494f62625cc4b3a4": "Ще у двох громадах Харківщини запровадять безкоштовний проїзд в рамках програми «Державні маршрути підтримки». У Солоницівській та Малоданилівській громадах на Харківщині запровадять програму «Державні маршрути підтримки». Водночас не всі рейси будуть безкоштовними для жителів",
+    "ed3a36305316d22c": "Жителів громади на Харківщині просять обмежити поїздки уранці. Услід за Балаклією, Богодуховом та Ізюмом безоплатні автобуси в межах програми «Державні маршрути підтримки» вийшли на лозівські маршрути. Міські та приміські безоплатні пасажирські перевезення за зразком “безкоштовного” транспорту Харкові ініціював Володимир Зеленський, щоб підтримати людей із громад, які найбільше потерпають від російських обстрілів. Як організовано фінансування програми у Лозівській громаді [...] Запис Жителів громади на Харківщині просять обмежити поїздки уранці спершу з'явиться на Радіо «Накипіло» .",
+    "53e1da59dcb41c6c": "Громаду на Харківщині просять позбутися \"гвардійських\" топонімів. Вулицю та провулок у Чугуївській громаді мають перейменувати.",
+    "8e5d9fe69ad26130": "У громаді на Харківщині попрощаються із загиблим бійцем. Сергію Бєліченку було 43 роки.",
+    "7e243d072a8d6011": "У Черкасах маршрутка збила пішохода: чоловік помер у лікарні. Аварія сталася ввечері 19 грудня на перехресті бульвару Шевченка та вулиці Кобзарської. Про це повідомили у поліції Черкаської області. Попередньо, 64-річний водій, проїжджаючи перехрестя, наїхав на пішохода. Чоловіка госпіталізували, однак урятувати його життя медикам не вдалося. Постраждалий 1978 року народження помер у лікарні. На місці ДТП працювали слідчі. Вони відкрили кримінальне провадження за ч. 2 ст. 286 ККУ (порушення правил безпеки дорожнього руху або експлуатації транспорту особами, які керують транспортними засобами).",
+    "9bae3229b71ec336": "У центрі Черкас водій маршрутки насмерть збив людину. 19 грудня близько 20:00 на бульварі Шевченка в Черкасах маршрутний автобус збив пішохода. Постраждалий помер у лікарні, інформує пресслужба ГУ НП області. Попередньо, водій, проїжджаючи перехрестя бульвару Шевченка та вулиці Кобзарської, скоїв наїзд на пішохода. Чоловіка госпіталізували, однак урятувати його життя медикам не вдалося. На місці ДТП працювали слідчі відділу розслідування злочинів у сфері транспорту Головного управління...",
+    "8d324b69922cdb96": "У Черкасах унаслідок ДТП за участі автобуса загинув пішохід: поліція відкрила кримінальне провадження. У Черкасах 19 грудня маршрутний автобус наїхав на пішохода. Чоловіка доставили у лікарню, але він помер. Поліція відкрила кримінальне провадження",
+    "ff592cbb4e491615": "У Києві уламки дрона впали на дорогу, є постраждалий – Кличко. У Голосіївському районі Києва 20 грудня уламки БпЛА впали на дорогу, пошкодили автомобіль, одна людина зазнала травм. Деталі повідомив Кличко.",
+    "038f488cef7fbc9e": "У Києві уламки дрона пошкодили авто: є постраждалий. У Голосіївському районі Києва уламки БпЛА впали на проїжджу частину. Пошкоджений автомобіль, попередньо, одна людина постраждала.",
+    "2d5eec4d5ff6c418": "Уламки дрона впали на дорогу в Києві: є поранений. Окупанти напередодні атакували Київську область.",
+    "2bcf3b1db2fdc03f": "В Голосіївському районі Києва впали уламки БПЛА, одна людина постраждала. В Голосіївському районі Києва вранці в неділю, 20 грудня, уламки БПЛА впали на проїжджу частину, повідомляє міський голова столиці Віталій Кличко.",
+    "19641b70a86dff93": "У Києві уламки дрона впали на проїжджу частину, є постраждалий – Кличко. За словами мера, через атаку по столиці пошкоджений автомобіль",
+    "2dc78a1a718b6945": "У Києві уламки дрона впали на проїжджу частину, є постраждалий, — Кличко. У Голосіївському районі Києва вранці 20 грудня уламки безпілотника впали на проїжджу частину. Про це повідомив мер Києва Віталій Кличко: «У Голосіївському районі уламки БпЛА впали на проїжджу частину». За його словами, внаслідок падіння уламків БпЛА пошкоджений автомобіль. Також, за попередніми даними, постраждала людина. Пізніше Кличко повідомив, що одному постраждалому в Голосіївському районі медики надали... Запис У Києві уламки дрона впали на проїжджу частину, є постраждалий, — Кличко спершу з'явиться на Громадське радіо .",
+    "af10736a73ef2f41": "У двох районах Києва упали уламки російських дронів, є постраждалий. Пошкоджений автомобіль.",
+    "267c49b33062df5c": "У Подільському районі Києва уламки дрона впали в річку. У Подільському районі Києва уламки російського безпілотника впали в річку.",
+    "3d05127689b8dabc": "Росіяни атакують Київ безпілотниками, кількість постраждалих зросла до двох. Країна-агресорка Росія з ранку неділі, 20 грудня, атакує Київ безпілотниками. Уламки БПЛА впали у двох районах столиці.",
+    "0f489f3a5cdfb092": "Кличко повідомив про двох поранених у Києві через атаки Росії протягом дня, серед них дитина. Вранці 20 грудня уламки безпілотника впали на проїжджу частину Голосіївського району, постраждала одна людина",
+    "ce82405b57f3aa63": "У Києві внаслідок атак росіян постраждали дві людини. Протягом дня в Києві дві людини отримали поранення внаслідок атак ворога. Про це ввечері 20 грудня повідомив міський голова Києва Віталій Кличко. Серед постраждалих — 15-річна дівчина. Медики надали їй допомогу амбулаторно. Раніше Кличко повідомив, що в Голосіївському районі уламки БпЛА впали на проїжджу частину. Пошкоджений автомобіль. Попередньо, один постраждалий. У Подільському районі уламки БпЛА впали […] The post У Києві внаслідок атак росіян постраждали дві людини first appeared on Новинарня .",
+    "e8a35d797c181b17": "У Києві через російські атаки упродовж дня постраждали 2 людей. Двоє людей, серед яких 15-річна дівчина, постраждали через російські атаки на Київ упродовж дня. Про це повідомив мер Києва Віталій Кличко. «Внаслідок атак ворога протягом дня в столиці двоє постраждалих. Серед них 15-річна дівчина. Медики надали їй допомогу амбулаторно», — йдеться у повідомленні. Нагадаємо, у Голосіївському районі Києва вранці 20 грудня уламки безпілотника впали на проїжджу... Запис У Києві через російські атаки упродовж дня постраждали 2 людей спершу з'явиться на Громадське радіо .",
+    "940d91e58f64611d": "Двоє людей, у тому числі 15-річна дівчина, постраждали через атаки ворога на Київ – мер. Внаслідок атак ворога протягом дня в Києві двоє постраждалих, повідомив міський голова столиці Віталій Кличко.",
+    "b0793d9cfc7115c1": "Удень російські дрони атакували Київ безпілотниками: які наслідки. Дві людини дістали поранення внаслідок російської дронової атаки на Київ. Зокрема, 15-річна дівчина. їй надали допомогу амбулаторно",
+    "4a73d2450473b0d1": "На Сумщині через російські обстріли поранені троє людей, є пошкодження інфраструктури. За добу російські війська обстріляли 14 населених пунктів області.",
+    "ea415543a982795a": "Через російські обстріли на Сумщині постраждали троє цивільних. З ранку 19 грудня до ранку 20 грудня російські війська здійснили 35 обстрілів по 14 населених пунктах Сумської області. Найбільше обстрілів зафіксовано у Сумському та Шосткинському районах",
+    "f6c37e562763ab7f": "На Сумщині через обстріли постраждали троє цивільних. На Сумщині за добу російські війська здійснили 35 обстрілів по 14 населених пунктах. Троє людей звернулися по медичну допомогу, є руйнування цивільної інфраструктури.",
+    "3542de7656beb39a": "На Сумщині запрацювала програма компенсацій працівникам, чий бізнес постраждав через війну. Уряд оновив програму «Точка опори», за якою держава компенсує зарплати працівникам підприємств, пошкоджених через російські атаки. Максимальна допомога на одного працівника зросла з двох до трьох мінімальних зарплат — тепер це до 31,6 тисячі гривень на місяць разом зі сплатою ЄСВ. Про це повідомили в Сумській ОВА.",
+    "c1ee3d91f76e0db4": "На Вінниччині внаслідок нічної атаки пошкоджено приватні будинки та автомобіль. Уночі проти 20 грудня на Вінниччині внаслідок російської атаки пошкоджено кілька приватних домоволодінь, господарські споруди, гараж та автомобіль. У 82-річної жінки медики діагностували гостру реакцію на стрес",
+    "c9df06f8881e9850": "Росіяни атакували цивільну інфраструктуру Вінниччини. Гострої реакції на стрес зазнала 82-річна жінка.",
+    "d27cc1ab6db3cdec": "Ворог знову атакував Вінниччину — пошкоджені приватні оселі, постраждала літня жінка. Цієї ночі, 20 грудня, Вінниччина знову опинилася під ворожою атакою. Російські удари пошкодили цивільну інфраструктуру та приватні домоволодіння. Про це повідомила начальниця Вінницької обласної військової адміністрації Наталія Заболотна. — Внаслідок ворожої атаки пошкоджено кілька приватних домоволодінь. Горіли господарські споруди, гараж та автомобіль. Рятувальники ліквідували обидві пожежі, —йдеться у дописі. На місце події прибули рятувальники ДСНС. Вони ліквідували обидві пожежі та не допустили подальшого поширення вогню. Також відомо про постраждалу місцеву жительку.",
+    "542fd9d8039e6642": "На Вінниччині через російські обстріли виникли пожежі. Внаслідок російських обстрілів 19 грудня та в ніч на 20 грудня, на Вінниччині постраждали люди, пошкоджені житлові будинки та господарські […]",
+    "7e55aef40af56793": "Через атаку дрона на Миколаївщині пошкоджені гараж та автомобіль. Учора, 19 грудня, росіяни атакували дроном Галицинівську громаду Миколаївського району. У селі Прибузьке були пошкоджені гараж та автомобіль.",
+    "623f133727a8de2c": "На Миколаївщині внаслідок російських атак поранені двоє чоловіків. Також пошкоджені два магазини, гараж та автомобіль.",
+    "48793d05a3047a5f": "На Миколаївщині армія РФ минулої доби атакувала дві громади, двоє поранених. На Миколаївщині армія РФ минулої доби атакувала дві громади, двоє людей поранені.",
+    "046cc0093c6eb04e": "Після удару ЗСУ окупаційна влада зупинила залізничний рух Керченським мостом. Окупаційна влада Криму повідомляє в неділю про чергову українську атаку на Керченський міст із використанням понад 200 дронів і ракет.",
+    "c6ca05a72cb80184": "На Керченському мосту зупинили рух через атаку. Окупаційна влада Криму заявила про атаку понад 200 дронів і ракет на Керченський міст. Рух поїздів та електричок зупинили. У Керчі також повідомляють про пожежу на нафтобазі.",
+    "24487f216edae3b6": "Один російський безпілотник над Буковиною знищили Сили оборони: що відомо. Вночі 20 грудня над Чернівецьким районом сили ППО знищили один російський безпілотник. Травмованих та руйнувань немає внаслідок збиття безпілотника",
+    "a640dae71007e1d7": "Над Чернівецьким районом сьогодні вночі збили ворожий безпілотник. Сьогодні вночі, 20 грудня, ворог вкотре атакував Україну. Загроза обстрілу була й для Чернівецької області.",
+    "1b0be09ecd796f23": "Над Буковиною вночі знищили російський безпілотник. Травмованих та руйнувань немає. Уночі 20 грудня над Чернівецьким районом сили протиповітряної оборони знищили один російський безпілотник. Про це повідомив начальник Чернівецької обласної військової адміністрації Руслан Осипенко. Травмованих та руйнувань немає. The post Над Буковиною вночі знищили російський безпілотник appeared first on Шпальта .",
+    "de8c97d204037ba1": "У селі на Буковині пожежа знищила перекриття та покрівлю житлового будинку. У суботу, 19 грудня, у селі Черленівка Чернівецького району сталася пожежа в житловому будинку. Про це повідомляє С4 з посиланням на пресслужбу Головного управління ДСНС України у Чернівецькій області. На місце події прибули рятувальники, які ліквідували пожежу на площі 70 м². Унаслідок займання вогонь знищив перекриття, покрівлю та речі домашнього вжитку. Також у приміщенні закоптило […]",
+    "f4cd5277909221a6": "\"Надто довго очікують підпису американські пакети антибалістики\": Зеленський повідомив про ворожі удари по енергетиці, залізниці й мобільному зв'язку в різних регіонах. \"Триває ліквідація наслідків у наших містах і громадах після російських ударів – сім регіонів були під атакою. Росіяни били по житлових будинках, залізниці в Нікополі, мобільному зв’язку на Рівненщині та енергетиці – у Запоріжжі пошкоджена підстанція, без світла понад 40 тисяч...",
+    "f2cc17ba955fcb0f": "Пакети антибалістики для України очікують підпису США надто довго — Зеленський. Підписання американських пакетів засобів протиракетної оборони для України триває «надто довго», заявив президент Володимир Зеленський.",
+    "e325e68c2c324696": "Росіяни вдарили по підстанції в Запоріжжі, залишивши без світла понад 40 тисяч родин. Триває ліквідація наслідків у наших містах і громадах після російських ударів – цієї ночі сім регіонів були під атакою. Про це повідомив президент України Володимир Зеленський. “Росіяни били по житлових будинках, залізниці в Нікополі, мобільному зв’язку на Рівненщині та енергетиці – у Запоріжжі пошкоджена підстанція, без світла понад 40 тисяч родин. Місто щодня під такими […] The post Росіяни вдарили по підстанції в Запоріжжі, залишивши без світла понад 40 тисяч родин first appeared on Новинарня .",
+    "0e178294ad21c5bc": "Ворог атакував об’єкти мобільного зв’язку на Рівненщині. Сьогодні, 20 грудня, під ворожою атакою опинилися житлові будинки, залізнична інфраструктура в Нікополі, об’єкти мобільного зв’язку на Рівненщині та енергетика.",
+    "f39ad6473e04ea0b": "Зеленський не може знайти посла України у США: ключові кандидати відмовляються від посади, – FT. Президенту Володимиру Зеленському не вдається переконати ключових кандидатів погодитись на посаду посла України у США. Про це пише “Українська правда” із посиланням на Financial Times. Як зазначили джерела видання, президент запропонував цю посаду або повідомив про неї кільком близьким довіреним особам, зокрема досвідченим дипломатам і колишнім міністрам уряду. Втім, додали співрозмовники, жоден із кандидатів не погодився […] The post Зеленський не може знайти посла України у США: ключові кандидати відмовляються від посади, – FT first appeared on Новинарня .",
+    "573fa6516b9256d2": "«Рішення було політичним». Чому Залужний йде у відставку — розмова з Рейтеровичем про причини та конспірологічні теорії. Що стоїть за рішенням Валерія Залужного подати у відставку з посади посла у Великій Британії, в інтерв’ю Radio NV розповів політолог Ігор Рейтерович.",
+    "82c6dd598c467e29": "Сенат США провалив оборонний законопроєкт із коштами для України, Зеленський очікує 10 млрд євро від ЄС: новини ранку. Німеччина ратифікувала конвенцію про Компенсаційну комісію. За даними журналістів, дружина Медведчука отримала паспорт Росії. Сценариста Клініки визнали винним в сексуальному насильстві",
+    "03755947f89bfaf3": "На Полтавщині через атаку РФ пошкоджені будинки та авто. Про постраждалих інформації немає.",
+    "14c0f803727ff637": "У Полтавському районі внаслідок падіння дрона пошкоджено чотири житлові будинки. У Полтавському районі зафіксовано падіння ворожого БпЛА, пошкоджено цивільну інфраструктуру, повідомив начальник Полтавської ОВА Віталій Дяківнич.",
+    "97b5d07d9d8cb5c5": "На Полтавщині впав російський дрон: пошкоджено чотири будинки. Вибухова хвиля та уламки також пошкодили господарську споруду й два автомобілі Сообщение На Полтавщині впав російський дрон: пошкоджено чотири будинки появились сначала на Кременчуцький Телеграф .",
+    "aaed35c3c6912225": "На Полтавщині багатоквартирні будинки зможуть отримати до 300 тисяч гривень на автономне живлення. Уряд виділив додаткові 150 мільйонів гривень на придбання незалежних джерел електроенергії для багатоквартирних будинків. Частина грошей призначена для будинків на... Запис На Полтавщині багатоквартирні будинки зможуть отримати до 300 тисяч гривень на автономне живлення спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "2d853c6fb51b98f9": "Після атаки рф у Черкасах триває ліквідація наслідків, – Бондаренко (ФОТО). На місцях влучань у Черкасах продовжують ліквідовувати наслідки ворожого обстрілу. Уже закриті понад 317 вікон. Про це повідомив мер Черкас Анатолій Бондаренко. Міські служби разом із представниками Червоного Хреста допомагають черкасцям закрити вибиті вікна у пошкоджених будинках. Комунальники прибирають території та вивозять будівельне сміття. Уже вивезли близько 60 тонн уламків. До робіт залучили 110 працівників різних служб та 40 одиниць техніки. Атака на Черкащину 19–20 грудня Ворог атакував Черкаську область балістичними ракетами та реактивними безпілотниками в ніч на 19 грудня.",
+    "bd4ee76c9645a801": "Закрили понад 300 вікон: у Черкасах ліквідовують наслідки атаки 19 грудня. У Черкасах закрили 317 вікон, пошкоджених у будинках унаслідок атаки 19 грудня. Також комунальники вивезли майже 60 тонн уламків і будівельного сміття",
+    "4a8cc2f3ef68207d": "У Черкасах триває ліквідація наслідків ворожої атаки. Міські служби разом із представниками Червоного Хреста допомагають черкасцям закрити вибиті вікна у пошкоджених будинках. Про це повідомив міський голова Черкас Анатолій Бондаренко. Комунальники прибирають території та вивозять будівельне сміття. Уже закрито понад 317 вікон, вивезено близько 60 тонн уламків і сміття. До робіт залучені 110 працівників різних служб та 40 одиниць техніки. Працюємо на всіх локаціях, де це необхідно.",
+    "a4c60713a991f058": "На Черкащині знешкодили 18 БпЛА. Із дроновою загрозою минула ще одна доба на Черкащині. Про це повідомив очільник ОВА Ігор Табурець. На цю хвилину силами та засобами ППО знешкоджено 18 російських БпЛА. Минулося без травмованих. Це найважливіше. Водночас у Стеблівській громаді уламками ворожої цілі пошкоджено сім житлових будинків і будівлю лісництва. Інших звернень до екстрених служб наразі не надходило.",
+    "38bf49eaff6158d1": "На Черкащині знешкодили 18 російських дронів: уламки пошкодили будинки та лісництво. У ніч проти 20 грудня сили ППО знешкодили в небі над Черкащиною 18 ворожих БпЛА. Про це повідомив начальник ОВА Ігор Табурець. У Стеблівській громаді уламки ворожої цілі пошкодили сім житлових будинків і будівлю лісництва. Як зазначив начальник ОВА, минулося без травмованих. Повітряна тривога в Черкаському та Золотоніському районах триває досі. Атака на Черкащину 19 грудня Ворог атакував Черкаську область балістичними ракетами та реактивними безпілотниками в ніч на 19 грудня. У Черкасах внаслідок влучання в приватному секторі загинув 65-річний чоловік.",
+    "4cbf0456b850ed6f": "На Черкащині пошкоджена лінія електропередачі внаслідок атаки РФ. Черкаську область вночі 21 грудня атакувала армія РФ. В області працювали сили та засоби ППО, повідомив начальник Черкаської ОВА Ігор Табурець",
+    "7db2a69da5fb0fc8": "Над Черкащиною знешкодили ракету на БпЛА, ‑Табурець. Над Черкаською областю знешкодили ракету та шість БпЛА. Через падіння цілей зафіксували пошкодження ліній електропередач. Про це повідомив начальник Черкаської ОВА Ігор Табурець. «З повітряними тривогами минула доба для області. Силами та засобами ППО знешкоджено крилату ракету та шість російських БпЛА», – йдеться у повідомленні. Він також зазначив, що триває обстеження території.",
+    "d9ce33b8aa7d84aa": "На Луганщині ворог бив зі ствольної артилерії. Шість штурмів влаштував противник на Лиманській ділянці ф",
+    "f4afb414aa3ffc05": "На Волині попрощалися із молодим прикордонником, який загинув на Донеччині понад два з половиною роки тому. Устилузька громада віддала останню шану військовослужбовцю прикордонної комендатури швидкого реагування Волинського прикордонного загону – молодшому сержанту Василю Драгану. Дев’ятнадцятирічний прикордонник поклав своє життя навесні 2024 року під час виконання бойового завдання з відсічі збройної агресії росії на Донеччині. Про це повідомили на сторінці 6 прикордонного Волинського загону у «Фейсбук». Василь народився 14 січня 2005 року […] The post На Волині попрощалися із молодим прикордонником, який загинув на Донеччині понад два з половиною роки тому appeared first on Волинь Online .",
+    "5314253307994000": "Як вимикатимуть світло на Волині 21 грудня: графік. Для побутових споживачів у Луцьку та у Волинські області 21 грудня 2026 року знову застосовуватимуть графіки погодинних відключень електроенергії",
+    "39a385ddb78e6c6b": "Через атаки на енергосистему на Волині 21 грудня вимикатимуть світло за графіками. У понеділок, 21 грудня 2026 року, на території Волинської області діятимуть графіки погодинного відключення електроенергії через наслідки ворожих ударів по енергосистемі.",
+    "f642ac054e244b44": "Близько семи тисяч дітей Луцької громади отримали різдвяні подарунки. У Луцькій громаді організували цикл різдвяних заходів для дітей військовослужбовців, загиблих і зниклих безвісти захисників та інших категорій родин українських воїнів. Про це повідомили на сайті Луцької міськради. Загалом до різдвяних заходів запросили близько сім тисяч дітей Луцької громади. На маленьких гостей чекали 11 дитячих вистав, шість концертів, святкова атмосфера, солодкі подарунки та багато позитивних […] The post Близько семи тисяч дітей Луцької громади отримали різдвяні подарунки appeared first on Волинь Online .",
+    "816582937bc37feb": "Графік погодинних відключень світла на Хмельниччині 21 грудня 2026 року. Завтра, 21 грудня, на Хмельниччині буде діяти графік погодинних відключень світла. Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності",
+    "68d8e7efbf240745": "Графік відключень електроенергії у Хмельницькій області на 21 грудня. Обсяг та час обмежень електроенергії можуть змінюватися.",
+    "83aba16c945735c0": "В Хмельницькому 21 грудня працюватиме пенсійний фонд Луганщини. У Понеділок, 21 грудня, в Хмельницькому допоможуть вирішити п",
+    "636456f71c9f143b": "Переселенців з Луганської області у Львові й Хмельницькому проконсультують фахівці Пенсійного фонду. \"У понеділок, 21 грудня заступниця начальника Головного управління Пенсійного фонду України в Луганській області Евеліна Приймак консультуватиме громадян у Львові\", - повідомила Луганська ОВА 19 грудня. Звертатися можна з 10:00 до 12:00 до хабу Старобільської громади за адресою: м. Львів,...",
+    "677f9f76c5381374": "До +8 градусів: якою буде погода у Хмельницькому та області 21 грудня. Завтра, 21 грудня, на Хмельниччині синоптики опадів не прогнозують. Температура повітря вдень становитиме до 8º тепла. Про це повідомили у Хмельницькому обласному центрі з гідрометеорології",
+    "44824218244a5d8e": "Ціни на Хмельниччині: подорожчали овочі та молоко. Водночас рис та яйця здешевшали.",
+    "d5789c027ecb2592": "На Хмельниччині громаді повернули майже 2 гектари заповідної землі. Ділянка розташована в межах пам'ятки природи «Левківська».",
+    "99b9ef801147f491": "На Закарпатті 21 грудня застосують графіки погодинних відключень електроенергії. На Закарпатті 21 грудня діятимуть графіки погодинних відключень електроенергії. Про це інформують у Закарпаттяобленерго. За повідомленнями підприємства, графіки застосували для окремих черг",
+    "ec0eae8a1b28c934": "Графіки відключень електроенергії на Закарпатті 21 грудня. Графік погодинних знесрумлень на 21 грудня оприлюднило «Закарпаттяобленерго».",
+    "9b00e81bf4dc4405": "На Закарпатті попрощаються із загиблим захисником Олексієм Єрмаковим. 21 грудня у селі Брід Хустського району попрощаються із військовим Олексієм Єрмаковим. Із вересня 2025 року він вважався зниклим безвісти",
+    "44a313888a048471": "В Ужгородській лікарні відкрили нове відділення — кого прийматимуть. Основне завдання нового відділення — лікування наслідків політравм голови та шиї.",
+    "0620724042059b82": "На Закарпатті перед святами очікують зростання пасажиропотоку на кордоні. У період різдвяно-новорічних свят на пунктах пропуску Закарпатської області може побільшати черг. Прикордонники прогнозують збільшення кількості охочих перетнути державний кордон до 20%."
+  },
+  "budget_characters": 1098,
+  "below_target": true,
+  "characters": 965,
+  "stories": 2,
+  "retold": 2,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 50607,
+      "output_tokens": 1780,
+      "request_id": "req_011CiEPFfvM4ob68GqBR7F4b"
+    },
+    "rejected": [],
+    "fallback": [],
+    "left_out": [
+      "national-c-0b4af078954764b1",
+      "national-c-a2f5fbff9b1bf09f",
+      "national-c-093807ce893facb3",
+      "national-c-2a308cd2d39a59f3",
+      "national-c-37b3b84b547d044a",
+      "national-c-0ff6f7b6519271b5",
+      "national-c-257b558b4741feaf",
+      "national-c-70c8bd371b974641",
+      "national-c-0fb00463e88e38bf",
+      "national-c-53e1b6acf80a44e5",
+      "national-c-26e4c4c39e62917c",
+      "national-c-564677f1e2784652",
+      "national-c-6f672f13a9b81c81",
+      "national-c-60db7b37db584c58",
+      "regional-c-39d60554bd9b4bfb",
+      "regional-c-0658c86c8617c500",
+      "regional-c-15b18752a1c34a86",
+      "regional-c-0f721f1058fd130d",
+      "regional-c-042df987e6eefeea",
+      "regional-c-9f441365c9e84bad",
+      "regional-c-494f62625cc4b3a4",
+      "regional-c-7e243d072a8d6011",
+      "regional-c-038f488cef7fbc9e",
+      "regional-c-4a73d2450473b0d1",
+      "regional-c-c1ee3d91f76e0db4",
+      "regional-c-623f133727a8de2c",
+      "regional-c-1b0be09ecd796f23",
+      "regional-c-0e178294ad21c5bc",
+      "regional-c-03755947f89bfaf3",
+      "regional-c-2d853c6fb51b98f9",
+      "regional-c-d9ce33b8aa7d84aa"
+    ],
+    "freshened": [],
+    "strikes_digest": null,
+    "glosses": [],
+    "morning": {
+      "weather": {
+        "temperature_c": 0.5,
+        "weather_code": 45,
+        "hour": "2026-12-21T08:00"
+      },
+      "rates": {
+        "USD": 45.2247,
+        "EUR": 48.4643
+      }
+    },
+    "cut_for_budget": [
+      [
+        "national-c-24fd27517b2312f4"
+      ],
+      [
+        "national-c-0a526079ebf06dae"
+      ],
+      [
+        "national-c-0dae63627e3f7faa"
+      ]
+    ],
+    "teaser_trimmed": "ураження Керченського мосту, удари по Запоріжжю та безоплатний проїзд у Києві"
+  },
+  "script_sha256": "f3bee7c641580a8106b1b33afdb7e5b039fac068f7ba8f9209242ed43e61621e",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок понеділка двадцять першого грудня: ураження Керченського мосту та удари по Запоріжжю.\nСили оборони уразили залізничну частину Керченського мосту і зробили її непридатною для перевезень.\nЗа даними Генштабу, зафіксували понад 20 влучань, зокрема по арці.\nРух поїздів мостом зупинили.\nЦей міст Росія збудувала незаконно після окупації Криму.\nУ Запоріжжі 20 грудня внаслідок російських ударів загинули 5 людей.\nЩонайменше 9 дістали поранення, повідомили в міській владі.\nО восьмій ранку в Києві — 0 градусів, туман.\nОфіційний курс Нацбанку: долар — 45 гривень 22 копійки, євро — 48 гривень 46 копійок.\nЦе був BRIEF станом на ранок понеділка двадцять першого грудня. Посилання на першоджерела — на сайті BRIEF."
+}

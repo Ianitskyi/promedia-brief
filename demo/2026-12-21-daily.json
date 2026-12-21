@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-21",
+  "variant": "daily",
+  "audio": "demo/2026-12-21-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 61.9,
+  "asr_mean_cer": 0.033,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 2. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "f3bee7c641580a8106b1b33afdb7e5b039fac068f7ba8f9209242ed43e61621e",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-21-daily/intro.mp3",
+      "duration_sec": 9.16,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок понеділка двадцять першого грудня: ураження Керченського мосту та удари по Запоріжжю."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "audio": "demo/2026-12-21-daily/story-1.mp3",
+      "duration_sec": 17.49,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "crimea"
+      ],
+      "text": [
+        "Сили оборони уразили залізничну частину Керченського мосту і зробили її непридатною для перевезень.",
+        "За даними Генштабу, зафіксували понад 20 влучань, зокрема по арці.",
+        "Рух поїздів мостом зупинили.",
+        "Цей міст Росія збудувала незаконно після окупації Криму."
+      ],
+      "sources": [
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/bilshe-ne-prydatna-dlia-perevezen-syly-oborony-urazyly-zaliznychnu-chastynu-krymskoho-mostu"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/krymskyj-mist-zaznav-ponad-20-vluchan-henshtab"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/20/8068610"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/20/zrobyly-ii-neprydatnoiu-dlia-perevezen-u-henshtabi-rozpovily"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/syly-oborony-rozpovily-pro-bahatoetapnu-speczoperacziyu-urazhennya-krymskoho-mosta"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/sili-oboroni-ukrayini-urazili-zaliznichnu-chastinu-mostu-chieriez-kierchiensku-protoku"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/zaliznichna-chastina-kerchenskogo-mostu-stala-nepridatnoju-dlja-perevezen-pislja-udaru-sil-oboroni-genshtab"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-krym-mist-henshtab-zsu/33924493.html"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/20/zaliznichna-chastina-krimskogo-mostu-nepridatna-dlya-perevezen-genshtab-zsu"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413344-zafiksovano-20-vluchan-po-kerchenskomu-mostu-genshtab"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/syly-oborony-ukrayiny-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124965-jevgenii-xmara-anonsuvav-novi-udari-po-krimskomu-mostu"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/masovana-ataka-v-nich-na-20-hrudnja-rukh-pojizdiv-krimskim-mostom-zupinili-na-neviznachenij-termin.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328171-nichnoi-ataky-krymskyi-mist-zupynyly-rukh-prymiskykh-potiahiv"
+        },
+        {
+          "name": "Галка",
+          "url": "https://galka.if.ua/drony-atakuvaly-krymskyy-mist-rukh-potiahiv-mizh-kerchiu-i-tamanniu-zupynyly-video"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/bilshe-ne-prydatna-dlia-perevezen-syly-oborony-urazyly-zaliznychnu-chastynu-krymskoho-mostu"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/krymskyj-mist-zaznav-ponad-20-vluchan-henshtab"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/20/8068610"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/20/zrobyly-ii-neprydatnoiu-dlia-perevezen-u-henshtabi-rozpovily"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/syly-oborony-rozpovily-pro-bahatoetapnu-speczoperacziyu-urazhennya-krymskoho-mosta"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/sili-oboroni-ukrayini-urazili-zaliznichnu-chastinu-mostu-chieriez-kierchiensku-protoku"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/zaliznichna-chastina-kerchenskogo-mostu-stala-nepridatnoju-dlja-perevezen-pislja-udaru-sil-oboroni-genshtab"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-krym-mist-henshtab-zsu/33924493.html"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/20/zaliznichna-chastina-krimskogo-mostu-nepridatna-dlya-perevezen-genshtab-zsu"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413344-zafiksovano-20-vluchan-po-kerchenskomu-mostu-genshtab"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/syly-oborony-ukrayiny-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255198.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124931-ponad-200-droniv-i-raket-okupanti-zaiavili-pro-novu-ataku-na-kercenskii-mist"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удари по Запоріжжю",
+      "audio": "demo/2026-12-21-daily/story-2.mp3",
+      "duration_sec": 12.08,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "zaporizhzhia",
+        "kharkiv"
+      ],
+      "text": [
+        "У Запоріжжі 20 грудня внаслідок російських ударів загинули 5 людей.",
+        "Щонайменше 9 дістали поранення, повідомили в міській владі."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1467746-vijska-rf-zavdali-ponad-750-udariv-po-zaporizkij-oblasti-za-dobu-cetvero-zagiblih-65-poranenih-sered-nih-dvoe-ditej"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255179.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/20/789718_zaporizhzhi_rayoni_vnaslidok.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/na-zaporizhzhi-cherez-rosiyski-obstrily-zahynuly-4-liudey-shche-65-otrymaly-poranennia-politsiia"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/20/u-zaporizhzhi-ta-peredmisti-vnaslidok-rosijskykh-obstriliv-zahynuly-chetvero-liudej-shche-65-otrymaly-poranennia"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197185-u-zaporizzi-vnaslidok-dronovogo-udaru-zaginuli-dvoe-ludej.html"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/chotyry-zagyblyh-i-65-poranenyh-cherez-rosijski-ataky-na-sim-regioniv"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/u-zaporizhzhi-lyshe-za-dobu-vid-udariv-rf-postrazhdaly-65-lyudej-troye-zagynuly-foto"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/20/novyna/bezpeka/rosiyany-znovu-atakuvaly-zaporizhzhya-zahynuly-dvoye-lyudej"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/20/zranku-rosiiany-obstrilialy-zaporizhzhia-u-vlasnomu-avto-zahynuly-dvoie-liudey"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-zaporizhzhi-ta-harkovi-za-dva-dni-pid-rosijskymy-udaramy-zagynulo-6-lyudej-shhe-77-poraneno-i576399"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-ataka-rosiya/33924432.html"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/unaslidok-rankovoho-obstrilu-zaporizhzhia-zahynuly-dvoie-liudei-shche-odna-liudyna-poranena"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124925-rosiiski-obstrili-zaporizzia-za-dobu-zaginuli-cetvero-liudei-65-poraneni"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-dronami-na-zaporizhzhya-dvoye-zagiblih-ta-ye-poraneni-ta-ruynuvannya-50669624.html"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/20/rosiiany-obstrilialy-zaporizhzhia-zahynuly-p-iatero-liudej"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197276-u-zaporizzi-za-den-vnaslidok-obstriliv-zaginuli-patero-ludej-devatero-poraneni.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/obstril-zaporizhzhya-20-grudnya-zagynuly-p-yatero-lyudej-shhonajmenshe-dev-yatero-poraneni-i576436"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/dvi-hodini-pid-udarami-u-zaporizhzhi-zahibli-j-poraneni.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197313-u-zaporizzi-vnaslidok-rosijskih-atak-postrazdali-se-cetvero-ludej.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1124964-u-zaporizzi-gorili-torgovelni-pavilioni-pislia-ataki-rf-je-zagibli"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataki-na-zaporizhzhya-za-den-u-misti-zaginuli-5-lyudey-i-buli-poraneni-13-sered-nih-ditina-50669677.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1255260.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/20/789852_zaporizhzhi_vnaslidok_ataki.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhia-sered-poranenyh-11-richna-divchynka/33924556.html"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-21-daily/morning.mp3",
+      "duration_sec": 10.46,
+      "text": [
+        "О восьмій ранку в Києві — 0 градусів, туман.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 22 копійки, євро — 48 гривень 46 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-21-daily/outro.mp3",
+      "duration_sec": 6.51,
+      "text": [
+        "Це був BRIEF станом на ранок понеділка двадцять першого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
