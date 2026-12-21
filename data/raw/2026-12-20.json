@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T22:23:38+00:00",
+  "generated_at": "2026-12-21T02:03:20+00:00",
   "source_count": 100,
   "item_count": 1787,
   "items": [
@@ -1798,8 +1798,8 @@
       "source_region": null,
       "url": "https://ukrinform.ua/rubric-economy/4197312-kanada-uhvalila-risenna-so-dast-mozlivist-zaluciti-blizko-315-mlrd-pidtrimki-ukraini-zelenskij.html",
       "title": "Канада ухвалила рішення, що дасть можливість залучити близько $3,15 млрд підтримки України - Зеленський",
-      "published_at": "2026-12-20T19:39:35+00:00",
-      "published_raw": "Sun, 20 Dec 2026 21:39:35 +0200",
+      "published_at": "2026-12-20T19:39:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 21:39:00 +0200",
       "fetched_at": "2026-12-20T22:23:38+00:00",
       "description": "Канада ухвалила фінансове рішення, яке дасть можливість залучити близько $3,15 млрд для бюджетної підтримки України на 2027 рік.",
       "categories": [
@@ -10899,23 +10899,6 @@
       "status": "new"
     },
     {
-      "id": "b0793d9cfc7115c1",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/kyiv/1467887-uden-rosijski-droni-atakuvali-kiiv-bezpilotnikami-aki-naslidki",
-      "title": "Удень російські дрони атакували Київ безпілотниками: які наслідки",
-      "published_at": "2026-12-20T14:53:40+00:00",
-      "published_raw": "Sun, 20 Dec 2026 16:53:40 +0200",
-      "fetched_at": "2026-12-20T18:21:53+00:00",
-      "description": "Дві людини дістали поранення внаслідок російської дронової атаки на Київ. Зокрема, 15-річна дівчина. їй надали допомогу амбулаторно",
-      "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
       "id": "7d55c1b078d65ef6",
       "source_id": "map-833",
       "source": "Mind.ua",
@@ -15754,6 +15737,23 @@
       "categories": [
         "Спорт/Хокей"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b0793d9cfc7115c1",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/kyiv/1467887-uden-rosijski-droni-atakuvali-kiiv-bezpilotnikami-aki-naslidki",
+      "title": "Удень російські дрони атакували Київ безпілотниками: які наслідки",
+      "published_at": "2026-12-20T12:53:40+00:00",
+      "published_raw": "Sun, 20 Dec 2026 14:53:40 +0200",
+      "fetched_at": "2026-12-20T18:21:53+00:00",
+      "description": "Дві людини дістали поранення внаслідок російської дронової атаки на Київ. Зокрема, 15-річна дівчина. їй надали допомогу амбулаторно",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -34689,6 +34689,12 @@
       "fetched": 1305,
       "added": 185,
       "errors": 5
+    },
+    {
+      "at": "2026-12-21T02:03:20+00:00",
+      "fetched": 1268,
+      "added": 0,
+      "errors": 4
     }
   ]
 }
