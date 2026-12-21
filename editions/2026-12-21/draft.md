@@ -1,6 +1,6 @@
 # BRIEF — чернетка випуску за 2026-12-21
 
-Статус: **draft** · згенеровано 2026-12-21T06:00:00+00:00 · sha256 `39e5f8339175`
+Статус: **draft** · згенеровано 2026-12-21T06:00:00+00:00 · sha256 `73364d893c97`
 
 > Чернетка для редакційної перевірки. Не публікувати без затвердження.
 
@@ -42,7 +42,7 @@
 
 ### national #2 · score 0.7791 · Війна та безпека, Політика · обов'язкова
 ✓ Після удару Сил оборони України у ніч проти 20 грудня залізнична частина Керченського мосту стала непридатною для перевезень, повідомляє МОСТ.
-  - чутлива тема (удар); незалежних джерел: 18
+  - чутлива тема (удар); незалежних джерел: 19
 ✓ Наразі сполучення з окупованим Кримом повністю зупинилося.
 
   - [Укрінформ](https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html) — Сили оборони уразили залізничну частину Керченського мосту - Генштаб
@@ -58,6 +58,7 @@
   - [Бабель](https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen) — Сили оборони підтвердили масовану атаку на Кримський міст. Його залізнична частина тепер непридатна для перевезень
   - [Громадське радіо](https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen) — Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень
   - [Суспільне Новини](https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno) — Сили оборони України уразили залізничну частину мосту через Керченську протоку, рух через нього зупинено
+  - [Антикризовий медіа-центр](https://acmc.ua/syly-oborony-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu-ruh-zupynyly) — Сили оборони уразили залізничну частину Керченського мосту: рух зупинили
   - [Накипіло](https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu) — Потяги не проїдуть: Сили оборони уразили міст в Криму
   - [Крим.Реалії](https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html) — Генштаб ЗСУ: залізнична частина мосту через Керченську протоку стала непридатною для перевезень
   - [Вгору](https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta) — ЗСУ завдали ударів по залізничній частині Кримського моста
@@ -69,9 +70,6 @@
   - [Букви](https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy) — В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами
   - [Фарватер.Схід](https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist) — Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст
   - [ZN.UA](https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html) — Понад 200 дронів та ракет атакували Кримський міст: що відомо
-  - [ZN.UA](https://zn.ua/ukr/war/masovana-ataka-v-nich-na-20-hrudnja-rukh-pojizdiv-krimskim-mostom-zupinili-na-neviznachenij-termin.html) — Масована атака в ніч на 20 грудня: рух поїздів Кримським мостом зупинили на невизначений термін
-  - [МикВісті](https://nikvesti.com/news/defence/328171-nichnoi-ataky-krymskyi-mist-zupynyly-rukh-prymiskykh-potiahiv) — Після нічної атаки на Кримський міст зупинили рух приміських потягів
-  - [Галка](https://galka.if.ua/drony-atakuvaly-krymskyy-mist-rukh-potiahiv-mizh-kerchiu-i-tamanniu-zupynyly-video) — Дрони атакували Кримський міст: рух потягів між Керчю і Таманню зупинили (ВІДЕО)
 
 ### national #3 · score 0.7201 · Війна та безпека, Суспільство · обов'язкова
 ✓ На Херсонщині внаслідок обстрілів РФ загинула людина, є суттєві пошкодження житла, газогону, лікарень, автомобілів тощо.
@@ -84,7 +82,20 @@
   - [Укрінформ](https://ukrinform.ua/rubric-regions/4197179-na-hersonsini-minuloi-dobi-vnaslidok-obstriliv-zaginula-ludina-e-poskodzenna-civilnoi-infrastrukturi.html) — На Херсонщині минулої доби внаслідок обстрілів загинула людина, є пошкодження цивільної інфраструктури
   - [Вгору](https://vgoru.org/novini/cerez-obstrili-xersonshhini-poskodzeni-likarni-i-adminbudivlia) — Через обстріли Херсонщини пошкоджені лікарні й адмінбудівля
 
-### national #4 · score 0.6821 · Економіка, Війна та безпека
+### national #4 · score 0.6975 · Війна та безпека, Економіка
+✓ Обмеження електропостачання охопило Крим через аварію в енергосистемі.
+✓ Постраждали Джанкой, Севастополь, Євпаторія та Керч.
+  - чутлива тема (постражд); незалежних джерел: 5
+
+  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197236-okupacijna-vlada-zaavila-pro-blekaut-u-krimu.html) — Окупаційна влада заявила про блекаут у Криму
+  - [LB.ua](https://lb.ua/society/2026/12/20/789798_okupovanomu_krimu_stavsya.html) — В окупованому Криму стався блекаут
+  - [Українська правда](https://pravda.com.ua/news/2026/12/20/8068609) — Окупанти заявили про блекаут в Криму
+  - [Радіо Свобода](https://radiosvoboda.org/a/news-blekaut-krym-svitlo/33924489.html) — В окупованому Росією Криму стався блекаут
+  - [Інтент](https://intent.press/news/society/2026/okupovanyi-krym-masshtabnyi-blekaut) — В окупованому Криму заявили про масштабний блекаут
+  - [ZN.UA](https://zn.ua/ukr/war/masovana-ataka-v-nich-na-20-hrudnja-rukh-pojizdiv-krimskim-mostom-zupinili-na-neviznachenij-termin.html) — Масована атака в ніч на 20 грудня: рух поїздів Кримським мостом зупинили на невизначений термін
+  - [МикВісті](https://nikvesti.com/news/incidents/328179-okupovana-khersonshchyna-krym-zalyshylysia-svitla) — Окупована Херсонщина та Крим залишилися без світла
+
+### national #5 · score 0.6821 · Економіка, Війна та безпека
 ✓ На тимчасово окупованій території Херсонської області та в Криму 20 грудня почалися масштабні перебої з електропостачанням.
 ✓ Російська окупаційна влада пояснює їх аварією в енергосистемі.
 
@@ -93,7 +104,28 @@
   - [МикВісті](https://nikvesti.com/news/incidents/328179-okupovana-khersonshchyna-krym-zalyshylysia-svitla) — Окупована Херсонщина та Крим залишилися без світла
   - [NV](https://nv.ua/ukr/ukraine/events/vibuhi-ta-blekaut-u-krimu-ataki-porushili-energosistemu-i-ruh-mostom-50669635.html) — Весь окупований Крим залишився без світла після нічної атаки: введено «особливий режим»
 
-### national #5 · score 0.6257 · Міжнародне, Війна та безпека
+### national #6 · score 0.6457 · Війна та безпека, Політика
+✓ У Солоницівській та Малоданилівській громадах на Харківщині запровадять програму «Державні маршрути підтримки».
+✓ Водночас не всі рейси будуть безкоштовними для жителів.
+
+  - [Суспільне Новини](https://suspilne.media/kharkiv/1467935-se-u-dvoh-gromadah-harkivsini-zaprovadat-bezkostovnij-proizd-v-ramkah-programi-derzavni-marsruti-pidtrimki) — Ще у двох громадах Харківщини запровадять безкоштовний проїзд в рамках програми «Державні маршрути підтримки»
+  - [Гвара Медіа](https://gwaramedia.com/shhe-dvi-gromadi-harkivshhini-doluchatsya-do-programi-bezkoshtovnogo-proyizdu) — Ще дві громади Харківщини долучаться до програми безкоштовного проїзду
+  - [Радіо «Накипіло»](https://radio.nakypilo.ua/zhyteliv-gromady-na-harkivshhyni-prosyat-obmezhyty-poyizdky-uranczi) — Жителів громади на Харківщині просять обмежити поїздки уранці
+  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/hromadu-na-kharkivshchyni-prosyat-pozbutysya-hvardiyskykh-toponimiv) — Громаду на Харківщині просять позбутися "гвардійських" топонімів
+  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/u-hromadi-na-kharkivshchyni-poproshchayutsya-iz-zahyblym-biytsem-0) — У громаді на Харківщині попрощаються із загиблим бійцем
+
+### national #7 · score 0.6379 · Війна та безпека
+✓ Порушення транспортного сполучення після серії ударів по мосту через Керченську протоку спричинило зростання попиту на пальне, продукти харчування та питну воду у Криму.
+  - чутлива тема (удар); незалежних джерел: 2
+✓ Місцеві жителі намагаються робити запаси.
+
+  - [Суспільне Новини](https://suspilne.media/crimea/1467895-pisla-udariv-po-mostu-cerez-kercensku-protoku-v-krimu-zrosla-potreba-v-produktah-vodi-ta-palnomu-cns) — Після ударів по мосту через Керченську протоку в Криму зросла потреба в продуктах, воді та пальному — ЦНС
+  - [Інтент](https://intent.press/news/society/2026/okupanti-obmezhuiut-zakupivliu-produktiv-u-krimu-na-tli-defitsitu) — Окупанти обмежують закупівлю продуктів у Криму на тлі дефіциту
+  - [Інтент](https://intent.press/news/society/2026/okupovanyi-krym-masshtabnyi-blekaut) — В окупованому Криму заявили про масштабний блекаут
+  - [Фарватер.Схід](https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly) — Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили
+  - [Громадське радіо](https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo) — На Керченському мосту вночі лунали вибухи: що відомо
+
+### national #8 · score 0.6257 · Міжнародне, Війна та безпека
 ✓ Рубіо назвав святкові перемир'я та обмін полоненими між Україною та РФ позитивними результатами зусиль Трампа, однак наголосив, що між країнами досі мають суттєві розбіжності щодо умов завершення війни.
   - чутлива тема (полон); незалежних джерел: 8
 
@@ -109,7 +141,34 @@
   - [Слово і Діло](https://slovoidilo.ua/2026/12/20/novyna/svit/yevropejski-rozvidky-pochaly-pryxovuvaty-ssha-chastynu-rozviddanyx-pro-vijnu-ukrayini-wsj) — Європейські розвідки почали приховувати від США частину розвідданих про війну в Україні – WSJ
   - [Радіо Свобода Україна](https://radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html) — Війна Росії проти України. Всі новини на цей час
 
-### national #6 · score 0.6071 · Економіка, Війна та безпека
+### national #9 · score 0.624 · Економіка, Бізнес
+✓ 20 грудня на Харківщині застосували аварійні відключення світла через складну ситуацію в енергосистемі, повідомили в «Харківобленерго».
+✓ Водночас із аварійними в регіоні діють графіки погодинних відключень світла.
+
+  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/yaki-hrafiky-vidklyuchennya-svitla-diyut-na-kharkivshchyni-20-hrudnya) — Які графіки відключення світла діють на Харківщині 20 грудня
+  - [Слобідський край](https://slk.kh.ua/news/suspilstvo/grafiki-vidklucen-svitla-na-harkivsini-20-grudna-rozklad-dla-vsih-cerg.html) — Відключення світла у Харківській області 20 грудня: графіки для 12 підчерг
+  - [Суспільне Новини](https://suspilne.media/kharkiv/1447623-na-harkivsini-zastosuvali-avarijni-vidklucenna-svitla) — На Харківщині 20 грудня застосували аварійні відключення світла
+  - [Суспільне Новини](https://suspilne.media/kharkiv/1443341-svitlo-grafik) — На Харківщині 21 грудня протягом доби діятимуть погодинні відключення світла: графік
+  - [Харків Times](https://times.kharkiv.ua/2026/12/20/u-harkivskij-oblasti-21-grudnya-diyatymut-grafiky-pogodynnyh-vidklyuchen-elektryky) — У Харківській області 21 грудня діятимуть графіки погодинних відключень електрики
+  - [Накипіло](https://nakypilo.ua/novyny/shestero-ditei-postrazhdaly-v-kharkovi-vnaslidok-obstriliv-za-dobu) — Шестеро дітей постраждали в Харкові внаслідок обстрілів за добу
+  - [Гвара Медіа](https://gwaramedia.com/ponad-100-rosijskih-bpla-atakuvali-harkivshhinu-protyagom-dobi) — Понад 100 російських БпЛА атакували Харківщину протягом доби
+
+### national #10 · score 0.6086 · Війна та безпека, Бізнес
+✓ Сербський оборонний завод Prva Iskra, який зазнав масштабних руйнувань внаслідок вибухів 12 грудня, перебував у списку потенційних цілей російської розвідки.
+  - чутлива тема (вибух); незалежних джерел: 7
+
+  - [Укрінформ](https://ukrinform.ua/rubric-world/4197240-zavod-z-virobnictva-vibuhivki-u-serbii-buv-sered-potencijnih-cilej-rosii-bloomberg.html) — Завод з виробництва вибухівки у Сербії був серед потенційних цілей Росії - Bloomberg
+  - [LB.ua](https://lb.ua/world/2026/12/20/789814_bloomberg_rosiyska_rozvidka.html) — Bloomberg: російська розвідка розглядала сербський завод вибухівки як потенційну ціль
+  - [Слово і Діло](https://slovoidilo.ua/2026/12/20/novyna/bezpeka/zrujnovanyj-zavod-serbiyi-buv-spysku-potenczijnyx-czilej-rosijskoyi-rozvidky-bloomberg) — Зруйнований завод у Сербії був у списку потенційних цілей російської розвідки – Bloomberg
+  - [NV](https://nv.ua/ukr/world/countries/prva-iskra-zavod-shcho-vibuhnuv-u-serbiji-mig-buti-cillyu-rosiyskoji-viyskovoji-rozvidki-bloomberg-50669663.html) — Завод Prva Iskra, що вибухнув у Сербії, міг бути у списку потенційних цілей РФ — Bloomberg
+  - [Mind.ua](https://mind.ua/news/20313723-zavod-u-serbiyi-yakij-znishchiv-vibuh-buv-sered-potencijnih-cilej-rf-bloomberg) — Завод у Сербії, який знищив вибух, був серед потенційних цілей рф – Bloomberg
+  - [ZN.UA](https://zn.ua/ukr/WORLD/vibukhi-na-zavodi-prva-iskra-v-serbiji-pidprijemstvo-bulo-u-spisku-potentsijnikh-tsilej-rozvidki-rf-bloomberg.html) — Вибухи на заводі Prva Iskra в Сербії: підприємство було у списку потенційних цілей розвідки РФ — Bloomberg
+  - [ZAXID.NET](https://zaxid.net/zruynovaniy_vibuhom_zavod_u_serbiyi_buv_u_spisku_potentsiynih_tsiley_rosiyskogo_gru_n1652680) — Зруйнований вибухом завод у Сербії був у списку потенційних цілей російської розвідки
+  - [Суспільне Новини](https://suspilne.media/1467979-u-serbii-vnaslidok-vibuhiv-na-oboronnomu-zavodi-poskodzeni-ponad-2200-budinkiv-majze-200-z-nih-zrujnovani) — У Сербії внаслідок вибухів на оборонному заводі пошкоджені понад 2200 будинків, майже 200 з них — зруйновані
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255185.html) — Розвідка США підозрює російське ГРУ у диверсії на оборонному заводі в Сербії – ЗМІ
+  - [Радіо Свобода Україна](https://radiosvoboda.org/a/rozvidka-ssha-hru-serbiya-zabod/33924364.html) — Розвідка США пов’язує російське ГРУ зі смертоносними вибухами на оборонному заводі в Сербії
+
+### national #11 · score 0.6071 · Економіка, Війна та безпека
 ✓ На Дніпропетровщині та у частині регіонів України 21 грудня діють обмеження споживання електроенергії.
 ✓ Графіки для всіх категорій споживачів застосовуються протягом доби.
 
@@ -118,62 +177,6 @@
   - [LB.ua](https://lb.ua/society/2026/12/20/789846_ponedilok_bilshosti_oblastey.html) — У понеділок у більшості областей цілодобово діятимуть планові відключення свтла
   - [Букви](https://bukvy.org/ukrenergo-povidomylo-yak-vidklyuchatymut-svitlo-21-grudnya) — Укренерго повідомило, як відключатимуть світло 21 грудня
   - [Суспільне Новини](https://suspilne.media/dnipro/1467940-na-dnipropetrovsini-21-grudna-diut-pogodinni-grafiki-vidklucen-svitla) — На Дніпропетровщині 21 грудня діють погодинні графіки відключень світла
-
-### national #7 · score 0.6057 · Економіка
-✓ У Київському районі міста без електропостачання залишаються ще близько 8 тисяч осель.
-
-  - [LB.ua](https://lb.ua/society/2026/12/20/789758_odesi_pislya_avariyi_obladnanni.html) — В Одесі після аварії на обладнанні енергетики повернули світло майже 30 тисячам родин
-  - [Odesa.Online](https://odessa.online/v-odesi-cherez-avariyu-bez-svitla-zalishayutsya-8-tisyach-osel) — В Одесі через аварію без світла залишаються 8 тисяч осель (оновлено)
-  - [Informer.od.ua](https://informer.od.ua/news/do-domivok-odesytiv-povernulosya-svitlo) — До домівок одеситів повернулося світло
-  - [Odesa.Online](https://odessa.online/u-chastini-odesi-ta-dvoh-rajoniv-oblasti-21-grudnya-vidklyuchat-svitlo) — У частині Одеси та двох районів області 21 грудня відключать світло
-  - [Odesa.Online](https://odessa.online/pishla-z-domu-shhe-15-grudnya-i-ne-povernulasya-v-odesi-rozshukuyut-14-richnu-divchinu) — Пішла з дому ще 15 грудня і не повернулася: в Одесі розшукують 14-річну дівчину (ОНОВЛЕНО: дівчину знайшли)
-
-### national #8 · score 0.6048 · Війна та безпека, Міжнародне
-✓ Кандидатка в президенти Франції від ультраправого "Національного об'єднання" Марін Ле Пен вважає, що завершити російсько-українську війну можна лише дипломатичним шляхом.
-✓ Водночас вона заявила про готовність продовжувати військову й гуманітарну допомогу Україні, але не гарантувати нових траншів фінансової підтримки.
-
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/political/1255224.html) — Ле Пен заявила, що в разі її перемоги Франція продовжить постачати Україні оборонне озброєння
-  - [Слово і Діло](https://slovoidilo.ua/2026/12/20/novyna/svit/kandydatka-prezydenty-francziyi-poobicyala-prodovzhyty-postachannya-zbroyi-ukrayini) — Кандидатка в президенти Франції пообіцяла продовжити постачання зброї Україні
-  - [Бабель](https://babel.ua/news/132646-marin-le-pen-zapevnila-shcho-v-razi-jiji-peremogi-na-viborah-franciya-prodovzhit-postachati-ukrajini-zbroyu) — Марін Ле Пен запевнила, що в разі її перемоги на виборах Франція продовжить постачати Україні зброю
-  - [Суспільне Новини](https://suspilne.media/1467893-francia-postacatime-zbrou-i-gumdopomogu-ukraini-ta-navcatime-zsu-le-pen) — Франція постачатиме зброю і гумдопомогу Україні та навчатиме ЗСУ — Ле Пен
-  - [ZN.UA](https://zn.ua/ukr/europe/zbroja-tak-hroshi-ni-shcho-le-pen-obitsjaje-ukrajini-v-razi-peremohi.html) — Зброя — так, гроші — ні: що Ле Пен обіцяє Україні в разі перемоги
-  - [Рубрика](https://rubryka.com/2026/12/20/le-pen-zayavyla-shho-vijna-rosiyi-proty-ukrayiny-maye-zavershytysya-peregovoramy-na-najkrashhyh-dlya-kyyeva-umovah) — Ле Пен заявила, що війна росії проти України має завершитися переговорами на найкращих для Києва умовах
-  - [Укрінформ](https://ukrinform.ua/rubric-world/4197289-le-pen-zaavila-so-prodovzit-postacati-ukraini-zbrou-u-razi-obranna-prezidentkou-francii.html) — Ле Пен заявила, що продовжить постачати Україні зброю у разі обрання президенткою Франції
-  - [Українська правда](https://pravda.com.ua/news/2026/12/21/8068655) — Ле Пен розповіла, яку допомогу Франція надаватиме Україні в разі її перемоги на виборах
-
-### national #9 · score 0.5993 · Війна та безпека, Бізнес
-✓ Сербський оборонний завод Prva Iskra, який зазнав масштабних руйнувань внаслідок вибухів 12 грудня, перебував у списку потенційних цілей російської розвідки.
-  - чутлива тема (вибух); незалежних джерел: 6
-
-  - [Укрінформ](https://ukrinform.ua/rubric-world/4197240-zavod-z-virobnictva-vibuhivki-u-serbii-buv-sered-potencijnih-cilej-rosii-bloomberg.html) — Завод з виробництва вибухівки у Сербії був серед потенційних цілей Росії - Bloomberg
-  - [LB.ua](https://lb.ua/world/2026/12/20/789814_bloomberg_rosiyska_rozvidka.html) — Bloomberg: російська розвідка розглядала сербський завод вибухівки як потенційну ціль
-  - [Слово і Діло](https://slovoidilo.ua/2026/12/20/novyna/bezpeka/zrujnovanyj-zavod-serbiyi-buv-spysku-potenczijnyx-czilej-rosijskoyi-rozvidky-bloomberg) — Зруйнований завод у Сербії був у списку потенційних цілей російської розвідки – Bloomberg
-  - [NV](https://nv.ua/ukr/world/countries/prva-iskra-zavod-shcho-vibuhnuv-u-serbiji-mig-buti-cillyu-rosiyskoji-viyskovoji-rozvidki-bloomberg-50669663.html) — Завод Prva Iskra, що вибухнув у Сербії, міг бути у списку потенційних цілей РФ — Bloomberg
-  - [Mind.ua](https://mind.ua/news/20313723-zavod-u-serbiyi-yakij-znishchiv-vibuh-buv-sered-potencijnih-cilej-rf-bloomberg) — Завод у Сербії, який знищив вибух, був серед потенційних цілей рф – Bloomberg
-  - [ZN.UA](https://zn.ua/ukr/WORLD/vibukhi-na-zavodi-prva-iskra-v-serbiji-pidprijemstvo-bulo-u-spisku-potentsijnikh-tsilej-rozvidki-rf-bloomberg.html) — Вибухи на заводі Prva Iskra в Сербії: підприємство було у списку потенційних цілей розвідки РФ — Bloomberg
-
-### national #10 · score 0.5984 · Війна та безпека, Міжнародне
-⚠ Унаслідок російської атаки на об'єкт електропостачання 20 грудня без світла залишилися близько 124 тисяч абонентів у Ніжинському та Прилуцькому районах Чернігівської області.
-  - чутлива тема (атак); незалежних джерел: 1
-
-  - [NV](https://nv.ua/ukr/ukraine/events/ataka-rf-zalishila-bez-svitla-124-tisyachi-abonentiv-chernigivshchini-nizhinskiy-i-priluckiy-rayoni-50669698.html) — На Чернігівщині через російську атаку знеструмлено близько 124 тисяч абонентів
-  - [Час Чернігівський](https://cntime.cn.ua/ponad-400-tysiach-poizdok-za-try-dni-iak-u-chernihovi-pratsiuie-bezoplatnyi-proizd-article) — Понад 400 тисяч поїздок за три дні: як у Чернігові працює безоплатний проїзд
-  - [Радіо Свобода](https://radiosvoboda.org/a/news-chernihivshchyna-znestrumlennia-ataka/33924811.html) — На Чернігівщині знеструмлені понад 120 тисяч абонентів через російський удар – обленерго
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255268.html) — Внаслідок атаки на енергооб'єкт на Чернігівщині знеструмлено понад 100 тис. абонентів – обленерго
-
-### national #11 · score 0.5967 · Війна та безпека, Економіка
-✓ Обмеження електропостачання охопило Крим через аварію в енергосистемі.
-✓ Постраждали Джанкой, Севастополь, Євпаторія та Керч.
-  - чутлива тема (постражд); незалежних джерел: 5
-
-  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197236-okupacijna-vlada-zaavila-pro-blekaut-u-krimu.html) — Окупаційна влада заявила про блекаут у Криму
-  - [LB.ua](https://lb.ua/society/2026/12/20/789798_okupovanomu_krimu_stavsya.html) — В окупованому Криму стався блекаут
-  - [Українська правда](https://pravda.com.ua/news/2026/12/20/8068609) — Окупанти заявили про блекаут в Криму
-  - [Радіо Свобода](https://radiosvoboda.org/a/news-blekaut-krym-svitlo/33924489.html) — В окупованому Росією Криму стався блекаут
-  - [Інтент](https://intent.press/news/society/2026/okupovanyi-krym-masshtabnyi-blekaut) — В окупованому Криму заявили про масштабний блекаут
-  - [Фарватер.Схід](https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly) — Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили
-  - [ZN.UA](https://zn.ua/ukr/war/masovana-ataka-v-nich-na-20-hrudnja-rukh-pojizdiv-krimskim-mostom-zupinili-na-neviznachenij-termin.html) — Масована атака в ніч на 20 грудня: рух поїздів Кримським мостом зупинили на невизначений термін
-  - [Громадське радіо](https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo) — На Керченському мосту вночі лунали вибухи: що відомо
 
 ### national #12 · score 0.5898 · Політика, Війна та безпека
 ✓ Президент додав, що українські позиції на фронті — це головна опора України в дипломатії та в усіх перемовинах про гарантії безпеки й про мир.
@@ -193,6 +196,7 @@
   - [Бабель](https://babel.ua/news/132647-zelenskiy-ukrajina-otrimala-vid-nimechchini-shche-odnu-sistemu-ppo-iris-t-a-vid-yes-cogo-tizhnya-ochikuye-mayzhe-10-mlrd) — Зеленський: Україна отримала від Німеччини ще одну систему ППО IRIS-T, а від ЄС цього тижня очікує майже €10 млрд
   - [ОстроВ](https://ostro.org/news/ukrayina-otrymala-sogodni-shhe-odnu-systemu-ppo-zelenskyj-i576432) — Україна отримала сьогодні ще одну систему ППО - Зеленський
   - [Львівський портал](https://portal.lviv.ua/news/2026/12/20/ukraina-otrymala-shche-odnu-iris-t-ta-chekaie-na-majzhe-10-mlrd-ievro-vid-ies) — Україна отримала ще одну IRIS-T та чекає на майже 10 млрд євро від ЄС
+  - [ZAXID.NET](https://zaxid.net/ukrayina_otrimala_vid_nimechchini_shhe_odnu_sistema_ppo_iris_t_n1652673) — Україна отримала від Німеччини ще одну система ППО IRIS-T
   - [МикВісті](https://nikvesti.com/news/politics/328186-ukraina-otrymala-nimechchyny-odnu-systemu-ppo-iris-t) — Україна отримала від Німеччини ще одну систему ППО IRIS-T
   - [Укрінформ](https://ukrinform.ua/rubric-vidbudova/4197324-sibiga-privitav-ratifikaciu-nimeccinou-konvencii-pro-stvorenna-miznarodnoi-komisii-z-pretenzij-dla-ukraini.html) — Сибіга привітав ратифікацію Німеччиною Конвенції про створення Міжнародної комісії з претензій для України
   - [LB.ua](https://lb.ua/world/2026/12/20/789840_nimechchini_tri_avtomobili.html) — У Німеччині три автомобілі зіткнулися з двома автобусами: 10 постраждалих
@@ -228,19 +232,31 @@
   - [Суспільне Новини](https://suspilne.media/1467963-minoboroni-latvii-hoce-vidmovitisa-vid-zavodu-rheinmetall-so-mav-bi-viroblati-snaradi-na-300-miljoniv-evro-na-rik) — Міноборони Латвії хоче відмовитися від заводу Rheinmetall, що мав би виробляти снаряди на 300 мільйонів євро на рік
   - [NV](https://nv.ua/ukr/world/countries/latviya-mozhe-vidmovitisya-vid-spilnogo-z-rheinmetall-zavodu-snaryadiv-na-300-mln-50669700.html) — Латвія може відмовитися від спільного з Rheinmetall заводу снарядів на €300 млн на рік
 
-### national #15 · score 0.4708 · Міжнародне, Економіка
+### national #15 · score 0.4806 · Міжнародне, Економіка
 ⚠ 53-річна жінка отримала російський паспорт ще 22 вересня 2023 року — до того, як громадянкою РФ у 2025-му стала її спільна з Медведчуком донька і похресниця очільника Кремля Володимира Путіна Дар'я.
   - згадано минулі роки (2023, 2025) — перевірте, чи це нова подія
 
   - [Українська правда](https://pravda.com.ua/news/2026/12/20/8068603) — Дружина Медведчука Марченко стала громадянкою Росії
   - [ZN.UA](https://zn.ua/ukr/UKRAINE/slidstvoinfo-druzhina-medvedchuka-oksana-marchenko-otrimala-hromadjanstvo-rf.html) — «Слідство. Інфо»: дружина Медведчука Оксана Марченко отримала громадянство РФ
   - [NV](https://nv.ua/ukr/ukraine/politics/oksana-marchenko-otrimala-rosiyskiy-pasport-dani-podatkovoji-rf-i-detali-spravi-50669648.html) — Дружина Медведчука Оксана Марченко отримала російське громадянство
+  - [ZAXID.NET](https://zaxid.net/druzhina_viktora_medvedchuka_oksana_marchenko_otrimala_rosiyske_gromadyanstvo_n1652668) — Дружина Віктора Медведчука Оксана Марченко отримала російське громадянство
   - [Львівський портал](https://portal.lviv.ua/news/2026/12/20/oksana-marchenko-otrymala-rosijskyj-pasport-zmi) — Оксана Марченко отримала російський паспорт, – ЗМІ
   - [hromadske](https://hromadske.ua/viyna/276286-druzyna-medvedchuka-oksana-marchenko-otrymala-rosiyskyy-pasport-slidstvoinfo) — Дружина Медведчука Оксана Марченко отримала російський паспорт — «Слідство. Інфо»
   - [Букви](https://bukvy.org/druzhyna-medvedchuka-oksana-marchenko-otrymala-pasport-rf) — Дружина Медведчука Оксана Марченко отримала паспорт РФ
   - [Суспільне Новини](https://suspilne.media/1467958-druzina-viktora-medvedcuka-oksana-marcenko-otrimala-pasport-rf-slidstvoinfo) — Дружина Віктора Медведчука Оксана Марченко отримала паспорт РФ — «Слідство. Інфо»
 
-### national #16 · score 0.4118 · Економіка, Міжнародне
+### national #16 · score 0.4365 · Технології та AI, Політика
+✓ Сенат США одностайно ухвалив пакет заходів експортного контролю, спрямованих на обмеження доступу Китаю до передових чипів та обладнання для штучного інтелекту.
+✓ Палата представників планує розглянути документ 21 грудня за прискореною процедурою.
+
+  - [ZN.UA](https://zn.ua/ukr/usa/senat-ssha-pidtrimav-paket-obmezhen-na-prodazh-kitaju-chipiv-i-obladnannja-dlja-shi-bloomberg.html) — Сенат США підтримав пакет обмежень на продаж Китаю чипів і обладнання для ШІ — Bloomberg
+  - [Суспільне Новини](https://suspilne.media/1467967-senat-ssa-uhvaliv-paket-zahodiv-akij-mae-obmeziti-dostup-kitau-do-cipiv-dla-si) — Сенат США ухвалив пакет заходів, який має обмежити доступ Китаю до чипів для ШІ
+  - [Українська правда](https://pravda.com.ua/news/2026/12/21/8068660) — Сенат США ухвалив пакет законів, який обмежує доступ Китаю до чипів ШІ
+  - [NV](https://biz.nv.ua/ukr/markets/eksportniy-kontrol-ssha-senat-obmezhiv-dostup-kitayu-do-chipiv-i-shi-obladnannya-50669705.html) — Сенат США схвалив пакет обмежень на постачання передових ШІ-чипів до Китаю
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255274.html) — Сенат США ухвалив пакет законів про експортний контроль чипів для ШІ, спрямований проти Китаю – ЗМІ
+  - [ZN.UA](https://zn.ua/ukr/WORLD/japonija-skhvalila-oboronnij-plan-na-410-mlrd-za-pidtrimki-ssha-ta-jevropi-kitaj-rosija-ta-kndr-vistupili-proti.html) — Японія схвалила оборонний план на $410 млрд за підтримки США та Європи: Китай, Росія та КНДР виступили проти
+
+### national #17 · score 0.4118 · Економіка, Міжнародне
 ✓ З понеділка, 21 грудня, проїзд у комунальному транспорті Києва буде безоплатним.
 ✓ Пільговий період діятиме до 15 квітня 2027 року в межах державної програми «Державні маршрути підтримки».
 
@@ -254,27 +270,16 @@
   - [Mind.ua](https://mind.ua/news/20313719-iz-21-grudnya-u-kievi-marshrutki-ta-miska-elektrichka-ne-kursuvatimut-u-rezhimi-bezoplatnogo-proyizdu) — Із 21 грудня у Києві маршрутки та міська електричка не курсуватимуть у режимі безоплатного проїзду
   - [Слово і Діло](https://slovoidilo.ua/2026/12/21/novyna/suspilstvo/kyyevi-rozyasnyly-yak-pracyuvatyme-bezoplatnyj-proyizd-21-hrudnya-ta-bude-proyiznymy) — У Києві роз'яснили, як працюватиме безоплатний проїзд з 21 грудня та що буде з проїзними
 
-### national #17 · score 0.408 · Технології та AI, Політика
-✓ Сенат США одностайно ухвалив пакет заходів експортного контролю, спрямованих на обмеження доступу Китаю до передових чипів та обладнання для штучного інтелекту.
-✓ Палата представників планує розглянути документ 21 грудня за прискореною процедурою.
+### national #18 · score 0.3299 · Суспільство
+✓ Рішення про блокування продажів і розповсюдження гри ухвалив іранський Комітет з визначення випадків кримінального контенту.
+✓ Причиною обмежень влада країни назвала сцени насильства, оголеності й вживання наркотиків.
 
-  - [ZN.UA](https://zn.ua/ukr/usa/senat-ssha-pidtrimav-paket-obmezhen-na-prodazh-kitaju-chipiv-i-obladnannja-dlja-shi-bloomberg.html) — Сенат США підтримав пакет обмежень на продаж Китаю чипів і обладнання для ШІ — Bloomberg
-  - [Суспільне Новини](https://suspilne.media/1467967-senat-ssa-uhvaliv-paket-zahodiv-akij-mae-obmeziti-dostup-kitau-do-cipiv-dla-si) — Сенат США ухвалив пакет заходів, який має обмежити доступ Китаю до чипів для ШІ
-  - [Українська правда](https://pravda.com.ua/news/2026/12/21/8068660) — Сенат США ухвалив пакет законів, який обмежує доступ Китаю до чипів ШІ
-  - [NV](https://biz.nv.ua/ukr/markets/eksportniy-kontrol-ssha-senat-obmezhiv-dostup-kitayu-do-chipiv-i-shi-obladnannya-50669705.html) — Сенат США схвалив пакет обмежень на постачання передових ШІ-чипів до Китаю
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255274.html) — Сенат США ухвалив пакет законів про експортний контроль чипів для ШІ, спрямований проти Китаю – ЗМІ
-  - [ZN.UA](https://zn.ua/ukr/WORLD/japonija-skhvalila-oboronnij-plan-na-410-mlrd-za-pidtrimki-ssha-ta-jevropi-kitaj-rosija-ta-kndr-vistupili-proti.html) — Японія схвалила оборонний план на $410 млрд за підтримки США та Європи: Китай, Росія та КНДР виступили проти
-
-### national #18 · score 0.3712 · Суспільство
-✓ Якою буде погода на Харківщині 21, 22 та 23 грудня.
-✓ Синоптики прогнозують тумани, ожеледицю на дорогах, без істотних опадів та до 5° тепла вдень.
-
-  - [Слобідський край](https://slk.kh.ua/news/suspilstvo/na-harkivsini-20-grudna-poteplisae-do-5-na-dorogah-bude-ozeledica.html) — До 5 градусів тепла вдень: прогноз погоди у Харкові та області на 20 грудня
-  - [Суспільне Новини](https://suspilne.media/kharkiv/1467850-tuman-ozeled-ta-ozeledica-akou-bude-pogoda-na-harkivsini-na-pocatku-tizna) — Туман, ожеледь та ожеледиця: якою буде погода на Харківщині на початку тижня
-  - [Об'єктив Новини](https://objectiv.tv/uk/objectively/2026/12/20/tuman-ta-ozheled-prognoz-pogodi-v-harkovi-ta-oblasti-na-21-grudnya) — Туман та ожеледь: прогноз погоди в Харкові та області на 21 грудня
-  - [Накипіло](https://nakypilo.ua/novyny/shestero-ditei-postrazhdaly-v-kharkovi-vnaslidok-obstriliv-za-dobu) — Шестеро дітей постраждали в Харкові внаслідок обстрілів за добу
-  - [Харків Times](https://times.kharkiv.ua/2026/12/21/pogoda-u-harkovi-ta-oblasti-na-21-grudnya-prognoz-synoptykiv) — Погода у Харкові та області на 21 грудня — прогноз синоптиків
-  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/yakoyu-bude-pohoda-u-kharkovi-ta-oblasti-na-pochatku-tyzhnya-33) — Якою буде погода у Харкові та області на початку тижня
+  - [Укрінформ](https://ukrinform.ua/rubric-world/4197222-v-irani-zaboronili-prodaz-gta-6.html) — В Ірані заборонили продаж GTA 6
+  - [LB.ua](https://lb.ua/world/2026/12/20/789772_iran_zaboroniv_prodazh_videogri.html) — Іран заборонив продаж відеогри GTA 6 через сцени насильства
+  - [Букви](https://bukvy.org/iran-zaboronyv-prodazh-gta-6-cherez-nasylstvo-ta-ogolenist) — Іран заборонив продаж GTA 6 через насильство та оголеність
+  - [Суспільне Новини](https://suspilne.media/1467953-vlada-iranu-zaboronila-prodaz-i-rozpovsudzenna-u-kraini-gta-vi) — Влада Ірану заборонила продаж і розповсюдження у країні GTA VI
+  - [hromadske](https://hromadske.ua/lifestyle/276288-iran-zaboronyv-prodaz-i-poshyrennia-gta-6-cherez-stseny-nasylstva-ta-netradytsiyni-stosunky) — Іран заборонив продаж і поширення GTA VI через сцени насильства та «нетрадиційні стосунки»
+  - [Бабель](https://babel.ua/news/132653-iran-zaboroniv-gta-6-cherez-nasilstvo-ogoleni-tila-ta-seksualniy-kontent) — Іран заборонив GTA 6 через насильство, оголені тіла і сексуальний контент
 
 ### national #19 · score 0.254 · Культура, Війна та безпека
 ✓ Рекордсменом за кількістю нагород стала кінострічка «За Перемогу!»
@@ -290,7 +295,16 @@
 **[ЗВУКОВИЙ ПЕРЕХІД]**
 
 ✓ А тепер — новини регіонів.
-### regional #1 · score 0.6201 · Війна та безпека, Економіка
+### regional #1 · score 0.6617 · Економіка
+✓ У Київському районі міста без електропостачання залишаються ще близько 8 тисяч осель.
+
+  - [LB.ua](https://lb.ua/society/2026/12/20/789758_odesi_pislya_avariyi_obladnanni.html) — В Одесі після аварії на обладнанні енергетики повернули світло майже 30 тисячам родин
+  - [Odesa.Online](https://odessa.online/v-odesi-cherez-avariyu-bez-svitla-zalishayutsya-8-tisyach-osel) — В Одесі через аварію без світла залишаються 8 тисяч осель (оновлено)
+  - [Informer.od.ua](https://informer.od.ua/news/do-domivok-odesytiv-povernulosya-svitlo) — До домівок одеситів повернулося світло
+  - [Odesa.Online](https://odessa.online/u-chastini-odesi-ta-dvoh-rajoniv-oblasti-21-grudnya-vidklyuchat-svitlo) — У частині Одеси та двох районів області 21 грудня відключать світло
+  - [Odesa.Online](https://odessa.online/pishla-z-domu-shhe-15-grudnya-i-ne-povernulasya-v-odesi-rozshukuyut-14-richnu-divchinu) — Пішла з дому ще 15 грудня і не повернулася: в Одесі розшукують 14-річну дівчину (ОНОВЛЕНО: дівчину знайшли)
+
+### regional #2 · score 0.6201 · Війна та безпека, Економіка
 ✓ Терехов зазначив, що внаслідок ударів пошкоджено понад 50 приватних житлових будинків і об’єкти цивільної інфраструктури.
   - чутлива тема (удар); незалежних джерел: 4
 
@@ -301,7 +315,34 @@
   - [Накипіло](https://nakypilo.ua/novyny/shestero-ditei-postrazhdaly-v-kharkovi-vnaslidok-obstriliv-za-dobu) — Шестеро дітей постраждали в Харкові внаслідок обстрілів за добу
   - [Слобідський край](https://slk.kh.ua/oblast-online/harkiv/rosiani-atakuvali-harkiv-bezpilotnikami-poraneni-troe-ludej-se-10-perezili-gostru-reakciu-na-stres.html) — Шестеро дітей постраждали внаслідок ударів по Харкову: пошкоджені будинки та авто (фото)
 
-### regional #2 · score 0.5762 · Війна та безпека, Міжнародне
+### regional #3 · score 0.5984 · Війна та безпека, Міжнародне
+⚠ Унаслідок російської атаки на об'єкт електропостачання 20 грудня без світла залишилися близько 124 тисяч абонентів у Ніжинському та Прилуцькому районах Чернігівської області.
+  - чутлива тема (атак); незалежних джерел: 1
+
+  - [NV](https://nv.ua/ukr/ukraine/events/ataka-rf-zalishila-bez-svitla-124-tisyachi-abonentiv-chernigivshchini-nizhinskiy-i-priluckiy-rayoni-50669698.html) — На Чернігівщині через російську атаку знеструмлено близько 124 тисяч абонентів
+  - [Час Чернігівський](https://cntime.cn.ua/ponad-400-tysiach-poizdok-za-try-dni-iak-u-chernihovi-pratsiuie-bezoplatnyi-proizd-article) — Понад 400 тисяч поїздок за три дні: як у Чернігові працює безоплатний проїзд
+  - [Радіо Свобода](https://radiosvoboda.org/a/news-chernihivshchyna-znestrumlennia-ataka/33924811.html) — На Чернігівщині знеструмлені понад 120 тисяч абонентів через російський удар – обленерго
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255268.html) — Внаслідок атаки на енергооб'єкт на Чернігівщині знеструмлено понад 100 тис. абонентів – обленерго
+
+### regional #4 · score 0.5826 · Економіка, Суспільство
+✓ Завтра, 21 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.
+✓ Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.
+
+  - [Суспільне Новини](https://suspilne.media/khmelnytskiy/1456138-grafik-pogodinnih-vidklucen-svitla-na-hmelniccini-21-grudna-2026-roku) — Графік погодинних відключень світла на Хмельниччині 21 грудня 2026 року
+  - [Є](https://ye.ua/syspilstvo/81522_Grafik_vidklyichen_elektroenergiyi_u_Hmelnickiy_oblasti_na_21_grudnya.html) — Графік відключень електроенергії у Хмельницькій області на 21 грудня
+  - [ZAXID.NET](https://zaxid.net/grafik_pogodinnih_vidklyuchen_svitla_u_hmelnitskiy_oblasti_2024_n1586025) — Графік погодинних відключень електроенергії у Хмельницькій області
+  - [Східний Варіант](https://v-variant.com.ua/v-khmielnitskomu-21-ghrudnia-pratsiuvatimie-piensiinii-fond-lughanshchini) — В Хмельницькому 21 грудня працюватиме пенсійний фонд Луганщини
+  - [Суспільне Новини](https://suspilne.media/khmelnytskiy/1467823-do-8-gradusiv-akou-bude-pogoda-u-hmelnickomu-ta-oblasti-21-grudna) — До +8 градусів: якою буде погода у Хмельницькому та області 21 грудня
+
+### regional #5 · score 0.5792 · Економіка, Бізнес
+✓ На Закарпатті 21 грудня діятимуть графіки погодинних відключень електроенергії.
+
+  - [ZAXID.NET](https://zaxid.net/koli_viklyuchatimut_svitlo_na_zakarpatti_grafiki_pogodinnogo_vidklyuchennya_n1586041) — Графік погодинного відключення електроенергії на Закарпатті
+  - [PMG.ua](https://pmg.ua/life/145114-hrafik-vidkliuchen-na-21-hrudnia-iakoiu-sytuatsiyeiu-zi-svitlom-rozpochnetsia-tyzhden) — Графік відключень на 21 грудня: яка ситуація зі світлом у понеділок
+  - [Суспільне Новини](https://suspilne.media/uzhhorod/1467883-na-zakarpatti-21-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii) — На Закарпатті 21 грудня застосують графіки погодинних відключень електроенергії
+  - [Varosh](https://varosh.com.ua/noviny/hrafiky-vidkliuchen-elektroenerhiyi-na-zakarpatti-21-hrudnia) — Графіки відключень електроенергії на Закарпатті 21 грудня
+
+### regional #6 · score 0.5762 · Війна та безпека, Міжнародне
 ✓ Начальник Слов’янської міської військової адміністрації Вадим Лях закликав родини з дітьми, які досі залишаються у громаді, готуватися до евакуації.
   - чутлива тема (евакуац); незалежних джерел: 9
 ✓ Відповідне відеозвернення він опублікував у неділю, 20 грудня.
@@ -316,7 +357,13 @@
   - [Радіо Свобода](https://radiosvoboda.org/a/news-slovyansk-evakuatsiya/33924437.html) — Мер Слов’янська закликав батьків із дітьми готуватися до евакуації 24 грудня
   - [Новинарня](https://novynarnia.com/2026/12/20/iedynyi-sposib-vyikhaty-bezpechno-24-hrudnia-liakh-zaklykav-batkiv-iz) — “Єдиний спосіб виїхати безпечно — 24 грудня”: Лях закликав батьків із дітьми евакуюватися зі Слов’янська
 
-### regional #3 · score 0.5716 · Війна та безпека, Міжнародне
+### regional #7 · score 0.5757 · Економіка
+✓ Енергетики ДТЕК повернули світло всім 75 тис.
+
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255237.html) — У Київському районі Одеси після аварії повернули світло 75 тис. родин – ДТЕК
+  - [Informer.od.ua](https://informer.od.ua/news/do-domivok-odesytiv-povernulosya-svitlo) — До домівок одеситів повернулося світло
+
+### regional #8 · score 0.5573 · Війна та безпека, Міжнародне
 ✓ На Донеччині 19 грудня росіяни вбили двох жителів у Дружківці та Адамівці, ще п'ятеро людей отримали поранення.
   - чутлива тема (поранен); незалежних джерел: 7
 
@@ -330,71 +377,6 @@
   - [Східний Варіант](https://v-variant.com.ua/vnaslidok-vorozhikh-obstriliv-na-doniechchini-dvi-liudini-zaghinulo-i-5-postrazhdalo) — Внаслідок ворожих обстрілів на Донеччині дві людини загинуло і 5 постраждало
   - [Суспільне Новини](https://suspilne.media/lutsk/1467831-vtrati-volini-na-doneccini-polagli-se-troe-vijskovosluzbovciv) — Втрати Волині: на Донеччині полягли ще троє військовослужбовців
   - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255189.html) — Росіяни 23 рази обстріляли Донеччину, двоє людей загинули, 5 поранені
-  - [ОстроВ](https://ostro.org/news/rosiyany-zavdaly-po-donechchyni-za-dobu-ponad-1200-udariv-dvoye-lyudej-zagynuly-5-postrazhdaly-i576395) — Росіяни завдали по Донеччині за добу понад 1200 ударів: двоє людей загинули, 5 постраждали
-  - [Антикризовий медіа-центр](https://acmc.ua/vijska-rosiyan-atakuvaly-donechchynu-ye-zagybli-ta-poraneni-foto) — Війська росіян атакували Донеччину: є загиблі та поранені (фото)
-
-### regional #4 · score 0.555 · Війна та безпека, Міжнародне
-✓ Російські війська здійснили масовану атаку по півдню Одеської області, завдавши руйнувань.
-  - чутлива тема (атак); незалежних джерел: 13
-
-  - [Odesa.Online](https://odessa.online/rf-masovano-atakuvala-pivden-odeshhini-poshkodzheno-kotelnyu-dityachogo-sanatoriyu-ta-magazin) — РФ масовано атакувала південь Одещини: пошкоджено котельню дитячого санаторію та магазин
-  - [LB.ua](https://lb.ua/society/2026/12/20/789776_unaslidok_masovanoyi_ataki_rf.html) — Унаслідок масованої атаки РФ по півдню Одещини пошкоджені котельня дитячого санаторію та магазин
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255211.html) — На Одещині через удари ворога пошкоджено котельню на території дитячого санаторію та будівлю магазину
-  - [Махала](https://mahala.com.ua/viyna/rosiia-atakuvala-bilhorod-dnistrovskyy-rayon-poshkodzheno-dytiachyy-sanatoriy-ta-mahazyn) — Росія атакувала Білгород-Дністровський район: пошкоджено дитячий санаторій та магазин
-  - [Гривна](https://grivna.ua/news/na-odeshhyni-vnaslidok-masovanoyi-ataky-poshkodzheno-kotelnyu-dytyachogo-sanatoriyu) — На Одещині внаслідок масованої атаки пошкоджено котельню дитячого санаторію
-  - [Суспільне Новини](https://suspilne.media/odesa/1467838-na-odesini-vnaslidok-rosijskoi-ataki-poskodzeni-kotelna-ta-magazin) — На Одещині внаслідок російської атаки пошкоджені котельня та магазин
-  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197234-vijska-rf-atakuvali-odesinu-poskodzeni-ditacij-sanatorij-ta-magazin.html) — Війська РФ атакували Одещину - пошкоджені дитячий санаторій та магазин
-  - [МикВісті](https://nikvesti.com/news/defence/328176-vnaslidok-ataky-odeshchyni-zahorilysia-dytiachyi-sanatorii-mahazyn) — Внаслідок атаки на Одещині загорілися дитячий санаторій та магазин
-  - [Фарватер.Схід](https://farvatermedia.com/news/rosiiany-atakuvaly-pivden-odeshchyny-poshkodzheni-dytiachyi-sanatorii-i-mahazyn) — Росіяни атакували південь Одещини: пошкоджені дитячий санаторій і магазин
-  - [Радіо Свобода](https://radiosvoboda.org/a/news-odesa-ataka-rosiya-kiper/33924482.html) — Кіпер: Росія масовано атакувала південь Одещини, пошкоджені дитячий санаторій і магазин
-  - [Новинарня](https://novynarnia.com/2026/12/20/rosiia-zavdala-masovanoho-udaru-po-pivdniu-odeshchyni-poshkodzheni) — Росія завдала масованого удару по півдню Одещині: пошкоджені котельня, дитячий санаторій і магазин
-  - [Informer.od.ua](https://informer.od.ua/news/sogodni-rf-masovano-atakuvala-pivden-odeshhyny) — Сьогодні РФ масовано атакувала південь Одещини
-  - [Інтент](https://intent.press/news/war/2026/na-odeshchini-okupanti-atakuvali-kotelniu-v-ditiachomu-sanatorii) — На Одещині окупанти атакували котельню в дитячому санаторії
-  - [МикВісті](https://nikvesti.com/news/defence/328172-rosiisku-ataky-odeshchyni-poshkodzheno-vantazhivku-poranenyi) — Через російську атаки на Одещині пошкоджено вантажівку, є поранений
-  - [Суспільне Новини](https://suspilne.media/odesa/1467812-ak-rosia-zminuvala-zasobi-atak-ta-cili-na-odesini-protagom-2026-roku) — Як Росія змінювала засоби атак та цілі на Одещині протягом 2026 року
-  - [Махала](https://mahala.com.ua/viyna/rosiyska-armiia-vdaryla-po-pivdniu-odeshchyny) — Російська армія вдарила по півдню Одещини
-
-### regional #5 · score 0.5521 · Війна та безпека, Бізнес
-✓ Протягом дня 20 грудня російські війська завдали майже 20 ударів FPV-дронами та артилерією по Нікопольському району Дніпропетровщини.
-  - чутлива тема (удар); незалежних джерел: 6
-✓ Внаслідок атак сталися пожежі, також є пошкодження цивільної інфраструктури.
-  - чутлива тема (атак); незалежних джерел: 6
-
-  - [Dnipro.media](https://dnipro.media/novyny-dnipro/majzhe-20-atak-na-nikopolshhynu-zrujnovani-zhytlovi-budynky-vynykly-pozhezhi) — Майже 20 атак на Нікопольщину: зруйновані житлові будинки, виникли пожежі
-  - [Суспільне Новини](https://suspilne.media/dnipro/1467913-majze-20-udariv-fpv-dronami-ta-artilerieu-vijska-rf-atakuvali-nikopolskij-rajon-dnipropetrovsini) — Майже 20 ударів FPV-дронами та артилерією: війська РФ атакували Нікопольський район Дніпропетровщини
-  - [Місто і річка](https://mistorichka.media/novyny/atakuvaly-nikopolskyi-raion-20-hrudnia) — Російські війська майже 20 разів атакували Нікопольщину: пошкоджено будинки та автомобілі
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255245.html) — Росіяни майже 20 разів атакували Нікопольщину, зруйновано житловий будинок
-  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197297-vijska-rf-uprodovz-dna-majze-dva-desatki-raziv-atakuvali-nikopolskij-rajon.html) — Війська РФ упродовж дня майже два десятки разів атакували Нікопольський район
-  - [LB.ua](https://lb.ua/society/2026/12/20/789854_rosiyani_mayzhe_20_raziv.html) — Росіяни майже 20 разів атакували Нікопольщину FPV-дронами та артилерію
-  - [Суспільне Новини](https://suspilne.media/dnipro/1467981-rf-atakuvala-nikopolsinu-sinelnikivsinu-ta-samar-aki-naslidki) — РФ атакувала Нікопольщину, Синельниківщину та Самар: які наслідки
-  - [Dnipro.media](https://dnipro.media/novyny-dnipro/vnochi-rosiyany-atakuvaly-try-rajony-na-dnipropetrovshhyni) — Вночі росіяни атакували три райони на Дніпропетровщині
-
-### regional #6 · score 0.5262 · Суспільство
-✓ У понеділок, 21 грудня, у Чернівецькій області буде хмарно з проясненням.
-✓ Також вночі та першій половині дня прогнозують туман та ожеледицю на дорогах.
-
-  - [А.С.С.](https://acc.cv.ua/news/chernivtsi/hmarno-ta-do-plyus-10-gradusiv-yakoyu-bude-pogoda-u-chernivcyah-ta-oblasti-20-grudnya-123812) — Хмарно та до плюс 10 градусів: якою буде погода у Чернівцях та області 20 грудня
-  - [Суспільне Новини](https://suspilne.media/chernivtsi/1467854-tuman-ta-ozeledica-akou-bude-pogoda-u-cernivcah-ta-oblasti-21-grudna) — Туман та ожеледиця: якою буде погода у Чернівцях та області 21 грудня
-  - [С4](https://c4.com.ua/novyny/yakoyu-bude-pogoda-na-bukovini-21-grudnya) — Якою буде погода на Буковині 21 грудня
-  - [Молодий буковинець](https://molbuk.ua/chernivtsi_news/368424-u-chernivciakh-mercedes-vrizavsia-v-elektrooporu-24-richnogo-pasazhyra-gospitalizuvaly.html) — У Чернівцях Mercedes врізався в електроопору, 24-річного пасажира госпіталізували
-
-### regional #7 · score 0.518 · Війна та безпека, Політика
-✓ У Солоницівській та Малоданилівській громадах на Харківщині запровадять програму «Державні маршрути підтримки».
-✓ Водночас не всі рейси будуть безкоштовними для жителів.
-
-  - [Суспільне Новини](https://suspilne.media/kharkiv/1467935-se-u-dvoh-gromadah-harkivsini-zaprovadat-bezkostovnij-proizd-v-ramkah-programi-derzavni-marsruti-pidtrimki) — Ще у двох громадах Харківщини запровадять безкоштовний проїзд в рамках програми «Державні маршрути підтримки»
-  - [Радіо «Накипіло»](https://radio.nakypilo.ua/zhyteliv-gromady-na-harkivshhyni-prosyat-obmezhyty-poyizdky-uranczi) — Жителів громади на Харківщині просять обмежити поїздки уранці
-  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/hromadu-na-kharkivshchyni-prosyat-pozbutysya-hvardiyskykh-toponimiv) — Громаду на Харківщині просять позбутися "гвардійських" топонімів
-  - [KHARKIV Today](https://2day.kh.ua/ua/kharkow/u-hromadi-na-kharkivshchyni-poproshchayutsya-iz-zahyblym-biytsem-0) — У громаді на Харківщині попрощаються із загиблим бійцем
-
-### regional #8 · score 0.5155 · Суспільство, Війна та безпека
-✓ У Черкасах 19 грудня маршрутний автобус наїхав на пішохода.
-✓ Чоловіка доставили у лікарню, але він помер.
-  - чутлива тема (помер); незалежних джерел: 3
-
-  - [18000](https://18000.com.ua/strichka-novin/u-cherkasax-marshrutka-zbila-pishoxoda-cholovik-pomer-u-likarni) — У Черкасах маршрутка збила пішохода: чоловік помер у лікарні
-  - [ЗMI.ck.ua](https://zmi.ck.ua/sotsium/u-tsentr-cherkas-vody-marshrutki-nasmert-zbiv-lyudinu.html) — У центрі Черкас водій маршрутки насмерть збив людину
-  - [Суспільне Новини](https://suspilne.media/cherkasy/1467840-u-cerkasah-unaslidok-dtp-za-ucasti-avtobusa-zaginuv-pisohid-policia-vidkrila-kriminalne-provadzenna) — У Черкасах унаслідок ДТП за участі автобуса загинув пішохід: поліція відкрила кримінальне провадження
 
 ### regional #9 · score 0.5628 · Війна та безпека, Міжнародне
 ✓ У Голосіївському районі Києва вранці 20 грудня уламки безпілотника впали на проїжджу частину.
@@ -415,7 +397,29 @@
   - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255235.html) — Двоє людей, у тому числі 15-річна дівчина, постраждали через атаки ворога на Київ – мер
   - [Суспільне Новини](https://suspilne.media/kyiv/1467887-uden-rosijski-droni-atakuvali-kiiv-bezpilotnikami-aki-naslidki) — Удень російські дрони атакували Київ безпілотниками: які наслідки
 
-### regional #10 · score 0.4326 · Війна та безпека, Міжнародне
+### regional #10 · score 0.555 · Війна та безпека, Міжнародне
+✓ Російські війська здійснили масовану атаку по півдню Одеської області, завдавши руйнувань.
+  - чутлива тема (атак); незалежних джерел: 13
+
+  - [Odesa.Online](https://odessa.online/rf-masovano-atakuvala-pivden-odeshhini-poshkodzheno-kotelnyu-dityachogo-sanatoriyu-ta-magazin) — РФ масовано атакувала південь Одещини: пошкоджено котельню дитячого санаторію та магазин
+  - [LB.ua](https://lb.ua/society/2026/12/20/789776_unaslidok_masovanoyi_ataki_rf.html) — Унаслідок масованої атаки РФ по півдню Одещини пошкоджені котельня дитячого санаторію та магазин
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255211.html) — На Одещині через удари ворога пошкоджено котельню на території дитячого санаторію та будівлю магазину
+  - [Махала](https://mahala.com.ua/viyna/rosiia-atakuvala-bilhorod-dnistrovskyy-rayon-poshkodzheno-dytiachyy-sanatoriy-ta-mahazyn) — Росія атакувала Білгород-Дністровський район: пошкоджено дитячий санаторій та магазин
+  - [Гривна](https://grivna.ua/news/na-odeshhyni-vnaslidok-masovanoyi-ataky-poshkodzheno-kotelnyu-dytyachogo-sanatoriyu) — На Одещині внаслідок масованої атаки пошкоджено котельню дитячого санаторію
+  - [Суспільне Новини](https://suspilne.media/odesa/1467838-na-odesini-vnaslidok-rosijskoi-ataki-poskodzeni-kotelna-ta-magazin) — На Одещині внаслідок російської атаки пошкоджені котельня та магазин
+  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197234-vijska-rf-atakuvali-odesinu-poskodzeni-ditacij-sanatorij-ta-magazin.html) — Війська РФ атакували Одещину - пошкоджені дитячий санаторій та магазин
+  - [МикВісті](https://nikvesti.com/news/defence/328176-vnaslidok-ataky-odeshchyni-zahorilysia-dytiachyi-sanatorii-mahazyn) — Внаслідок атаки на Одещині загорілися дитячий санаторій та магазин
+  - [Фарватер.Схід](https://farvatermedia.com/news/rosiiany-atakuvaly-pivden-odeshchyny-poshkodzheni-dytiachyi-sanatorii-i-mahazyn) — Росіяни атакували південь Одещини: пошкоджені дитячий санаторій і магазин
+  - [Радіо Свобода](https://radiosvoboda.org/a/news-odesa-ataka-rosiya-kiper/33924482.html) — Кіпер: Росія масовано атакувала південь Одещини, пошкоджені дитячий санаторій і магазин
+  - [Новинарня](https://novynarnia.com/2026/12/20/rosiia-zavdala-masovanoho-udaru-po-pivdniu-odeshchyni-poshkodzheni) — Росія завдала масованого удару по півдню Одещині: пошкоджені котельня, дитячий санаторій і магазин
+  - [Informer.od.ua](https://informer.od.ua/news/sogodni-rf-masovano-atakuvala-pivden-odeshhyny) — Сьогодні РФ масовано атакувала південь Одещини
+  - [Інтент](https://intent.press/news/war/2026/na-odeshchini-okupanti-atakuvali-kotelniu-v-ditiachomu-sanatorii) — На Одещині окупанти атакували котельню в дитячому санаторії
+  - [МикВісті](https://nikvesti.com/news/defence/328172-rosiisku-ataky-odeshchyni-poshkodzheno-vantazhivku-poranenyi) — Через російську атаки на Одещині пошкоджено вантажівку, є поранений
+  - [Суспільне Новини](https://suspilne.media/odesa/1467812-ak-rosia-zminuvala-zasobi-atak-ta-cili-na-odesini-protagom-2026-roku) — Як Росія змінювала засоби атак та цілі на Одещині протягом 2026 року
+  - [Махала](https://mahala.com.ua/viyna/rosiyska-armiia-vdaryla-po-pivdniu-odeshchyny) — Російська армія вдарила по півдню Одещини
+  - [Місто і річка](https://mistorichka.media/novyny/ataka-na-dniprovshchynu-20-hrudnia) — Російські війська атакували два райони Дніпровщини: пошкоджено будинки та вантажівку
+
+### regional #11 · score 0.4326 · Війна та безпека, Міжнародне
 ✓ З ранку 19 грудня до ранку 20 грудня російські війська здійснили 35 обстрілів по 14 населених пунктах Сумської області.
   - чутлива тема (обстріл); незалежних джерел: 3
 ✓ Найбільше обстрілів зафіксовано у Сумському та Шосткинському районах.
@@ -426,7 +430,7 @@
   - [Район.in.ua](https://rayon.in.ua/news/1124926-na-sumshhini-za-dobu-zafiksuvali-35-obstriliv-je-poraneni) — На Сумщині через обстріли постраждали троє цивільних
   - [Цукр](https://cukr.city/news/bisnes-u-sumakh-yakiy-postrazhdav-cherez-viynu-mozhe-otrymaty-compensaciu) — На Сумщині запрацювала програма компенсацій працівникам, чий бізнес постраждав через війну
 
-### regional #11 · score 0.3838 · Війна та безпека, Міжнародне
+### regional #12 · score 0.3838 · Війна та безпека, Міжнародне
 ✓ Уночі проти 20 грудня на Вінниччині внаслідок російської атаки пошкоджено кілька приватних домоволодінь, господарські споруди, гараж та автомобіль.
   - чутлива тема (атак); незалежних джерел: 3
 ✓ У 82-річної жінки медики діагностували гостру реакцію на стрес.
@@ -436,7 +440,7 @@
   - [20 хвилин. Вінниця](https://vn.20minut.ua/Podii/vorog-znovu-atakuvav-vinnichchinu--poshkodzheni-privatni-oseli-postraz-12015842.html) — Ворог знову атакував Вінниччину — пошкоджені приватні оселі, постраждала літня жінка
   - [ПІК](https://pik.net.ua/2026/12/20/na-vinnychchyni-cherez-rosijski-obstrily-vynykly-pozhezhi) — На Вінниччині через російські обстріли виникли пожежі
 
-### regional #12 · score 0.3779 · Війна та безпека, Міжнародне
+### regional #13 · score 0.3779 · Війна та безпека, Міжнародне
 ✓ На Миколаївщині внаслідок російських атак поранені двоє чоловіків.
   - чутлива тема (поранен, атак); незалежних джерел: 2
 ✓ Також пошкоджені два магазини, гараж та автомобіль.
@@ -445,37 +449,26 @@
   - [LB.ua](https://lb.ua/society/2026/12/20/789720_mikolayivschini_vnaslidok.html) — На Миколаївщині внаслідок російських атак поранені двоє чоловіків
   - [Укрінформ](https://ukrinform.ua/rubric-ato/4197150-na-mikolaivsini-armia-rf-minuloi-dobi-atakuvala-dvi-gromadi-dvoe-poranenih.html) — На Миколаївщині армія РФ минулої доби атакувала дві громади, двоє поранених
 
-### regional #13 · score 0.7531 · Війна та безпека, Політика
-✓ Сили оборони України провели багатоетапну спецоперацію та уразили залізничну частину Керченського мосту.
-✓ За даними військових, зафіксували понад 20 влучань, зокрема по арці, опорі та стику конструкцій.
+### regional #14 · score 0.5521 · Війна та безпека, Бізнес
+✓ Протягом дня 20 грудня російські війська завдали майже 20 ударів FPV-дронами та артилерією по Нікопольському району Дніпропетровщини.
+  - чутлива тема (удар); незалежних джерел: 6
+✓ Внаслідок атак сталися пожежі, також є пошкодження цивільної інфраструктури.
+  - чутлива тема (атак); незалежних джерел: 6
 
-  - [Укрінформ](https://ukrinform.ua/rubric-ato/4197242-sili-oboroni-urazili-zaliznicnu-castinu-kercenskogo-mostu-genstab.html) — Сили оборони уразили залізничну частину Керченського мосту - Генштаб
-  - [#ШОТАМ](https://shotam.info/bilshe-ne-prydatna-dlia-perevezen-syly-oborony-urazyly-zaliznychnu-chastynu-krymskoho-mostu) — Більше не придатна для перевезень: Сили оборони уразили залізничну частину Кримського мосту
-  - [Львівський портал](https://portal.lviv.ua/news/2026/12/20/krymskyj-mist-zaznav-ponad-20-vluchan-henshtab) — Кримський міст зазнав понад 20 влучань, – Генштаб
-  - [Українська правда](https://pravda.com.ua/news/2026/12/20/8068610) — Залізнична частина Кримського мосту непридатна для перевезень після нічної атаки – Генштаб
-  - [Новинарня](https://novynarnia.com/2026/12/20/zrobyly-ii-neprydatnoiu-dlia-perevezen-u-henshtabi-rozpovily) — Зробили її непридатною для перевезень: у Генштабі розповіли подробиці ураження залізничної частини Керченського мосту
-  - [Слово і Діло](https://slovoidilo.ua/2026/12/20/novyna/bezpeka/syly-oborony-rozpovily-pro-bahatoetapnu-speczoperacziyu-urazhennya-krymskoho-mosta) — Сили оборони розповіли про багатоетапну спецоперацію з ураження Кримського мосту
-  - [Східний Варіант](https://v-variant.com.ua/sili-oboroni-ukrayini-urazili-zaliznichnu-chastinu-mostu-chieriez-kierchiensku-protoku) — Сили оборони України уразили залізничну частину мосту через Керченську протоку: сполучення з тимчасово окупованим Кримом повністю зупинено
-  - [МОСТ](https://most.ks.ua/news/url/zaliznichna-chastina-kerchenskogo-mostu-stala-nepridatnoju-dlja-perevezen-pislja-udaru-sil-oboroni-genshtab) — Залізнична частина Керченського мосту стала непридатною для перевезень після удару Сил оборони – Генштаб
-  - [Радіо Свобода](https://radiosvoboda.org/a/news-krym-mist-henshtab-zsu/33924493.html) — Сили оборони уразили залізничну частину мосту через Керченську протоку – Генштаб
-  - [Об'єктив Новини](https://objectiv.tv/uk/objectively/2026/12/20/zaliznichna-chastina-krimskogo-mostu-nepridatna-dlya-perevezen-genshtab-zsu) — Залізнична частина Кримського мосту непридатна для перевезень – Генштаб ЗСУ
-  - [Бабель](https://babel.ua/news/132645-sili-oboroni-pidtverdili-masovanu-ataku-na-krimskiy-mist-yogo-zaliznichna-chastina-nepridatna-dlya-perevezen) — Сили оборони підтвердили масовану атаку на Кримський міст. Його залізнична частина тепер непридатна для перевезень
-  - [Громадське радіо](https://hromadske.radio/news/2026/12/20/henshtab-syly-oborony-urazyly-zaliznychnu-chastynu-mostu-cherez-kerchensku-protoku-i-zrobyly-ii-neprydatnoiu-dlia-perevezen) — Генштаб: Сили оборони уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень
-  - [Суспільне Новини](https://suspilne.media/crimea/1467865-sili-oboroni-ukraini-urazili-zaliznicnu-castinu-mostu-cerez-kercensku-protoku-ruh-cerez-nogo-zupineno) — Сили оборони України уразили залізничну частину мосту через Керченську протоку, рух через нього зупинено
-  - [Накипіло](https://nakypilo.ua/novyny/syly-oborony-urazyly-zaliznychnyi-mist-u-krymu) — Потяги не проїдуть: Сили оборони уразили міст в Криму
-  - [Крим.Реалії](https://ua.krymr.com/a/krym-news-mist-jd-chastina/33924515.html) — Генштаб ЗСУ: залізнична частина мосту через Керченську протоку стала непридатною для перевезень
-  - [Вгору](https://vgoru.org/novini/zsu-zavdali-udariv-po-zaliznicnii-castini-krimskogo-mosta) — ЗСУ завдали ударів по залізничній частині Кримського моста
-  - [Новини Донбасу](https://novosti.dn.ua/news/413344-zafiksovano-20-vluchan-po-kerchenskomu-mostu-genshtab) — По Керченському мосту зафіксовано 20 влучань — Генштаб
-  - [Репортер](https://report.if.ua/viyna/syly-oborony-ukrayiny-urazyly-zaliznychnu-chastynu-kerchenskogo-mostu) — Сили оборони України уразили залізничну частину Керченського мосту
-  - [Фарватер.Схід](https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-zaliznychnu-chastynu-kerchenskoho-mostu-rukh-do-krymu-zupynyly) — Сили оборони України уразили залізничну частину Керченського мосту: рух до Криму зупинили
-  - [Громадське радіо](https://hromadske.radio/news/2026/12/20/na-kerchenskomu-mostu-vnochi-lunaly-vybukhy-shcho-vidomo) — На Керченському мосту вночі лунали вибухи: що відомо
-  - [Букви](https://bukvy.org/v-okupovanom-krymu-zayavyly-pro-ataku-na-kerchenskym-mist-200-dronamy-ta-raketamy) — В окупованом Криму заявили про атаку на Керченським міст 200 дронами та ракетами
-  - [Фарватер.Схід](https://farvatermedia.com/news/okupanty-zaiavliaiut-pro-ataku-ponad-200-droniv-i-raket-na-krymskyi-mist) — Окупанти заявляють про атаку понад 200 дронів і ракет на Кримський міст
-  - [ZN.UA](https://zn.ua/ukr/war/ponad-200-droniv-ta-raket-atakuvali-krimskij-mist-shcho-vidomo.html) — Понад 200 дронів та ракет атакували Кримський міст: що відомо
-  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255198.html) — Після удару ЗСУ окупаційна влада зупинила залізничний рух Керченським мостом
-  - [Район.in.ua](https://rayon.in.ua/news/1124931-ponad-200-droniv-i-raket-okupanti-zaiavili-pro-novu-ataku-na-kercenskii-mist) — На Керченському мосту зупинили рух через атаку
+  - [Dnipro.media](https://dnipro.media/novyny-dnipro/majzhe-20-atak-na-nikopolshhynu-zrujnovani-zhytlovi-budynky-vynykly-pozhezhi) — Майже 20 атак на Нікопольщину: зруйновані житлові будинки, виникли пожежі
+  - [Суспільне Новини](https://suspilne.media/dnipro/1467913-majze-20-udariv-fpv-dronami-ta-artilerieu-vijska-rf-atakuvali-nikopolskij-rajon-dnipropetrovsini) — Майже 20 ударів FPV-дронами та артилерією: війська РФ атакували Нікопольський район Дніпропетровщини
+  - [Місто і річка](https://mistorichka.media/novyny/atakuvaly-nikopolskyi-raion-20-hrudnia) — Російські війська майже 20 разів атакували Нікопольщину: пошкоджено будинки та автомобілі
+  - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1255245.html) — Росіяни майже 20 разів атакували Нікопольщину, зруйновано житловий будинок
+  - [Укрінформ](https://ukrinform.ua/rubric-regions/4197297-vijska-rf-uprodovz-dna-majze-dva-desatki-raziv-atakuvali-nikopolskij-rajon.html) — Війська РФ упродовж дня майже два десятки разів атакували Нікопольський район
+  - [LB.ua](https://lb.ua/society/2026/12/20/789854_rosiyani_mayzhe_20_raziv.html) — Росіяни майже 20 разів атакували Нікопольщину FPV-дронами та артилерію
+  - [Суспільне Новини](https://suspilne.media/dnipro/1467981-rf-atakuvala-nikopolsinu-sinelnikivsinu-ta-samar-aki-naslidki) — РФ атакувала Нікопольщину, Синельниківщину та Самар: які наслідки
+  - [Dnipro.media](https://dnipro.media/novyny-dnipro/vnochi-rosiyany-atakuvaly-try-rajony-na-dnipropetrovshhyni) — Вночі росіяни атакували три райони на Дніпропетровщині
+  - [Прихист](https://prikhist.com/2026/12/20/na-dnipropetrovshchyni-vnaslidok-rosijskykh-atak-poranenyj-69-richnyj-cholovik-poshkodzheni-budynky-ta-infrastruktura) — На Дніпропетровщині внаслідок російських атак поранений 69-річний чоловік, пошкоджені будинки та інфраструктура
+  - [Бабель](https://babel.ua/news/132655-ciyeji-nochi-rosiyani-atakuvali-ukrajinu-126-dronami-pid-udarom-buli-zaporizhzhya-dnipropetrovshchina-ta-poltavshchina) — Цієї ночі росіяни атакували Україну 126 дронами. Під ударом були Запоріжжя, Дніпропетровщина і Полтавщина
+  - [LB.ua](https://lb.ua/society/2026/12/21/789876_vnochi_rf_atakuvala_tri_rayoni.html) — Вночі РФ атакувала три райони Дніпропетровщини дронами різних типів
+  - [Місто і річка](https://mistorichka.media/novyny/pab-haze-dnipro-zakryly) — У Дніпрі тимчасово закрили паб Haze після російської атаки
 
-### regional #14 · score 0.4848 · Війна та безпека, Міжнародне
+### regional #15 · score 0.4848 · Війна та безпека, Міжнародне
 ✓ Уночі 20 грудня над Чернівецьким районом сили протиповітряної оборони знищили один російський безпілотник.
 
   - [Суспільне Новини](https://suspilne.media/chernivtsi/1467781-odin-rosijskij-bezpilotnik-nad-bukovinou-zneskodili-sili-oboroni-so-vidomo) — Один російський безпілотник над Буковиною знищили Сили оборони: що відомо
@@ -483,7 +476,7 @@
   - [Шпальта](https://shpalta.media/2026/12/20/nad-bukovinoyu-vnochi-znishhili-rosijskij-bezpilotnik) — Над Буковиною вночі знищили російський безпілотник
   - [С4](https://c4.com.ua/novyny/u-seli-na-bukovini-pozhezha-znishhila-perekrittya-ta-pokrivlyu-zhitlovogo-budinku) — У селі на Буковині пожежа знищила перекриття та покрівлю житлового будинку
 
-### regional #15 · score 0.738 · Війна та безпека, Політика
+### regional #16 · score 0.738 · Війна та безпека, Політика
 ✓ Сьогодні, 20 грудня, під ворожою атакою опинилися житлові будинки, залізнична інфраструктура в Нікополі, об’єкти мобільного зв’язку на Рівненщині та енергетика.
   - чутлива тема (атак); незалежних джерел: 4
 
@@ -495,7 +488,7 @@
   - [NV](https://nv.ua/ukr/ukraine/politics/vidstavka-zaluzhnogo-reyterovich-ociniv-prichini-i-shansi-na-prezidenstvo-50669694.html) — «Рішення було політичним». Чому Залужний йде у відставку — розмова з Рейтеровичем про причини та конспірологічні теорії
   - [Суспільне Новини](https://suspilne.media/1467975-senat-ssa-provaliv-oboronnij-zakonoproekt-iz-kostami-dla-ukraini-zelenskij-ocikue-10-mlrd-evro-vid-es-novini-ranku) — Сенат США провалив оборонний законопроєкт із коштами для України, Зеленський очікує 10 млрд євро від ЄС: новини ранку
 
-### regional #16 · score 0.3817 · Війна та безпека
+### regional #17 · score 0.3817 · Війна та безпека
 ⚠ На Полтавщині через атаку РФ пошкоджені будинки та авто.
   - чутлива тема (атак); незалежних джерел: 1
 
@@ -504,7 +497,7 @@
   - [Кременчуцький Телеграф](https://telegraf.in.ua/topnews/na-poltavshhyni-vpav-rosijskyj-dron-poshkodzheno-chotyry-budynky.html) — На Полтавщині впав російський дрон: пошкоджено чотири будинки
   - [Полтавська думка](https://dumka.poltava.ua/na-poltavshchyni-bahatokvartyrni-budynky-zmozhut-otrymaty-do-300-tysiach-hryven-na-avtonomne-zhyvlennia-2) — На Полтавщині багатоквартирні будинки зможуть отримати до 300 тисяч гривень на автономне живлення
 
-### regional #17 · score 0.3833 · Війна та безпека
+### regional #18 · score 0.3833 · Війна та безпека
 ✓ У Черкасах закрили 317 вікон, пошкоджених у будинках унаслідок атаки 19 грудня.
   - чутлива тема (атак); незалежних джерел: 3
 ✓ Також комунальники вивезли майже 60 тонн уламків і будівельного сміття.
@@ -515,9 +508,9 @@
   - [ЗMI.ck.ua](https://zmi.ck.ua/sotsium/na-cherkaschin-zneshkodili-18-bpla.html) — На Черкащині знешкодили 18 БпЛА
   - [18000](https://18000.com.ua/strichka-novin/na-cherkashhini-zneshkodili-18-rosijskix-droniv-ulamki-poshkodili-budinki-ta-lisnictvo) — На Черкащині знешкодили 18 російських дронів: уламки пошкодили будинки та лісництво
   - [Суспільне Новини](https://suspilne.media/cherkasy/1467846-na-cerkasini-poskodzena-linia-elektroperedaci-vnaslidok-ataki-rf) — На Черкащині пошкоджена лінія електропередачі внаслідок атаки РФ
-  - [18000](https://18000.com.ua/strichka-novin/nad-cherkashhinoyu-zneshkodili-raketu-na-bpla-taburec) — Над Черкащиною знешкодили ракету на БпЛА, ‑Табурець
+  - [18000](https://18000.com.ua/strichka-novin/nad-cherkashhinoyu-zneshkodili-raketu-na-bpla-taburec) — Над Черкащиною знешкодили ракету та БпЛА, ‑Табурець
 
-### regional #18 · score 0.1314 · Суспільство
+### regional #19 · score 0.1314 · Суспільство
 ⚠ Шість штурмів влаштував противник на Лиманській ділянці ф.
   - чутлива тема (штурм); незалежних джерел: 1
 
@@ -546,15 +539,16 @@
   - [Волинь Оnline](https://volynonline.com/blyzko-semy-tysyach-ditej-luczkoyi-gromady-otrymaly-rizdvyani-podarunky) — Близько семи тисяч дітей Луцької громади отримали різдвяні подарунки
 
 ✓ Далі — новини регіону: Хмельниччина.
-### local:khmelnytskyi #1 · score 0.5072 · Економіка, Суспільство
+### local:khmelnytskyi #1 · score 0.5826 · Економіка, Суспільство
 ✓ Завтра, 21 грудня, на Хмельниччині буде діяти графік погодинних відключень світла.
 ✓ Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності.
 
   - [Суспільне Новини](https://suspilne.media/khmelnytskiy/1456138-grafik-pogodinnih-vidklucen-svitla-na-hmelniccini-21-grudna-2026-roku) — Графік погодинних відключень світла на Хмельниччині 21 грудня 2026 року
   - [Є](https://ye.ua/syspilstvo/81522_Grafik_vidklyichen_elektroenergiyi_u_Hmelnickiy_oblasti_na_21_grudnya.html) — Графік відключень електроенергії у Хмельницькій області на 21 грудня
+  - [ZAXID.NET](https://zaxid.net/grafik_pogodinnih_vidklyuchen_svitla_u_hmelnitskiy_oblasti_2024_n1586025) — Графік погодинних відключень електроенергії у Хмельницькій області
   - [Східний Варіант](https://v-variant.com.ua/v-khmielnitskomu-21-ghrudnia-pratsiuvatimie-piensiinii-fond-lughanshchini) — В Хмельницькому 21 грудня працюватиме пенсійний фонд Луганщини
-  - [ОстроВ](https://ostro.org/news/pereselentsiv-z-luganskoyi-oblasti-u-lvovi-prokonsultuye-kerivnytstvo-pensijnogo-fondu-i576393) — Переселенців з Луганської області у Львові й Хмельницькому проконсультують фахівці Пенсійного фонду
   - [Суспільне Новини](https://suspilne.media/khmelnytskiy/1467823-do-8-gradusiv-akou-bude-pogoda-u-hmelnickomu-ta-oblasti-21-grudna) — До +8 градусів: якою буде погода у Хмельницькому та області 21 грудня
+  - [ОстроВ](https://ostro.org/news/pereselentsiv-z-luganskoyi-oblasti-u-lvovi-prokonsultuye-kerivnytstvo-pensijnogo-fondu-i576393) — Переселенців з Луганської області у Львові й Хмельницькому проконсультують фахівці Пенсійного фонду
 
 ### local:khmelnytskyi #2 · score 0.2628 · Економіка
 ✓ Ціни на Хмельниччині: подорожчали овочі та молоко.
@@ -568,9 +562,11 @@
   - [Є](https://ye.ua/syspilstvo/81518_Na_Hmelnichchini_gromadi_povernuli_mayzhe_2_gektari_zapovidnoyi_zemli.html) — На Хмельниччині громаді повернули майже 2 гектари заповідної землі
 
 ✓ Закарпаття: головне за добу.
-### local:zakarpattia #1 · score 0.4889 · Економіка, Бізнес
+### local:zakarpattia #1 · score 0.5792 · Економіка, Бізнес
 ✓ На Закарпатті 21 грудня діятимуть графіки погодинних відключень електроенергії.
 
+  - [ZAXID.NET](https://zaxid.net/koli_viklyuchatimut_svitlo_na_zakarpatti_grafiki_pogodinnogo_vidklyuchennya_n1586041) — Графік погодинного відключення електроенергії на Закарпатті
+  - [PMG.ua](https://pmg.ua/life/145114-hrafik-vidkliuchen-na-21-hrudnia-iakoiu-sytuatsiyeiu-zi-svitlom-rozpochnetsia-tyzhden) — Графік відключень на 21 грудня: яка ситуація зі світлом у понеділок
   - [Суспільне Новини](https://suspilne.media/uzhhorod/1467883-na-zakarpatti-21-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii) — На Закарпатті 21 грудня застосують графіки погодинних відключень електроенергії
   - [Varosh](https://varosh.com.ua/noviny/hrafiky-vidkliuchen-elektroenerhiyi-na-zakarpatti-21-hrudnia) — Графіки відключень електроенергії на Закарпатті 21 грудня
   - [Суспільне Новини](https://suspilne.media/uzhhorod/1467876-na-zakarpatti-poprosautsa-iz-zagiblim-zahisnikom-oleksiem-ermakovim) — На Закарпатті попрощаються із загиблим захисником Олексієм Єрмаковим
