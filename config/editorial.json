@@ -561,7 +561,7 @@
     }
   },
   "daily": {
-    "_comment": "Daily spoken edition (owner, 2026-11-12): automatic, retold by Claude with every claim checked against the sources, voiced by ElevenLabs within the monthly plan (Starter: 30K credits). See brief/spoken.py.",
+    "_comment": "Daily spoken edition (owner, 2026-11-12): automatic, retold by Claude with every claim checked against the sources, voiced by ElevenLabs within the monthly plan (Pro via the ElevenLabs Impact Program, ProMedia workspace, from 2026-12-21: 600K credits; was Starter: 30K). See brief/spoken.py.",
     "blocks": [
       "national",
       "regional"
@@ -574,7 +574,7 @@
     "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
     "service_voice_name": "Yaroslava",
     "service_tempo": 1.08,
-    "monthly_credits": 30000,
+    "monthly_credits": 600000,
     "_edition_weekdays_comment": "Owner, 03.12.2026: editions Monday to Friday only (0 = Monday); the month's credits are shared among these days. The schedule in .github/workflows/daily-edition.yml must match.",
     "edition_weekdays": [0, 1, 2, 3, 4],
     "credits_per_char": 1.0,
