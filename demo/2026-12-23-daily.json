@@ -1,0 +1,1152 @@
+{
+  "date": "2026-12-23",
+  "variant": "daily",
+  "audio": "demo/2026-12-23-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 285.46,
+  "asr_mean_cer": 0.031,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 10. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "34b08f90dceb2ca307c3aaa4fdc3eb9bc57a21066deb6993eebe7741b02a6787",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-23-daily/intro.mp3",
+      "duration_sec": 12.0,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок середи двадцять третього грудня: наслідки російських ударів по Києву та інших містах, розмова Зеленського з Трампом та звільнення голови Нацбанку."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Атака на Київ",
+      "audio": "demo/2026-12-23-daily/story-1.mp3",
+      "duration_sec": 21.34,
+      "topics": [
+        "Війна та безпека",
+        "Бізнес"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "2 людини загинули в Києві внаслідок масованої російської ракетної атаки ввечері 22 грудня.",
+        "За даними ДСНС, ще 18 людей постраждали.",
+        "Наслідки атаки зафіксували в 5 районах столиці.",
+        "У Святошинському районі зруйновано частину п'ятиповерхового будинку, а в Оболонському районі зруйновані приватні житлові будинки."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1468706-iz-poskodzenoi-9-poverhivki-vratuvali-kilkoh-ludej-rosiani-atakuvali-kiiv"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256546.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/22/u-kyievi-cherez-ataku-rosii-poshkodzheno-dvi-bahatopoverkhivky"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/22/u-kyyevi-vnaslidok-ataky-rf-poshkodzheni-dvi-bagatopoverhivky-ye-postrazhdali"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256572.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197982-u-kievi-vnaslidok-rosijskoi-ataki-poskodzena-devatipoverhivka.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/276393-rosiiany-uvecheri-atakuvaly-kyyiv-poshkodzeni-bahatopoverkhivky-troye-liudey-postrazdaly"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068962"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/u-kyievi-cherez-dronovu-ataku-poshkodzheno-dvi-bahatopoverkhivky"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256622.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256627.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256630.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/raketna-ataka-rosiji-na-kijiv-zagibliy-i-poraneni-ruynuvannya-v-p-yati-rayonah-50670316.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/23/novyna/suspilstvo/kyyevi-vnaslidok-masovanoyi-raketnoyi-ataky-zahynula-lyudyna-10-postrazhdalyx"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyiv-ataka/33926228.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/23/masovana-ataka-na-kyyiv-odna-lyudyna-zagynula-14-postrazhdaly"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468938-cerez-ataku-rf-u-kievi-postrazdala-infrastruktura-bezoplatnij-proizd-u-kievi-kompensuut-z-budzetu-novini-ranku"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198070-raketna-ataka-na-kiiv-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-18.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyiv-balistyka-zlit-tu-22/33925980.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256647.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/u-kijevi-cherez-ataku-rf-dvoje-ljudej-zahinuli-18-postrazhdali-dsns-pokazala-foto-naslidkiv.html"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удари по Запоріжжю",
+      "audio": "demo/2026-12-23-daily/story-2.mp3",
+      "duration_sec": 32.93,
+      "topics": [
+        "Війна та безпека",
+        "Суспільство"
+      ],
+      "regions": [
+        "zaporizhzhia",
+        "dnipropetrovsk",
+        "kirovohrad",
+        "mykolaiv",
+        "sumy"
+      ],
+      "text": [
+        "6 людей загинули в Запоріжжі внаслідок російської атаки ввечері 22 грудня, яка тривала майже 3 години.",
+        "Ще 9 людей поранені, серед них дитина.",
+        "Пошкоджені житлові будинки, магазин і будівля Червоного Хреста.",
+        "Майже 60 тисяч абонентів у Запоріжжі та Запорізькому районі залишалися без світла, для більшості з них електропостачання відновили, повідомив начальник обласної військової адміністрації Михайло Семікін."
+      ],
+      "sources": [
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/22/mykolayivshhynu-dnipropetrovshhynu-ta-zaporizhzhya"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vijska-rf-atakuvaly-czentr-zaporizhzhya-poraneno-dvoh-cholovikiv"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/rosiyany-atakuvaly-dva-rajony-zaporizhzhya-odna-lyudyna-zagynula-poraneni-zhinka-ta-dytyna"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256372.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197934-u-zaporizzi-vnaslidok-udariv-rf-zaginula-ludina-i-dvoe-poraneni.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rosiiany-vdaryly-po-dvokh-rayonakh-zaporizhzhia"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197969-rosiani-zavdali-udaru-bila-magazinu-u-zaporizzi-e-postrazdali.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256462.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/rosiyany-vdaryly-poblyzu-supermarketa-v-zaporizhzhi-ye-zagybli-ta-poranenni"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-protyagom-dnya-atakuye-zaporizhzhya-ye-zagyblyj-ta-poraneni"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1468843-naslidki-rosijskogo-udaru-po-torgovelnomu-magazinu-u-zaporizzi-22-grudna-fotoreportaz"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/bezpeka/vijska-rf-zavdaly-udaru-po-trox-rajonax-zaporizhzhya-ye-zhertvy-poraneni"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068927"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198020-dva-udari-po-odnomu-rajonu-u-zaporizzi-troe-ludej-zaginuli-se-troe-postrazdali.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256601.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198032-u-zaporizzi-rosijskij-dron-vluciv-u-kvartiru-zaginula-zinka.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/obstril-zaporizhzhya-22-grudnya-zaginuli-troye-lyudey-poraneni-zhinka-ta-ditina-50670268.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1125617-rosiiska-ataka-na-zaporizzia-sestero-liudei-zaginuli-deviatero-travmovani"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198037-ataka-rf-na-zaporizza-sestero-ludej-zaginuli-devatero-poranenih.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/suspilstvo/zaporizhzhi-zrosla-kilkist-zhertv-postrazhdalyx-vnaslidok-vechirnoyi-ataky"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256643.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/obstrili-zaporizhzhya-ta-rayonu-60-tisyach-bez-svitla-6-zagiblih-masshtabni-ruynuvannya-50670313.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/rosijani-atakuvali-zaporizhzhja-kabami-majzhe-60-tisjach-abonentiv-bez-svitla.html"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Росіяни атакували Слов’янськ авіабомбами: загинув комунальник",
+      "audio": "demo/2026-12-23-daily/story-3.mp3",
+      "duration_sec": 10.84,
+      "topics": [
+        "Війна та безпека",
+        "Бізнес"
+      ],
+      "regions": [
+        "donetsk"
+      ],
+      "text": [
+        "На Донеччині російські окупанти атакували Слов’янськ авіабомбами ФАБ-250 та ФАБ-500, у результаті загинув комунальник, також є поранені цивільні мешканці."
+      ],
+      "sources": [
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/u-slovianskii-ghromadi-rashisti-vbili-3-i-poranili-2-pratsivnikiv-vodi-donbasu"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/rosiiani-vbili-tryox-pracivnikiv-vodi-donbasu-u-slovianskii-gromadi-shhe-dvox-tiazko-poranili"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1468713-vnaslidok-obstriliv-slovanskoi-gromadi-22-grudna-e-zagiblij-ta-poraneni-so-vidomo-po-naslidki-atak"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197921-rosiani-atakuvali-slovansk-aviabombami-zaginuv-komunalnik-poraneni-civilni.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790254_rosiyani_atakuvali_slovyansk.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/slov-yansk-22-grudnya-pid-bezperervnym-obstrilom-zagynuv-komunalnyk-pereboyi-zi-svitlom-vodoyu-ta-i576592"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rosiiany-atakuvaly-slov-iansk-aviabombamy-zahynuv-komunalnyk"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413653-vijska-rf-vdaryly-po-slovyansku-zagynuv-komunalnyk-poraneni-praczivnyky-krytychnoyi-infrastruktury"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/obstrily-slovianska-22-hrudnia"
+        }
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-23-daily/story-4.mp3",
+      "duration_sec": 47.23,
+      "topics": [
+        "Війна та безпека",
+        "Суспільство",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kharkiv",
+        "dnipropetrovsk"
+      ],
+      "text": [
+        "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 8 людей, ще щонайменше 21 людину поранено.",
+        "Найбільше постраждалих на Запоріжжі та Харківщині.",
+        "Росія 22 грудня вдарила ракетами по підстанції «Укренерго» в Харкові.",
+        "Російські військові регулярно з різних видів озброєння – ударними БпЛА, ракетами, КАБами, РСЗВ – атакують українські міста і цивільну інфраструктуру в усіх регіонах України.",
+        "На Дніпропетровщині протягом дня російські війська атакували 4 райони, загинули 3 людей, ще 3 поранені, повідомив начальник обласної військової адміністрації Олександр Ганжа."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/rosiyani-atakuvali-pidstancziyu-ukrenergo-u-harkovi-postrazhdav-praczivnik"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1468686-rosia-atakuvala-raketami-pidstanciu-ukrenergo-u-harkovi-podrobici"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/22/kilka-rajoniv-harkova-znestrumleni-rf-atakuvala-pidstantsiyu-ukrenergo"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790232_rosiyani_raketami_atakuvali.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ukrenerho-pidstantsiya-udar-rf-postrazhdalyy-kharkiv/33925764.html"
+        },
+        {
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/pislya-toho-yak-rosiyski-rakety-zruynuvaly-pidstantsiyu-u-kharkovi-u-misti-pochalys"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/bezpeka/rosiya-atakuvala-pidstancziyu-ukrenerho-xarkovi-chastyna-mista-svitla"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313803-rosiya-zavdala-raketnogo-udaru-po-pidstanciyi-ukrenergo-v-harkovi"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rosiia-atakuvala-raketamy-pidstantsiiu-ukrenerho-u-kharkovi"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rosiiany-atakuvaly-pidstantsiiu-ukrenerho-u-kharkovi-dekilka-raioniv-mista-zalyshylys-bez-svitla"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/armiia-rf-atakuvala-pidstantsiiu-u-kharkovi-ie-poranenyy-kilka-rayoniv-bez-svitla"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/rosiya-atakuvala-harkiv-raketami-poshkodzheno-pidstanciyu-kilka-rajoniv-mista-znestrumleno"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/22/udari-po-energetitsi-harkova-j-ukrayinska-balistika-v-diyi-pidsumki-22-grudnya"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790156_rosiyani_zavdali_chislennih.html"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/22/yak-23-grudnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197975-vijska-rf-atakuvali-gromadu-pid-harkovom-dvoe-ludej-poraneni.html"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/vorozhij-udar-po-mistu-izyum-sho-vidomo-pro-ce"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/v-iziumi-vnaslidok-aviaudariv-zahynula-liudyna"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1125612-rosiiska-aviaciia-vdarila-po-iziumu-na-xarkivshhini-zaginula-liudina"
+        },
+        {
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/cherez-problemy-z-enerhetykoyu-u-kharkovi-pohano-khodyt-transport"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/u-kharkovi-tramvai-ta-troleibusy-kursuiut-z-obmezhenniamy"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1468753-cerez-pereboi-zi-svitlom-u-harkovi-zminili-ruh-tramvaiv-i-trolejbusiv"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/okupanty-vdaryly-po-tsentru-chuhuieva-sered-postrazhdalykh-dity"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256386.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197955-udari-rf-po-cuguevu-kilkist-postrazdalih-zrosla-do-11-sered-nih-troe-ditej.html"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/poraneni-diti-palayuchi-stini-j-shrami-na-serci-mista-yak-chuguyiv-perezhiv-dennu-ataku-rf"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-chuhujiv-udar-rf-11-postrazhdalyh-prokuratura/33925921.html"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/rf-atakuvala-harkivshhynu-sered-postrazhdalyh-dity"
+        },
+        {
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/rosiyany-vdaryly-po-bahatopoverkhivtsi-u-chuhuyevi-ye-postrazhdali"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/22/vnaslidok-rosijskoyi-ataky-po-chuguyevu-postrazhdaly-shestero-lyudej-foto"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/rosiyany-atakuvaly-nyzku-gromad-dnipropetrovshhyny-zagynula-odna-lyudyna"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256644.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1468946-armia-rf-atakuvala-dva-rajoni-dnipropetrovsini-e-zertvi"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/23/masovana-ataka-na-kyyiv-odna-lyudyna-zagynula-14-postrazhdaly"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/suspilstvo/zaporizhzhi-zrosla-kilkist-zhertv-postrazhdalyx-vnaslidok-vechirnoyi-ataky"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rf-atakuvala-4-rayony-dnipropetrovshchyny-artyleriieiu-udarnymy-bpla-ta-30-fpv-dronamy"
+        }
+      ],
+      "digest": {
+        "killed": 8,
+        "injured": 21,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Харківщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Район.in.ua",
+            "url": "https://rayon.in.ua/news/1125612-rosiiska-aviaciia-vdarila-po-iziumu-na-xarkivshhini-zaginula-liudina"
+          },
+          {
+            "place": "на Харківщині",
+            "kind": "поранені",
+            "n": 11,
+            "source": "Інтерфакс-Україна",
+            "url": "https://interfax.com.ua/news/general/1256386.html"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Dnipro.media",
+            "url": "https://dnipro.media/novyny-dnipro/rosiyany-atakuvaly-nyzku-gromad-dnipropetrovshhyny-zagynula-odna-lyudyna"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Dnipro.media",
+            "url": "https://dnipro.media/novyny-dnipro/rosiyany-atakuvaly-nyzku-gromad-dnipropetrovshhyny-zagynula-odna-lyudyna"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 6,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/12/22/novyna/suspilstvo/zaporizhzhi-zrosla-kilkist-zhertv-postrazhdalyx-vnaslidok-vechirnoyi-ataky"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 9,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/12/22/novyna/suspilstvo/zaporizhzhi-zrosla-kilkist-zhertv-postrazhdalyx-vnaslidok-vechirnoyi-ataky"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Міст у Кременчуці",
+      "audio": "demo/2026-12-23-daily/story-5.mp3",
+      "duration_sec": 16.89,
+      "topics": [
+        "Війна та безпека",
+        "Бізнес"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "kirovohrad",
+        "poltava"
+      ],
+      "text": [
+        "Російські війська 22 грудня вдарили по Крюківському мосту через Дніпро в Кременчуці.",
+        "За словами міського голови Віталія Малецького, загиблих і поранених немає.",
+        "Рух мостом перекривали, і люди годинами чекали на переправу.",
+        "Згодом проїзд мостом відновили."
+      ],
+      "sources": [
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/u-kremenchutsi-perekryly-rukh-mostom-cherez-dnipro"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/22/rosiyany-atakuvaly-mist-cherez-dnipro-u-kremenchuczi"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790224_rosiyani_atakuvali_mist_cherez.html"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/rosiiany-vdaryly-po-mostu-u-kremenchutsi"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068905"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kremenchuk-udary-rf-mist-perekryttya/33925762.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/suspilstvo/vijska-rf-vdaryly-po-mostu-cherez-dnipro-kremenchuczi-rux-tymchasovo-zupynyly"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rosiiany-atakuvaly-kriukivskyy-mist-u-kremenchutsi-rukh-cherez-dnipro-tymchasovo-zupyneno"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kropyvnytskiy/1468763-rosijska-armia-atakuvala-mist-cerez-dnipro-u-kremencuci-ak-zminitsa-ruh-dla-vodiiv-z-kirovogradsini"
+        },
+        {
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/kremenchug/u-kremenchuczi-vidnovyly-ruh-mostom-cherez-dnipro.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313800-rosiyani-vdarili-po-mostu-cherez-dnipro-v-kremenchuci-ruh-perekrito"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/poltava/1468870-hotili-jti-cerez-mist-cerez-obstril-krukivskogo-mostu-ziteli-kremencuka-cekali-na-perepravu-kilka-godin"
+        }
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Міст «Сиваш»",
+      "audio": "demo/2026-12-23-daily/story-6.mp3",
+      "duration_sec": 26.32,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kherson",
+        "crimea",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "Сили оборони в ніч на 22 грудня уразили залізничний міст «Сиваш» на окупованій Херсонщині, повідомив Генштаб.",
+        "За даними Генштабу, міст з'єднує Херсонщину з Кримом, і ним Росія постачає своє південне угруповання.",
+        "У ГУР повідомили, що 21 грудня завдали ударів по автомобільному мосту між Генічеськом та Арабатською Стрілкою."
+      ],
+      "sources": [
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4197938-sili-oboroni-urazili-mist-sivas-akij-vikoristovuvala-rosijska-armia.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/22/syly-oborony-urazyly-26"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/sili-oboroni-urazili-zaliznichnij-mist-na-okupovanij-hersonschini-genshtab"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1125503-sili-oboroni-ukrayini-urazili-mist-sivas-remontnii-pidrozdil-i-vuzol-zviazku-rosiian"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/zsu-zavdali-udaru-po-zaliznicnomu-mostu-sivas-na-xersonshhini"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790260_genshtab_sili_oboroni_urazili.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-urazhennya-mist-syvash-khersonshchyna/33925841.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/22/syly-oborony-urazyly-zaliznychnyj-mist-syvash-remontnyj-pidrozdil-i-vuzol-zv-yazku-okupantiv-na-tot"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/syly-oborony-urazyly-zaliznychnyj-mist-syvash-remontnyj-pidrozdil-i-vuzol-zv-yazku-vijsk-rf-i576595"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413670-na-okupovanyh-terytoriyah-hersonshhyny-ta-zaporizhzhya-urazheno-chotyry-czili-voroga"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1468792-sili-oboroni-vdarili-po-zaliznicnomu-mostu-sivas-i-skupcennu-vijskovih-rf-na-tot-hersonsini"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/syly-oborony-urazyly-zaliznychnyy-mist-syvash-na-okupovaniy-khersonshchyni"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/z-iednuie-khersonshchynu-z-krymom-syly-oborony-urazyly-mist-potribnyy-rosiianam-dlia-lohistyky-viysk-na-pivdni"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/bezpeka/syly-oborony-urazyly-mist-syvash-ta-shhe-sim-czilej-voroha-okupovanyx-terytoriyax"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/zsu-zavdali-udaru-po-zaliznichnomu-mostu-sivash-na-khersonshchini-.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/udar-po-mostu-sivash-22-grudnya-zsu-vdarili-po-spoluchennyu-okupantiv-iz-krimom-50670250.html"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/vijna/mist-sivash-remontnij-pidrozdil-i-vuzol-zvyazku-okupantiv-na-tot-yaki-rosijski-cili-vrazili-sili-oboroni"
+        },
+        {
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/2e9ac36b-1d23-4e6c-896b-f1295d8a71e3"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/gur-vyvelo-z-ladu-mist-mizh-genicheskom-ta-arabatskoyu-strilkoyu-yakym-rf-postachala-vijskovi-i576616"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/bezpeka/hur-pidtverdyly-udar-po-mostu-mizh-henicheskom-ta-arabatskoyu-strilkoyu"
+        },
+        {
+          "name": "Інтент",
+          "url": "https://intent.press/news/society/2026/na-okupovanii-khersonshchini-obmezhili-rukh-avtobusiv-ta-vantazhivok"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313820-ukrayina-vpershe-uspishno-vdarila-po-rosijskij-vijskovij-cili-vlasnoyu-balistichnoyu-raketoyu-fp-7-reut"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/rosiiski-z-pabliky-zanepokoieni-ukrainskymy-balistychnymy-raketamy-fp-7-ta-fp-9"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/ukrainska-balistychna-raketa-fp-7-vpershe-urazyla-tsil-na-okupovanii-khersonshchyni"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/udar-fp-7-pokazanii-zielienskim-pripav-na-mistsie-roztashuvannia-rosiian-na-okupovanii-khiersonshchini-kudi-samie-vluchila-rakieta"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/22/pershe-rezultativne-urazhennya-zelenskij-pro-uspih-ukrayinskoyi-balistiki"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/zielienskii-prodiemonstruvav-piershie-uspishnie-zastosuvannia-ukrayinskoyi-balistichnoyi-rakieti-fp-7"
+        }
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "audio": "demo/2026-12-23-daily/story-7.mp3",
+      "duration_sec": 20.58,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "crimea"
+      ],
+      "text": [
+        "Після ударів по Керченському мосту окупанти призупинили етапування ув'язнених з Криму, повідомляють правозахисники.",
+        "Судові засідання проводять онлайн.",
+        "Понад 800 пасажирів не можуть дістатися Криму з Краснодарського краю через порушення залізничного сполучення.",
+        "Керченський міст Росія збудувала незаконно після окупації Криму."
+      ],
+      "sources": [
+        {
+          "name": "Інтент",
+          "url": "https://intent.press/news/war/2026/rosiiani-prizupinili-etapuvannia-viazniv-iz-krimu"
+        },
+        {
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/7f6fbbc7-36be-4b59-ae84-82c7ae23563f"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-krym-kerchenskyi-krymskyi-mist-etapuvanniae-uviaznenykh/33925920.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1468882-okupanti-prizupinili-etapuvanna-uvaznenih-z-krimu-do-rosii-pisla-udaru-po-mostu-a-sudovi-zasidanna-provodat-onlajn"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/gur-vyvelo-z-ladu-mist-mizh-genicheskom-ta-arabatskoyu-strilkoyu-yakym-rf-postachala-vijskovi-i576616"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/diesiat-droniv-i-zupinka-rukhu-okupanti-zaiavili-pro-udar-po-shchie-odnomu-mostu-na-shliakhu-do-krimu"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-krym-nova-mapa-viyskovykh-obyektiv-rosiyi/33925646.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4197924-okupanti-zaavili-pro-poskodzenna-se-odnogo-mostu-so-vede-do-krimu.html"
+        },
+        {
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-krym-rosiyska-vlada-poshkodzhennya-mostu/33925765.html"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413739-chetverta-doba-ochikuvannya-bilya-krymskogo-mostu-zibralysya-sotni-pasazhyriv"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1468479-ponad-800-pasaziriv-ne-mozut-distatisa-krimu-pisla-ataki-na-mist-cerez-kercensku-protoku"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1468691-miz-krimom-ta-kubannu-zapustat-dodatkovi-elektricki-pisla-atak-na-mist-cerez-kercensku-protoku"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "Розмова з Трампом",
+      "audio": "demo/2026-12-23-daily/story-8.mp3",
+      "duration_sec": 29.1,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Президент Володимир Зеленський 22 грудня провів телефонну розмову з президентом США Дональдом Трампом.",
+        "Вони обговорили обміни полоненими, припинення вогню на Різдво та новорічні свята і постачання перехоплювачів для ППО.",
+        "Зеленський заявив, що розраховує найближчим часом повернути додому ще 700 українців.",
+        "За його словами, перехоплювачі мають надійти найближчим часом."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068896"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/news/2026/12/22/790198_zelenskiy_planuie_zavtra.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-tramp-rozmova/33925741.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/polityka/zelenskyj-anonsuvav-rozmovu-trampom-pro-hovorytymut"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4197958-zelenskij-proviv-rozmovu-iz-trampom-e-domovlenist-pro-postacanna-perehopluvaciv.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276383-zelenskyy-pislia-rozmovy-z-trampom-povidomyv-shcho-nayblyzchym-chasom-vdastsia-povernuty-shche-700-ukrayintsiv-dodomu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068946"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelenskyy-tramp-telefon/33925855.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256433.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/zelenskiy-proviv-peregovori-z-trampom-ta-zayaviv-shcho-nayblizhchim-chasom-v-ukrajinu-mayut-nadiyti-perehoplyuvachi-50670262.html"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413690-zelenskyj-proviv-telefonnu-rozmovu-z-trampom-shho-vidomo"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/POLITICS/poloneni-ppo-peremirja-zelenskij-perehovoriv-z-trampom.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/22/zelenskyj-proviv-rozmovu-z-trampom-obgovoryly-obminy-prypynennya-vognyu-na-svyata-ta-postachannya-perehoplyuvachiv-dlya-ppo"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468841-zelenskij-obgovoriv-z-trampom-obmin-peremira-na-svata-i-postacanna-perehopluvaciv-dla-ppo"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/polityka/najblyzhchym-chasom-mayut-nadijty-zelenskyj-anonsuvav-perexoplyuvachi-pislya-rozmovy-trampom"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313814-zelenskij-pogovoriv-iz-trampom-ukrayina-ochikue-novu-partiyu-raket-perehoplyuvachiv"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/328308-zelenskyi-rozmovy-trampom-povidomyv-mozhlyve-povernennia-700"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-pospilkuvavsya-z-trampom-i-kilka-raziv-podyakuvav-jomu-i576606"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/22/zelenskyi-obhovoryv-iz-trampom-obmin-peremyria-na-sviata-i"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15514-povernemo-shche-700-ukrayintsiv-zelenskyy-rozpoviv-pro-pidsumky-rozmovy-z-trampom"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Відставка Пишного",
+      "audio": "demo/2026-12-23-daily/story-9.mp3",
+      "duration_sec": 18.2,
+      "topics": [
+        "Політика",
+        "Економіка"
+      ],
+      "regions": [
+        "lviv"
+      ],
+      "text": [
+        "Верховна Рада 22 грудня звільнила Андрія Пишного з посади голови Національного банку.",
+        "За це рішення проголосували 294 народні депутати.",
+        "Обов'язки голови НБУ виконуватиме Дмитро Олійник.",
+        "Пишний очолював Нацбанк із жовтня 2022 року."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468526-profilnij-komitet-radi-pidtrimav-vidstavku-golovi-nbu-pisnogo"
+        },
+        {
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/finance/komitet-pidtrimav-vidstavku-golovi-nbu-andriya-pishnogo-50670085.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/pravo/2026/12/22/790216_vr_pidtrimala_zvilnennya.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132693-verhovna-rada-pogodila-zvilnennya-pishnogo-z-posadi-golovi-nacbanku"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/polityka/276366-verkhovna-rada-pidtrymala-vidstavku-holovy-nbu-andriia-pyshnoho"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/22/8068903"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313798-rada-zvilnila-andriya-pishnogo-z-posadi-golovi-nbu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468678-rada-zvilnila-pisnogo-z-posadi-golovi-nbu"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/polityka/rada-pidtrymala-zvilnennya-pyshnoho-posady-holovy-nbu"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/rada-vidpravyla-u-vidstavku-holovu-nbu-andriia-pyshnoho"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/328295-rada-proholosuvala-vidstavku-holovy-natsbanku-pyshnoho"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1125468-verxovna-rada-zvilnila-andriia-pisnogo-z-posadi-golovi-nbu"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/22/verhovna-rada-zvilnyla-golovu-natsbanku-andriya-pyshnogo"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-pyshnyy-nbu-zvilnennya-rada/33925782.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/verkhovna-rada-zvilnyla-andriia-pyshnoho-z-posady-holovy-nbu"
+        },
+        {
+          "name": "AIN.UA",
+          "url": "https://ain.ua/2026/12/22/rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/22/byudzhet-gromady-bezpeka-na-svyata-ta-dostupnist-u-lvovi-golovni-novyny-dnya"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/pidsumky/pyshnoho-zvilnyly-posady-hlavy-nbu-a-ukrayina-otrymala-yes-shhe-985-mlrd-yevro.-holovne-den"
+        },
+        {
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/finance/vidstavka-pishnogo-hto-stane-novim-golovoyu-nbu-ta-chomu-nacbank-chekaye-na-lipen-2027-roku-50670202.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/22/790302_nabu_vidstavka_pishnogo.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/politics/vidstavki-zaluzhnogo-ta-pishnogo-tkach-i-romanyuk-pro-politichni-zmini-i-perspektivi-v-ukrajini-50670156.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-nbu-vidstavka-pyshnoho-posylennja-hryvni/33925942.html"
+        }
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Кошти МВФ",
+      "audio": "demo/2026-12-23-daily/story-10.mp3",
+      "duration_sec": 26.01,
+      "topics": [
+        "Економіка",
+        "Політика"
+      ],
+      "regions": [],
+      "text": [
+        "Рада директорів Міжнародного валютного фонду 22 грудня схвалила виділення Україні близько 1,6 мільярда доларів.",
+        "Про це повідомили в Міністерстві фінансів.",
+        "Кошти виділять за результатами 2 і 3 переглядів програми розширеного фінансування.",
+        "Загальний обсяг фінансування за програмою сягне близько 3,9 мільярда доларів."
+      ],
+      "sources": [
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/22/vyshlinskyy-poiasnyv-shcho-oznachaie-rishennia-mvf-shchodo-finansuvannia-ukrainy-na-1-6-mlrd-dolariv"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/economic/1256593.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/22/790312_koretskiy_ukrayina_otrimaie.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4198022-ukraina-otrimae-vid-mvf-majze-16-milarda-koreckij.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1125608-mvf-sxvaliv-ukrayini-novii-trans-maize-na-16-miliarda-dolariv"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15535-mvf-skhvalyv-transh-u-16-mlrd-dlya-ukrayiny-shcho-tse-zminyuye-dlya-finansiv"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/22/ukrayina-otrymaye-majzhe-1-6-mlrd-za-rezultatamy-drugogo-ta-tretogo-pereglyadiv-programy-eff-z-mvf-koretskyj"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132709-ukrajina-otrimaye-mayzhe-1-6-mlrd-vid-mvf-pislya-pereglyadu-programi"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/politics/mvf-ukrajina-otrimaye-vid-fonda-mayzhe-1-6-mlrd-zayaviv-prem-yer-koreckiy-50670306.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313821-mvf-shvaliv-dlya-ukrayini-shche-16-mlrd-zagalna-suma-viplat-za-programoyu-zroste-do-39-mlrd"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/22/mvf-skhvalyv-shche-1-6-miliarda-dlia-ukrainy"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/ukrayina-otrymaye-vid-mvf-majzhe-1-6-milyarda"
+        },
+        {
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368554-mvf-vidkryv-ukraini-dostup-do-maizhe-16-mlrd-na-shcho-pidut-koshty.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468924-rada-direktoriv-mvf-shvalili-dva-peregladi-programi-eff-ukraina-otrimae-majze-16-mlrd"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/ukrayina/276399-ukrayina-otrymaye-shche-mayze-16-mlrd-vid-mvf-koretskyy"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/22/novyna/finansy/ukrayina-otrymaye-novyj-transh-mvf-ye-domovlenist-pro-perehlyad-prohramy"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/business/328289-uriad-spriamuie-ponad-2-3-mlrd-pidtrymku-hromad-20-oblastiakh"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1256448.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1468886-ponad-90-pracivnikiv-energeticnoi-galuzi-otrimali-premii-u-100-tisac-griven-koreckij"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-23-daily/morning.mp3",
+      "duration_sec": 10.87,
+      "text": [
+        "О восьмій ранку в Києві — плюс 2 градуси, невеликий дощ.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 13 копійок, євро — 48 гривень 30 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-23-daily/outro.mp3",
+      "duration_sec": 6.97,
+      "text": [
+        "Це був BRIEF станом на ранок середи двадцять третього грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-23T02:19:22+00:00",
+  "generated_at": "2026-12-23T05:59:32+00:00",
   "source_count": 123,
-  "item_count": 2843,
+  "item_count": 2845,
   "items": [
     {
       "id": "43e6de60cd46a8c2",
@@ -247,6 +247,23 @@
       "categories": [
         "Lifestyle"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "891828322c6f7ae0",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/khmelnytskiy/1468929-vbivstvo-i-samogubstvo-zagibel-dvoh-ludej-rozsliduutu-hmelnickomu",
+      "title": "Вбивство і самогубство: обставини загибелі двох людей розслідують у Хмельницькому",
+      "published_at": "2026-12-22T21:56:58+00:00",
+      "published_raw": "Tue, 22 Dec 2026 23:56:58 +0200",
+      "fetched_at": "2026-12-23T05:59:32+00:00",
+      "description": "У Хмельницькому в квартирі багатоповерхівки на вулиці Героїв АТО (колишня Ціолковського) виявили тіла 71-річної жінки та 74-річного чоловіка з вогнепальними пораненнями",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -531,8 +548,7 @@
       "description": "Російські військові регулярно з різних видів озброєння – ударними БпЛА, ракетами, КАБами, РСЗВ – атакують українські міста і цивільну інфраструктуру в усіх регіонах України",
       "categories": [
         "Новини | Події",
-        "Новини",
-        "Новини | Важливі"
+        "Новини"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -1402,7 +1418,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://suspilne.media/sport/1468733-klub-ukrainciv-pidpise-forvarda-zbirnoi-brazilii-z-apl-so-vidomo",
-      "title": "Клуб українців підпише форварда збірної Бразилії з АПЛ: що відомо",
+      "title": "Клуб українців підпише форварда збірної Бразилії з АПЛ: які умови переходу",
       "published_at": "2026-12-22T21:00:58+00:00",
       "published_raw": "Tue, 22 Dec 2026 23:00:58 +0200",
       "fetched_at": "2026-12-22T21:57:32+00:00",
@@ -1885,7 +1901,7 @@
       "geography": "regional",
       "source_region": "donetsk",
       "url": "https://ostro.org/news/na-donechchyni-sogodni-vnaslidok-obstriliv-zagynuly-dvoye-cholovikiv-shhe-8-tsyvilnyh-poraneno-i576628",
-      "title": "На Донеччині сьогодні внаслідок обстрілів загинули двоє чоловіків, ще 8 цивільних поранено",
+      "title": "На Донеччині протягом вівторка внаслідок обстрілів загинули двоє чоловіків, ще 8 цивільних поранено",
       "published_at": "2026-12-22T20:43:00+00:00",
       "published_raw": "Tue, 22 Dec 2026 22:43:00 +0200",
       "fetched_at": "2026-12-22T21:57:32+00:00",
@@ -1997,23 +2013,6 @@
         "Новини | Суспільство",
         "Новини"
       ],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "def25a5d8a3595c5",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni",
-      "title": "Міноборони Італії спростувало інформацію ЗМІ про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
-      "published_at": "2026-12-22T20:38:19+00:00",
-      "published_raw": "Tue, 22 Dec 2026 22:38:19 +0200",
-      "fetched_at": "2026-12-22T21:57:32+00:00",
-      "description": "Управління комунікацій Міністерства оборони Італії спростувало повідомлення агентства Bloomberg про нібито включення 12 винищувачів Eurofighter до 13 пакета італійської військової допомоги Україні",
-      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -2828,6 +2827,23 @@
       "categories": [
         "Світ"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8941c374abc21e4e",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/zaporizhzhia/1468925-u-zaporizzi-bils-niz-utrici-zrosla-kilkist-zagiblih-i-poranenih-vnaslidok-atak-rf-oon",
+      "title": "У Запоріжжі більш ніж утричі зросла кількість загиблих і поранених внаслідок атак РФ — ООН",
+      "published_at": "2026-12-22T20:03:08+00:00",
+      "published_raw": "Tue, 22 Dec 2026 22:03:08 +0200",
+      "fetched_at": "2026-12-23T05:59:32+00:00",
+      "description": "З червня по листопад 2026 року внаслідок російських обстрілів Запоріжжя загинули щонайменше 117 цивільних, ще 985 дістали поранень Дані ООН",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -6707,6 +6723,23 @@
       "status": "new"
     },
     {
+      "id": "def25a5d8a3595c5",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni",
+      "title": "Міноборони Італії спростувало інформацію медіа про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
+      "published_at": "2026-12-22T18:38:19+00:00",
+      "published_raw": "Tue, 22 Dec 2026 20:38:19 +0200",
+      "fetched_at": "2026-12-22T21:57:32+00:00",
+      "description": "Управління комунікацій Міністерства оборони Італії спростувало повідомлення агентства Bloomberg про нібито включення 12 винищувачів Eurofighter до 13 пакета італійської військової допомоги Україні",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "36bc52989c657e76",
       "source_id": "hromadske",
       "source": "hromadske",
@@ -8388,8 +8421,8 @@
       "description": "Коломийська центральна районна лікарня продовжує реалізацію транскордонного проєкту BLOOM («Будуємо життя наших дітей, підтримуючи їх здоров’я», HUSKROUA/23/RS/2.1/033), який впроваджується за фінансової підтримки Європейського Союзу в межах Програми Interreg VI-A NEXT... The post Нове обладнання та співпраця із Сучавою: як у Коломиї триває проєкт BLOOM appeared first on Galka.if.ua .",
       "categories": [
         "Новини",
-        "Франківські новини",
         "Здоров'я",
+        "Франківські новини",
         "Біжучий рядок",
         "Життя"
       ],
@@ -11388,7 +11421,7 @@
       "fetched_at": "2026-12-22T05:59:55+00:00",
       "description": "Вона взялася за кондитерську справу випадково, але перша ж партія одразу вдалася!",
       "categories": [
-        "Стрічка новин"
+        "Публікації"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -12435,23 +12468,6 @@
       "published_raw": "Tue, 22 Dec 2026 18:43:00 +0200",
       "fetched_at": "2026-12-22T21:57:32+00:00",
       "description": "Український розробник за підтримки оборонного кластера Brave1 створив модульний смарт-приціл, який передає зображення з камер на зброї безпосередньо на монокуляр військового. Система дає змогу бачити обстановку за рогом будівлі або всередині бліндажа, залишаючись за укриттям. Розробку вже кілька місяців випробовують у бойових підрозділах і навчальних центрах. Про це повідомляє Defense News.",
-      "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "dbdc49418bbb6d9e",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/1468852-serbski-pravoohoronci-zatrimali-mera-belgrada-aleksandara-sapica-za-pidozrou-u-korupcii",
-      "title": "Сербські правоохоронці затримали мера Белграда Aлександара Шапича за підозрою у корупції",
-      "published_at": "2026-12-22T16:42:53+00:00",
-      "published_raw": "Tue, 22 Dec 2026 18:42:53 +0200",
-      "fetched_at": "2026-12-22T16:45:20+00:00",
-      "description": "У прокуратурі заявили, що посадовець не задекларував частину своїх активів, хоча цього вимагає його статус. Його затримали на 48 годин й доставлять до Третьої основної державної прокуратури в Белграді для допиту",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -13700,7 +13716,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://suspilne.media/chernihiv/1468783-poranenim-vnaslidok-ataki-rf-civilnim-zitelam-cernigova-viplacuvatimut-po-20-tisac-griven",
-      "title": "Пораненим внаслідок атаки РФ цивільним жителям Чернігова виплачуватимуть по 20 тисяч гривень",
+      "title": "Пораненим унаслідок атаки РФ цивільним жителям Чернігова виплачуватимуть по 20 тисяч гривень",
       "published_at": "2026-12-22T16:25:14+00:00",
       "published_raw": "Tue, 22 Dec 2026 18:25:14 +0200",
       "fetched_at": "2026-12-22T16:45:20+00:00",
@@ -14833,7 +14849,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://suspilne.media/sport/1468823-gotovij-startuvati-biatlonist-nasiko-ociniv-povernenna-na-kubok-svitu-pisla-dvoh-medalnih-estafet",
-      "title": "«Готовий стартувати». Біатлоніст Насико оцінив повернення на Кубок світу після двох медальних естафет",
+      "title": "«Добре, що все зійшлося». Денис Насико поділився враженнями від повернення на Кубок світу після двох медальних естафет",
       "published_at": "2026-12-22T16:09:49+00:00",
       "published_raw": "Tue, 22 Dec 2026 18:09:49 +0200",
       "fetched_at": "2026-12-22T16:45:20+00:00",
@@ -21431,6 +21447,23 @@
       "status": "new"
     },
     {
+      "id": "dbdc49418bbb6d9e",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1468852-serbski-pravoohoronci-zatrimali-mera-belgrada-aleksandara-sapica-za-pidozrou-u-korupcii",
+      "title": "Сербські правоохоронці затримали мера Белграда Aлександара Шапича за підозрою у корупції",
+      "published_at": "2026-12-22T14:42:53+00:00",
+      "published_raw": "Tue, 22 Dec 2026 16:42:53 +0200",
+      "fetched_at": "2026-12-22T16:45:20+00:00",
+      "description": "У прокуратурі заявили, що посадовець не задекларував частину своїх активів, хоча цього вимагає його статус. Його затримали на 48 годин й доставлять до Третьої основної державної прокуратури в Белграді для допиту",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "498789e2a5f7c1b2",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -23009,7 +23042,7 @@
       "geography": "national",
       "source_region": null,
       "url": "https://suspilne.media/sport/1468747-gravec-svitovogo-klasu-italijskij-klub-pidtverdiv-interes-do-dovbika-so-vidomo-pro-mozlivij-transfer-ukrainca",
-      "title": "«Гравець світового класу». Італійський клуб підтвердив інтерес до Довбика: що відомо про можливий трансфер українця",
+      "title": "«Гравець світового класу». Клуб італійської Серії А підтвердив інтерес до Артема Довбика",
       "published_at": "2026-12-22T14:25:00+00:00",
       "published_raw": "Tue, 22 Dec 2026 16:25:00 +0200",
       "fetched_at": "2026-12-22T16:45:20+00:00",
@@ -55128,6 +55161,12 @@
       "at": "2026-12-23T02:19:22+00:00",
       "fetched": 1565,
       "added": 22,
+      "errors": 6
+    },
+    {
+      "at": "2026-12-23T05:59:32+00:00",
+      "fetched": 1623,
+      "added": 2,
       "errors": 6
     }
   ]
