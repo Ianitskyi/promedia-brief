@@ -1,0 +1,1942 @@
+{
+  "date": "2026-12-25",
+  "kind": "spoken",
+  "made_at": "2026-12-25T06:02:13+00:00",
+  "approved_sha256": "83cfc01ea6666a2e9a6e63b5b8d8a62e6de6cae7dcba239011ac80a339fe71df",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок п'ятниці двадцять п'ятого грудня: знеструмлений Краматорськ у перший день перемир'я, тисячі київських будинків без тепла та кредит Світового банку."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Краматорськ без світла",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "Краматорськ на Донеччині повністю знеструмлений після російського удару по критичній інфраструктурі 24 грудня."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "Це був перший день різдвяного перемир'я, на яке погодилися і російська, і українська сторона."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "За словами начальника Краматорської МВА Олександра Гончаренка, у місті також немає води й газу."
+        },
+        {
+          "id": "story-1-s4",
+          "kind": "story",
+          "text": "Через пошкодження розподільної мережі без газу залишилися 15794 абоненти в місті та двох прилеглих населених пунктах."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "d332bb16ee0c4b4b",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413990-pershyj-den-peremyr%ca%bcya-u-kramatorsku-nemaye-svitla-vody-ta-gazu",
+          "title": "Перший день «перемирʼя»: у Краматорську немає світла, води та газу",
+          "published_at": "2026-12-24T09:30:13+00:00"
+        },
+        {
+          "item_id": "60c3dd71e88c61fa",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html",
+          "title": "Росіяни вдарили по критичній інфраструктурі Краматорська: місто повністю без світла",
+          "published_at": "2026-12-24T09:36:00+00:00"
+        },
+        {
+          "item_id": "55690e6d6aec64d3",
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/persii-den-peremiria-rosiiani-zalisili-kramatorsk-bez-svitla-vodi-ta-gazu",
+          "title": "Перший день «перемир'я»: росіяни залишили Краматорськ без світла, води та газу",
+          "published_at": "2026-12-24T09:36:27+00:00"
+        },
+        {
+          "item_id": "6545306c51ed08b7",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/kramatorsk-na-doniechchini-povnistiu-zniestrumlienii-u-misti-niemaie-ni-vodi-ni-ghazu",
+          "title": "Краматорськ на Донеччині повністю знеструмлений, у місті немає ні води, ні газу",
+          "published_at": "2026-12-24T09:42:00+00:00"
+        },
+        {
+          "item_id": "ad321ba256645ab0",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-pershyj-den-peremyr-ya-kramatorsk-zalyshyvsya-bez-gazu-svitla-ta-vody-i576751",
+          "title": "У перший день «перемир’я» Краматорськ залишився без газу, світла та води",
+          "published_at": "2026-12-24T09:43:59+00:00"
+        },
+        {
+          "item_id": "f096616e0847d0f3",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469520-armia-rf-zavdala-udaru-po-kriticnij-infrastrukturi-kramatorskoi-gromadi-u-persij-den-peremira-nacalnik-mva",
+          "title": "Армія РФ завдала удару по критичній інфраструктурі Краматорської громади у перший день «перемирʼя» — начальник МВА",
+          "published_at": "2026-12-24T09:56:09+00:00"
+        },
+        {
+          "item_id": "aba0e341e1fd3dc1",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/u-pershyi-den-peremyruia-rosiiany-atakuvaly-krytychnu-infrastrukturu-kramatorska-va",
+          "title": "У перший день “перемирʼя” росіяни атакували критичну інфраструктуру Краматорська, — ВА",
+          "published_at": "2026-12-24T10:10:30+00:00"
+        },
+        {
+          "item_id": "f18a387f84020dbf",
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/povnyj-blekaut-u-kramatorsku-cherez-ataku-rf-misto-zalyshylosya-bez-usih-bazovyh-komunikaczij",
+          "title": "Повний блекаут у Краматорську: через атаку рф місто залишилося без усіх базових комунікацій",
+          "published_at": "2026-12-24T10:20:54+00:00"
+        },
+        {
+          "item_id": "512c2ba21e3edeea",
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/kramatorsk-povnistiu-znestrumlenyy-pislia-rosiyskoho-udaru-v-pershyy-den-rizdvianoho-peremyr-ia",
+          "title": "Краматорськ повністю знеструмлений після російського удару в перший день різдвяного перемир’я",
+          "published_at": "2026-12-24T10:25:15+00:00"
+        },
+        {
+          "item_id": "e4fd84af40a03146",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/pershyy-den-peremyr-ia-rosiiany-vdaryly-po-krytychniy-infrastrukturi-kramatorskoi-hromady-ta-zapustyly-bpla-na-zaporizhzhia",
+          "title": "Перший день «перемирʼя»: росіяни вдарили по критичній інфраструктурі Краматорської громади та запустили БпЛА на Запоріжжя",
+          "published_at": "2026-12-24T11:20:20+00:00"
+        },
+        {
+          "item_id": "3c3bd86687de5dc2",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/pershyi-den-peremyria-kramatorsk-povnistiu-znestrumlenyi-pislia-rosiiskoho-udaru-po-krytychnii-infrastrukturi",
+          "title": "Перший день «перемир’я»: Краматорськ повністю знеструмлений після російського удару по критичній інфраструктурі",
+          "published_at": "2026-12-24T11:47:05+00:00"
+        },
+        {
+          "item_id": "d8a063bb76391bf1",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kramatorsk-udar-rf-svitlo-haz/33927163.html",
+          "title": "У перший день святкового перемир’я у Краматорську через удар РФ немає ні світла, ні газу – влада",
+          "published_at": "2026-12-24T11:59:44+00:00"
+        },
+        {
+          "item_id": "ba3bc38a21f54641",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/bezpeka/rosiyany-rizdvyanoho-peremyrya-vdaryly-po-zaporizhzhyu-ta-kramatorsku-vidomo",
+          "title": "Росіяни під час різдвяного перемир’я вдарили по Запоріжжю та Краматорську: що відомо",
+          "published_at": "2026-12-24T12:15:14+00:00"
+        },
+        {
+          "item_id": "1df862995679be4c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu",
+          "title": "«Як тихо? Перемир'я? Ви бачите, стріляють?». Що чують на Донеччині 24 грудня та чи вірять у припинення вогню",
+          "published_at": "2026-12-24T15:40:21+00:00"
+        },
+        {
+          "item_id": "b2dacfaac760f86b",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/unaslidok-rosijskogo-obstrilu-kramatorska-majzhe-16-tysyach-abonentiv-zalyshylysya-bez-gazu",
+          "title": "Унаслідок російського обстрілу Краматорська майже 16 тисяч абонентів залишилися без газу",
+          "published_at": "2026-12-24T16:27:54+00:00",
+          "related": true
+        },
+        {
+          "item_id": "9600b07b0958259b",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790646_rosiyani_vbili_poranili.html",
+          "title": "Росіяни вбили та поранили мешканців Донеччини (оновлено)",
+          "published_at": "2026-12-24T09:14:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ff40ad027e138734",
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/rizdviano-novoricne-peremiria-iak-sans-viyixati-z-doneccini-volonteri-rozpovili-comu-evakuaciia-z-kramatorska-ta-slovianska-stala-kriticno-nebezpecnoiu",
+          "title": "Різдвяно-новорічне перемир’я як шанс виїхати з Донеччини: волонтери розповіли, чому евакуація з Краматорська та Слов’янська стала критично небезпечною",
+          "published_at": "2026-12-24T07:18:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-1df862995679be4c"
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Київ без тепла",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "У Києві 2100 багатоквартирних будинків залишаються без тепла після російської атаки, повідомила КМДА станом на вечір 24 грудня."
+        },
+        {
+          "id": "story-2-s2",
+          "kind": "story",
+          "text": "Найскладніша ситуація на Березняках і Русанівці, а також у частині Печерського, Голосіївського та Солом'янського районів."
+        },
+        {
+          "id": "story-2-s3",
+          "kind": "story",
+          "text": "Відновлення опалення може тривати 5-7 днів, у цих районах розгортають пункти незламності."
+        },
+        {
+          "id": "story-2-s4",
+          "kind": "story",
+          "text": "Подільським мостом дозволили рух лише з правого берега на лівий."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "a05d14ccc044d145",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198720-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-de-cerez-poskodzenna-infrastrukturi-vidsutne-teplo.html",
+          "title": "У Києві розгортають пункти незламності в районах, де через пошкодження інфраструктури відсутнє тепло",
+          "published_at": "2026-12-24T20:50:00+00:00"
+        },
+        {
+          "item_id": "252212963261fed7",
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/24/790850_okremih_rayonah_kiieva.html",
+          "title": "В окремих районах Києва розгортають Пункти незламності",
+          "published_at": "2026-12-24T20:51:00+00:00"
+        },
+        {
+          "item_id": "2d250b6d3f7c4476",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069359",
+          "title": "У Києві без тепла залишаються 2100 будинків, розгортають пункти незламності",
+          "published_at": "2026-12-24T20:54:00+00:00"
+        },
+        {
+          "item_id": "33fdb96581d23678",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132762-u-deyakih-rayonah-kiyeva-rozgortayut-punkti-nezlamnosti",
+          "title": "У деяких районах Києва розгортають пункти незламності",
+          "published_at": "2026-12-24T20:58:28+00:00"
+        },
+        {
+          "item_id": "63d655b2812d5945",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1469807-u-kievi-2100-budinkiv-zalisautsa-bez-tepla-pisla-ataki-rf-u-kmda-rozpovili-de-rozgortaut-punkti-nezlamnosti",
+          "title": "У Києві 2100 будинків залишаються без тепла після атаки РФ: де розгортають пункти незламності",
+          "published_at": "2026-12-24T21:03:38+00:00"
+        },
+        {
+          "item_id": "f641b601f0ab93af",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/276532-u-kyyevi-bez-tepla-zalyshaiut-2100-budynkiv-u-misti-rozhortaiut-punkty-nezlamnosti",
+          "title": "У Києві без тепла залишаються 2100 будинків — у місті розгортають пункти незламності",
+          "published_at": "2026-12-24T21:31:00+00:00"
+        },
+        {
+          "item_id": "dc37d25bf8b86040",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/CULTURE/pislja-vorozhikh-atak-u-kijevi-bez-tepla-zalishilisja-2100-bahatopoverkhivok.html",
+          "title": "Після ворожих атак у Києві без тепла залишилися 2100 багатоповерхівок",
+          "published_at": "2026-12-24T21:37:00+00:00"
+        },
+        {
+          "item_id": "6f57601326184882",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257775.html",
+          "title": "У Києві розгортають пункти незламності: без тепла 2 100 будинків, відновлення займе 5-7 днів – КМДА",
+          "published_at": "2026-12-24T22:11:43+00:00"
+        },
+        {
+          "item_id": "fcb00f01548d5c96",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/suspilstvo/kyyevi-2100-budynkiv-zalyshayutsya-tepla-koly-vidnovlyat-opalennya",
+          "title": "У Києві 2100 будинків залишаються без тепла: коли відновлять опалення",
+          "published_at": "2026-12-24T23:36:29+00:00"
+        },
+        {
+          "item_id": "f5cca06b9305b1e5",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/punkti-nezlamnosti-u-kiyevi-vidnovlennya-tepla-pislya-ataki-ta-poshkodzhen-50670849.html",
+          "title": "У Києві без тепла залишилися 2100 багатоповерхівок: відновлення може тривати до семи днів",
+          "published_at": "2026-12-24T23:41:00+00:00"
+        },
+        {
+          "item_id": "99119462a2527ea5",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069353",
+          "title": "Лівий берег Києва поступово виходить із масштабного знеструмлення",
+          "published_at": "2026-12-24T18:15:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ca42acae589f5446",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15640-ekstreni-vidklyuchennya-zaprovadyly-na-vsiy-kyyivshchyni-shcho-vidomo-pro-sytuatsiyu-zi-svitlom",
+          "title": "Екстрені відключення запровадили на всій Київщині: що відомо про ситуацію зі світлом",
+          "published_at": "2026-12-24T13:22:14+00:00",
+          "related": true
+        },
+        {
+          "item_id": "e3fbf52f6f9acb82",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/livyj-bereh-kyyeva-majzhe-povnistyu-zalyshyvsya-svitla-cherez-avariyu-enerhoobyekti",
+          "title": "Лівий берег Києва майже повністю залишився без світла через аварію на енергооб'єкті",
+          "published_at": "2026-12-24T11:12:39+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f30840117cc1fef8",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15650-podilskyy-mist-u-kyyevi-chastkovo-vidkryly-pislya-rosiyskoyi-ataky-u-yakomu-napryamku-mozhna-proyikhaty",
+          "title": "Подільський міст у Києві частково відкрили після російської атаки. У якому напрямку можна проїхати",
+          "published_at": "2026-12-24T17:47:22+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6d8becf8b3dd5d7d",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069346",
+          "title": "У Києві дозволили обмежений рух Подільським мостом та розповіли про режим роботи інших мостів",
+          "published_at": "2026-12-24T17:17:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0a2ea5e2d986caaf",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198684-u-kievi-castkovo-dozvolili-ruh-podilskim-mostom.html",
+          "title": "У Києві частково дозволили рух Подільським мостом",
+          "published_at": "2026-12-24T16:52:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-252212963261fed7"
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Репатріація тіл",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-3-s1",
+          "kind": "story",
+          "text": "В Україну 24 грудня повернули тіла 251 загиблого."
+        },
+        {
+          "id": "story-3-s2",
+          "kind": "story",
+          "text": "За твердженням російської сторони, це українські військові, повідомив Координаційний штаб з питань поводження з військовополоненими."
+        },
+        {
+          "id": "story-3-s3",
+          "kind": "story",
+          "text": "Слідчі разом з експертами проведуть ідентифікацію."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "ede7c80f5996c292",
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/v-ukrayinu-povernuli-tila-251-zagiblogo-vijskovosluzhbovczya",
+          "title": "В Україну повернули тіла 251 загиблого військовослужбовця",
+          "published_at": "2026-12-24T08:59:03+00:00"
+        },
+        {
+          "item_id": "6f94d4fdb87bf31f",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyskovi/276494-v-ukrayinu-povernuly-tila-251-zahybloho-rosiia-kaze-shcho-tse-ukrayinsk-viyskovi",
+          "title": "В Україну повернули останки тіл 251 загиблого. росія каже, що це українські військові",
+          "published_at": "2026-12-24T10:31:00+00:00"
+        },
+        {
+          "item_id": "73e5e16ad508158a",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132749-v-ukrajinu-povernuli-tila-251-zagiblogo-viyskovogo",
+          "title": "В Україну повернули тіла 251 загиблого військового",
+          "published_at": "2026-12-24T10:41:20+00:00"
+        },
+        {
+          "item_id": "2db6f9d61fe31caf",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469574-ukraina-povernula-tila-251-zagiblogo-koordinacijnij-stab",
+          "title": "Україна повернула тіла 251 загиблого — Координаційний штаб",
+          "published_at": "2026-12-24T10:43:05+00:00"
+        },
+        {
+          "item_id": "df212cacafe7fab0",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/za-rezultatamy-repatriatsiynykh-zakhodiv-v-ukrainu-povernuly-tila-251-zahybloho",
+          "title": "За результатами репатріаційних заходів в Україну повернули тіла 251 загиблого",
+          "published_at": "2026-12-24T10:44:54+00:00"
+        },
+        {
+          "item_id": "d667e6186ec4d33b",
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/v-ukrainu-povernuli-tila-251-zagiblogo-yaki-za-tverdzhennyam-rf-nalezhat-ukrainskim-vijskovim",
+          "title": "В Україну повернули тіла 251 загиблого, які, за твердженням рф, належать українським військовим",
+          "published_at": "2026-12-24T10:47:01+00:00"
+        },
+        {
+          "item_id": "c890d56557bc053c",
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/24/do-ukrayiny-povernuly-tila-251-zagyblyh-oborontsiv",
+          "title": "До України повернули тіла 251 загиблого оборонця",
+          "published_at": "2026-12-24T10:47:46+00:00"
+        },
+        {
+          "item_id": "399823a4844eda90",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126085-v-ukrayinu-povernuli-tila-251-zagiblogo-viiskovogo",
+          "title": "Україна повернула тіла 251 загиблого військового",
+          "published_at": "2026-12-24T10:48:00+00:00"
+        },
+        {
+          "item_id": "edf0a3c4e886b6f2",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/v-ukrainu-povernuly-251-tilo-za-tverdzhenniam-rosiiskoi-storony-vony-nalezhat-zahyblym-ukrainskym-viiskovym",
+          "title": "В Україну повернули 251 тіло: за твердженням російської сторони, вони належать загиблим українським військовим",
+          "published_at": "2026-12-24T10:48:28+00:00"
+        },
+        {
+          "item_id": "9db70eec1e3bb8f5",
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/ukraina-povernula-tila-251-zahybloho-viyskovoho-ikh-identyfikuiut-eksperty",
+          "title": "Україна повернула тіла 251 загиблого: їх ідентифікують експерти",
+          "published_at": "2026-12-24T10:51:33+00:00"
+        },
+        {
+          "item_id": "87738266ca21e4d7",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328419-tila-251-ukrainskoho-zakhysnyka-povernuly-dodomu",
+          "title": "Тіла 251 українського захисника повернули додому",
+          "published_at": "2026-12-24T10:52:00+00:00"
+        },
+        {
+          "item_id": "e201a7d2b547485e",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/bezpeka/ukrayiny-povernuly-tila-shhe-250-zahyblyx-zaxysnykiv",
+          "title": "До України повернули тіла ще понад 250 загиблих захисників",
+          "published_at": "2026-12-24T10:52:02+00:00"
+        },
+        {
+          "item_id": "c350d6fc643e8072",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-tila-zahybli-ukrayina/33927126.html",
+          "title": "«На щиті». До України повернули тіла 251 загиблого військового",
+          "published_at": "2026-12-24T10:54:45+00:00"
+        },
+        {
+          "item_id": "f548776a47035e88",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15622-v-ukrayinu-povernuly-251-tilo-polehlykh-zakhysnykiv",
+          "title": "В Україну повернули 251 тіло полеглих Захисників",
+          "published_at": "2026-12-24T11:02:00+00:00"
+        },
+        {
+          "item_id": "b41d349c71309689",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069270",
+          "title": "В Україну повернули тіла ще 251 загиблого, які, за твердженням РФ, є українськими військовими",
+          "published_at": "2026-12-24T11:06:00+00:00"
+        },
+        {
+          "item_id": "4eedf23817066854",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/na-shchiti-ukrayina-poviernula-tila-251-polieghlogho-zakhisnika",
+          "title": "На щиті: Україна повернула тіла 251 полеглого захисника",
+          "published_at": "2026-12-24T11:08:50+00:00"
+        },
+        {
+          "item_id": "248e838e482f2b84",
+          "name": "Нове життя",
+          "url": "https://novezittya.com.ua/v-ukrainu-povernuly-tila-251-zahybloho-vijskovosluzhbovtsia",
+          "title": "В Україну повернули тіла 251 загиблого військовослужбовця",
+          "published_at": "2026-12-24T11:17:24+00:00"
+        },
+        {
+          "item_id": "5656f2cefb6ec106",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/v-ukrayinu-povernuly-tila-251-zagyblogo-ukrayinskogo-vijskovogo-i576756",
+          "title": "В Україну повернули тіла 251 загиблого українського військового",
+          "published_at": "2026-12-24T11:19:00+00:00"
+        },
+        {
+          "item_id": "33322a79bf2215e6",
+          "name": "Шпальта",
+          "url": "https://shpalta.media/2026/12/24/do-ukra%d1%96ni-povernuli-251-poleglogo-vijskovika",
+          "title": "До України повернули 251 полеглого військовика",
+          "published_at": "2026-12-24T11:23:21+00:00"
+        },
+        {
+          "item_id": "1323c95ad735da65",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414009-v-ukrayinu-povernuly-251-tilo-poleglyh-oboroncziv",
+          "title": "В Україну повернули 251 тіло полеглих оборонців",
+          "published_at": "2026-12-24T11:24:57+00:00"
+        },
+        {
+          "item_id": "b0c9b03c04d2944c",
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/v-ukrayinu-povernuli-tila-251-zagiblogo-zahisnika-ukrayini-12016259.html",
+          "title": "В Україну повернули тіла 251 загиблого захисника України",
+          "published_at": "2026-12-24T11:30:00+00:00"
+        },
+        {
+          "item_id": "87ec57dbcef29366",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/na-shchyti-v-ukrainu-povernuly-tila-251-zahybloho-viiskovosluzhbovtsia",
+          "title": "«На щиті»: в Україну повернули тіла 251 загиблого військовослужбовця",
+          "published_at": "2026-12-24T11:34:38+00:00"
+        },
+        {
+          "item_id": "631b14422d04a5a4",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/ukraina-povernula-tila-251-zahybloho-viiskovosluzhbovtsia",
+          "title": "Україна повернула тіла 251 загиблого військовослужбовця",
+          "published_at": "2026-12-24T11:40:00+00:00"
+        },
+        {
+          "item_id": "7cf3c31ce5811bc4",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/v-ukrayinu-povernuly-tila-251-zagyblogo-tryvaye-identyfikacziya",
+          "title": "В Україну повернули тіла 251 загиблого: триває ідентифікація",
+          "published_at": "2026-12-24T11:50:11+00:00"
+        },
+        {
+          "item_id": "725d6c0bedede6ac",
+          "name": "Махала",
+          "url": "https://mahala.com.ua/novyny/vidbulysia-cherhovi-repatriatsiyni-zakhody-v-ukrainu-povernuly-tila-251-zahybloho",
+          "title": "Відбулися чергові репатріаційні заходи: в Україну повернули тіла 251 загиблого",
+          "published_at": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "item_id": "179bde446537edcb",
+          "name": "Полісся News",
+          "url": "https://polissia.news/do-ukrayiny-povernuly-tila-251-zagyblogo-oboronczya",
+          "title": "До України повернули тіла 251 загиблого оборонця",
+          "published_at": "2026-12-24T12:05:08+00:00"
+        },
+        {
+          "item_id": "a6e0030bb08d18bc",
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/v-ukrayinu-povernuly-tila-251-zagyblogo-vijskovogo",
+          "title": "В Україну повернули тіла 251 загиблого військового",
+          "published_at": "2026-12-24T12:30:42+00:00"
+        },
+        {
+          "item_id": "2acba2fc165ece82",
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/na-shhiti-v-ukrayinu-povernuli-tila-251-zagiblogo",
+          "title": "На щиті: в Україну повернули тіла 251 загиблого",
+          "published_at": "2026-12-24T12:37:00+00:00"
+        },
+        {
+          "item_id": "ed1b2154ea98ab51",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/v-ukrainu-povernuly-tila-251-zahybloho",
+          "title": "В Україну повернули тіла 251 загиблого",
+          "published_at": "2026-12-24T12:56:48+00:00"
+        },
+        {
+          "item_id": "e7d0be9f76b38048",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790716_ukrayinu_povernuli_tila_sche_251.html",
+          "title": "В Україну повернули тіла ще 251 загиблого оборонця (оновлено)",
+          "published_at": "2026-12-24T13:48:00+00:00"
+        },
+        {
+          "item_id": "c6b7c5e1f28496e9",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/v-ukrayinu-povernuli-tila-251-zagiblogo-viiskovogo-z-cotiryox-napriamkiv-zokrema-z-xersonskogo",
+          "title": "В Україну повернули тіла 251 загиблого військового з чотирьох напрямків, зокрема з Херсонського",
+          "published_at": "2026-12-24T14:10:22+00:00"
+        },
+        {
+          "item_id": "4264d5c12b7b1254",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/pieriedrizdviana-riepatriatsiia-do-ukrayini-poviernuli-251-tilo-zaghiblikh-zakhisnikiv",
+          "title": "Передріздвяна репатріація: до України повернули 251 тіло загиблих захисників",
+          "published_at": "2026-12-24T14:54:27+00:00"
+        },
+        {
+          "item_id": "9c39310316eca791",
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/lokachynska-gromada-zustrine-poleglogo-zahysnyka-ruslana-lyninskogo",
+          "title": "Локачинська громада зустріне полеглого Захисника Руслана Линінського",
+          "published_at": "2026-12-24T21:14:55+00:00",
+          "related": true
+        },
+        {
+          "item_id": "da7053503d7454af",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zhytomyr/1469699-u-zitomiri-poprosalis-z-poleglim-zahisnikom-denisom-tkacukom",
+          "title": "У Житомирі попрощались з полеглим Захисником Денисом Ткачуком",
+          "published_at": "2026-12-24T14:18:53+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-1323c95ad735da65"
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-4-s1",
+          "kind": "story",
+          "text": "Крім того, унаслідок інших російських ударів за добу в Україні поранено щонайменше 8 людей."
+        },
+        {
+          "id": "story-4-s2",
+          "kind": "story",
+          "text": "Найбільше постраждалих на Запоріжжі та Херсонщині."
+        },
+        {
+          "id": "story-4-s3",
+          "kind": "story",
+          "text": "У Запоріжжі 24 грудня пролунав вибух під час дії різдвяного перемир'я."
+        },
+        {
+          "id": "story-4-s4",
+          "kind": "story",
+          "text": "На Херсонщині троє людей поранені внаслідок влучання російського FPV-дрона в цивільний автомобіль під час режиму припинення вогню."
+        },
+        {
+          "id": "story-4-s5",
+          "kind": "story",
+          "text": "Четверо людей поранені внаслідок російських атак по Запоріжжю та Запорізькому району."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "21078e6238511e34",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rf-porushila-rizdvyane-peremir-ya-u-bik-zaporizhzhya-vipustili-bpla-50670704.html",
+          "title": "Під час різдвяного перемирʼя. РФ запустила дрон у напрямку Запоріжжя, в місті пролунав вибух",
+          "published_at": "2026-12-24T10:06:00+00:00"
+        },
+        {
+          "item_id": "580c3fe8e0cd6de4",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/24/peremir-ya-vse-u-zaporizhzhi-24-grudnya-prolunav-vibuh-na-misto-letiv-dron",
+          "title": "Перемир’я – все? У Запоріжжі 24 грудня пролунав вибух, на місто летів дрон",
+          "published_at": "2026-12-24T10:26:58+00:00"
+        },
+        {
+          "item_id": "1df862995679be4c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu",
+          "title": "«Як тихо? Перемир'я? Ви бачите, стріляють?». Що чують на Донеччині 24 грудня та чи вірять у припинення вогню",
+          "published_at": "2026-12-24T15:40:21+00:00",
+          "related": true
+        },
+        {
+          "item_id": "943e632c11471843",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/24/412704_pidsumky-24-grudnya-v-zaporizhzhi-golovni-novyny",
+          "title": "Порушення перемир’я, антидронові сітки та світло на Хортиці: підсумки 24 грудня в Запоріжжі",
+          "published_at": "2026-12-24T18:58:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c59b584b11733862",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1469804-pogodinni-vimknenna-svitla-v-zaporizi-ta-oblasti-grafik-na-25-grudna",
+          "title": "Погодинні вимкнення світла в Запоріжі та області: графік на 25 грудня",
+          "published_at": "2026-12-24T23:26:07+00:00",
+          "related": true
+        },
+        {
+          "item_id": "3309cf844a6ed4d5",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/24/412568_svitlo-v-zaporizhzhi-24-grudnya-grafik-vidklyuchen-po-chergah",
+          "title": "Світло в Запоріжжі 24 грудня: оновлений графік відключень по чергах",
+          "published_at": "2026-12-24T06:21:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "73413aa45ea548dc",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276496-u-zaporizzi-prolunav-vybukh-na-misto-letiv-bpla-tryvaye-pershyy-den-rezymu-prypynennia-vohniu",
+          "title": "У Запоріжжі пролунав вибух, на місто летів БпЛА. Триває перший день режиму припинення вогню",
+          "published_at": "2026-12-24T10:19:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "b7908ee75deab8ce",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069318",
+          "title": "Росіяни штурмували позиції ЗСУ і поранили трьох цивільних FPV-дроном – УВ \"Південь\"",
+          "published_at": "2026-12-24T14:23:00+00:00"
+        },
+        {
+          "item_id": "3594e4487527a90a",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276517-viyska-rf-shturmuvaly-pozytsiyi-zsu-i-vdaryly-fpv-dronom-po-avto-z-liudmy-na-khersonshchyni-uv-pivden",
+          "title": "Війська рф штурмували позиції ЗСУ й ударили FPV-дроном по авто з людьми на Херсонщині — УВ «Південь» (ДОПОВНЕНО)",
+          "published_at": "2026-12-24T15:26:00+00:00"
+        },
+        {
+          "item_id": "d2f6dfbf54772ad1",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/pripinennya-vognyu-troye-civilnih-poraneni-cherez-ataku-fpv-drona-na-hersonshchini-50670823.html",
+          "title": "РФ штурмувала позиції ЗСУ й атакувала FPV-дроном цивільне авто на Херсонщині — УВ Південь",
+          "published_at": "2026-12-24T17:01:00+00:00"
+        },
+        {
+          "item_id": "81d909ca2fa76fe8",
+          "name": "Гривна",
+          "url": "https://grivna.ua/news/hersonshhyna-vorozhi-fpv-drony-atakuyut-cyvilnyh-budynky-ta-avto-foto",
+          "title": "Херсонщина: ворожі FPV-дрони атакують цивільних, будинки та авто (фото)",
+          "published_at": "2026-12-24T10:51:36+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f69547a022645c88",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/stalo-vidomo-pro-zagybel-dvoh-zahysnykiv-iz-zaporizkoyi-oblasti-3",
+          "title": "Стало відомо про загибель двох захисників із Запорізької області",
+          "published_at": "2026-12-24T14:32:44+00:00"
+        },
+        {
+          "item_id": "1df862995679be4c",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu",
+          "title": "«Як тихо? Перемир'я? Ви бачите, стріляють?». Що чують на Донеччині 24 грудня та чи вірять у припинення вогню",
+          "published_at": "2026-12-24T15:40:21+00:00",
+          "related": true
+        },
+        {
+          "item_id": "db7c7bf3432a2af5",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html",
+          "title": "Війська РФ за добу завдали 516 ударів по Запорізькій області, четверо поранених",
+          "published_at": "2026-12-25T05:37:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c59b584b11733862",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1469804-pogodinni-vimknenna-svitla-v-zaporizi-ta-oblasti-grafik-na-25-grudna",
+          "title": "Погодинні вимкнення світла в Запоріжі та області: графік на 25 грудня",
+          "published_at": "2026-12-24T23:26:07+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ec932be4df414aef",
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/za-dobu-v-poltavskij-oblasti-stalysia-try-pozhezhi-v-budynkakh",
+          "title": "За добу в Полтавській області сталися три пожежі в будинках",
+          "published_at": "2026-12-24T06:29:06+00:00"
+        },
+        {
+          "item_id": "bd3cb4457afb0e8a",
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/24/myrgorod-atakuvav-dron-rf-poranena-lyudyna-poshkodzheni-budynky-ta-liniya-elektroperedach",
+          "title": "Миргород атакував дрон рф: поранена людина, пошкоджені будинки та лінія електропередач",
+          "published_at": "2026-12-24T07:00:00+00:00"
+        },
+        {
+          "item_id": "58db6263e9a900da",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/poltava/1469787-u-poltavskij-oblasti-25-grudna-vidklucatimut-svitlo-akij-grafik",
+          "title": "У Полтавській області 25 грудня відключатимуть світло: який графік",
+          "published_at": "2026-12-24T18:45:06+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c71cbe81cbc00053",
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/biudzhet-poltavshchyny-na-2027-rik-iaki-sfery-najbilshe-finansuvatymut-i-zvidky-bratymut-hroshi",
+          "title": "Бюджет Полтавщини на 2027 рік – які сфери найбільше фінансуватимуть і звідки братимуть гроші",
+          "published_at": "2026-12-24T14:50:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f4525684d6c389e2",
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/kremenchug/u-byudzheti-poltavshhyny-na-2027-rik-ne-peredbachyly-groshej-na-ukryttya-budynku-dytyny.html",
+          "title": "У бюджеті Полтавщини на 2027 рік не передбачили грошей на укриття Будинку дитини у Кременчуці",
+          "published_at": "2026-12-25T05:40:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "98a0ddc45bfebd3c",
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/accidents/u-myrgorodi-pislya-vybuhu-rosijskogo-drona-poshkodzheno-12-budivel-ye-postrazhdalyj.html",
+          "title": "У Миргороді після вибуху російського дрона пошкоджено 12 будівель, є постраждалий",
+          "published_at": "2026-12-24T08:37:47+00:00",
+          "related": true
+        },
+        {
+          "item_id": "fae6cb67e9802282",
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/u-politsii-pokazaly-naslidky-rosijskoho-udaru-po-myrhorodu-23-hrudnia",
+          "title": "У поліції показали наслідки російського удару по Миргороду 23 грудня",
+          "published_at": "2026-12-24T08:41:38+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c180e8e6cab839a4",
+          "name": "Полтавська хвиля",
+          "url": "https://poltavawave.com.ua/politsiia-ta-sbu-dokumientuiut-naslidki-rosiiskoyi-ataki-na-mirghorod",
+          "title": "Слідчі документують наслідки російської атаки на Миргород",
+          "published_at": "2026-12-24T08:30:15+00:00",
+          "related": true
+        },
+        {
+          "item_id": "10f19587b5506bd1",
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/24/na-nikopolshchyni-vnaslidok-rosijskykh-atak-postrazhdav-82-richnyj-cholovik",
+          "title": "На Нікопольщині внаслідок російських атак постраждав 82-річний чоловік",
+          "published_at": "2026-12-24T09:54:22+00:00"
+        },
+        {
+          "item_id": "5f0ede8ce90d8edd",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/okupanty-vvecheri-atakuvaly-dronamy-stantsiiu-shvydkoi-dopomohy-na-dnipropetrovshchyni",
+          "title": "Окупанти ввечері атакували дронами станцію швидкої допомоги на Дніпропетровщині",
+          "published_at": "2026-12-24T06:41:59+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-21078e6238511e34",
+        "national-c-3594e4487527a90a",
+        "regional-c-f69547a022645c88",
+        "regional-c-bd3cb4457afb0e8a",
+        "regional-c-10f19587b5506bd1"
+      ],
+      "digest": {
+        "killed": 0,
+        "injured": 8,
+        "regions": {
+          "donetsk": {
+            "injured": {
+              "n": 1,
+              "clause": "постраждав Краматорськ",
+              "item_id": "1df862995679be4c",
+              "source": "Суспільне Новини",
+              "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu",
+              "reported": [
+                1
+              ]
+            }
+          },
+          "kherson": {
+            "injured": {
+              "n": 3,
+              "clause": "внаслідок чого троє людей дістали поранення на Херсонщині",
+              "item_id": "b7908ee75deab8ce",
+              "source": "Українська правда",
+              "url": "https://pravda.com.ua/news/2026/12/24/8069318",
+              "reported": [
+                3
+              ]
+            }
+          },
+          "zaporizhzhia": {
+            "injured": {
+              "n": 4,
+              "clause": "четверо поранених",
+              "item_id": "db7c7bf3432a2af5",
+              "source": "Укрінформ",
+              "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html",
+              "reported": [
+                4
+              ]
+            }
+          }
+        },
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "apart": [
+          "national-c-1df862995679be4c"
+        ],
+        "skipped": [
+          {
+            "item_id": "21078e6238511e34",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "580c3fe8e0cd6de4",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "943e632c11471843",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "c59b584b11733862",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "3309cf844a6ed4d5",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "73413aa45ea548dc",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "3594e4487527a90a",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "81d909ca2fa76fe8",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "f69547a022645c88",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "ec932be4df414aef",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "bd3cb4457afb0e8a",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "58db6263e9a900da",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "c71cbe81cbc00053",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "f4525684d6c389e2",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "98a0ddc45bfebd3c",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "fae6cb67e9802282",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "c180e8e6cab839a4",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "10f19587b5506bd1",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "5f0ede8ce90d8edd",
+            "skipped": "інша дата в тексті: 23 грудня"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Кошти Світового банку",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-5-s1",
+          "kind": "story",
+          "text": "Україна отримала близько 1,2 мільярда доларів від Світового банку під гарантії уряду Великої Британії."
+        },
+        {
+          "id": "story-5-s2",
+          "kind": "story",
+          "text": "Про це повідомив прем'єр-міністр Сергій Корецький."
+        },
+        {
+          "id": "story-5-s3",
+          "kind": "story",
+          "text": "За його словами, 997,5 мільйона доларів залучили в межах проєкту PEACE in Ukraine, і ці кошти підуть на відшкодування витрат на пенсії."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "35bbacc4edce3a7c",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132753-ukrajina-otrimala-mayzhe-1-2-mlrd-vid-svitovogo-banku-groshi-pidut-na-pensiji-ta-socviplati",
+          "title": "Україна отримала майже $1,2 млрд від Світового банку. Гроші підуть на пенсії та соцвиплати",
+          "published_at": "2026-12-24T12:49:06+00:00"
+        },
+        {
+          "item_id": "09c3b7f7461adc40",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469658-svitovij-bank-nadav-ukraini-12-mlrd-pid-garantii-britanii",
+          "title": "Світовий банк надав Україні 1,2 мільярда під гарантії Британії",
+          "published_at": "2026-12-24T12:55:54+00:00"
+        },
+        {
+          "item_id": "a61b2af43aedcd0e",
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/24/790762_ukrayina_otrimala_12_mlrd_vid.html",
+          "title": "Україна отримала $1,2 млрд від Світового банку під гарантії Великої Британії",
+          "published_at": "2026-12-24T12:59:00+00:00"
+        },
+        {
+          "item_id": "d8fd6a62aa91bd47",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126147-ukrayina-otrimala-vid-svitovogo-banku-ponad-miliard-dolariv-na-pensiyi-ta-socviplati",
+          "title": "Україна отримала 1,2 мільярда доларів від Світового банку під гарантії Британії: на що підуть кошти",
+          "published_at": "2026-12-24T13:15:00+00:00"
+        },
+        {
+          "item_id": "68d43b4f92e95a88",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313894-ukrayina-otrimala-blizko-12-mlrd-vid-svitovogo-banku-pid-garantiyi-britaniyi",
+          "title": "Україна отримала близько $1,2 млрд від Світового банку під гарантії Британії",
+          "published_at": "2026-12-24T13:21:00+00:00"
+        },
+        {
+          "item_id": "9febc37c5d888241",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/ekonomika/ukrayina-otrymala-12-milyarda-svitovoho-banku-spryamuyut-koshty",
+          "title": "Україна отримала близько $1,2 мільярда від Світового банку: на що спрямують кошти",
+          "published_at": "2026-12-24T14:00:24+00:00"
+        },
+        {
+          "item_id": "750a16416918ed52",
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/finance/svitoviy-bank-nadav-ukrajini-1-2-mlrd-dolariv-pid-garantiji-britaniji-koshti-na-socialni-viplati-50670793.html",
+          "title": "Під гарантії Великої Британії. Україна отримала $1,2 млрд від Світового банку — на що підуть кошти",
+          "published_at": "2026-12-24T14:18:00+00:00"
+        },
+        {
+          "item_id": "07f3a4f38b2101e7",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/ukraina-otrymala-1-2-mlrd-dolariv-vid-svitovoho-banku-na-shcho-pidut-koshty",
+          "title": "Україна отримала 1,2 млрд доларів від Світового банку: на що підуть кошти",
+          "published_at": "2026-12-24T17:30:35+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-07f3a4f38b2101e7"
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Олійник під вартою",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-6-s1",
+          "kind": "story",
+          "text": "Вищий антикорупційний суд 24 грудня взяв під варту на два місяці колишнього заступника міністра з відновлення Руслана Олійника із заставою 80 мільйонів гривень."
+        },
+        {
+          "id": "story-6-s2",
+          "kind": "story",
+          "text": "Його підозрюють у корупції під час будівництва захисних споруд для енергооб'єктів Київщини."
+        },
+        {
+          "id": "story-6-s3",
+          "kind": "story",
+          "text": "За даними НАБУ і САП, 24 договори на понад 1,5 мільярда гривень уклали без торгів."
+        },
+        {
+          "id": "story-6-s4",
+          "kind": "story",
+          "text": "Сам Олійник заявив, що не причетний до розкрадання."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "2929b5760a968106",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1469657-korupcia-u-kiivskij-ova-na-budivnictvi-energozahistu-ekszastupniku-ministra-olijniku-obiraut-zapobiznij",
+          "title": "Корупція на будівництві енергозахисту Київщини: ексзаступника міністра Олійника взяли під варту",
+          "published_at": "2026-12-24T13:57:51+00:00"
+        },
+        {
+          "item_id": "3447558e370bf1ef",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198645-vaks-obirae-zapobiznij-zahid-ekszastupniku-ministra-akogo-pidozruut-u-korupcii-na-zahisti-energetiki-kiivsini.html",
+          "title": "ВАКС обирає запобіжний захід ексзаступнику міністра, якого підозрюють у корупції на захисті енергетики Київщини",
+          "published_at": "2026-12-24T14:20:00+00:00"
+        },
+        {
+          "item_id": "994c714530f4cc5b",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313899-vaks-rozglyadae-zapobizhnij-zahid-dlya-ekszastupnika-ministra-vidnovlennya-ruslana-olijnika",
+          "title": "ВАКС розглядає запобіжний захід для ексзаступника міністра відновлення Руслана Олійника",
+          "published_at": "2026-12-24T15:09:00+00:00"
+        },
+        {
+          "item_id": "24088feef093ee2f",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790810_operatsiya_fortetsya_vaks.html",
+          "title": "Операція «Фортеця»: ВАКС обирає запобіжний захід ексзаступнику міністра відновлення",
+          "published_at": "2026-12-24T16:11:00+00:00"
+        },
+        {
+          "item_id": "d9c63cc473b56db8",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276519-ekszastupnyka-kalashnyka-oliynyka-vzialy-pid-vartu-u-spravi-pro-koruptsiiu-na-budivnytstvi-zakhystu-enerhetyky-kyyivshchyny",
+          "title": "Ексзаступника Калашника Руслана Олійника взяли під варту у справі про корупцію на захисті енергетики Київщини",
+          "published_at": "2026-12-24T17:36:00+00:00"
+        },
+        {
+          "item_id": "c3ca7c75412ab096",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790810_operatsiya_fortetsya_vaks_obrav.html",
+          "title": "Операція «Фортеця»: ВАКС обрав запобіжний захід ексзаступнику міністра відновлення (оновлено)",
+          "published_at": "2026-12-24T17:41:00+00:00"
+        },
+        {
+          "item_id": "c00cf9a0535b6af1",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/polityka/vaks-obrav-zapobizhnyj-zaxid-ekszastupnyku-ministra-infrastruktury-olijnyku",
+          "title": "ВАКС обрав запобіжний захід ексзаступнику міністра інфраструктури Олійнику",
+          "published_at": "2026-12-24T17:54:13+00:00"
+        },
+        {
+          "item_id": "e0f6f0ecf2da42a3",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198701-vaks-vidpraviv-ekszastupnika-ministra-infrastrukturi-olijnika-pid-vartu-zastava-80-miljoniv.html",
+          "title": "ВАКС відправив ексзаступника міністра інфраструктури Олійника під варту, застава - ₴80 мільйонів",
+          "published_at": "2026-12-24T18:02:00+00:00"
+        },
+        {
+          "item_id": "0fff84128e607d2e",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257758.html",
+          "title": "ВАКС взяв під варту ексзаступника міністра з відновлення Олійника із заставою 80 млн грн",
+          "published_at": "2026-12-24T18:07:38+00:00"
+        },
+        {
+          "item_id": "baf01ef754e152c4",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132761-operaciya-fortecya-vaks-vzyav-pid-vartu-ekszastupnika-ministra-z-vidnovlennya-ruslana-oliynika-iz-zastavoyu-u-80-mln-grn",
+          "title": "Операція «Фортеця». ВАКС взяв під варту ексзаступника міністра з відновлення Руслана Олійника із заставою 80 млн грн",
+          "published_at": "2026-12-24T18:11:31+00:00"
+        },
+        {
+          "item_id": "dd562abaf59e50e9",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ruslan-oliynik-vaks-vzyav-pid-vartu-ekszastupnika-ministra-u-spravi-pro-korupciyu-50670829.html",
+          "title": "Корупція на будівництві енергозахисту: ВАКС відправив під варту ексзаступника голови Київської ОВА Руслана Олійника",
+          "published_at": "2026-12-24T18:16:00+00:00"
+        },
+        {
+          "item_id": "4b42e95df690e257",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/ekszastupnyku-ministra-z-vidnovlennya-olijnyku-obrano-zapobizhnyj-zahid-trymannya-pid-vartoyu-abo-i576809",
+          "title": "Ексзаступнику міністра з відновлення Олійнику обрано запобіжний захід - тримання під вартою або 80 мільйонів застави",
+          "published_at": "2026-12-24T18:36:00+00:00"
+        },
+        {
+          "item_id": "f29d96686801caa0",
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/24/ekszastupnyka-ministra-ruslana-olijnyka-vzialy-pid-vartu-iz-zastavoiu-80-mln-hryven",
+          "title": "Ексзаступника міністра Руслана Олійника взяли під варту із заставою 80 млн гривень",
+          "published_at": "2026-12-24T19:03:37+00:00"
+        },
+        {
+          "item_id": "329efb22aeb12f66",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/anticorruption/kolishnoho-zastupnika-ministra-vzjali-pid-vartu-u-spravi-pro-zakhist-enerhetiki-kijivshchini.html",
+          "title": "Колишнього заступника міністра взяли під варту у справі про захист енергетики Київщини",
+          "published_at": "2026-12-24T20:21:00+00:00"
+        },
+        {
+          "item_id": "59171fb847b021f9",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069352",
+          "title": "Суд відправив Олійника під варту у справі про захист підстанцій",
+          "published_at": "2026-12-24T18:07:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "037441bd58d29f25",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/ECONOMICS/zakhist-elektropidstantsij-na-kijivshchini-nabu-rozkrilo-podrobitsi-skhemi.html",
+          "title": "Хабарі за будівництво захисту електропідстанцій: НАБУ розкрило подробиці схеми",
+          "published_at": "2026-12-24T17:15:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ec50c8c566022181",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/operatsiia-fortetsia-nabu-opryliudnylo-zapysy-u-spravi-pro-koruptsiiu-na-zakhysti-enerhetyky",
+          "title": "Операція «Фортеця»: НАБУ оприлюднило записи у справі про корупцію на захисті енергетики",
+          "published_at": "2026-12-24T17:00:56+00:00",
+          "related": true
+        },
+        {
+          "item_id": "35d5090a44769272",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198682-operacia-forteca-nabu-i-sap-rozkrili-detali-korupcijnoi-shemi-na-zahisti-energetiki-kiivsini.html",
+          "title": "Операція «Фортеця»: НАБУ і САП розкрили деталі корупційної схеми на захисті енергетики Київщини",
+          "published_at": "2026-12-24T16:37:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "712a6b1fa7e2b253",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313901-nabu-vikrilo-shemu-na-budivnictvi-zahistu-pidstancij-kiyivshchini-na-ponad-15-mlrd-grn",
+          "title": "НАБУ викрило схему на будівництві захисту підстанцій Київщини на понад 1,5 млрд грн",
+          "published_at": "2026-12-24T15:33:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7fbd5abfd428f4ae",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276513-nabu-opryliudnylo-rozsliduvannia-fortetsia-pro-koruptsiiu-na-zakhysti-enerhoobyektiv-uchasnykom-nazyvaiut-zastupnyka-holovy-koda",
+          "title": "«Пох*й, воно все одно ракету не витримає». НАБУ оприлюднило розслідування «Фортеця» про корупцію на захисті енергооб’єктів",
+          "published_at": "2026-12-24T14:37:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ae8771c032ee1252",
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/24/790782_operatsiya_fortetsya_nabu_sap.html",
+          "title": "Операція «Фортеця»: НАБУ і САП розкрили деталі схеми на будівництві захисних споруд для електропідстанцій Київщини",
+          "published_at": "2026-12-24T14:33:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "regional-c-0fff84128e607d2e"
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Гаманець у «Дії»",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-7-s1",
+          "kind": "story",
+          "text": "У застосунку «Дія» в експериментальному режимі запрацював цифровий гаманець e-Wallet із документами за стандартами Європейської комісії."
+        },
+        {
+          "id": "story-7-s2",
+          "kind": "story",
+          "text": "Про це повідомив прем'єр-міністр Сергій Корецький."
+        },
+        {
+          "id": "story-7-s3",
+          "kind": "story",
+          "text": "У гаманці можна сформувати три документи: для підтвердження особи, посвідчення водія та відомості про місце проживання."
+        },
+        {
+          "id": "story-7-s4",
+          "kind": "story",
+          "text": "Наступним кроком має стати взаємне визнання цифрових документів Україною та країнами ЄС."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "c9ae229ea0613144",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/telecom/1257672.html",
+          "title": "Корецький: Україна запускає цифрові документи, які визнаватимуть у ЄС",
+          "published_at": "2026-12-24T14:48:04+00:00"
+        },
+        {
+          "item_id": "aabc4d40f934db9a",
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/24/ukrayintsi-zmozhut-korystuvatysya-tsyfrovymy-dokumentamy-v-yes-u-diyi-testuyut-e-wallet",
+          "title": "Українці зможуть користуватися цифровими документами в ЄС: у «Дії» тестують e-Wallet",
+          "published_at": "2026-12-24T15:23:00+00:00"
+        },
+        {
+          "item_id": "506f0f82a390b128",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/24/u-diyi-v-eksperymentalnomu-rezhymi-zapratsyuvav-tsyfrovyj-gamanets-e-wallet-za-standartamy-yes",
+          "title": "У “Дії” в експериментальному режимі запрацював цифровий гаманець e-Wallet за стандартами ЄС",
+          "published_at": "2026-12-24T15:30:19+00:00"
+        },
+        {
+          "item_id": "6b810360d8da4c34",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132757-u-diji-zapustili-cifroviy-gamanec-e-wallet-tam-budut-dostupni-dokumenti-za-standartami-yes",
+          "title": "У «Дії» запустили цифровий гаманець e-Wallet. Там будуть доступні документи за стандартами ЄС",
+          "published_at": "2026-12-24T15:31:08+00:00"
+        },
+        {
+          "item_id": "bd8aa1576fa54cec",
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/u-dii-zapustyly-servis-iz-pershymy-dokumentamy-ievropeyskoho-zrazka",
+          "title": "У «Дії» запустили сервіс із першими документами європейського зразка",
+          "published_at": "2026-12-24T15:43:51+00:00"
+        },
+        {
+          "item_id": "b9df1ab925849784",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/u-diyi-zapustyly-czyfrovyj-gamanecz-iz-dokumentamy-za-standartamy-yevropejskogo-soyuzu",
+          "title": "У «Дії» запустили цифровий гаманець із документами за стандартами Європейського Союзу",
+          "published_at": "2026-12-24T16:00:14+00:00"
+        },
+        {
+          "item_id": "b479a87d21af46de",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276516-u-diyi-zapustyly-tsyfrovyy-hamanets-iz-dokumentamy-iaki-vyznavatymut-u-yes",
+          "title": "У «Дії» запустили цифровий гаманець із документами, які визнаватимуть у ЄС",
+          "published_at": "2026-12-24T16:14:00+00:00"
+        },
+        {
+          "item_id": "dc90ed44aa5522d1",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/u-dii-zapustyly-tsyfrovyj-hamanets-iz-dokumentamy-za-standartamy-ies",
+          "title": "У «Дії» запустили цифровий гаманець із документами за стандартами ЄС",
+          "published_at": "2026-12-24T16:14:22+00:00"
+        },
+        {
+          "item_id": "34c68b4d925d5ede",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126195-odin-gamanec-dlia-ukrayini-ta-jevropi-u-diyi-gotuiut-eudi-wallet",
+          "title": "У «Дії» готують запуск цифрового гаманця EUDI Wallet",
+          "published_at": "2026-12-24T16:15:00+00:00"
+        },
+        {
+          "item_id": "f8f2a330da66c980",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469732-u-dii-zapracuvav-cifrovij-gamanec-iz-dokumentami-evropejskogo-zrazka",
+          "title": "У Дії запрацював цифровий гаманець із документами європейського зразка",
+          "published_at": "2026-12-24T16:33:07+00:00"
+        },
+        {
+          "item_id": "7279e982055bb9db",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/diyi-zapustyly-cyfrovyj-hamanecz-e-wallet-dokumentamy-standartamy-yes",
+          "title": "У «Дії» запустили цифровий гаманець e-Wallet з документами за стандартами ЄС",
+          "published_at": "2026-12-24T16:36:50+00:00"
+        },
+        {
+          "item_id": "ac37ba22dd054293",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/ukrajinski-tsifrovi-dokumenti-zmozhut-viznavati-v-jes-u-diji-zapustili-e-wallet.html",
+          "title": "Українські цифрові документи зможуть визнавати в ЄС: у «Дії» запустили e-Wallet",
+          "published_at": "2026-12-24T17:22:00+00:00"
+        },
+        {
+          "item_id": "56ae4947c8740c6c",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/328438-dii-zapustyly-tsyfrovyi-hamanets-dokumentamy-yaki-planuiut-vyznavaty",
+          "title": "У «Дії» запустили цифровий гаманець із документами, які планують визнавати в ЄС",
+          "published_at": "2026-12-25T01:09:00+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-34c68b4d925d5ede"
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "США і Китай",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-8-s1",
+          "kind": "story",
+          "text": "США та Китай домовилися продовжити торговельне перемир'я до 10 липня 2027 року."
+        },
+        {
+          "id": "story-8-s2",
+          "kind": "story",
+          "text": "Угода зберігає домовленості щодо мит і постачання критично важливих мінералів."
+        },
+        {
+          "id": "story-8-s3",
+          "kind": "story",
+          "text": "Напруженість між країнами лишається через обмеження на експорт передових чипів."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "979de0829816a9d0",
+          "name": "Букви",
+          "url": "https://bukvy.org/ssha-ta-kytaj-prodovzhyly-torgovelnu-ugodu-na-tli-superechok-shhodo-eksportu-chypiv",
+          "title": "США та Китай продовжили торговельну угоду на тлі суперечок щодо експорту чипів",
+          "published_at": "2026-12-24T08:24:37+00:00"
+        },
+        {
+          "item_id": "87b056cb8b36191a",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/ekonomika/ssha-ta-kytaj-prodovzhyly-torhovelne-peremyrya-shhe-piv-roku",
+          "title": "США та Китай продовжили торговельне перемир'я ще на пів року",
+          "published_at": "2026-12-24T08:57:04+00:00"
+        },
+        {
+          "item_id": "2967e5f09cd38135",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132748-ssha-ta-kitay-prodovzhili-torgovelne-peremir-ya-shche-na-piv-roku",
+          "title": "США і Китай продовжили торговельне перемирʼя ще на пів року",
+          "published_at": "2026-12-24T10:13:48+00:00"
+        },
+        {
+          "item_id": "31bf9071dc358786",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4198704-ssa-ta-kitaj-domovilisa-prodovziti-torgovelne-peremira-do-lipna.html",
+          "title": "США та Китай домовилися продовжити торговельне перемир’я до липня",
+          "published_at": "2026-12-24T18:25:01+00:00"
+        },
+        {
+          "item_id": "47cf12583af68ee7",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/torgovelne-peremir-ya-ssha-i-kitayu-yaki-zalishayutsya-obmezhennya-shchodo-chipiv-50670840.html",
+          "title": "«Попри напруженість у галузі мікросхем». США та Китай домовилися продовжити торговельне перемир’я на пів року",
+          "published_at": "2026-12-24T21:13:00+00:00"
+        },
+        {
+          "item_id": "5590942b06244d3b",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132755-ft-kitay-posiliv-eksportniy-kontrol-za-dvigunami-dlya-droniv-shcho-silnishe-vdarilo-po-ukrajini-nizh-po-rf",
+          "title": "FT: Китай посилив експортний контроль за двигунами для дронів, що сильніше вдарило по Україні, ніж по РФ",
+          "published_at": "2026-12-24T13:59:11+00:00",
+          "related": true
+        },
+        {
+          "item_id": "325e72b5806ff7cb",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/svit/kytajski-obmezhennya-dvyhuny-droniv-sylnishe-vdaryly-po-ukrayini-nizh-po-rosiyi-ft",
+          "title": "Китайські обмеження на двигуни для дронів сильніше вдарили по Україні, ніж по росії – FT",
+          "published_at": "2026-12-24T23:54:45+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c8e9810cc6d46a55",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4198735-tramp-zaaviv-so-pidpise-zakon-pro-obmezenna-dostupu-kitau-do-peredovih-amerikanskih-cipiv.html",
+          "title": "Трамп заявив, що підпише закон про обмеження доступу Китаю до передових американських чипів",
+          "published_at": "2026-12-25T00:17:21+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-2967e5f09cd38135"
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Отруєння ветерана",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-9-s1",
+          "kind": "story",
+          "text": "У Вінниці СБУ та поліція затримали 18-річну дівчину, яку підозрюють у вбивстві 24-річного ветерана на замовлення."
+        },
+        {
+          "id": "story-9-s2",
+          "kind": "story",
+          "text": "За версією слідства, 19 грудня вона отруїла його на побаченні, про яке домовилися через сайт знайомств."
+        },
+        {
+          "id": "story-9-s3",
+          "kind": "story",
+          "text": "За це їй обіцяли 1000 доларів, підозрюваній загрожує довічне ув'язнення."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "b6fd807710bc8745",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790728_vinnitsi_zatrimali_18-richnu.html",
+          "title": "У Вінниці затримали 18-річну підозрювану в отруєнні ветерана ЗСУ",
+          "published_at": "2026-12-24T11:12:00+00:00"
+        },
+        {
+          "item_id": "db03b85485679c9e",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/vinnytsia/1469583-smertelne-otruenna-pid-cas-pobacenna-u-policii-rozpovili-detali-vbivstva-kolisnogo-vijskovogo-u-vinnici",
+          "title": "Смертельне отруєння під час побачення: у поліції розповіли деталі вбивства колишнього військового у Вінниці",
+          "published_at": "2026-12-24T11:15:50+00:00"
+        },
+        {
+          "item_id": "cbd45ede0aaf0ead",
+          "name": "Курс",
+          "url": "https://kurs.if.ua/syuu-vykryla-zhinku-yaka-otruyila-veterana-vijny-u-vinnyczi",
+          "title": "У Вінниці затримали 18-річну дівчину, яка отруїла ветерана",
+          "published_at": "2026-12-24T11:25:45+00:00"
+        },
+        {
+          "item_id": "c9a6e15dee8f64cf",
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118960/u-vinnyci-18-richna-divchyna-otruyila-veterana-na-pobachenni-yiyi-zatrymala-sbu-foto",
+          "title": "У Вінниці 18-річна дівчина отруїла ветерана на побаченні, її затримала СБУ (ФОТО)",
+          "published_at": "2026-12-24T11:57:52+00:00"
+        },
+        {
+          "item_id": "3f5504976685e9b0",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/u-vinnytsi-zatrymaly-18-richnu-divchynu-iaka-otruila-veterana-zsu",
+          "title": "У Вінниці затримали 18-річну дівчину, яка отруїла ветерана ЗСУ",
+          "published_at": "2026-12-24T12:39:28+00:00"
+        },
+        {
+          "item_id": "6640e0295d86183f",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/pravookhorontsi-zatrymaly-zhytelku-vinnytsi-pidozriuvanu-u-vbyvstvi-eksviyskovoho-zsu",
+          "title": "Правоохоронці затримали жительку Вінниці, підозрювану у вбивстві ексвійськового ЗСУ",
+          "published_at": "2026-12-24T12:56:22+00:00"
+        },
+        {
+          "item_id": "08ff5e3d0a711248",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/protyagom-doby-zatrymaly-18-richnu-divchynu-yaka-otruyila-veterana-vijny-u-vinnytsi-i576775",
+          "title": "Протягом доби затримали 18-річну дівчину яка отруїла ветерана війни у Вінниці",
+          "published_at": "2026-12-24T13:57:00+00:00"
+        },
+        {
+          "item_id": "8c2671f60f74e089",
+          "name": "20 хвилин. Вінниця",
+          "url": "https://vn.20minut.ua/Kryminal/vbivstvo-veterana-u-vinnitsi-18-richna-pidozryuvana-translyuvala-zamov-12016290.html",
+          "title": "Вбивство ветерана у Вінниці: 18-річна підозрювана транслювала замовнику, як труїть чоловіка",
+          "published_at": "2026-12-24T14:59:00+00:00"
+        },
+        {
+          "item_id": "b4cc08777d5def81",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/pravooxoronczi-zatrymaly-vinnyczi-18-richnu-pidozryuvanu-vbyvstvi-veterana-zsu",
+          "title": "Правоохоронці затримали у Вінниці 18-річну підозрювану у вбивстві ветерана ЗСУ",
+          "published_at": "2026-12-24T17:05:29+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-08ff5e3d0a711248"
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "include": true,
+      "sentences": [
+        {
+          "id": "morning-s1",
+          "kind": "morning",
+          "text": "О восьмій ранку в Києві — плюс 2 градуси, мряка."
+        },
+        {
+          "id": "morning-s2",
+          "kind": "morning",
+          "text": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "title": "О восьмій ранку в Києві — плюс 2 градуси, мряка."
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates",
+          "title": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок п'ятниці двадцять п'ятого грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "d332bb16ee0c4b4b": "Перший день «перемирʼя»: у Краматорську немає світла, води та газу. У Краматорську немає світла, води та газу після удару РФ по критичній інфраструктурі. Про це повідомила Краматорська міська рада. «Перший день «перемирʼя». Не було світла і води. Наразі вже і без газу. Росіяни завдали удару по критичній інфраструктурі — місто знеструмлене повністю», — написав начальник Краматорської МВА Олександр Гончаренко у Facebook. Нагадаємо, що росіяни завдали […]",
+    "60c3dd71e88c61fa": "Росіяни вдарили по критичній інфраструктурі Краматорська: місто повністю без світла. Це сталось у перший день оголошеного різдвяного перемир’я.",
+    "55690e6d6aec64d3": "Перший день «перемир'я»: росіяни залишили Краматорськ без світла, води та газу. Попри оголошене різдвяне перемир’я, росіяни продовжують тероризувати жителів Донеччини. Внаслідок удару по критичній інфраструктурі Краматорськ повністю знеструмлений. У місті також відсутнє водо- та газопостачання.",
+    "6545306c51ed08b7": "Краматорськ на Донеччині повністю знеструмлений, у місті немає ні води, ні газу. Перший день \"перемир'я\". Не було світла та води. Наразі вже і б",
+    "ad321ba256645ab0": "У перший день «перемир’я» Краматорськ залишився без газу, світла та води. Російські війська завдали удару по критичній інфраструктурі, і місто повністю знеструмлено, повідомив 24 грудня на своїй сторінці у Facebook начальник Краматорської міської адміністрації Олександр Гончаренко. «Перший день «перемир’я». Не було світла та води. Зараз уже й без...",
+    "f096616e0847d0f3": "Армія РФ завдала удару по критичній інфраструктурі Краматорської громади у перший день «перемирʼя» — начальник МВА. Критична інфраструктура Краматорської громади потрапила під атаку армії РФ у перший день різдвяного «перемирʼя» 24 грудня 2026 року. За інформацією начальника МВА Олександра Гончаренка, місто повністю знеструмлене",
+    "aba0e341e1fd3dc1": "У перший день “перемирʼя” росіяни атакували критичну інфраструктуру Краматорська, — ВА. Російські війська залишили Краматорськ без світла, води, а подекуди й без газу в перший день “перемирʼя”. Окупанти атакували критичну інфраструктуру міста. Про це повідомили в Краматорській МВА. За їхніми даними, війська країни-агресорки в перший день “перемирʼя” поцілили по критичній інфраструктурі Краматорська. Детально про наслідки завданої…",
+    "f18a387f84020dbf": "Повний блекаут у Краматорську: через атаку рф місто залишилося без усіх базових комунікацій. Краматорськ на Донеччині повністю знеструмлений внаслідок російської атаки на об’єкти критичної інфраструктури. Окрім електроенергії та водопостачання, у місті припинилася подача газу. Про це повідомляють Вчасні Новини з посиланням на пресслужбу Краматорської МВА. За словами очільника громади, проблеми з комунікаціями посилилися у перший день оголошеного “перемир’я”. Якщо до цього жителі міста вже залишалися без світла та […]",
+    "512c2ba21e3edeea": "Краматорськ повністю знеструмлений після російського удару в перший день різдвяного перемир’я. The post Краматорськ повністю знеструмлений після російського удару в перший день різдвяного перемир’я appeared first on Точка Сходу .",
+    "e4fd84af40a03146": "Перший день «перемирʼя»: росіяни вдарили по критичній інфраструктурі Краматорської громади та запустили БпЛА на Запоріжжя. У перший день режиму припинення вогню між Україною та Росією напередодні Різдва російська армія атакувала критичну інфраструктуру у Краматорській громаді на Донеччині та запустили БпЛА на Запоріжжя. Про це повідомив начальник Краматорської міської військової адміністрації Олександр Гончаренко та Повітряні сили ЗСУ. «Перший день «перемирʼя». Не було світла і води. Наразі вже і без газу ….... Запис Перший день «перемирʼя»: росіяни вдарили по критичній інфраструктурі Краматорської громади та запустили БпЛА на Запоріжжя спершу з'явиться на Громадське радіо .",
+    "3c3bd86687de5dc2": "Перший день «перемир’я»: Краматорськ повністю знеструмлений після російського удару по критичній інфраструктурі. The post Перший день «перемир’я»: Краматорськ повністю знеструмлений після російського удару по критичній інфраструктурі appeared first on Фарватер. Схід .",
+    "d8a063bb76391bf1": "У перший день святкового перемир’я у Краматорську через удар РФ немає ні світла, ні газу – влада. За даними влади, Краматорськ повністю знеструмлений",
+    "ba3bc38a21f54641": "Росіяни під час різдвяного перемир’я вдарили по Запоріжжю та Краматорську: що відомо. Під час різдвяного перемир’я російські війська спрямували безпілотник у напрямку Запоріжжя. Водночас росіяни також вдарили по Краматорську, внаслідок чого місто опинилося без еленктроенергії.",
+    "1df862995679be4c": "«Як тихо? Перемир'я? Ви бачите, стріляють?». Що чують на Донеччині 24 грудня та чи вірять у припинення вогню. У переддень Різдва, у першу добу перемир'я, на яке погодилися і російська, і українська сторона, окупаційна армія вдарила по критичній інфраструктурі Донеччини — постраждав Краматорськ",
+    "b2dacfaac760f86b": "Унаслідок російського обстрілу Краматорська майже 16 тисяч абонентів залишилися без газу. Війська рф атакували Краматорськ 24 грудня. Окупанти пошкодили розподільну мережу. Без газопостачання залишилися 15 794 абоненти у місті та двох прилеглих населених пунктах Запис Унаслідок російського обстрілу Краматорська майже 16 тисяч абонентів залишилися без газу спершу з'явиться на Антикризовий медіа-центр .",
+    "9600b07b0958259b": "Росіяни вбили та поранили мешканців Донеччини (оновлено). Руйнувань зазнали 44 цивільних об’єкти, з них 26 житлових будинків.",
+    "ff40ad027e138734": "Різдвяно-новорічне перемир’я як шанс виїхати з Донеччини: волонтери розповіли, чому евакуація з Краматорська та Слов’янська стала критично небезпечною. На Донеччині кожен виїзд на евакуацію — гра на випередження з дронами, КАБами та ожеледицею. Критично не вистачає броньованого транспорту й пального. Волонтери сподіваються, що різдвяно-новорічне перемир’я дасть змогу безпечніше вивезти людей, які досі залишаються у прифронтових містах Донеччини.",
+    "a05d14ccc044d145": "У Києві розгортають пункти незламності в районах, де через пошкодження інфраструктури відсутнє тепло. У кількох районах Києва розгортають пункти незламності в районах, де де після ворожої атаки й через пошкодження критичної інфраструктури відсутнє теплопостачання.",
+    "252212963261fed7": "В окремих районах Києва розгортають Пункти незламності. Без тепла в столиці залишаються 2100 багатоквартирних будинків.",
+    "2d250b6d3f7c4476": "У Києві без тепла залишаються 2100 будинків, розгортають пункти незламності. У Києві станом на вечір 24 грудня без тепла залишається 2100 багатоквартирних будинків, роботи з відновлення займуть 5-7 днів.",
+    "33fdb96581d23678": "У деяких районах Києва розгортають пункти незламності. ",
+    "63d655b2812d5945": "У Києві 2100 будинків залишаються без тепла після атаки РФ: де розгортають пункти незламності. Без тепла залишаються 2100 багатоквартирних будинків на лівому березі (Березняки і Русанівка), у частині Печерського, Голосіївського та Соломʼянського районів міста",
+    "f641b601f0ab93af": "У Києві без тепла залишаються 2100 будинків — у місті розгортають пункти незламності. ",
+    "dc37d25bf8b86040": "Після ворожих атак у Києві без тепла залишилися 2100 багатоповерхівок. Найскладніша ситуація на Русанівці, Березняках та в частині трьох районів столиці.",
+    "6f57601326184882": "У Києві розгортають пункти незламності: без тепла 2 100 будинків, відновлення займе 5-7 днів – КМДА. У Києві розгортають пункти незламності в районах, де після ворожої атаки та пошкодження кількох об'єктів критичної інфраструктури відсутнє теплопостачання; наразі без тепла залишаються 2 100 багатоквартирних будинків, повідомила Київська міська державна адміністрація (КМДА).",
+    "fcb00f01548d5c96": "У Києві 2100 будинків залишаються без тепла: коли відновлять опалення. У Києві 2100 багатоквартирних будинків залишаються без тепла. У КМДА повідомили, що відновлення опалення може тривати 5-7 днів.",
+    "f5cca06b9305b1e5": "У Києві без тепла залишилися 2100 багатоповерхівок: відновлення може тривати до семи днів. У Києві після російської атаки та пошкодження кількох об'єктів критичної інфраструктури розгортають пункти незламності в районах, де відсутнє теплопостачання.",
+    "99119462a2527ea5": "Лівий берег Києва поступово виходить із масштабного знеструмлення. ",
+    "ca42acae589f5446": "Екстрені відключення запровадили на всій Київщині: що відомо про ситуацію зі світлом. Без світла залишаються й мешканці столиці, де наслідки масштабної аварії планують ліквідувати до вечора.",
+    "e3fbf52f6f9acb82": "Лівий берег Києва майже повністю залишився без світла через аварію на енергооб'єкті. У четвер, 24 грудня, через масштабну аварію на енергооб'єкті майже весь лівий берег Києва залишився без світла.",
+    "f30840117cc1fef8": "Подільський міст у Києві частково відкрили після російської атаки. У якому напрямку можна проїхати. Рух однією зі столичних переправ через Дніпро відновили лише в одному напрямку.",
+    "6d8becf8b3dd5d7d": "У Києві дозволили обмежений рух Подільським мостом та розповіли про режим роботи інших мостів. Поліція дозволила рух транспорту Подільським мостовим переходом у Києві з правого на лівий берег після атаки РФ. У зворотному напрямку рух закрито.",
+    "0a2ea5e2d986caaf": "У Києві частково дозволили рух Подільським мостом. Наразі у Києві дозволено рух транспортних засобів Подільським мостовим переходом з правого берега на лівий.",
+    "c819fccd7495d02a": "У Дніпрі вводяться екстрені аварійні відключення електроенергії за командою НЕК “Укренерго”. У Дніпрі введено екстрені аварійні відключення електроенергії за командою диспетчерського центру НЕК \"Укренерго\". Про це повідомили у ЦЕК. Компанія ЦЕК повідомляє, що графіки погодинних відключень не діють через запровадження екстрених аварійних відключень. Інформація про конкретні адреси або час відключень наразі не надається.",
+    "9481e4aeaf729e24": "У Києві - відключення до чотирьох черг: в Укренерго розповіли про ситуацію з електропостачанням. Станом на ранок 24 грудня у Києві застосовуються погодинні відключення світла обсягом до 4 черг; у Дніпропетровській та Харківській областях уведені аварійні відключення.",
+    "8ab3224ce5353eba": "Через значні пошкодження в низці регіонів є проблеми з електропостачанням: у Києві – відключення до чотирьох черг. Станом на ранок 24 грудня в Києві застосовують графіки погодинних відключень електроенергії обсягом до чотирьох черг. На Дніпропетровщині та Харківщині, зокрема в обласних центрах, запровадили аварійні відключення. Про це у Фейсбуці повідомляє НЕК \"Укренерго\", передає Рубрика. Як зазначається, через значні пошкодження енергетичної інфраструктури в низці регіонів України зберігаються проблеми з електропостачанням. Ситуація з електроенергією в […] The post Через значні пошкодження в низці регіонів є проблеми з електропостачанням: у Києві – відключення до чотирьох черг appeared first on Рубрика .",
+    "d6946fba978cbd44": "У Дніпрі скасували екстрені аварійні відключення електроенергії. і повертаються до графіків погодинних відключень. Про це повідомили у ЦЕК. За командою диспетчерського центру НЕК «Укренерго» скасовано екстрені аварійні відключення. Повертаються до графіків погодинних відключень.",
+    "56edd565dffaa4d1": "ВАЖЛИВЕ ЗА НІЧ. - 4 людини поранені через російські атаки по Запоріжжю та області - У Києві без тепла залишаються 2100 будинків - У Запоріжжі єврейська громада оголосила надзвичайний стан та терміново евакуюється до Дніпра - В окупованому Донецьку обмежили роботу електротранспорту - Трамп заявив, що США...",
+    "2dd370c079ef409d": "У Дніпрі призупинили трамваї №1, №17 і тролейбуси №1, №4, №5, №10, №12, А (крім 2008), Б через знеструмлення. У Дніпрі через знеструмлення тягових підстанцій призупинили рух трамваїв №1 та №17, а також низки тролейбусних маршрутів. Мешканцям радять враховувати ці зміни при плануванні поїздок. The post У Дніпрі призупинили трамваї №1, №17 і тролейбуси №1, №4, №5, №10, №12, А (крім 2008), Б через знеструмлення appeared first on Dnipro.media .",
+    "e2e84ee45e2de3f7": "Графік відключень ДТЕК на 25 грудня: групи та години. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині 25 грудня застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ДТЕК. Відключення застосовуватимуть за таким графіком: Група 1.1: 16:30–20:30. Група 2.1: 16:30–20:30. Група 3.1: 16:30–20:30. Група 4.1: 06:00–10:00, 16:30–20:30. Група 5.1: 09:00–13:30, 20:00–00:00. Група 6.1: 00:00–03:00, 09:00–13:30, 20:00–00:00. Група 7.1: 09:30–17:00, 20:00–00:00. Група 8.1: 09:00–13:30. Група 9.1: […] The post Графік відключень ДТЕК на 25 грудня: групи та години appeared first on Dnipro.media .",
+    "0aa429311a5d0668": "У Дніпрі сталося часткове знеструмлення тягових підстанцій: як курсує електротранспорт. У Дніпрі сталося часткове знеструмлення тягових підстанцій, які живлять контактну мережу електротранспорту. Через це рух частини трамвайних та тролейбусних маршрутів призупинили, частини — скоротили",
+    "478c80f28b4170fe": "В Україні 25 грудня діятимуть графіки відключень. Укренерго прогнозує обмеження від 0,5 до 3,5 черги протягом доби. Дізнайтеся, де перевірити актуальний час вимкнення світла за адресою.",
+    "b48c694447c9627e": "На Дніпропетровщині 25 грудня діятимуть погодинні графіки відключень світла. На Дніпропетровщині та у частині регіонів України 25 грудня діють обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовуються протягом доби. Ситуація може змінюватися, повідомили в «Укренерго»",
+    "c9d3aae7769f5579": "25 грудня в частині областей України вимикатимуть світло за графіками. Графіки погодинних відключень діятимуть для всіх категорій споживачів (обсягом від 0,5 до 3,5 черг залежно від регіону та часу доби), а також для промисловості",
+    "21078e6238511e34": "Під час різдвяного перемирʼя. РФ запустила дрон у напрямку Запоріжжя, в місті пролунав вибух. Російські війська у четвер, 24 грудня, під час дії святкового перемирʼя, запустили дрон у напрямку Запоріжжя. Про це повідомили Повітряні сили.",
+    "580c3fe8e0cd6de4": "Перемир’я – все? У Запоріжжі 24 грудня пролунав вибух, на місто летів дрон. Окупанти у четвер, 24 грудня, під час дії різдвяного режиму тиші, запустили дрон у напрямку...",
+    "943e632c11471843": "Порушення перемир’я, антидронові сітки та світло на Хортиці: підсумки 24 грудня в Запоріжжі. Підсумки 24 грудня в Запоріжжі: порушення перемир’я, гроші на антидронові сітки, світло на Хортиці та правому березі. Головні новини за день. Сообщение Порушення перемир’я, антидронові сітки та світло на Хортиці: підсумки 24 грудня в Запоріжжі появились сначала на inform.zp.ua .",
+    "c59b584b11733862": "Погодинні вимкнення світла в Запоріжі та області: графік на 25 грудня. 25 грудня, в Запоріжжі та області діятимуть графіки погодинних вимкнень світла Обмеження передбачені упродовж доби для всіх 12 підчерг",
+    "3309cf844a6ed4d5": "Світло в Запоріжжі 24 грудня: оновлений графік відключень по чергах. Світло в Запоріжжі 24 грудня вимикатимуть у всіх 12 підчергах. Оновлений графік по годинах і як дізнатися свою чергу за адресою. Сообщение Світло в Запоріжжі 24 грудня: оновлений графік відключень по чергах появились сначала на inform.zp.ua .",
+    "73413aa45ea548dc": "У Запоріжжі пролунав вибух, на місто летів БпЛА. Триває перший день режиму припинення вогню. ",
+    "b6fd807710bc8745": "У Вінниці затримали 18-річну підозрювану в отруєнні ветерана ЗСУ. Дівчину затримали протягом доби після скоєння злочину.",
+    "db03b85485679c9e": "Смертельне отруєння під час побачення: у поліції розповіли деталі вбивства колишнього військового у Вінниці. У Вінниці 18-річну дівчину підозрюють у смертельному отруєнні 24-річного колишнього військового. Поліція встановлює особу замовника вбивства",
+    "cbd45ede0aaf0ead": "У Вінниці затримали 18-річну дівчину, яка отруїла ветерана. Контррозвідка Служби безпеки та Національна поліція упродовж доби затримали мешканку Вінниці, яка 19 грудня 2026 року вбила колишнього контрактника Збройних Сил України, пише КУРС з посиланням на СБУ. Як з’ясувало розслідування, зловмисниця отруїла військового на «побаченні», про яке було домовлено через сайт знайомств. Правоохоронці оперативно встановили місцезнаходження вбивці й затримали її за адресою проживання. Під […]",
+    "c9a6e15dee8f64cf": "У Вінниці 18-річна дівчина отруїла ветерана на побаченні, її затримала СБУ (ФОТО). СБУ та поліція затримали 18-річну вінничанку, яка, за версією слідства, отруїла колишнього військового ЗСУ на побаченні. Їй загрожує довічне ув'язнення.",
+    "3f5504976685e9b0": "У Вінниці затримали 18-річну дівчину, яка отруїла ветерана ЗСУ. У Вінниці правоохоронці затримали 18-річну місцеву мешканку, яку підозрюють в умисному вбивстві ветерана війни. За версією слідства, дівчина отруїла колишнього військовослужбовця ЗСУ під час побачення, на яке вони домовилися через сайт знайомств. За виконання злочину їй нібито пообіцяли грошову винагороду. Про це повідомили у Службі безпеки України. За матеріалами справи, підозрювана шукала близьких стосунків у … Continue reading У Вінниці затримали 18-річну дівчину, яка отруїла ветерана ЗСУ →",
+    "6640e0295d86183f": "Правоохоронці затримали жительку Вінниці, підозрювану у вбивстві ексвійськового ЗСУ. Контррозвідка Служби безпеки та Національна поліція упродовж доби затримали мешканку Вінниці. Її підозрюють у вбивстві колишнього контрактника Збройних Сил України 19 грудня. Про це повідомила пресслужба СБУ. За версією слідства, дівчина отруїла військового на «побаченні», про яке було домовлено через сайт знайомств. Правоохоронці оперативно встановили місцезнаходження підозрюваної й затримали її за адресою проживання. Під час... Запис Правоохоронці затримали жительку Вінниці, підозрювану у вбивстві ексвійськового ЗСУ спершу з'явиться на Громадське радіо .",
+    "08ff5e3d0a711248": "Протягом доби затримали 18-річну дівчину яка отруїла ветерана війни у Вінниці. \"Контррозвідка Служби безпеки та Національна поліція упродовж доби затримали мешканку Вінниці, яка 19 грудня 2026 року вбила колишнього контрактника Збройних Сил України. ...Зловмисниця отруїла військового на \"побаченні\", про яке було домовлено через сайт знайомств. Правоохоронці оперативно...",
+    "8c2671f60f74e089": "Вбивство ветерана у Вінниці: 18-річна підозрювана транслювала замовнику, як труїть чоловіка. У Вінниці 18-річну дівчину підозрюють в умисному вбивстві 24-річного ветерана війни на замовлення. За версією слідства, під час побачення в орендованій квартирі вона додала отруйну речовину до алкогольного напою чоловіка. За це їй обіцяли 1000 доларів. Про це повідомили в управлінні СБУ у Вінницькій області та Вінницькій окружній прокуратурі. Зустріч відбулася 19 грудня 2026 року. Чоловік помер на місці від гострого отруєння. Наступного дня його тіло виявила власниця орендованої квартири. Загиблим виявився 24-річний житель Вінницького району.",
+    "b4cc08777d5def81": "Правоохоронці затримали у Вінниці 18-річну підозрювану у вбивстві ветерана ЗСУ. Правоохоронці затримали 18-річну мешканку Вінниці, яку підозрюють у вбивстві колишнього військового ЗСУ. Слідчі встановили, що зловмисниця отруїла ексвійськового на побаченні.",
+    "e96d3d6fd6f84ca3": "Світло за графіком: коли будуть відключення на Кіровоградщині 24 грудня. У четвер, 24 грудня, жителі Кіровоградщини залишатимуться без електроенергії за графіками погодинних відключень. Про це повідомляє Перша електронна газета з посиланням на ПрАТ «Кіровоградобленерго». Так, за розпорядженням НЕК «Укренерго» 24 грудня діятиме такий графік відключення [далі...] The post Світло за графіком: коли будуть відключення на Кіровоградщині 24 грудня first appeared on Перша електронна газета .",
+    "17fda044356610e8": "Як відключатимуть світло на Різдво: прогноз Укренерго. У п'ятницю, 25 грудня, у більшості областей України діятимуть графіки погодинних відключень електроенергії.",
+    "fc007f4f1db3e9f1": "Графіки відключення світла на Різдво діятимуть у більшості областей. У більшості областей України у п’ятницю, 25 грудня, цілодобово діятимуть планові відключення електроенергії.",
+    "7c5896ba63912ff2": "Відключення електрики на Кіровоградщині: яким буде графік на Різдво. 25 грудня у Кіровоградській області за розпорядженням Укренерго діятиме графік погодинних відключень світла. Як вимикатимуть на Різдво?",
+    "62b1a390270bd782": "Графіки відключення світла діятимуть на Кіровоградщині 25 грудня. За розпорядженням «Укренерго» на Кіровоградщині 25 грудня діятимуть графіки відключень електроенергії.",
+    "ede7c80f5996c292": "В Україну повернули тіла 251 загиблого військовослужбовця. 24 грудня в Україну повернули тіла 251 загиблого, які, за твердженням російської сторони, належать українським військовослужбовцям. Про це повідомили в Координаційному штабі з питань поводження з військовополоненими. Після репатріації слідчі правоохоронних органів спільно з експертними установами проведуть необхідні заходи для встановлення особистостей загиблих. Нагадаємо, що 15 грудня відбувся перший етап нового великого обміну. До України повернулися 500 військових , деякі з них перебували в неволі з 2022 року.",
+    "6f94d4fdb87bf31f": "В Україну повернули останки тіл 251 загиблого. росія каже, що це українські військові. ",
+    "73e5e16ad508158a": "В Україну повернули тіла 251 загиблого військового. ",
+    "2db6f9d61fe31caf": "Україна повернула тіла 251 загиблого — Координаційний штаб. За результатами чергових репатріаційних заходів Україна повернула тіла 251 загиблого. Правоохоронці та експерти проведуть ідентифікацію",
+    "df212cacafe7fab0": "За результатами репатріаційних заходів в Україну повернули тіла 251 загиблого. За твердженням російської сторони, вони належать українським військовослужбовцям. Про це повідомили у Координаційному штабі з питань поводження з військовополоненими (КШППВ). Як зазначається, слідчі правоохоронних органів спільно з представниками експертних установ проведуть всі необхідні заходи для ідентифікації репатрійованих загиблих. «Репатріаційні заходи вдалося реалізувати за підсумками спільної... Запис За результатами репатріаційних заходів в Україну повернули тіла 251 загиблого спершу з'явиться на Громадське радіо .",
+    "d667e6186ec4d33b": "В Україну повернули тіла 251 загиблого, які, за твердженням рф, належать українським військовим. У четвер, 24 грудня, за результатами репатріаційних заходів в Україну повернули тіла 251 загиблого. За твердженням російської сторони, вони належать українським військовослужбовцям. Про це пише С4 із посиланням на Координаційний штаб з питань поводження з військовополоненими. Надалі слідчі правоохоронних органів спільно з представниками експертних установ проведуть всі необхідні заходи для ідентифікації репатрійованих загиблих. Нагадаємо, востаннє […]",
+    "c890d56557bc053c": "До України повернули тіла 251 загиблого оборонця. До України повернули тіла 251 загиблого воїна у межах чергових репатріаційних заходів, зазначають у Службі безпеки України.",
+    "399823a4844eda90": "Україна повернула тіла 251 загиблого військового. Служба безпеки України спільно з іншими складовими Сил оборони організувала чергову репатріацію тіл загиблих військових, до України повернули 251 загиблого, йдеться у повідомленні СБУ у четвер, 24 грудня.",
+    "edf0a3c4e886b6f2": "В Україну повернули 251 тіло: за твердженням російської сторони, вони належать загиблим українським військовим. 24 грудня до України повернули 251 тіло загиблих, які, за твердженням російської сторони, належать українським військовим. Про це повідомили в Координаційному штабі з питань поводження з військовополоненими. Слідчі правоохоронних органів разом із представниками експертних установ проведуть необхідні експертизи для ідентифікації загиблих. Репатріація, 24 грудня 2026…",
+    "9db70eec1e3bb8f5": "Україна повернула тіла 251 загиблого: їх ідентифікують експерти. The post Україна повернула тіла 251 загиблого: їх ідентифікують експерти appeared first on Точка Сходу .",
+    "87738266ca21e4d7": "Тіла 251 українського захисника повернули додому. В Україну в межах чергової репатріації повернули тіла (останки) 251 полеглого українського оборонця.",
+    "e201a7d2b547485e": "До України повернули тіла ще понад 250 загиблих захисників. До України в межах чергової репатріації повернули 251 тіло (останки) полеглих захисників. Найближчим часом правоохоронці та експерти МВС проведуть їх ідентифікацію.",
+    "c350d6fc643e8072": "«На щиті». До України повернули тіла 251 загиблого військового. Попередній такий обмін відбувся у листопаді",
+    "f548776a47035e88": "В Україну повернули 251 тіло полеглих Захисників. Репатрійовані тіла згодом ідентифікують.",
+    "b41d349c71309689": "В Україну повернули тіла ще 251 загиблого, які, за твердженням РФ, є українськими військовими. Україна отримала тіла 251 загиблого, які, за російською стороною, належать військовим. Попереду ідентифікація правоохоронців та експертів.",
+    "4eedf23817066854": "На щиті: Україна повернула тіла 251 полеглого захисника. 24 грудня в межах чергової репатріації Україна повернула 251 тіло (останки) полеглих захисників. Попереду — експертизи та ідентифікація загиблих.",
+    "248e838e482f2b84": "В Україну повернули тіла 251 загиблого військовослужбовця. У межах репатріаційних заходів в Україну повернули тіла 251 загиблого. За твердженням російської сторони, вони належать українським військовослужбовцям. Про це повідомили у Координаційному штабі з питань поводження з військовополоненими. Надалі слідчі правоохоронних органів спільно з представниками експертних установ проведуть необхідні заходи для ідентифікації репатрійованих загиблих. Репатріацію вдалося здійснити завдяки спільній роботі Координаційного штабу з питань […]",
+    "5656f2cefb6ec106": "В Україну повернули тіла 251 загиблого українського військового. У межах чергових репатріаційних заходів до України повернули 251 тіло (останки) полеглих українських захисників. Про це повідомила Служба безпеки України. Репатріацію організували СБУ спільно з Координаційним штабом з питань поводження з військовополоненими, Збройними силами України, Міністерством...",
+    "33322a79bf2215e6": "До України повернули 251 полеглого військовика. Найближчим часом слідчі правоохоронних органів спільно з експертними установами МВС проведуть необхідні експертизи та забезпечать ідентифікацію репатрійованих тіл. Служба безпеки України спільно з іншими складовими Сил безпеки та оборони організувала чергову репатріацію тіл загиблих оборонців України. Так, повернули 251 тіло... The post До України повернули 251 полеглого військовика appeared first on Шпальта .",
+    "1323c95ad735da65": "В Україну повернули 251 тіло полеглих оборонців. У межах чергових репатріаційних заходів до України повернуто 251 тіло (останки) полеглих оборонців України. Про це повідомила СБУ. Найближчим часом слідчі правоохоронних органів спільно з експертними установами МВС проведуть необхідні експертизи та забезпечать ідентифікацію репатрійованих тіл. Повернення відбулося завдяки спільній роботі Об’єднаного центру з координації пошуку та звільнення військовополонених при СБУ, Координаційного штабу, Центрального управління […]",
+    "b0c9b03c04d2944c": "В Україну повернули тіла 251 загиблого захисника України. У межах чергових репатріаційних заходів до України повернули 251 тіло (останки) полеглих оборонців України. Про це повідомляють на Фейсбук сторінці Служби безпеки України. Найближчим часом слідчі правоохоронних органів спільно з експертними установами МВС проведуть необхідні експертизи та забезпечать ідентифікацію репатрійованих тіл. «За кожним таким поверненням стоїть складна міжвідомча робота, спрямована на те, щоб полеглих оборонців України було повернуто додому, а їхні родини отримали можливість гідно попрощатися з рідними», — зазначили у Службі безпеки.",
+    "87ec57dbcef29366": "«На щиті»: в Україну повернули тіла 251 загиблого військовослужбовця. 24 грудня в Україну повернули тіла 251 загиблого, які за твердженням російської сторони, належать українським військовим. Про це…",
+    "631b14422d04a5a4": "Україна повернула тіла 251 загиблого військовослужбовця. The post Україна повернула тіла 251 загиблого військовослужбовця appeared first on Фарватер. Схід .",
+    "7cf3c31ce5811bc4": "В Україну повернули тіла 251 загиблого: триває ідентифікація. В Україну за результатами репатріаційних заходів повернули тіла 251 людини. За твердженням російської сторони, вони належать українським військовослужбовцям Запис В Україну повернули тіла 251 загиблого: триває ідентифікація спершу з'явиться на Антикризовий медіа-центр .",
+    "725d6c0bedede6ac": "Відбулися чергові репатріаційні заходи: в Україну повернули тіла 251 загиблого. Сьогодні, 24 грудня, за результатами репатріаційних заходів в Україну повернули тіла 251 загиблого. За твердженням російської сторони, вони належать українським військовослужбовцям. Нині правоохоронці спільно з експертами мають провести всі необхідні заходи для встановлення осіб загиблих. Про це повідомляє інтернет-видання «Махала» з посиланням на Координаційний штаб з питань поводження з військовополоненими. Репатріаційні заходи вдалося реалізувати завдяки […] Запис Відбулися чергові репатріаційні заходи: в Україну повернули тіла 251 загиблого спершу з'явиться на Махала .",
+    "179bde446537edcb": "До України повернули тіла 251 загиблого оборонця. У межах чергових репатріаційних заходів в Україну повернули 251 тіло (останки) загиблих військовослужбовців. Про це повідомили у Службі безпеки України. Репатріацію організували Об’єднаний центр з координації пошуку та звільнення військовополонених при СБУ спільно з Координаційним штабом, Збройними силами України, Міністерством внутрішніх справ, Національною поліцією, ДСНС та іншими складовими сектору безпеки й оборони. Найближчим часом правоохоронці […]",
+    "a6e0030bb08d18bc": "В Україну повернули тіла 251 загиблого військового. Слідчі правоохоронних органів разом із представниками експертних установ проведуть ідентифікацію тіл The post В Україну повернули тіла 251 загиблого військового appeared first on \"Репортер\" .",
+    "2acba2fc165ece82": "На щиті: в Україну повернули тіла 251 загиблого. У межах чергових репатріаційних заходів Україна повернула тіла загиблих, які, за твердженням російської сторони, належать українським військовослужбовцям. Наразі фахівці мають провести їхню ідентифікацію.",
+    "ed1b2154ea98ab51": "В Україну повернули тіла 251 загиблого. Ірта-fax - Інформаційний портал У четвер, 24 грудня, в Україну повернули тіла 251 загиблого в межах чергової репатріації. Про це повідомив Координаційний штаб з питань поводження з військовополоненими (КШППВ). Денис Молотов",
+    "e7d0be9f76b38048": "В Україну повернули тіла ще 251 загиблого оборонця (оновлено). Найближчим часом правоохоронці разом з експертами проведуть необхідні експертизи та ідентифікують репатрійовані тіла.",
+    "c6b7c5e1f28496e9": "В Україну повернули тіла 251 загиблого військового з чотирьох напрямків, зокрема з Херсонського. У четвер, 24 грудня, до України в межах репатріаційних заходів повернули 251 тіло загиблих військовослужбовців із чотирьох напрямків фронту.",
+    "4264d5c12b7b1254": "Передріздвяна репатріація: до України повернули 251 тіло загиблих захисників. Сьогодні, 24 грудня, у межах репатріаційних заходів до Україн",
+    "9c39310316eca791": "Локачинська громада зустріне полеглого Захисника Руслана Линінського. Прибуття скорботного кортежу із загиблим Захисником Линінським Русланом Ярославовичем очікують завтра, 25 грудня в другій половині дня. Про це повідомляють на сторінці Локачинської селищної ради у “Фейсбук”. Зустріч Героя – на в’їзді в Локачі (блокпост біля АЗС) орієнтовно в другій половині дня. Потім процесія пішою ходою відправиться вулицями Миру-Героїв Майдану. Опісля кортеж відправиться до села […] The post Локачинська громада зустріне полеглого Захисника Руслана Линінського appeared first on Волинь Online .",
+    "da7053503d7454af": "У Житомирі попрощались з полеглим Захисником Денисом Ткачуком. У Житомирі 24 грудня провели в останню путь полеглого військовослужбовця Дениса Ткачука, який загинув 1 жовтня 2024 року. Лише через два роки Герой повернувся додому на щиті",
+    "daa9832c03d65d08": "Частина будинків у Полтаві тимчасово лишилася без теплопостачання. Через невідкладні роботи на мережах, за інформацією «Полтаватеплоенерго», будинки за кількома адресами міста лишилися без опалення. Як повідомили в підприємстві,... Запис Частина будинків у Полтаві тимчасово лишилася без теплопостачання спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "90fccf042151a067": "Як вимикатимуть світло на Полтавщині 24 грудня: графік. 24 грудня у Полтавській області діють погодинні відключення електроенергії. Обмеження пов’язані з дефіцитом потужності в енергосистемі внаслідок обстрілів рф. У середньому світла не буде близько п’яти годин на добу. Про це повідомили на сайті «Полтаваобленерго». З 14:00 до 20:00 світло відключатимуть по 2,5 години. Перевірити свою адресу можна за посиланням. Дізнатися години відключень за своєю [...] Запис Як вимикатимуть світло на Полтавщині 24 грудня: графік спершу з'явиться на У Полтаві .",
+    "7d89eb994746abed": "У Полтаві через ремонт тепломереж тимчасово вимкнуть опалення: адреси. 24 грудня з 09:00 до 17:00 у центрі Полтави через невідкладний ремонт мереж тимчасово припинять теплопостачання. Без опалення залишаться житлові будинки, адміністративні будівлі та театр. Про це повідомили у «Полтаватеплоенерго». Не буде за такими адресами: вул. Європейська, 19, 19А; вул. Небесної Сотні, 1/23 (адміністративна будівля), 2, 3, 3/5 (адміністративна будівля), 5, 6, 8/20 (адміністративна будівля); [...] Запис У Полтаві через ремонт тепломереж тимчасово вимкнуть опалення: адреси спершу з'явиться на У Полтаві .",
+    "ec418bb123718f22": "У Полтавській області оновили графік погодинних відключень світла на 24 грудня: які зміни. На Полтавщині 24 грудня оновили графіки погодинних відключень світла для сроживачів. Для деяких черг збільшили кількість годин без світла",
+    "0aea2b4dc88076d8": "«Полтававодоканал» підвищує тарифи. З 1 січня зростуть тарифи «Полтававодоканалу» на водопостачання та водовідведення. Відповідне рішення ухвалили на сесії Полтавської обласної ради 24 грудня.... Запис «Полтававодоканал» підвищує тарифи спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "bdac59a84d891719": "Частина Полтави лишилась без води. Через аварію на водопровідній мережі тимчасово припинили холодне водопостачання на кількох полтавських вулицях. Як повідомили на сторінці «Полтававодоканалу», 24 грудня... Запис Частина Полтави лишилась без води спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "8e655057411349c1": "Коли вимикатимуть світло на Полтавщині 25 грудня (оновлено). 25 грудня на Полтавщині діятимуть графіки погодинних відключень електроенергії. Публікуємо графік:",
+    "58db6263e9a900da": "У Полтавській області 25 грудня відключатимуть світло: який графік. 25 грудня у Полтаві та області діятимуть погодинні відключення електроенергії. Скільки не буде світла для кожної черги та де перевірити свою адресу",
+    "c71cbe81cbc00053": "Бюджет Полтавщини на 2027 рік – які сфери найбільше фінансуватимуть і звідки братимуть гроші. На 2027 рік для Полтавської області прогнозують понад 5,9 мільярда гривень доходів – це на понад півтора мільярда більше, ніж... Запис Бюджет Полтавщини на 2027 рік – які сфери найбільше фінансуватимуть і звідки братимуть гроші спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "f4525684d6c389e2": "У бюджеті Полтавщини на 2027 рік не передбачили грошей на укриття Будинку дитини у Кременчуці. Понад рік вихованці закладу перебувають у приміщенні Кременчуцької дитячої лікарні через відсутність належного укриття Сообщение У бюджеті Полтавщини на 2027 рік не передбачили грошей на укриття Будинку дитини у Кременчуці появились сначала на Кременчуцький Телеграф .",
+    "bd3cb4457afb0e8a": "Миргород атакував дрон рф: поранена людина, пошкоджені будинки та лінія електропередач. 23 грудня у Миргороді внаслідок вибуху ворожого БпЛА пошкоджено скління вікон та покрівлі житлових будинків та господарчих споруд. Про це повідомили у Полтавській ОВА. За уточненою інформацією, пошкодження зафіксовані у 5 житлових будинках та 7 господарчих спорудах. Також пошкоджено лінію електропередач. За інформацією АТ «Полтаваобленерго», тимчасово без світла залишилися близько 800 абонентів. Фахівці вже працюють [...] Запис Миргород атакував дрон рф: поранена людина, пошкоджені будинки та лінія електропередач спершу з'явиться на У Полтаві .",
+    "b7908ee75deab8ce": "Росіяни штурмували позиції ЗСУ і поранили трьох цивільних FPV-дроном – УВ \"Південь\". Під час режиму припинення вогню російський дрон влучив у цивільний автомобіль, внаслідок чого троє людей дістали поранення на Херсонщині.",
+    "3594e4487527a90a": "Війська рф штурмували позиції ЗСУ й ударили FPV-дроном по авто з людьми на Херсонщині — УВ «Південь» (ДОПОВНЕНО). ",
+    "d2f6dfbf54772ad1": "РФ штурмувала позиції ЗСУ й атакувала FPV-дроном цивільне авто на Херсонщині — УВ Південь. Попри режим припинення вогню, російські війська продовжують застосовувати FPV-дрони та проводити штурмові дії на півдні України. Зокрема, внаслідок влучання російського безпілотника в цивільний автомобіль на Херсонщині поранення дістали троє людей.",
+    "81d909ca2fa76fe8": "Херсонщина: ворожі FPV-дрони атакують цивільних, будинки та авто (фото). Внаслідок російських обстрілів Херсонщини 23 грудня загинула жінка, дістав поранення чоловік. Російська армія била по житлових кварталах Херсонського й Бериславського районів із артилерії та застосовувала БпЛА різних типів, зокрема, типу…",
+    "cdae13caeca9d9e7": "Унаслідок балістичної атаки РФ на Київ загинув головний ветлікар Іван Олещук. Унаслідок російської балістичної атаки на Київ 23 грудня загинув головний лікар ветеринарної клініки Kyiv Vet Podil Іван Олещук. У нього залишилися дружина та маленький син. Про загибель лікаря повідомили на сторінці клініки. Олещук працював ветеринарним анестезіологом, займався візуальною діагностикою і терапією, керував клінікою. Він мав понад 10 років досвіду роботи у ветеринарній медицині. Колеги згадують […] The post Унаслідок балістичної атаки РФ на Київ загинув головний ветлікар Іван Олещук first appeared on Новинарня .",
+    "d8bb25dc7671f96d": "Під час атаки на Київ загинув головний лікар ветклініки. Головний лікар Kyiv Vet Podil присвятив десять років допомозі тваринам.",
+    "e6c780d92fcebed5": "Внаслідок російського обстрілу Києва загинув футболіст \"Локомотива\". Іван Бондаренко грав на позиції нападника у Вищій лізі Чемпіонату Києва та Вищій лізі ДЮФЛ.",
+    "e995ea2218df2fb3": "Атака Росії на Київ: 10 загиблих і понад 40 поранених. Внаслідок майже добової атаки Росії на Київ загинули 10 людей, ще понад 40 дістали поранення. Вдень 23 грудня по місту знову били балістичними й крилатими ракетами.",
+    "35bbacc4edce3a7c": "Україна отримала майже $1,2 млрд від Світового банку. Гроші підуть на пенсії та соцвиплати. ",
+    "09c3b7f7461adc40": "Світовий банк надав Україні 1,2 мільярда під гарантії Британії. Україна отримала близько 1,2 млрд доларів від Світового банку під гарантії Уряду Великої Британії. Кошти вже надійшли до державного бюджету",
+    "a61b2af43aedcd0e": "Україна отримала $1,2 млрд від Світового банку під гарантії Великої Британії. Гроші спрямують на відшкодування бюджетних видатків на пенсійні виплати.",
+    "d8fd6a62aa91bd47": "Україна отримала 1,2 мільярда доларів від Світового банку під гарантії Британії: на що підуть кошти. Кошти надійшли до держбюджету під гарантії Уряду Великої Британії в межах проєктів PEACE in Ukraine та SPIRIT і підуть на фінансування пріоритетних соціальних видатків та підтримку сімей.",
+    "68d43b4f92e95a88": "Україна отримала близько $1,2 млрд від Світового банку під гарантії Британії. Левова частка коштів піде на відшкодування бюджетних видатків на пенсії",
+    "9febc37c5d888241": "Україна отримала близько $1,2 мільярда від Світового банку: на що спрямують кошти. Україна отримала близько 1,2 мільярда доларів від Світового банку під гарантії уряду Великої Британії.",
+    "750a16416918ed52": "Під гарантії Великої Британії. Україна отримала $1,2 млрд від Світового банку — на що підуть кошти. Україна отримала близько $1,2 млрд від Світового банку під гарантії Уряду Великої Британії.",
+    "07f3a4f38b2101e7": "Україна отримала 1,2 млрд доларів від Світового банку: на що підуть кошти. Україна отримала близько 1,2 млрд доларів від Світового банку під гарантії уряду Великої Британії. Кошти вже надійшли до державного бюджету та спрямують на фінансування соціальних видатків. Про це повідомив прем’єр-міністр Сергій Корецький. За його словами, 997,5 млн доларів залучили в межах проєкту PEACE in Ukraine. Ці кошти підуть на відшкодування бюджетних витрат на пенсійні виплати … Continue reading Україна отримала 1,2 млрд доларів від Світового банку: на що підуть кошти →",
+    "979de0829816a9d0": "США та Китай продовжили торговельну угоду на тлі суперечок щодо експорту чипів. США та Китай домовилися продовжити торговельне перемир’я до 10 липня 2027 року. Угода передбачає збереження домовленостей щодо мит і постачання критично важливих мінералів, однак напруженість між країнами залишається через обмеження на експорт передових чипів. Запис США та Китай продовжили торговельну угоду на тлі суперечок щодо експорту чипів спершу з'явиться на Букви .",
+    "87b056cb8b36191a": "США та Китай продовжили торговельне перемир'я ще на пів року. США та Китай продовжили торгове перемир'я ще на пів року, що має дати сторонам додатковий час для врегулювання суперечностей у сфері торгівлі.",
+    "2967e5f09cd38135": "США і Китай продовжили торговельне перемирʼя ще на пів року. ",
+    "31bf9071dc358786": "США та Китай домовилися продовжити торговельне перемир’я до липня. Китай і США оголосили про продовження торговельного перемир’я ще на шість місяців — до липня 2027 року.",
+    "47cf12583af68ee7": "«Попри напруженість у галузі мікросхем». США та Китай домовилися продовжити торговельне перемир’я на пів року. Влада США та Китаю домовилася продовжити торговельне перемир’я на пів року, попри напруженість у галузі виробництва чипів.",
+    "5590942b06244d3b": "FT: Китай посилив експортний контроль за двигунами для дронів, що сильніше вдарило по Україні, ніж по РФ. ",
+    "325e72b5806ff7cb": "Китайські обмеження на двигуни для дронів сильніше вдарили по Україні, ніж по росії – FT. Через експортні обмеження Китаю українські виробники дронів можуть закуповувати мікрореактивні двигуни лише малими партіями. Російські компанії, за оцінками представників галузі, отримують більше комплектуючих.",
+    "c8e9810cc6d46a55": "Трамп заявив, що підпише закон про обмеження доступу Китаю до передових американських чипів. Президент США Дональд Трамп заявив, що підпише законопроєкт, який передбачає посилення обмежень на доступ Китаю до американських напівпровідникових чипів, однак залишить за собою право визначати, які саме мікросхеми можна буде продавати Пекіну.",
+    "0753e9fc275fc7d1": "На фронті за добу відбулося 132 бойові зіткнення: Генштаб повідомив про ситуацію на напрямках. За минулу добу, 23 грудня, на фронті відбулося 132 бойові зіткнення. Найбільшу активність російських військ зафіксовано на Покровському напрямку, де українські захисники зупинили 18 атак противника. Про це повідомив Генеральний штаб ЗСУ в оперативному зведенні станом на 08:00 24 грудня. Протягом...",
+    "a6513e4ee149a8e2": "ЗСУ знешкодили 1448 окупантів за добу — Генштаб. Розпочалася 1765-та доба широкомасштабної збройної агресії Російської Федерації проти України. Протягом минулої доби, 23 грудня, на лінії фронту зафіксовано 132 бойові зіткнення, а українські військові знешкодили ще 1 448 окупантів.",
+    "3bdde743a64da5c7": "На фронті відбулося 132 боєзіткнення: найбільше атак – на Покровському та Слов’янському напрямках. Ворог здійснив 2069 обстрілів позицій українських військ і населених пунктів.",
+    "04e4aba77d0bedf9": "На фронті протягом доби зафіксовано понад 130 боїв: ЗСУ знищили 33 танки, 52 ББМ, 17 артсистеми та 1448 окупантів. Минулої доби, 23 грудня, найгарячіше було на Покровському та Костянтинівському напрямках. Загалом на фронті відбулося 132 бойові зіткнення: втрати окупантів склали 1448 осіб. Про це пише Рубрика з посиланням на зведення Генштабу ЗСУ. Найгарячіші напрямки: На Покровському напрямку наші оборонці зупинили вісімнадцять атак. Ворог атакував у районах населених пунктів Торецьке, Вільне, Водянське та Молодецьке, а також у бік населених […] The post На фронті протягом доби зафіксовано понад 130 боїв: ЗСУ знищили 33 танки, 52 ББМ, 17 артсистеми та 1448 окупантів appeared first on Рубрика .",
+    "ef22c9a9400fdad0": "132 боєзіткнення, на Покровському напрямку ЗСУ зупинили 18 атак російських військ: зведення Генштабу. Протягом минулої доби зафіксовано 132 бойові зіткнення. Учора противник завдав одного ракетного удару та 56 авіаційних ударів, скинувши 171 керовану авіабомбу. Крім того, загарбники застосували 6936 дронів-камікадзе та здійснили 2069 обстрілів населених пунктів і позицій наших військ. Обстрілів з боку ворога зазнали, зокрема, населені пункти Юнаківка, Потапівка, Кореньок, Товстодубове, Яструбщина, Бачівськ, Сопич, Нескучне, Тополя, Рижівка, […] The post 132 боєзіткнення, на Покровському напрямку ЗСУ зупинили 18 атак російських військ: зведення Генштабу first appeared on Новинарня .",
+    "7180bd34d3a3c726": "Генштаб: на фронті відбулося 132 боєзіткнення, Сили оборони знищили понад тисячу росіян. За попередню добу, 23 грудня, на фронті відбулося 132 бойових зіткнень, а українські Сили оборони знищили 1448 росіян, інформує Генеральний штаб ЗСУ.",
+    "f1dd73341a00e393": "На фронті за добу відбулося 132 боєзіткнення, армія РФ втратила 1448 солдатів — Генштаб. На фронті протягом минулої доби зафіксовано 132 бойові зіткнення. Найгарячіше було на Покровському, Слов'янському та Костянтинівському напрямках",
+    "619b71da19dff73a": "Протягом доби на фронті зафіксували 132 бойових зіткнення з окупантами: зведення Генштабу ЗСУ. Учора, 23 грудня, армія рф завдала 1 ракетного удару та 56 авіаці",
+    "fa448bbfbede18d5": "На фронті за добу відбулося 132 боєзіткнення, – Генштаб. Протягом минулої доби, 23 грудня, на фронті відбулося 132 бойові зіткнення. Про це повідомляє Генштаб. Учора противник завдав одного ракетного удару та 56 авіаційних ударів, скинувши 171 керовану авіабомбу. Крім того, загарбники застосували 6936 дронів-камікадзе та здійснили 2069 обстрілів населених пунктів і позицій наших військ. Обстрілів з боку ворога зазнали, зокрема, населені пункти Юнаківка, Потапівка, … Continue reading На фронті за добу відбулося 132 боєзіткнення, – Генштаб →",
+    "cf2cbd7e23e0fa75": "Найбільше порушень режиму припинення вогню рашисти чинять на Донеччині. Сьогодні, 24 грудня, попри режим припинення вогню фіксуються",
+    "afec278c4320a5ed": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 25 грудня 2026 року. Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі з фронту",
+    "d076975846b9acca": "Ситуація на фронті у середу: ворог атакував біля сімох запорізьких населених пунктів. На Гуляйпільському напрямку минулої доби оборонці відбили сім атак російських загарбників у бік населених пунктів Єгорівка, Копані, Рівне, Новоселівка й Чарівне. Про це у зведенні 24 грудня повідомляє Генштаб ЗСУ. На Оріхівському напрямку минулої доби... The post Ситуація на фронті у середу: ворог атакував біля сімох запорізьких населених пунктів first appeared on Перший Запорізький .",
+    "c9ae229ea0613144": "Корецький: Україна запускає цифрові документи, які визнаватимуть у ЄС. У \"Дії\" в експериментальному режимі запрацював e-Wallet – цифровий гаманець із документами, що відповідають специфікації та стандартам Європейської комісії, повідомив прем'єр-міністр Сергій Корецький.",
+    "aabc4d40f934db9a": "Українці зможуть користуватися цифровими документами в ЄС: у «Дії» тестують e-Wallet. У застосунку «Дія» в експериментальному режимі запрацював цифровий гаманець e-Wallet. У ньому українці можуть сформувати три цифрові документи, створені відповідно до специфікацій та стандартів Європейської комісії, повідомив прем’єр-міністр України Сергій Корецький.",
+    "506f0f82a390b128": "У “Дії” в експериментальному режимі запрацював цифровий гаманець e-Wallet за стандартами ЄС. У Дії в експериментальному режимі запрацював e-Wallet – цифровий гаманець із документами, що відповідають специфікації та стандартам Європейської комісії. Про це повідомив Прем'єр-міністр Сергій Корецький, пише Рубрика. За його словами, українці вже можуть сформувати у ньому три документи: для підтвердження особи, посвідчення водія, відомості про місце проживання. Сергій Корецький підкреслив, що наступний крок – взаємне […] The post У “Дії” в експериментальному режимі запрацював цифровий гаманець e-Wallet за стандартами ЄС appeared first on Рубрика .",
+    "6b810360d8da4c34": "У «Дії» запустили цифровий гаманець e-Wallet. Там будуть доступні документи за стандартами ЄС. ",
+    "bd8aa1576fa54cec": "У «Дії» запустили сервіс із першими документами європейського зразка. The post У «Дії» запустили сервіс із першими документами європейського зразка appeared first on #ШОТАМ . У застосунку «Дія» запустили цифровий гаманець e-Wallet, створений за європейським стандартом EUDI Wallet і відповідно до правил ЄС. У ньому вже можна сформувати три документи європейського зразка. Про це повідомили в Міністерстві цифрової трансформації України. В e-Wallet у «Дії» наразі доступні такі документи: документ для підтвердження особи (PID); мобільне посвідчення водія (mDL); документ із відомостями […]",
+    "b9df1ab925849784": "У «Дії» запустили цифровий гаманець із документами за стандартами Європейського Союзу. У застосунку «Дія» запустили «e-Wallet» – цифровий гаманець, який містить документи європейського зразка. Ним можуть скористатися українці та іноземці, які мають посвідку на проживання в Україні Запис У «Дії» запустили цифровий гаманець із документами за стандартами Європейського Союзу спершу з'явиться на Антикризовий медіа-центр .",
+    "b479a87d21af46de": "У «Дії» запустили цифровий гаманець із документами, які визнаватимуть у ЄС. ",
+    "dc90ed44aa5522d1": "У «Дії» запустили цифровий гаманець із документами за стандартами ЄС. В Україні в експериментальному режимі запрацював e-Wallet – цифровий гаманець у застосунку «Дія», який відповідає стандартам Європейської комісії. Наразі в ньому можна сформувати три цифрові документи. Про запуск проєкту повідомив прем’єр-міністр Сергій Корецький. У цифровому гаманці доступні: документ для підтвердження особи; посвідчення водія; відомості про місце проживання. Наступним етапом стане взаємне визнання цифрових документів між … Continue reading У «Дії» запустили цифровий гаманець із документами за стандартами ЄС →",
+    "34c68b4d925d5ede": "У «Дії» готують запуск цифрового гаманця EUDI Wallet. Про підготовку до запуску міжнародного цифрового гаманця EUDI Wallet повідомили в «Дії». Зазначається, що новий інструмент дозволить користувачам зберігати цифрові документи європейського зразка та безпечно ділитися даними з них.",
+    "f8f2a330da66c980": "У Дії запрацював цифровий гаманець із документами європейського зразка. Цифровий гаманець доступний для українців, які мають реєстраційний номер облікової картки платника податків та ID-картку або біометричний закордонний паспорт",
+    "7279e982055bb9db": "У «Дії» запустили цифровий гаманець e-Wallet з документами за стандартами ЄС. У застосунку Дія в експериментальному режимі запрацював e-Wallet – цифровий гаманець із документами, що відповідають специфікації та стандартам Європейської комісії.",
+    "ac37ba22dd054293": "Українські цифрові документи зможуть визнавати в ЄС: у «Дії» запустили e-Wallet. Наразі в ньому доступні три документи європейського зразка, а наступним етапом має стати їх взаємне визнання Україною та країнами Євросоюзу.",
+    "56ae4947c8740c6c": "У «Дії» запустили цифровий гаманець із документами, які планують визнавати в ЄС. У застосунку «Дія» в експериментальному режимі запрацював цифровий гаманець e-Wallet. Він дозволяє формувати документи за стандартами Європейського Союзу.",
+    "f1d28064809136b4": "Росіяни просунулися на Запоріжжі — аналітики. Гуляйпільський та оріхівський напрямки — найактивніші в області.",
+    "364ead6d7a1679c4": "Сили оборони відбили 13 атак військ РФ на Гуляйпільському та Оріхівському напрямках — Генштаб ЗСУ. Протягом 23 грудня українські військові відбили сім атак армії РФ на Гуляйпільському напрямку та шість на Оріхівському відтинку фронту",
+    "3715cdb5ef65e1c5": "Росіяни втратили 70 одиниць техніки під час спроби наступу на Запоріжжі – OSINT. 23 грудня російські військові здійснили масштабну спробу наступу із застосуванням танків і бронемашин у Запорізькій області за кілька годин до різдвяного перемир’я. Як зауважив OSINT-аналітик Клеман Молен, внаслідок цього росіяни втратили близько 70 одиниць техніки. Запис Росіяни втратили 70 одиниць техніки під час спроби наступу на Запоріжжі – OSINT спершу з'явиться на Букви .",
+    "c6669fd603fbb19f": "Удар по рятувальниках у Запорізькому районі: росіяни атакували повторно, двоє поранених. Удар по рятувальниках у Запорізькому районі: росіяни атакували повторно, двоє надзвичайників у лікарні, пошкоджено пожежне авто. Сообщение Удар по рятувальниках у Запорізькому районі: росіяни атакували повторно, двоє поранених появились сначала на inform.zp.ua .",
+    "a06839c5820e3910": "У Криму хочуть видати серію пропагандистських книг про півострів — готуватимуть Табачник і Мединський. ",
+    "b191b8bd47f4fc29": "Ексміністр освіти України Табачник і помічник Путіна Мединський готують серію пропагандистських книжок про Крим. ",
+    "141f72e77d0d7490": "Табачник планує видати книги про окупований Крим. Колишній міністр освіти України Дмитро Табачник, якого заочно засудили за державну зраду, заявив про намір видати серію книг про «літературно-історичну спадщину» тимчасово окупованого Криму. За його словами, проєкт має показати, що на півострові триває «мирне життя».",
+    "a6778241854043b5": "Ексміністр освіти Табачник готує в окупованому Криму серію пропагандистських книжок: проєкт очолить помічник путіна. The post Ексміністр освіти Табачник готує в окупованому Криму серію пропагандистських книжок: проєкт очолить помічник путіна appeared first on Море Людей .",
+    "2aa351b1265a7b30": "В окупованому Криму заявили про дефіцит електроенергії у 200 МВт. В окупованому Криму графіки відключень світла діятимуть до кінця опалювального сезону. За даними окупантів, дефіцит потужності становить близько 200 МВт",
+    "d7c7301a96bceddb": "Зеленський привітав українців зі Святвечором. Президент України Володимир Зеленський звернувся до громадян із привітанням з нагоди Святвечора.",
+    "b83f29635c4f801d": "Зеленський привітав українців із Різдвом. Президент Володимир Зеленський привітав українців, які нині святкують Святвечір та Різдво Христове, зі святом.",
+    "33367dfadbe6aa95": "Зеленський привітав українців зі Святвечором і заявив, що Росії не вдасться вкрасти наше Різдво. Президент України Володимир Зеленський звернувся до українців у Святвечір. Він наголосив, що попри повномасштабну війну українці зберігають свої традиції, родинне тепло та віру в мир. Про це повідомляє Офіс президента. За словами глави держави, Росії не вдасться затьмарити українське Різдво чи відібрати у людей відчуття свята. «Жоден Путін не може це затьмарити. Жодна Росія не … Continue reading Зеленський привітав українців зі Святвечором і заявив, що Росії не вдасться вкрасти наше Різдво →",
+    "250da02e7079d60a": "«Ми — українці, нікому не віддамо відчуттів, що несе магія Різдва»: привітання Зеленського з Різдвом Христовим (Відео). Він наголосив на важливості того, що попри п'ятий рік повномасштабної війни РФ проти України люди продовжують захищати свої традиції та тепло сімейного кола",
+    "372d4e22fb976fce": "Різдво Христове: святкові привітання у віршах. На Різдво традиційно надсилають привітання близьким.",
+    "c96f970993cd6a59": "«Одна Україна на всіх», — Володимир Зеленський звернувся до українців у Святвечір. 12 емоцій, які об’єднують українців: про що говорив Володимир Зеленський у різдвяному зверненні.",
+    "dda34248a6619b09": "Різдво: гарні привітання у віршах. На Різдво заведено надсилати привітання друзям та рідним.",
+    "418e4878079036f5": "\"Не здатні вони забрати наші свята, наше Різдво!\" Привітання Президента України. \"Так, це свято через війну набуло іншого присмаку. Але ж ми українці, і нікому ми не віддамо своїх відчуттів, що несе магія Різдва. Не здатні вони забрати наші свята, наше Різдво, наші звичаї, не бачити їм, як українці зневірились і опустили руки. Ми підтримуємо одне одного, віримо в Україну...",
+    "8837826a84877c2f": "Коли над Бучею зійде перша зірка на Святвечір і як привітати рідне місто. Сьогодні, 24 грудня, українців та українок запрошують привітати рідне місто в межах ініціативи «68 хвилин Різдва», повідомляють в українському медіа про космос Universe Space Tech. О котрій чекати на зірку в Бучі Окремого часу для Бучі дослідники та організатори не наводять, тож орієнтуватися можна на Київ. За розрахунками команди Universe Space Tech, там зірка з’явиться […] The post Коли над Бучею зійде перша зірка на Святвечір і як привітати рідне місто appeared first on Thebuchacity .",
+    "7c6f03d98bbf5802": "Головнокомандувач ЗСУ Михайло Драпатий привітав військових із Різдвом. Генерал подякував родинам захисників України.",
+    "259910b9ee68b826": "У Львові вшанували пам’ять Героя України В’ячеслава Чорновола. У Львові відбулися урочистості з нагоди 89-ї річниці від дня народження українського політика, громадського діяча та одного з лідерів національно-демократичного руху В’ячеслава Чорновола. До його пам’ятника у парку «На Валах» поклали квіти та виконали патріотичні й духовні пісні. Про це повідомляє пресслужба Львівської міської ради. Під час заходу учасники вшанували пам’ять В’ячеслава Чорновола, який відіграв … Continue reading У Львові вшанували пам’ять Героя України В’ячеслава Чорновола →",
+    "319b2dc54006240f": "У Львові вшанували пам'ять В'ячеслава Чорновола у 89-ту річницю від дня народження. У Львові вшанували пам'ять Героя України, політика, публіциста та громадського діяча В'ячеслава Чорновола. Сьогодні, 24 грудня, дисиденту могло би виповнитися 89 років",
+    "273653de6064979a": "Від політв’язня до Героя України: у Львові вшанували пам'ять В’ячеслава Чорновола. Сьогодні минає 89 років від дня народження відомого українця.",
+    "f1e371b01f2884ef": "У Луцьку вшанували пам’ять В’ячеслава Чорновола. У четвер, 24 грудня, з нагоди 89-ї річниці від дня народження видатного українського політичного та громадського діяча, Героя України В’ячеслава Чорновола, у Луцьку відбулося покладання квітів до його меморіальної дошки, що розташована на вулиці В’ячеслава Чорновола, 3. Про це повідомляють на сайті Луцькради. У заході взяли участь представники міської влади, які вшанували пам’ять видатного українця […] The post У Луцьку вшанували пам’ять В’ячеслава Чорновола appeared first on Волинь Online .",
+    "e450390d46e8280d": "У 2026 році партнери ІТ-коаліції надали Україні майже €600 млн допомоги. У 2026 році загальний обсяг фінансової та матеріальної допомоги Україні від учасників ІТ-коаліції сягнув майже 600 млн євро. Запис У 2026 році партнери ІТ-коаліції надали Україні майже €600 млн допомоги спершу з'явиться на Букви .",
+    "308dae4e6f743d76": "Україна отримала майже 600 мільйонів євро допомоги від партнерів з ІТ-коаліції. У 2026 році ІТ-коаліція із 17 держав-партнерів передала нашій країні допомоги на майже 600 мільйонів євро.",
+    "8c602065104a6e52": "Україна отримала 600 млн євро на цифровізацію війська. У 2026 році країни IT-коаліції надали Україні 600 мільйонів євро фінансової та матеріальної допомоги на цифровізацію війська. Про…",
+    "7047493c9518ef2b": "Україна цьогоріч отримала від IT-коаліції допомоги на майже €600 мільйонів. Україна у 2026 році отримала від учасників IT-коаліції фінансової і матеріальної допомоги на майже 600 мільйонів євро.",
+    "49b1b8f27612b9b4": "Давній Київ оживе на Різдво: у Софії Київській покажуть імерсивну виставу. У Софії Київській із 24 грудня до 10 січня покажуть імерсивну виставу «Говорять ті, що слухали вічність». Що чекає на відвідувачів?",
+    "f6c3770863dae79c": "3D-проєкції, колядки й давні графіті: у Софії Київській покажуть різдвяну виставу (ФОТО). The post 3D-проєкції, колядки й давні графіті: у Софії Київській покажуть різдвяну виставу (ФОТО) appeared first on #ШОТАМ . На території Софія Київської відкрили імерсивну різдвяну виставу «Говорять ті, що слухали вічність», натхненну понад 7 тисячами давніх графіті на стінах пам’ятки. Через 3D-проєкції, світлові інсталяції, живу акторську гру й автентичні костюми постановка оживляє історії предків і переносить глядачів до давнього Києва. Про це #ШОТАМ повідомили організатори події. Побачити проєкт, який відбувається вже третій рік […]",
+    "e166f0140c8b5323": "У Софії Київській покажуть безоплатну імерсивну виставу «Говорять ті, що слухали вічність». Фундація дружини Президента Олени Зеленської запрошує дітей і дорослих на безоплатну імерсивну виставу «Говорять ті, що слухали вічність» у Софії Київській, яка триватиме з 24 грудня до 10 січня 2027 року.",
+    "0bbb322ad1fe5574": "На лівому березі Києва повернули світло для 300 тисяч родин після масштабної аварії. Сьогодні у Києві, 24 грудня, тривають екстрені відключення електроенергії. Стабілізаційні графіки не діють. Такі обмеження запровадили від учора, внаслідок масованої російської атаки. Вдень екстрені вимкнення запровадили в області",
+    "abfeffb2d4c8a8d1": "У Київській області запроваджені екстрені знеструмлення. Екстрені відключення світла запровадили по всій Київській області, повідомили у ДТЕК після обіду 24 грудня. Графіки наразі не діють",
+    "2d99a3ce7438ce53": "На Київщині запровадили екстрені відключення світла. Під час таких обмежень графіки погодинних відключень не діють.",
+    "688a6f8ebb75ab51": "У Донецькій області через значні пошкодження частина жителів без світла. Через значні пошкодження є проблеми з електропостачанням у Донецькій області. Про це повідомили у пресслужбі «Укренерго». У регіоні є знеструмлені споживачі. «Енергетики продовжують ремонтні роботи, щоб якнайшвидше повернути електроенергію споживачам та скоротити тривалість відключень», – сказали у компанії. Нагадаємо, що 24 грудня діють графіки відключень світла у більшості областей України.",
+    "2ce632590d4c35f5": "Головні новини Донецької та Луганської областей 25 грудня — на Різдво. Новини Донбасу: події в Донецькій області 25 грудня 2026 року, ситуація в Луганській області. Обстріли, загиблі, інформація з окупації. Краматорськ, Слов'янськ, Костянтинівка, Дружківка, Добропілля 25.12.2026 — відео, фото",
+    "862040a76d76f441": "Уродженець Донецької області може стати новим послом України у США: що відомо про Олексія Гавриша. Президент України Володимир Зеленський запропонував призначити послом України в США 41-річного Олексія Гавриша, уродженця села Біленьке поблизу Краматорська в Донецькій області. Наразі він очолює дипломатичні представництва України в Норвегії та Ісландії. Про це Зеленський повідомив 22 грудня під час зустрічі з українськими дипломатами з нагоди Дня працівників дипломатичної служби. «3 січня розпочинає роботу Конгрес США. […]",
+    "3de3c3874e6cfa45": "Генштаб пише про один бій на Харківщині: де атакували окупанти. Про відносне затишшя на Харківщині повідомив вранці 24 грудня Генштаб ЗСУ. На Південно-Слобожанському напрямку РФ...",
+    "f6658a9d01cee5ba": "Вже зафіксовано понад 100 порушень росіянами різдвяного перемир’я – Генштаб ЗСУ. У Харківській області також порушували.",
+    "fd1deec90a53574c": "Росіяни під час перемир’я атакують цивільних і намагаються проводити штурми. Генштаб ЗСУ зафіксував понад 100 порушень різдвяного перемир’я з боку Росії. Де відбувалися обстріли та що повідомили Зеленський і DeepState.",
+    "9f2ad0e9583912d3": "Окупанти викрали жителя Харківщини і тримали його в підвалі. Двоє російських військових отримали по 11 років тюрми.",
+    "7b95ba268b590d49": "росіяни атакували Харківщину. 23 грудня ворог обстріляв три населених пункти на Харківщині. Обійшлося без постраждалих, повідомив Олег Синєгубов. росіяни атакували об’єкти…",
+    "7ba1dddab9ae1eb5": "Росіяни атакували Дергачі, Хотімлю та Семенів Яр: наслідки обстрілів Харківщини. Минулої доби російські війська атакували Харківщину 20 безпілотниками. Під ударом опинилися три райони, де пошкоджені будинок та електромережі.",
+    "ec713be345d34098": "На Харківщині 25 грудня протягом доби діятимуть погодинні відключення світла: графік. 25 грудня 2026 року в Харківській області діятимуть графіки погодинних відключень електроенергії з 00:00 до 24:00, повідомили в «Харківобленерго»",
+    "d859f47a288099ae": "Світло вимикатимуть у всіх шести чергах: графік відключень на Харківщині 24 грудня. У четвер, 24 грудня, у Харківській області діятимуть графіки погодинних відключень електроенергії. Світло вимикатимуть у всіх шести чергах.",
+    "29a2c6cea252dcba": "Бюджет Харківщини на 2027 рік перевищить 7,3 млрд грн: на що підуть гроші. Сьогодні, 24 грудня, під час сесії Харківської облради розглянули бюджет області на 2027 рік. Попередньо,...",
+    "abae65bbf0f65db1": "На Харківщині затвердили бюджет на 2027 рік: куди підуть кошти. 24 грудня під час засідання сесії облради розглянули бюджет на 2027 рік. Він попередньо становитиме 7,3 млрд гривень, повідомив начальник ОВА Олег Синєгубов. Які основні видатки прогнозують",
+    "cc5b422facaa9dca": "Бюджет, перевізники та підтримка ветеранів: головне із засідання Харківської облради. На позачерговій сесії Харківська обласна рада розглянула бюджет регіону на 2027 рік і внесла зміни до низки обласних програм. Зокрема, на посилення оборони планують спрямувати понад 481 мільйон гривень, а на підтримку приватних перевізників у межах програми «Державні маршрути підтримки» — 94 мільйони гривень. Про це повідомив начальник Харківської обласної військової адміністрації Олег Синєгубов. За попередніми розрахунками, обласний бюджет на 2027 рік становитиме понад 7,3 мільярда гривень.",
+    "eabba5247ba5b72b": "Військового з Херсонщини Василя Кумакшева посмертно нагородили орденом «За мужність». Родині загиблого військового з Дар’ївською громади, що на Херсонщині, Василя Кумакшева вручили державну нагороду – орден «За мужність», яким його відзначили посмертно. Про це повідомили у громаді. Василь Кумакшев народився 17 березня 1975 року. Він загинув 23 червня 2024 року в селі Північне Бахмутського району Донецької області. Орденом «За мужність» його відзначили за мужність, відвагу [...] Запис Військового з Херсонщини Василя Кумакшева посмертно нагородили орденом «За мужність» спершу з'явиться на Мост .",
+    "aed82ee6ff06f8a3": "Рідним загиблого військового з Херсонщини Василя Кумакшева передали його орден. Родині загиблого військового з Херсонщини Василя Кумакшева передали його посмертну нагороду – орден \"За мужність\".",
+    "594c620fd3515cef": "На Херсонщині родині загиблого військового Василя Кумакшева передали його державну нагороду. На Херсонщині 24 грудня родина військового Василя Кумакшева отримала орден «За мужність», яким його нагородили посмертно. Відзнаку передали матері та сестрі загиблого",
+    "2929b5760a968106": "Корупція на будівництві енергозахисту Київщини: ексзаступника міністра Олійника взяли під варту. У справі про корупцію під час будівництва захисту енергооб'єктів Київщини напередодні, 23 грудня, отримали підозри двоє власників компанії та ексзаступник начальника КОВА",
+    "3447558e370bf1ef": "ВАКС обирає запобіжний захід ексзаступнику міністра, якого підозрюють у корупції на захисті енергетики Київщини. Вищий антикорупційний суд розпочав судове засідання з розгляду клопотання про обрання запобіжного заходу ексзаступнику міністра з відновлення, інфраструктури та транспорту Руслану Олійнику.",
+    "994c714530f4cc5b": "ВАКС розглядає запобіжний захід для ексзаступника міністра відновлення Руслана Олійника. Прокурори САП просять тримати його під вартою 60 днів із заставою 199 млн грн",
+    "24088feef093ee2f": "Операція «Фортеця»: ВАКС обирає запобіжний захід ексзаступнику міністра відновлення. Обвинувачення просить 200 млн грн застави.",
+    "d9c63cc473b56db8": "Ексзаступника Калашника Руслана Олійника взяли під варту у справі про корупцію на захисті енергетики Київщини. ",
+    "c3ca7c75412ab096": "Операція «Фортеця»: ВАКС обрав запобіжний захід ексзаступнику міністра відновлення (оновлено). Обвинувачення просило 200 млн грн застави.",
+    "c00cf9a0535b6af1": "ВАКС обрав запобіжний захід ексзаступнику міністра інфраструктури Олійнику. ВАКС обрав запобіжний захід колишньому заступнику міністра інфраструктури Олійнику, якого підозрюють у корупції.",
+    "e0f6f0ecf2da42a3": "ВАКС відправив ексзаступника міністра інфраструктури Олійника під варту, застава - ₴80 мільйонів. Вищий антикорупційний суд обрав запобіжний захід ексзаступнику міністра з відновлення, інфраструктури та транспорту Руслану Олійнику у вигляді тримання під вартою із можливістю внесення застави у розмірі 80 мільйонів гривень.",
+    "0fff84128e607d2e": "ВАКС взяв під варту ексзаступника міністра з відновлення Олійника із заставою 80 млн грн. Вищий антикорупційний суд на засіданні в четвер, 24 грудня, розглянув запобіжний захід для колишнього заступника міністра з відновлення, інфраструктури та транспорту України Руслана Олійника, який є фігурантом справи про зловживання під час будівництва захисних споруд для енергооб'єктів на Київщині, повідомляє \"Суспільне\".",
+    "baf01ef754e152c4": "Операція «Фортеця». ВАКС взяв під варту ексзаступника міністра з відновлення Руслана Олійника із заставою 80 млн грн. ",
+    "dd562abaf59e50e9": "Корупція на будівництві енергозахисту: ВАКС відправив під варту ексзаступника голови Київської ОВА Руслана Олійника. Вищий антикорупційний суд 24 грудня обрав запобіжний захід офіцеру СБУ та колишньому заступнику міністра з відновлення, інфраструктури та транспорту України Руслану Олійнику, який раніше обіймав посаду заступника голови Київської обласної військової адміністрації.",
+    "4b42e95df690e257": "Ексзаступнику міністра з відновлення Олійнику обрано запобіжний захід - тримання під вартою або 80 мільйонів застави. \"Суд обрав запобіжний захід для ексзаступника міністра з відновлення Руслана Олійника - тримання під вартою на два місяці з альтернативою застави у 80 мільйонів гривень\", - з посиланням на власного кореспондента пише \"Суспільне\" 24 грудня. Олійника підозрюють в отриманні хабарів від підприємців,...",
+    "f29d96686801caa0": "Ексзаступника міністра Руслана Олійника взяли під варту із заставою 80 млн гривень. Вищий антикорупційний суд обрав запобіжний захід колишньому заступнику міністра з відновлення, інфраструктури та транспорту України Руслану Олійнику, якого підозрюють у причетності до корупційної схеми під час будівництва захисних споруд для енергетичних об’єктів Київщини. Його взяли під варту на два місяці з можливістю внесення застави у розмірі 80 млн гривень. Як повідомляє Цензор. НЕТ із посиланням на […]",
+    "329efb22aeb12f66": "Колишнього заступника міністра взяли під варту у справі про захист енергетики Київщини. Прокурор просив заставу майже 200 млн грн, однак суд визначив її у 80 млн. Сам колишній заступник міністра заявив, що не має таких грошей і не причетний до розкрадання.",
+    "59171fb847b021f9": "Суд відправив Олійника під варту у справі про захист підстанцій. ",
+    "037441bd58d29f25": "Хабарі за будівництво захисту електропідстанцій: НАБУ розкрило подробиці схеми. По 100 тисяч доларів хабаря за кожен із 24 об'єктів.",
+    "ec50c8c566022181": "Операція «Фортеця»: НАБУ оприлюднило записи у справі про корупцію на захисті енергетики. Ірта-fax - Інформаційний портал Національне антикорупційне бюро України (НАБУ) та Спеціалізована антикорупційна прокуратура (САП) 24 грудня оприлюднили записи розмов фігурантів операції «Фортеця». Денис Молотов",
+    "35d5090a44769272": "Операція «Фортеця»: НАБУ і САП розкрили деталі корупційної схеми на захисті енергетики Київщини. Посадовців та представників бізнесу підозрюють в укладенні без торгів 24 договорів на понад 1,5 млрд грн під час будівництва захисних споруд для електропідстанцій у Київській області.",
+    "712a6b1fa7e2b253": "НАБУ викрило схему на будівництві захисту підстанцій Київщини на понад 1,5 млрд грн. Посадовець обласної військової адміністрації та бізнесмени уклали 24 договори без торгів і планували економити на посиленні конструкцій",
+    "7fbd5abfd428f4ae": "«Пох*й, воно все одно ракету не витримає». НАБУ оприлюднило розслідування «Фортеця» про корупцію на захисті енергооб’єктів. ",
+    "ae8771c032ee1252": "Операція «Фортеця»: НАБУ і САП розкрили деталі схеми на будівництві захисних споруд для електропідстанцій Київщини. Серед фігурантів - ексзаступник міністра відновлення, власниця компаній-підрядників, які будували захисні споруди, а також власник фірми, що постачала металопрокат і металоконструкції.",
+    "f69547a022645c88": "Стало відомо про загибель двох захисників із Запорізької області. Під час виконань бойових завдань загинули двоє військовослужбовців із Запорізької області — Василь Радченко та Антон Аблакатов. На війні поліг 55-річний Василь Радченко, мешканець села Максимівка, зазначили в Михайло-Лукашівській територіальній громаді. Він боронив країну від... The post Стало відомо про загибель двох захисників із Запорізької області first appeared on Перший Запорізький .",
+    "db7c7bf3432a2af5": "Війська РФ за добу завдали 516 ударів по Запорізькій області, четверо поранених. Впродовж доби окупанти завдали 516 ударів по 47 населених пунктах Запорізької області. 4 людини зазнали поранень внаслідок ворожих атак по Запоріжжю та Запорізькому району.",
+    "eab727d6d967865c": "У Дніпрі відкрили меморіальну дошку 22-річному полеглому військовому Роману Каплію. У Дніпрі на фасаді ліцею № 3 відкрили меморіальну дошку полеглому військовослужбовцю Роману Каплію. У цьому навчальному закладі чоловік здобував середню освіту. Він загинув 24 жовтня 2025 року поблизу селища Яцківка на Донеччині",
+    "a530100913f048c6": "На правому березі Дніпра в Запоріжжі відкриють другий транзитний центр. The post На правому березі Дніпра в Запоріжжі відкриють другий транзитний центр appeared first on Точка Сходу .",
+    "9318c500425f105b": "У Дніпрі офіційно відкрили головну ялинку міста: фоторепортаж. У Дніпрі 24 грудня офіційно відкрили головну ялинку міста. Цьогоріч її знову встановили під землею — на станції метро «Вокзальна». Як облаштували святкову локацію — у фоторепортажі Суспільного",
+    "b6b9e0d88ebbd4a0": "30 унікальних масок вертепного типу та щедрувальників. У Дніпрі відкрилася виставка «Зимові свята принесла нам Коляда». У Дніпровському музеї «Літературне Придніпров'я» відкрили виставку «Зимові свята принесла нам Коляда». На ній представили 30 унікальних масок вертепного типу та щедрувальників, виконані в поєднанні двох технік",
+    "da77f85a99925bd7": "РФ за добу завдала 1652 удари по лінії фронту та житловому сектору Донеччини. \"За 23 грудня поліція зафіксувала 1 652 удари по лінії фронту та житловому сектору області. Під вогнем перебували 11 населених пунктів: міста Дружківка, Краматорськ, Слов’янськ, селища Билбасівка, Красноторка, Ясногірка, села Дмитрівка, Прилісне, Хрестище, Шостаківка, Ясна Поляна\", -...",
+    "cede1fc61288bbec": "Окупанти намагаються залучити додаткові резерви на фронти Слов'янська і Краматорська. На Слов'янському і Краматорському напрямках окупанти нам",
+    "ec932be4df414aef": "За добу в Полтавській області сталися три пожежі в будинках. 23 грудня на Полтавщині зареєстрували пожежі в чотирьох селах – три із них сталися у будинках. Про це повідомили в... Запис За добу в Полтавській області сталися три пожежі в будинках спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "98a0ddc45bfebd3c": "У Миргороді після вибуху російського дрона пошкоджено 12 будівель, є постраждалий. Після вчорашнього вибуху пошкоджено п’ять житлових будинків і сім господарчих споруд Сообщение У Миргороді після вибуху російського дрона пошкоджено 12 будівель, є постраждалий появились сначала на Кременчуцький Телеграф .",
+    "fae6cb67e9802282": "У поліції показали наслідки російського удару по Миргороду 23 грудня. Слідчі поліції Полтавщини та СБУ під процесуальним керівництвом прокуратури документують наслідки ворожого обстрілу Миргорода 23 грудня, внаслідок якого постраждала одна... Запис У поліції показали наслідки російського удару по Миргороду 23 грудня спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "c180e8e6cab839a4": "Слідчі документують наслідки російської атаки на Миргород. Поліція та СБУ документують наслідки російського удару по Миргороду 23 грудня. Постраждала одна людина.",
+    "7a31b422a7bcd0f8": "У 2026 році над Черкащиною зафіксували 4800 БпЛА та 460 ракет. У 2026 році над Черкаською областю зафіксували проліт 4800 безпілотників різних типів і модифікацій та 460 крилатих ракет. Про це повідомив заступник начальника Черкаської ОВА Антон Царюк під час брифінгу, передає «18000». За його словами, унаслідок атак майже у 200 випадках пошкоджень зазнали об’єкти цивільної інфраструктури. Йдеться про безпосереднє влучання чи пошкодження уламками. Під час російських атак постраждали: житлові будинки; заклади освіти; об’єкти соціальної сфери; промислові підприємства; системи життєзабезпечення.",
+    "67c410b67db8a8bb": "Загиблі та руйнування інфраструктури: в ОВА розповіли про наслідки атак армії РФ за 2026 рік. На Черкащині унаслідок атаки РФ від початку 2026 року загинули дев'ятеро людей. Також зареєстрували влучання БпЛА та крилитах ракет у 200 випадках",
+    "1949a1eebc28caaa": "Цьогоріч через російські атаки на Черкащині загинули сім людей, серед травмованих – вісім дітей. У 2026 році внаслідок російських атак на Черкащині загинуло семеро людей. Ще 49 людей отримали поранення. Про це повідомив під час брифінгу заступник начальника Черкаської ОВА Антон Царюк, пише «18000». За його словами, росія забрала життя шістьох дорослих і дитини. Також відомо про 49 травмованих людей, з них 8 – діти. Нагадаємо, у 2026 в Черкаській області через російські атаки пошкодили 328 об’єктів житлового фонду, з них 18 – знищені повністю. Також впродовж грудня знешкодили 141 повітряну ціль.",
+    "a0f59edf98fca64c": "Понад 320 об’єктів житла пошкоджені на Черкащині внаслідок атак. У 2026 в Черкаській області через російські атаки пошкодили 328 об’єктів житлового фонду, з них 18 – знищені повністю. Про це під час брифінгу повідомив заступник начальника Черкаської ОВА Антон Царюк, пише «18000». За його словами, від початку повномасштабного вторгнення на Черкащині до Реєстру збитків, завданих агресією рф проти України, внесли 1084 об’єкти житлового фонду, які зазнали пошкоджень чи руйнувань. Що було раніше Нагадаємо, на Черкащині впродовж грудня знешкодили 141 повітряну ціль.",
+    "59bd7f044c9ecf90": "На Черкащині уламки російської крилатої ракети пошкодили ЛЕП. Унаслідок падіння уламків російської ракети у Черкаській області була пошкоджена лінія електропередач. Про це 24 грудня повідомив начальник Черкаської обласної військової адміністрації Ігор Табурець. “Ніч в області минула спокійно. Водночас напередодні наші сили ППО знешкодили крилату ракету на Звенигородщині”, – зазначив Табурець. За його словами, уламками ворожої цілі пошкодило лінію електропередач. Електропостачання споживачам відновили оперативно.",
+    "4792d45b56f3c897": "На Звенигородщині уламки збитої ракети пошкодили лінію електропередач. Напередодні сили протиповітряної оборони знешкодили крилату ракету над Звенигородщиною. Про це повідомив начальник Черкаської ОВА Ігор Табурець. Уламками ворожої цілі пошкодило лінію електропередач. Електропостачання споживачам оперативно відновили. Ніч в області минула спокійно.",
+    "03137af47689c2a9": "Понад 320 об'єктів житлового фонду пошкодили російські атаки на Черкащині. У 2026 році внаслідок російських атак на Черкащині пошкоджено понад 320 об’єктів житлового фонду. Ще 18 будівель повністю знищені. На відновлення пошкодженої інфраструктури області спрямували 275 млн грн із державного, обласного бюджетів та бюджетів громад. Про це повідомили під час брифінгу, інформують у пресслужбі Черкаської ОВА. Відновлення здійснюють за бюджетні кошти та за підтримки міжнародних організацій. Також у межах державної...",
+    "d2179ea66dc69d48": "На відновлення інфраструктури Черкащини цьогоріч спрямували 275 мільйонів гривень. У 2026 році на відновлення пошкодженої інфраструктури Черкаської області спрямували 275 мільйонів гривень із державного, обласного та бюджетів громад. Про це під час брифінгу повідомив заступник начальника Черкаської ОДА Антон Царюк, пише «18000». Скільки коштів спрямували 132 млн грн – держбюджет; 80 млн грн – обласний бюджет; 63 млн грн – бюджети територіальних громад. За його словами, зокрема фінансування отримали житловий будинок в Умані, Паланський ліцей та обласна психіатрична лікарня.",
+    "5c1409d871fca203": "120 приватних будинків і 55 багатоповерхівок: підрахували наслідки російських атак на Черкаси. У Черкасах протягом 2026 року зафіксували 10 актів російської агресії: пошкоджені 120 приватних будинків і 55 багатоповерхівок. Одну з багатоповерхівок не почали відновлювати через брак коштів",
+    "10f19587b5506bd1": "На Нікопольщині внаслідок російських атак постраждав 82-річний чоловік. 23 грудня російські війська завдали понад 150 ударів по трьох прифронтових громадах Нікопольського району. Внаслідок атаки FPV-дрона в Нікополі поранення отримав 82-річний місцевий мешканець. Чоловік лікуватиметься амбулаторно. За інформацією поліції, після 13:00 російський безпілотник влучив поблизу будівлі банківської установи в Нікополі. Також під ворожим вогнем перебували Марганець і Мирівська громада. Унаслідок обстрілів пошкоджено автомобіль, магазин, […]",
+    "5f0ede8ce90d8edd": "Окупанти ввечері атакували дронами станцію швидкої допомоги на Дніпропетровщині. Російські окупанти ввечері 23 грудня атакували FPV-дронами станцію швидкої допомоги у Нікопольському районі Дніпропетровської області. Про це повідомив очільник Дніпропетровської ОВА Олександр Ганжа. Так, за його словами, ніч на Дніпропетровщині минула без ворожих атак. Водночас, увечері 23 грудня, близько 19:00, росіяни спрямували по Нікопольському району три FPV-дрони. Внаслідок удару була пошкоджена станція швидкої допомоги, зазначив... Запис Окупанти ввечері атакували дронами станцію швидкої допомоги на Дніпропетровщині спершу з'явиться на Громадське радіо .",
+    "268e5958b5852951": "Через атаки дронів на базі відпочинку в Очакові пошкоджені 6 будинків. Російські війська 23 грудня атакували безпілотниками Миколаївщину. Під ударом опинився Очаків.",
+    "e49c6bbf29a60bd5": "Унаслідок атаки РФ на Миколаївщині пошкоджено будинки бази відпочинку. Унаслідок атаки БпЛА у місті Очаків 23 грудня пошкоджено шість будинків на базі відпочинку, повідомили у Миколаївській ОВА. Поранених немає",
+    "9a60d5697233a7b3": "Без мостів, поромів і РЕБ: топ-10 ударів по військових об’єктах Росії в Криму у 2026 році. Крим. Реалії склали рейтинг атак: місця з десятого по шосте",
+    "8f8a77c3cc837239": "Окопи в курганах, знищені фрески та незаконні розкопки: що Росія робить зі спадщиною Криму. PRO Крим 3.0 (Відео). Окупанти вивозять археологічні знахідки з Криму, пошкоджують пам'ятки під виглядом реставрації та використовують історичні об'єкти у військових цілях. Що відбувається з Херсонесом, Ханським палацом та іншою культурною спадщиною?",
+    "6e60cfc901252907": "Війська рф обстріляли Свеську громаду: відомо про пошкодження. Протягом минулої доби російські війська 13 разів обстріляли п’ять громад Шосткинського району. Під атакою була, зокрема, Свеська громада. Про це повідомляють Сумська ОВА та Шосткинська РВА. У громаді пошкоджено житловий будинок та прибудову. Територію району росіяни атакували КАБом, FPV-дронами, БпЛА типу “Шахед”... Запис Війська рф обстріляли Свеську громаду: відомо про пошкодження спершу з'явиться на ЯМПІЛЬ.INFO .",
+    "19f9bb741963297c": "Війська рф обстріляли Свеську громаду: відомо про пошкодження. Протягом минулої доби російські війська 13 разів обстріляли п’ять громад Шосткинського району. Під атакою була, зокрема, Свеська...",
+    "a4af18803d013916": "У селі в Чернігівському районі впала російська крилата ракета: пошкоджені сім будинків. У селі Новобілоуської громади Чернігівського району 23 грудня російська крилата ракета впала на відкриту місцевість.",
+    "0a53434d9dc29fdb": "Сім вибухів до режиму тиші: війська РФ FPV-дронами атакували два села на прикордонні Чернігівщини. Війська РФ з 8-ї ранку 23 грудня і до запровадження режиму тиші FPV-дронами атакували два села в Новгород-Сіверській громаді, що на прикордонні Чернігівщини",
+    "1b98697799f3f756": "У Луцькій громаді попрощалися з 47-річним військовослужбовцем Русланом Зіновієм. У селі Сьомаки Луцької громади провели в останню путь 47-річного військовослужбовця Руслана Зіновія. Відспівали захисника у місцевому храмі",
+    "bb3979245b2997d9": "Навіки 47: Луцька громада попрощалася із полеглим воїном Русланом Зіновієм. У четвер, 24 грудня, провели в останню дорогу воїна Руслана Зіновія, який загинув під час виконання обов’язків військової служби, пов’язаних із захистом Батьківщини. Чин похорону відбувся у церкві святого Іоана Богослова села Сьомаки Луцької громади. Про це повідомляють на сайті Луцькради. Руслан Васильович Зіновій народився 29 серпня 1979 року в селі Завидів колишнього Іваничівського району. […] The post Навіки 47: Луцька громада попрощалася із полеглим воїном Русланом Зіновієм appeared first on Волинь Online .",
+    "d3c7ea3b89ba0e47": "За мужність і відвагу: військовослужбовця з Рожищенської громади Антона Борисова відзначили орденом. Житель села Переспа Рожищенської громади, старший сержант Антон Борисов удостоєний державної нагороди – ордена «За мужність» ІІІ ступеня. Відзнаку військовослужбовцю вручили 23 грудня 2026 року. Про це повідомляють на сайті Рожищенської міської ради. Відповідне рішення про нагородження ухвалене Указом Президента України № 1121/2026 «Про відзначення державними нагородами України». Шлях Антона Борисова у війську розпочався 26 […] The post За мужність і відвагу: військовослужбовця з Рожищенської громади Антона Борисова відзначили орденом appeared first on Волинь Online .",
+    "44a527596ffd6c2b": "25 грудня громадський транспорт Луцької громади курсуватиме за графіками вихідного дня. 25 грудня 2026 року автобуси та тролейбуси в Луцькій міській територіальній громаді курсуватимуть за графіками вихідного дня. Приміські автобусні маршрути працюватимуть за графіками робочого дня. Про це повідомляють на сайті Луцькради. Для зручності відстеження руху громадського транспорту рекомендують користуватися мобільними застосунками «Сіті Кард», «CityBus» та «EasyWay», а також сайтом оператора автоматизованої системи обліку оплати проїзду […] The post 25 грудня громадський транспорт Луцької громади курсуватиме за графіками вихідного дня appeared first on Волинь Online .",
+    "efe86814fb3b8f1b": "Як курсуватиме громадський транспорт у Луцьку на Різдво. 25 грудня автобуси та тролейбуси у Луцькій громаді курсуватимуть за графіками вихідного дня. Скільки одиниць транспорту виїде на маршрути та чи працюватимуть приміські рейси?",
+    "dd9384146dfc425c": "У Луцьку водій Lexus здійснив ДТП за участю чотирьох автомобілів. Учора, 24 грудня, патрульні отримали повідомлення про те, що на вулиці Кічкарівській сталася дорожньо-транспортна пригода за участю чотирьох автомобілів. Про це повідомляють на сторінці патрульних у “Фейсбук”. На місці патрульні встановили, що водій автомобіля Lexus не обрав безпечної швидкості руху внаслідок чого здійснив наїзд на припарковану автівку Citroen. Від удару автомобіль за інерцією пошкодив припарковану Skoda, […] The post У Луцьку водій Lexus здійснив ДТП за участю чотирьох автомобілів appeared first on Волинь Online .",
+    "ac4af2e0ab5d9f79": "У Луцьку водій Lexus пошкодив три припарковані авто. Нетверезий водій Lexus протаранив три припарковані машини на вулиці Кічкарівській у Луцьку, повідомили патрульні. На водія склади матеріали за трьома статтями адмінкодексу",
+    "e1f7dde74281c7e6": "У Палаці культури міста Луцька розпочала роботу традиційна «Різдвяна майстерня». Першими до різдвяної творчості долучилися 20 дітей із родин внутрішньо переміщених осіб. Долучитися до майстерні їм допоміг департамент освіти Луцької міської ради, який подбав про запрошення учасників та святкові подарунки для малечі. Про це повідомляють на сайті Луцькради. Секретами народного мистецтва та різдвяної творчості з дітьми ділилися знані волинські майстрині Галина Вахрамєєва та Орися Щур. […] The post У Палаці культури міста Луцька розпочала роботу традиційна «Різдвяна майстерня» appeared first on Волинь Online .",
+    "c96d9a31fbf95998": "У Ковелі провели в останню земну дорогу Захисника, Героя Віктора Остапчука. Довгою була дорога додому нашого земляка Віктора Остапчука. Майже 30 місяців родина жила надією, що він живий, що обов’язково повернеться. На жаль, результати ДНК-експертизи підтвердили найстрашніше. Сьогодні, 24 грудня, у соборі Благовіщення Пресвятої Богородиці ковельчани віддали останню шану землякові, справжньому патріоту, який став на захист своєї країни, бо не міг інакше. Про це повідомляють на […] The post У Ковелі провели в останню земну дорогу Захисника, Героя Віктора Остапчука appeared first on Волинь Online .",
+    "d881498aac3be09b": "Горохівська громада «на щиті» зустріне полеглого Героя Сергія Бідюка. У суботу, 26 грудня 2026 року, у Горохівській громаді на Волині зустрінуть тіло полеглого захисника Сергія Бідюка та проведуть його в останню дорогу, а 26–27 грудня оголоcили днями жалоби. Про це повідомляє Горохівська міська рада на сторінці у “Фейсбук”. О 12:00 — зустріч біля Символічного Хреста-пам’ятника “Борцям за волю та незалежність України” у місті Горохів. […] The post Горохівська громада «на щиті» зустріне полеглого Героя Сергія Бідюка appeared first on Волинь Online .",
+    "0a54f098f5916702": "Луцькрада затвердила нову редакцію Статуту Луцької міської територіальної громади. 22 грудня 2026 року на 103-й сесії Луцької міської ради прийнято рішення про затвердження Статуту Луцької міської територіальної громади у новій редакції у зв’язку із змінами, внесеними до Закону України «Про місцеве самоврядування в Україні», щодо народовладдя на рівні місцевого самоврядування. Про це повідомляють на сайті Луцькради. Над проєктом працювала спеціально створена робоча група, до […] The post Луцькрада затвердила нову редакцію Статуту Луцької міської територіальної громади appeared first on Волинь Online .",
+    "58cec7e2449e88fc": "Представниця поліції Волині долучилася до міжвідомчого заходу з питань розбудови доброчесності. Начальниця відділу запобігання корупції ГУНП у Волинській області Катерина Сєргєєва взяла участь у міжвідомчому заході BI Defence Community, організованому Національним агентством з питань запобігання корупції за підтримки Програми НАТО з виховання доброчесності. Про це повідомляє відділ комунікації поліції Волинської області. Захід об’єднав представників органів сектору безпеки й оборони України та міжнародних партнерів для підбиття підсумків […] The post Представниця поліції Волині долучилася до міжвідомчого заходу з питань розбудови доброчесності appeared first on Волинь Online .",
+    "131906ec219c5804": "Від Волині до Києва: ювенальні поліцейські та школярі долучилися до всеукраїнської акції «Карта дитячих бажань: Безпечний рік». Напередодні Різдва та Нового року волинські школярі підготували особливе привітання для своїх однолітків із Києва. У дитячих побажаннях – те, чого сьогодні так потребують усі українці. Ювенальні поліцейські Волині разом з учнями п’ятого класу луцької школи № 4 долучилися до всеукраїнської профілактичної акції «Карта дитячих бажань: Безпечний рік». Про це повідомляє відділ комунікації поліції Волинської […] The post Від Волині до Києва: ювенальні поліцейські та школярі долучилися до всеукраїнської акції «Карта дитячих бажань: Безпечний рік» appeared first on Волинь Online .",
+    "a40c58cdb1402a5b": "Солодкі гостинці та віншування від школярів: у Ковелі привітали мешканців відділення стаціонарного догляду. Напередодні різдвяно-новорічних свят заступниця міського голови Людмила Троцюк завітала до підопічних відділення стаціонарного догляду для постійного проживання територіального центру соціального обслуговування. Про це повідомляють на сайті Ковельської міської ради. Разом із директоркою установи Світланою Смітюх вона привітала мешканців із прийдешніми святами, побажала миру, міцного здоров’я, душевного спокою, затишку та якомога більше добрих новин.",
+    "a79064a7ab3a61e6": "У Хмельницькому планово вимикатимуть світло 25 грудня: графік відключень. Близько пів сотні вулиць частково залишаться без електроенергії з 9:00 до 17:00.",
+    "0f2f9fb125c4a714": "Дощ та туман: якою буде погода на Різдво 25 грудня у Хмельницькому та області. Завтра, 25 грудня, на Хмельниччині синоптики прогнозують туман та невеликий дощ. Температура повітря вдень становитиме до 7º тепла",
+    "47eaa6855f14d175": "ВУЗи Хмельниччини: скільки чоловіків віком старше 25 років там навчаються. Сімнадцяте місце посідають заклади вищої освіти Хмельницької області в загальноукраїнському рейтингу за кількістю чоловіків-студентів віком старші за 25 років. Частка здобувачів освіти цієї категорії тут складає 2,5%",
+    "7e0d78cad243bb15": "Заклади вищої освіти Хмельниччини: скільки чоловіків віком старше 25 років там навчаються. Сімнадцяте місце посідають заклади вищої освіти Хмельницької області в загальноукраїнському рейтингу за кількістю чоловіків-студентів віком старші за 25 років. Частка здобувачів освіти цієї категорії тут складає 2,5%",
+    "e659a14503bb8d04": "Бюджет Хмельницької громади на 2027 рік: як розподілили кошти та чому затвердили «в мінус». Обсяг бюджету у наступному році запланували на рівні понад 6,9 мільярда гривень.",
+    "a2bcbf90e70a3375": "Хурма подорожчала майже вдвічі: скільки коштує фрукт у Хмельницькому. Хурма в Україні цьогоріч подорожчала майже вдвічі. Скільки коштує кілограм фрукта у Хмельницькому, чому зросли ціни та чи можна вирощувати хурму на Хмельниччині",
+    "d56cce5d95d88ca6": "58-й місяць повномасштабної війни: загиблі військовослужбовці із Закарпаття. З 24 листопада до 24 грудня 2026 року стало відомо про 25 загиблих закарпатців. Висловлюємо щирі співчуття рідним і близьким захисників, які полягли за Україну",
+    "1fadb03fe71c0675": "У Берегові попрощалися із полеглим військовим Богданом Кулієвичем. Валерія Рубаняк чт, 24/12/2026 - 09:21 У Берегові у середу, 23 грудня, в останню дорогу провели полеглого захисника – сержанта Богдана Кулієвича. Воїн загинув під час боїв на Донеччині 14 грудня 2026 року. Як повідомили у Берегівській міській раді, попрощатися із військовим прийшли рідні, друзі, військові, представники місцевої влади, мешканці міста. У громаді висловлюють щирі співчуття усім, хто знав полеглого воїна. «Його відвага, вірність присязі та мужність назавжди залишаться в нашій пам’яті», – написали у міськраді. Вічна памʼять і шана Герою.",
+    "803693d27ac79fb8": "На кордоні з Угорщиною у вантажівці з гуманітарною допомогою знайшли люксове взуття на 4 млн грн. Валерія Рубаняк чт, 24/12/2026 - 11:09 У пункті пропуску «Тиса» на кордоні з Угорщиною у вантажівці знайшли 79 пар люксового взуття італійського бренду, яке намагалися ввезти під виглядом гуманітарної допомоги. Орієнтовна вартість незадекларованого товару склала майже 4 млн грн. Як повідомили у Закарпатській митниці, під час перевірки документів та огляду вантажівки з різними товарами, які перевозили як гуманітарну допомогу, митники знайшли 79 пар взуття італійського бренду Brunello Cucinelli. Відправником вантажу вказали італійську організацію, а отримувачем – громадську організацію з Києва.",
+    "b0fe4140db85361a": "На Закарпатті у гуманітарному вантажі виявили незадеклароване взуття на майже 4 мільйони гривень. На митному посту «Тиса» на кордоні з Угорщиною під час перевірки вантажівки з гуманітарною допомогою виявили 79 пар незадекларованого взуття італійського бренду «Brunello Cucinelli».",
+    "a0e0080fa9972f7a": "Люксове взуття у гуманітарній допомозі виявили закарпатські митники. Через митний пост «Тиса» у вантажівці з благодійною допомогою намагались провезти партію взуття."
+  },
+  "budget_characters": 5000,
+  "below_target": false,
+  "characters": 4441,
+  "stories": 9,
+  "retold": 9,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 44963,
+      "output_tokens": 4706,
+      "request_id": "req_011CiMwCzkboBMEnpp6mtyLB"
+    },
+    "rejected": [],
+    "fallback": [],
+    "left_out": [
+      "national-c-8ab3224ce5353eba",
+      "national-c-17fda044356610e8",
+      "national-c-0aea2b4dc88076d8",
+      "national-c-cdae13caeca9d9e7",
+      "national-c-04e4aba77d0bedf9",
+      "national-c-364ead6d7a1679c4",
+      "national-c-141f72e77d0d7490",
+      "national-c-250da02e7079d60a",
+      "national-c-259910b9ee68b826",
+      "national-c-308dae4e6f743d76",
+      "regional-c-49b1b8f27612b9b4",
+      "regional-c-688a6f8ebb75ab51",
+      "regional-c-3de3c3874e6cfa45",
+      "regional-c-594c620fd3515cef",
+      "regional-c-eab727d6d967865c",
+      "regional-c-ff40ad027e138734",
+      "regional-c-67c410b67db8a8bb",
+      "regional-c-268e5958b5852951",
+      "regional-c-9a60d5697233a7b3",
+      "regional-c-19f9bb741963297c",
+      "regional-c-a4af18803d013916"
+    ],
+    "freshened": [],
+    "strikes_digest": {
+      "merged": true,
+      "stories": 5,
+      "killed": 0,
+      "injured": 8,
+      "apart": [
+        "national-c-1df862995679be4c"
+      ]
+    },
+    "glosses": [],
+    "morning": {
+      "weather": {
+        "temperature_c": 2.3,
+        "weather_code": 53,
+        "hour": "2026-12-25T08:00"
+      },
+      "rates": {
+        "USD": 44.9557,
+        "EUR": 48.0318
+      }
+    },
+    "cut_for_budget": []
+  },
+  "script_sha256": "4b31d8c9c8c4e3306fc7886ce8a9741788c61f3e068ece75d462cd0247a7f2c0",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок п'ятниці двадцять п'ятого грудня: знеструмлений Краматорськ у перший день перемир'я, тисячі київських будинків без тепла та кредит Світового банку.\nКраматорськ на Донеччині повністю знеструмлений після російського удару по критичній інфраструктурі 24 грудня.\nЦе був перший день різдвяного перемир'я, на яке погодилися і російська, і українська сторона.\nЗа словами начальника Краматорської МВА Олександра Гончаренка, у місті також немає води й газу.\nЧерез пошкодження розподільної мережі без газу залишилися 15794 абоненти в місті та двох прилеглих населених пунктах.\nУ Києві 2100 багатоквартирних будинків залишаються без тепла після російської атаки, повідомила КМДА станом на вечір 24 грудня.\nНайскладніша ситуація на Березняках і Русанівці, а також у частині Печерського, Голосіївського та Солом'янського районів.\nВідновлення опалення може тривати 5-7 днів, у цих районах розгортають пункти незламності.\nПодільським мостом дозволили рух лише з правого берега на лівий.\nВ Україну 24 грудня повернули тіла 251 загиблого.\nЗа твердженням російської сторони, це українські військові, повідомив Координаційний штаб з питань поводження з військовополоненими.\nСлідчі разом з експертами проведуть ідентифікацію.\nКрім того, унаслідок інших російських ударів за добу в Україні поранено щонайменше 8 людей.\nНайбільше постраждалих на Запоріжжі та Херсонщині.\nУ Запоріжжі 24 грудня пролунав вибух під час дії різдвяного перемир'я.\nНа Херсонщині троє людей поранені внаслідок влучання російського FPV-дрона в цивільний автомобіль під час режиму припинення вогню.\nЧетверо людей поранені внаслідок російських атак по Запоріжжю та Запорізькому району.\nУкраїна отримала близько 1,2 мільярда доларів від Світового банку під гарантії уряду Великої Британії.\nПро це повідомив прем'єр-міністр Сергій Корецький.\nЗа його словами, 997,5 мільйона доларів залучили в межах проєкту PEACE in Ukraine, і ці кошти підуть на відшкодування витрат на пенсії.\nВищий антикорупційний суд 24 грудня взяв під варту на два місяці колишнього заступника міністра з відновлення Руслана Олійника із заставою 80 мільйонів гривень.\nЙого підозрюють у корупції під час будівництва захисних споруд для енергооб'єктів Київщини.\nЗа даними НАБУ і САП, 24 договори на понад 1,5 мільярда гривень уклали без торгів.\nСам Олійник заявив, що не причетний до розкрадання.\nУ застосунку «Дія» в експериментальному режимі запрацював цифровий гаманець e-Wallet із документами за стандартами Європейської комісії.\nПро це повідомив прем'єр-міністр Сергій Корецький.\nУ гаманці можна сформувати три документи: для підтвердження особи, посвідчення водія та відомості про місце проживання.\nНаступним кроком має стати взаємне визнання цифрових документів Україною та країнами ЄС.\nСША та Китай домовилися продовжити торговельне перемир'я до 10 липня 2027 року.\nУгода зберігає домовленості щодо мит і постачання критично важливих мінералів.\nНапруженість між країнами лишається через обмеження на експорт передових чипів.\nУ Вінниці СБУ та поліція затримали 18-річну дівчину, яку підозрюють у вбивстві 24-річного ветерана на замовлення.\nЗа версією слідства, 19 грудня вона отруїла його на побаченні, про яке домовилися через сайт знайомств.\nЗа це їй обіцяли 1000 доларів, підозрюваній загрожує довічне ув'язнення.\nО восьмій ранку в Києві — плюс 2 градуси, мряка.\nОфіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки.\nЦе був BRIEF станом на ранок п'ятниці двадцять п'ятого грудня. Посилання на першоджерела — на сайті BRIEF."
+}

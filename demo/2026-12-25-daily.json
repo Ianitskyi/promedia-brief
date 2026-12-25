@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-25",
+  "variant": "daily",
+  "audio": "demo/2026-12-25-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 265.69,
+  "asr_mean_cer": 0.026,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 9. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "4b31d8c9c8c4e3306fc7886ce8a9741788c61f3e068ece75d462cd0247a7f2c0",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-25-daily/intro.mp3",
+      "duration_sec": 13.06,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок п'ятниці двадцять п'ятого грудня: знеструмлений Краматорськ у перший день перемир'я, тисячі київських будинків без тепла та кредит Світового банку."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Краматорськ без світла",
+      "audio": "demo/2026-12-25-daily/story-1.mp3",
+      "duration_sec": 27.95,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "Краматорськ на Донеччині повністю знеструмлений після російського удару по критичній інфраструктурі 24 грудня.",
+        "Це був перший день різдвяного перемир'я, на яке погодилися і російська, і українська сторона.",
+        "За словами начальника Краматорської МВА Олександра Гончаренка, у місті також немає води й газу.",
+        "Через пошкодження розподільної мережі без газу залишилися 15794 абоненти в місті та двох прилеглих населених пунктах."
+      ],
+      "sources": [
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/413990-pershyj-den-peremyr%ca%bcya-u-kramatorsku-nemaye-svitla-vody-ta-gazu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/persii-den-peremiria-rosiiani-zalisili-kramatorsk-bez-svitla-vodi-ta-gazu"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/kramatorsk-na-doniechchini-povnistiu-zniestrumlienii-u-misti-niemaie-ni-vodi-ni-ghazu"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-pershyj-den-peremyr-ya-kramatorsk-zalyshyvsya-bez-gazu-svitla-ta-vody-i576751"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469520-armia-rf-zavdala-udaru-po-kriticnij-infrastrukturi-kramatorskoi-gromadi-u-persij-den-peremira-nacalnik-mva"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/u-pershyi-den-peremyruia-rosiiany-atakuvaly-krytychnu-infrastrukturu-kramatorska-va"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/povnyj-blekaut-u-kramatorsku-cherez-ataku-rf-misto-zalyshylosya-bez-usih-bazovyh-komunikaczij"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/kramatorsk-povnistiu-znestrumlenyy-pislia-rosiyskoho-udaru-v-pershyy-den-rizdvianoho-peremyr-ia"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/pershyy-den-peremyr-ia-rosiiany-vdaryly-po-krytychniy-infrastrukturi-kramatorskoi-hromady-ta-zapustyly-bpla-na-zaporizhzhia"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/pershyi-den-peremyria-kramatorsk-povnistiu-znestrumlenyi-pislia-rosiiskoho-udaru-po-krytychnii-infrastrukturi"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kramatorsk-udar-rf-svitlo-haz/33927163.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/bezpeka/rosiyany-rizdvyanoho-peremyrya-vdaryly-po-zaporizhzhyu-ta-kramatorsku-vidomo"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/unaslidok-rosijskogo-obstrilu-kramatorska-majzhe-16-tysyach-abonentiv-zalyshylysya-bez-gazu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790646_rosiyani_vbili_poranili.html"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/rizdviano-novoricne-peremiria-iak-sans-viyixati-z-doneccini-volonteri-rozpovili-comu-evakuaciia-z-kramatorska-ta-slovianska-stala-kriticno-nebezpecnoiu"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Київ без тепла",
+      "audio": "demo/2026-12-25-daily/story-2.mp3",
+      "duration_sec": 33.91,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "У Києві 2100 багатоквартирних будинків залишаються без тепла після російської атаки, повідомила КМДА станом на вечір 24 грудня.",
+        "Найскладніша ситуація на Березняках і Русанівці, а також у частині Печерського, Голосіївського та Солом'янського районів.",
+        "Відновлення опалення може тривати 5-7 днів, у цих районах розгортають пункти незламності.",
+        "Подільським мостом дозволили рух лише з правого берега на лівий."
+      ],
+      "sources": [
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198720-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-de-cerez-poskodzenna-infrastrukturi-vidsutne-teplo.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/24/790850_okremih_rayonah_kiieva.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069359"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132762-u-deyakih-rayonah-kiyeva-rozgortayut-punkti-nezlamnosti"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1469807-u-kievi-2100-budinkiv-zalisautsa-bez-tepla-pisla-ataki-rf-u-kmda-rozpovili-de-rozgortaut-punkti-nezlamnosti"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/276532-u-kyyevi-bez-tepla-zalyshaiut-2100-budynkiv-u-misti-rozhortaiut-punkty-nezlamnosti"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/CULTURE/pislja-vorozhikh-atak-u-kijevi-bez-tepla-zalishilisja-2100-bahatopoverkhivok.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257775.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/suspilstvo/kyyevi-2100-budynkiv-zalyshayutsya-tepla-koly-vidnovlyat-opalennya"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/punkti-nezlamnosti-u-kiyevi-vidnovlennya-tepla-pislya-ataki-ta-poshkodzhen-50670849.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069353"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15640-ekstreni-vidklyuchennya-zaprovadyly-na-vsiy-kyyivshchyni-shcho-vidomo-pro-sytuatsiyu-zi-svitlom"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/livyj-bereh-kyyeva-majzhe-povnistyu-zalyshyvsya-svitla-cherez-avariyu-enerhoobyekti"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15650-podilskyy-mist-u-kyyevi-chastkovo-vidkryly-pislya-rosiyskoyi-ataky-u-yakomu-napryamku-mozhna-proyikhaty"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069346"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198684-u-kievi-castkovo-dozvolili-ruh-podilskim-mostom.html"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Репатріація тіл",
+      "audio": "demo/2026-12-25-daily/story-3.mp3",
+      "duration_sec": 15.92,
+      "topics": [
+        "Війна та безпека",
+        "Медіа"
+      ],
+      "regions": [
+        "kherson"
+      ],
+      "text": [
+        "В Україну 24 грудня повернули тіла 251 загиблого.",
+        "За твердженням російської сторони, це українські військові, повідомив Координаційний штаб з питань поводження з військовополоненими.",
+        "Слідчі разом з експертами проведуть ідентифікацію."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/v-ukrayinu-povernuli-tila-251-zagiblogo-vijskovosluzhbovczya"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyskovi/276494-v-ukrayinu-povernuly-tila-251-zahybloho-rosiia-kaze-shcho-tse-ukrayinsk-viyskovi"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132749-v-ukrajinu-povernuli-tila-251-zagiblogo-viyskovogo"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469574-ukraina-povernula-tila-251-zagiblogo-koordinacijnij-stab"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/za-rezultatamy-repatriatsiynykh-zakhodiv-v-ukrainu-povernuly-tila-251-zahybloho"
+        },
+        {
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/v-ukrainu-povernuli-tila-251-zagiblogo-yaki-za-tverdzhennyam-rf-nalezhat-ukrainskim-vijskovim"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/24/do-ukrayiny-povernuly-tila-251-zagyblyh-oborontsiv"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126085-v-ukrayinu-povernuli-tila-251-zagiblogo-viiskovogo"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/v-ukrainu-povernuly-251-tilo-za-tverdzhenniam-rosiiskoi-storony-vony-nalezhat-zahyblym-ukrainskym-viiskovym"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/ukraina-povernula-tila-251-zahybloho-viyskovoho-ikh-identyfikuiut-eksperty"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328419-tila-251-ukrainskoho-zakhysnyka-povernuly-dodomu"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/bezpeka/ukrayiny-povernuly-tila-shhe-250-zahyblyx-zaxysnykiv"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-tila-zahybli-ukrayina/33927126.html"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15622-v-ukrayinu-povernuly-251-tilo-polehlykh-zakhysnykiv"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069270"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/na-shchiti-ukrayina-poviernula-tila-251-polieghlogho-zakhisnika"
+        },
+        {
+          "name": "Нове життя",
+          "url": "https://novezittya.com.ua/v-ukrainu-povernuly-tila-251-zahybloho-vijskovosluzhbovtsia"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/v-ukrayinu-povernuly-tila-251-zagyblogo-ukrayinskogo-vijskovogo-i576756"
+        },
+        {
+          "name": "Шпальта",
+          "url": "https://shpalta.media/2026/12/24/do-ukra%d1%96ni-povernuli-251-poleglogo-vijskovika"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414009-v-ukrayinu-povernuly-251-tilo-poleglyh-oboroncziv"
+        },
+        {
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/v-ukrayinu-povernuli-tila-251-zagiblogo-zahisnika-ukrayini-12016259.html"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/na-shchyti-v-ukrainu-povernuly-tila-251-zahybloho-viiskovosluzhbovtsia"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/ukraina-povernula-tila-251-zahybloho-viiskovosluzhbovtsia"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/v-ukrayinu-povernuly-tila-251-zagyblogo-tryvaye-identyfikacziya"
+        },
+        {
+          "name": "Махала",
+          "url": "https://mahala.com.ua/novyny/vidbulysia-cherhovi-repatriatsiyni-zakhody-v-ukrainu-povernuly-tila-251-zahybloho"
+        },
+        {
+          "name": "Полісся News",
+          "url": "https://polissia.news/do-ukrayiny-povernuly-tila-251-zagyblogo-oboronczya"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/v-ukrayinu-povernuly-tila-251-zagyblogo-vijskovogo"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/na-shhiti-v-ukrayinu-povernuli-tila-251-zagiblogo"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/v-ukrainu-povernuly-tila-251-zahybloho"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790716_ukrayinu_povernuli_tila_sche_251.html"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/v-ukrayinu-povernuli-tila-251-zagiblogo-viiskovogo-z-cotiryox-napriamkiv-zokrema-z-xersonskogo"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/pieriedrizdviana-riepatriatsiia-do-ukrayini-poviernuli-251-tilo-zaghiblikh-zakhisnikiv"
+        },
+        {
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/lokachynska-gromada-zustrine-poleglogo-zahysnyka-ruslana-lyninskogo"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zhytomyr/1469699-u-zitomiri-poprosalis-z-poleglim-zahisnikom-denisom-tkacukom"
+        }
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-25-daily/story-4.mp3",
+      "duration_sec": 32.56,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне",
+        "Медіа",
+        "Бізнес"
+      ],
+      "regions": [
+        "zaporizhzhia",
+        "kherson",
+        "poltava",
+        "dnipropetrovsk"
+      ],
+      "text": [
+        "Крім того, унаслідок інших російських ударів за добу в Україні поранено щонайменше 8 людей.",
+        "Найбільше постраждалих на Запоріжжі та Херсонщині.",
+        "У Запоріжжі 24 грудня пролунав вибух під час дії різдвяного перемир'я.",
+        "На Херсонщині троє людей поранені внаслідок влучання російського FPV-дрона в цивільний автомобіль під час режиму припинення вогню.",
+        "Четверо людей поранені внаслідок російських атак по Запоріжжю та Запорізькому району."
+      ],
+      "sources": [
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rf-porushila-rizdvyane-peremir-ya-u-bik-zaporizhzhya-vipustili-bpla-50670704.html"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/24/peremir-ya-vse-u-zaporizhzhi-24-grudnya-prolunav-vibuh-na-misto-letiv-dron"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/24/412704_pidsumky-24-grudnya-v-zaporizhzhi-golovni-novyny"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1469804-pogodinni-vimknenna-svitla-v-zaporizi-ta-oblasti-grafik-na-25-grudna"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/24/412568_svitlo-v-zaporizhzhi-24-grudnya-grafik-vidklyuchen-po-chergah"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276496-u-zaporizzi-prolunav-vybukh-na-misto-letiv-bpla-tryvaye-pershyy-den-rezymu-prypynennia-vohniu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069318"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276517-viyska-rf-shturmuvaly-pozytsiyi-zsu-i-vdaryly-fpv-dronom-po-avto-z-liudmy-na-khersonshchyni-uv-pivden"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/pripinennya-vognyu-troye-civilnih-poraneni-cherez-ataku-fpv-drona-na-hersonshchini-50670823.html"
+        },
+        {
+          "name": "Гривна",
+          "url": "https://grivna.ua/news/hersonshhyna-vorozhi-fpv-drony-atakuyut-cyvilnyh-budynky-ta-avto-foto"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/stalo-vidomo-pro-zagybel-dvoh-zahysnykiv-iz-zaporizkoyi-oblasti-3"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1469804-pogodinni-vimknenna-svitla-v-zaporizi-ta-oblasti-grafik-na-25-grudna"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/za-dobu-v-poltavskij-oblasti-stalysia-try-pozhezhi-v-budynkakh"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/24/myrgorod-atakuvav-dron-rf-poranena-lyudyna-poshkodzheni-budynky-ta-liniya-elektroperedach"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/poltava/1469787-u-poltavskij-oblasti-25-grudna-vidklucatimut-svitlo-akij-grafik"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/biudzhet-poltavshchyny-na-2027-rik-iaki-sfery-najbilshe-finansuvatymut-i-zvidky-bratymut-hroshi"
+        },
+        {
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/kremenchug/u-byudzheti-poltavshhyny-na-2027-rik-ne-peredbachyly-groshej-na-ukryttya-budynku-dytyny.html"
+        },
+        {
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/accidents/u-myrgorodi-pislya-vybuhu-rosijskogo-drona-poshkodzheno-12-budivel-ye-postrazhdalyj.html"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/u-politsii-pokazaly-naslidky-rosijskoho-udaru-po-myrhorodu-23-hrudnia"
+        },
+        {
+          "name": "Полтавська хвиля",
+          "url": "https://poltavawave.com.ua/politsiia-ta-sbu-dokumientuiut-naslidki-rosiiskoyi-ataki-na-mirghorod"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/24/na-nikopolshchyni-vnaslidok-rosijskykh-atak-postrazhdav-82-richnyj-cholovik"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/okupanty-vvecheri-atakuvaly-dronamy-stantsiiu-shvydkoi-dopomohy-na-dnipropetrovshchyni"
+        }
+      ],
+      "digest": {
+        "killed": 0,
+        "injured": 8,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Донеччині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Суспільне Новини",
+            "url": "https://suspilne.media/donbas/1469618-ak-tiho-peremira-vi-bacite-strilaut-so-cuut-na-doneccini-24-grudna-ta-ci-virat-u-pripinenna-vognu"
+          },
+          {
+            "place": "на Херсонщині",
+            "kind": "поранені",
+            "n": 3,
+            "source": "Українська правда",
+            "url": "https://pravda.com.ua/news/2026/12/24/8069318"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 4,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Кошти Світового банку",
+      "audio": "demo/2026-12-25-daily/story-5.mp3",
+      "duration_sec": 20.58,
+      "topics": [
+        "Економіка",
+        "Політика"
+      ],
+      "regions": [],
+      "text": [
+        "Україна отримала близько 1,2 мільярда доларів від Світового банку під гарантії уряду Великої Британії.",
+        "Про це повідомив прем'єр-міністр Сергій Корецький.",
+        "За його словами, 997,5 мільйона доларів залучили в межах проєкту PEACE in Ukraine, і ці кошти підуть на відшкодування витрат на пенсії."
+      ],
+      "sources": [
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132753-ukrajina-otrimala-mayzhe-1-2-mlrd-vid-svitovogo-banku-groshi-pidut-na-pensiji-ta-socviplati"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469658-svitovij-bank-nadav-ukraini-12-mlrd-pid-garantii-britanii"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/24/790762_ukrayina_otrimala_12_mlrd_vid.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126147-ukrayina-otrimala-vid-svitovogo-banku-ponad-miliard-dolariv-na-pensiyi-ta-socviplati"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313894-ukrayina-otrimala-blizko-12-mlrd-vid-svitovogo-banku-pid-garantiyi-britaniyi"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/ekonomika/ukrayina-otrymala-12-milyarda-svitovoho-banku-spryamuyut-koshty"
+        },
+        {
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/finance/svitoviy-bank-nadav-ukrajini-1-2-mlrd-dolariv-pid-garantiji-britaniji-koshti-na-socialni-viplati-50670793.html"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/ukraina-otrymala-1-2-mlrd-dolariv-vid-svitovoho-banku-na-shcho-pidut-koshty"
+        }
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Олійник під вартою",
+      "audio": "demo/2026-12-25-daily/story-6.mp3",
+      "duration_sec": 31.26,
+      "topics": [
+        "Політика",
+        "Бізнес"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Вищий антикорупційний суд 24 грудня взяв під варту на два місяці колишнього заступника міністра з відновлення Руслана Олійника із заставою 80 мільйонів гривень.",
+        "Його підозрюють у корупції під час будівництва захисних споруд для енергооб'єктів Київщини.",
+        "За даними НАБУ і САП, 24 договори на понад 1,5 мільярда гривень уклали без торгів.",
+        "Сам Олійник заявив, що не причетний до розкрадання."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1469657-korupcia-u-kiivskij-ova-na-budivnictvi-energozahistu-ekszastupniku-ministra-olijniku-obiraut-zapobiznij"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198645-vaks-obirae-zapobiznij-zahid-ekszastupniku-ministra-akogo-pidozruut-u-korupcii-na-zahisti-energetiki-kiivsini.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313899-vaks-rozglyadae-zapobizhnij-zahid-dlya-ekszastupnika-ministra-vidnovlennya-ruslana-olijnika"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790810_operatsiya_fortetsya_vaks.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276519-ekszastupnyka-kalashnyka-oliynyka-vzialy-pid-vartu-u-spravi-pro-koruptsiiu-na-budivnytstvi-zakhystu-enerhetyky-kyyivshchyny"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790810_operatsiya_fortetsya_vaks_obrav.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/polityka/vaks-obrav-zapobizhnyj-zaxid-ekszastupnyku-ministra-infrastruktury-olijnyku"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198701-vaks-vidpraviv-ekszastupnika-ministra-infrastrukturi-olijnika-pid-vartu-zastava-80-miljoniv.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257758.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132761-operaciya-fortecya-vaks-vzyav-pid-vartu-ekszastupnika-ministra-z-vidnovlennya-ruslana-oliynika-iz-zastavoyu-u-80-mln-grn"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ruslan-oliynik-vaks-vzyav-pid-vartu-ekszastupnika-ministra-u-spravi-pro-korupciyu-50670829.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/ekszastupnyku-ministra-z-vidnovlennya-olijnyku-obrano-zapobizhnyj-zahid-trymannya-pid-vartoyu-abo-i576809"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/24/ekszastupnyka-ministra-ruslana-olijnyka-vzialy-pid-vartu-iz-zastavoiu-80-mln-hryven"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/anticorruption/kolishnoho-zastupnika-ministra-vzjali-pid-vartu-u-spravi-pro-zakhist-enerhetiki-kijivshchini.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/24/8069352"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/ECONOMICS/zakhist-elektropidstantsij-na-kijivshchini-nabu-rozkrilo-podrobitsi-skhemi.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/operatsiia-fortetsia-nabu-opryliudnylo-zapysy-u-spravi-pro-koruptsiiu-na-zakhysti-enerhetyky"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198682-operacia-forteca-nabu-i-sap-rozkrili-detali-korupcijnoi-shemi-na-zahisti-energetiki-kiivsini.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313901-nabu-vikrilo-shemu-na-budivnictvi-zahistu-pidstancij-kiyivshchini-na-ponad-15-mlrd-grn"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276513-nabu-opryliudnylo-rozsliduvannia-fortetsia-pro-koruptsiiu-na-zakhysti-enerhoobyektiv-uchasnykom-nazyvaiut-zastupnyka-holovy-koda"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/24/790782_operatsiya_fortetsya_nabu_sap.html"
+        }
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Гаманець у «Дії»",
+      "audio": "demo/2026-12-25-daily/story-7.mp3",
+      "duration_sec": 24.72,
+      "topics": [
+        "Технології та AI",
+        "Політика"
+      ],
+      "regions": [],
+      "text": [
+        "У застосунку «Дія» в експериментальному режимі запрацював цифровий гаманець e-Wallet із документами за стандартами Європейської комісії.",
+        "Про це повідомив прем'єр-міністр Сергій Корецький.",
+        "У гаманці можна сформувати три документи: для підтвердження особи, посвідчення водія та відомості про місце проживання.",
+        "Наступним кроком має стати взаємне визнання цифрових документів Україною та країнами ЄС."
+      ],
+      "sources": [
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/telecom/1257672.html"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/24/ukrayintsi-zmozhut-korystuvatysya-tsyfrovymy-dokumentamy-v-yes-u-diyi-testuyut-e-wallet"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/24/u-diyi-v-eksperymentalnomu-rezhymi-zapratsyuvav-tsyfrovyj-gamanets-e-wallet-za-standartamy-yes"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132757-u-diji-zapustili-cifroviy-gamanec-e-wallet-tam-budut-dostupni-dokumenti-za-standartami-yes"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/u-dii-zapustyly-servis-iz-pershymy-dokumentamy-ievropeyskoho-zrazka"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/u-diyi-zapustyly-czyfrovyj-gamanecz-iz-dokumentamy-za-standartamy-yevropejskogo-soyuzu"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276516-u-diyi-zapustyly-tsyfrovyy-hamanets-iz-dokumentamy-iaki-vyznavatymut-u-yes"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/u-dii-zapustyly-tsyfrovyj-hamanets-iz-dokumentamy-za-standartamy-ies"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126195-odin-gamanec-dlia-ukrayini-ta-jevropi-u-diyi-gotuiut-eudi-wallet"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469732-u-dii-zapracuvav-cifrovij-gamanec-iz-dokumentami-evropejskogo-zrazka"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/diyi-zapustyly-cyfrovyj-hamanecz-e-wallet-dokumentamy-standartamy-yes"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/ukrajinski-tsifrovi-dokumenti-zmozhut-viznavati-v-jes-u-diji-zapustili-e-wallet.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/328438-dii-zapustyly-tsyfrovyi-hamanets-dokumentamy-yaki-planuiut-vyznavaty"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "США і Китай",
+      "audio": "demo/2026-12-25-daily/story-8.mp3",
+      "duration_sec": 21.65,
+      "topics": [
+        "Бізнес",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "США та Китай домовилися продовжити торговельне перемир'я до 10 липня 2027 року.",
+        "Угода зберігає домовленості щодо мит і постачання критично важливих мінералів.",
+        "Напруженість між країнами лишається через обмеження на експорт передових чипів."
+      ],
+      "sources": [
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/ssha-ta-kytaj-prodovzhyly-torgovelnu-ugodu-na-tli-superechok-shhodo-eksportu-chypiv"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/ekonomika/ssha-ta-kytaj-prodovzhyly-torhovelne-peremyrya-shhe-piv-roku"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132748-ssha-ta-kitay-prodovzhili-torgovelne-peremir-ya-shche-na-piv-roku"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4198704-ssa-ta-kitaj-domovilisa-prodovziti-torgovelne-peremira-do-lipna.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/torgovelne-peremir-ya-ssha-i-kitayu-yaki-zalishayutsya-obmezhennya-shchodo-chipiv-50670840.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132755-ft-kitay-posiliv-eksportniy-kontrol-za-dvigunami-dlya-droniv-shcho-silnishe-vdarilo-po-ukrajini-nizh-po-rf"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/svit/kytajski-obmezhennya-dvyhuny-droniv-sylnishe-vdaryly-po-ukrayini-nizh-po-rosiyi-ft"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4198735-tramp-zaaviv-so-pidpise-zakon-pro-obmezenna-dostupu-kitau-do-peredovih-amerikanskih-cipiv.html"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Отруєння ветерана",
+      "audio": "demo/2026-12-25-daily/story-9.mp3",
+      "duration_sec": 20.66,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "vinnytsia"
+      ],
+      "text": [
+        "У Вінниці СБУ та поліція затримали 18-річну дівчину, яку підозрюють у вбивстві 24-річного ветерана на замовлення.",
+        "За версією слідства, 19 грудня вона отруїла його на побаченні, про яке домовилися через сайт знайомств.",
+        "За це їй обіцяли 1000 доларів, підозрюваній загрожує довічне ув'язнення."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790728_vinnitsi_zatrimali_18-richnu.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/vinnytsia/1469583-smertelne-otruenna-pid-cas-pobacenna-u-policii-rozpovili-detali-vbivstva-kolisnogo-vijskovogo-u-vinnici"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/syuu-vykryla-zhinku-yaka-otruyila-veterana-vijny-u-vinnyczi"
+        },
+        {
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118960/u-vinnyci-18-richna-divchyna-otruyila-veterana-na-pobachenni-yiyi-zatrymala-sbu-foto"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/24/u-vinnytsi-zatrymaly-18-richnu-divchynu-iaka-otruila-veterana-zsu"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/24/pravookhorontsi-zatrymaly-zhytelku-vinnytsi-pidozriuvanu-u-vbyvstvi-eksviyskovoho-zsu"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/protyagom-doby-zatrymaly-18-richnu-divchynu-yaka-otruyila-veterana-vijny-u-vinnytsi-i576775"
+        },
+        {
+          "name": "20 хвилин. Вінниця",
+          "url": "https://vn.20minut.ua/Kryminal/vbivstvo-veterana-u-vinnitsi-18-richna-pidozryuvana-translyuvala-zamov-12016290.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/24/novyna/suspilstvo/pravooxoronczi-zatrymaly-vinnyczi-18-richnu-pidozryuvanu-vbyvstvi-veterana-zsu"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-25-daily/morning.mp3",
+      "duration_sec": 10.25,
+      "text": [
+        "О восьмій ранку в Києві — плюс 2 градуси, мряка.",
+        "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-25-daily/outro.mp3",
+      "duration_sec": 6.97,
+      "text": [
+        "Це був BRIEF станом на ранок п'ятниці двадцять п'ятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}

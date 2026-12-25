@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T03:05:47+00:00",
+  "generated_at": "2026-12-25T05:59:44+00:00",
   "source_count": 125,
-  "item_count": 2622,
+  "item_count": 2624,
   "items": [
     {
       "id": "c664b453879cce43",
@@ -708,6 +708,27 @@
       "fetched_at": "2026-12-24T22:54:09+00:00",
       "description": "Перша доба Різдвяного перемир’я в Харкові минає без повітряних тривог, але Генштаб фіксує порушення режиму...",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b45683f929617a55",
+      "source_id": "map-1253",
+      "source": "Полісся News",
+      "geography": "regional",
+      "source_region": "rivne",
+      "url": "https://polissia.news/podatkivczi-narahuvaly-864-mln-grn-shtrafiv-za-porushennya-v-obigu-ridyn-dlya-elektronnyh-sygaret",
+      "title": "Податківці нарахували 86,4 млн грн штрафів за порушення в обігу рідин для електронних сигарет",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "published_raw": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "fetched_at": "2026-12-25T05:59:44+00:00",
+      "description": "За 11 місяців 2026 року податківці виявили 537 порушень у сфері виробництва та обігу рідин для електронних сигарет. Про це повідомили у Державній податковій службі України.",
+      "categories": [
+        "Україна",
+        "порушення законодавства",
+        "штрафи"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -3967,23 +3988,6 @@
       "status": "new"
     },
     {
-      "id": "368f46c0e9229dcf",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3",
-      "title": "Як вимикають світло на Сумщині у грудні",
-      "published_at": "2026-12-24T18:33:57+00:00",
-      "published_raw": "Thu, 24 Dec 2026 20:33:57 +0200",
-      "fetched_at": "2026-12-24T10:21:22+00:00",
-      "description": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в енергосистемі регіону",
-      "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
       "id": "bc01658de33c7efb",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -4295,8 +4299,8 @@
       "fetched_at": "2026-12-24T22:54:09+00:00",
       "description": "Шість книг про історію сіл Івано-Франківської громади вже побачили світ. На їхнє видання з міського бюджету спрямували понад 1,7 мільйона гривень. Найдорожчим за середньою вартістю одного примірника виявилося видання про... The post Книги за бюджетні кошти, які не можна купити: у Франківську витратили 1,7 мільйона на історію сіл громади appeared first on Galka.if.ua .",
       "categories": [
-        "Новини",
         "Арт",
+        "Новини",
         "Франківські новини",
         "Біжучий рядок",
         "Політика"
@@ -7916,6 +7920,25 @@
       "status": "new"
     },
     {
+      "id": "a47469a8c3e65f1a",
+      "source_id": "map-302",
+      "source": "18000",
+      "geography": "regional",
+      "source_region": "cherkasy",
+      "url": "https://18000.com.ua/super_slayder/rozvitok-popri-vijnu-j-pereyizdi-yak-komanda-vpo-z-donechchini-vchit-gromadi-cherkashhini-zminyuvatisya",
+      "title": "Розвиток попри війну й переїзди: як команда ВПО з Донеччини вчить громади Черкащини змінюватися",
+      "published_at": "2026-12-24T17:00:13+00:00",
+      "published_raw": "Thu, 24 Dec 2026 19:00:13 +0200",
+      "fetched_at": "2026-12-25T05:59:44+00:00",
+      "description": "Чи знаєте ви, навіщо існує статут у громаді або для чого вміти створювати петиції?",
+      "categories": [
+        "Публікації"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "01a2eabe79caa19b",
       "source_id": "slovoidilo",
       "source": "Слово і Діло",
@@ -9117,6 +9140,23 @@
       "status": "new"
     },
     {
+      "id": "368f46c0e9229dcf",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3",
+      "title": "Як вимикають світло на Сумщині у грудні",
+      "published_at": "2026-12-24T16:33:57+00:00",
+      "published_raw": "Thu, 24 Dec 2026 18:33:57 +0200",
+      "fetched_at": "2026-12-24T10:21:22+00:00",
+      "description": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в енергосистемі регіону",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "8344e4b48c3b4c45",
       "source_id": "suspilne",
       "source": "Суспільне Новини",
@@ -9150,6 +9190,23 @@
         "Дюк де Ришелье",
         "памятник"
       ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f8f2a330da66c980",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1469732-u-dii-zapracuvav-cifrovij-gamanec-iz-dokumentami-evropejskogo-zrazka",
+      "title": "У Дії запрацював цифровий гаманець із документами європейського зразка",
+      "published_at": "2026-12-24T16:33:07+00:00",
+      "published_raw": "Thu, 24 Dec 2026 18:33:07 +0200",
+      "fetched_at": "2026-12-24T17:44:20+00:00",
+      "description": "Цифровий гаманець доступний для українців, які мають реєстраційний номер облікової картки платника податків та ID-картку або біометричний закордонний паспорт",
+      "categories": [],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -15912,23 +15969,6 @@
       "status": "new"
     },
     {
-      "id": "f8f2a330da66c980",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/1469732-u-dii-zapracuvav-cifrovij-gamanec-iz-dokumentami-evropejskogo-zrazka",
-      "title": "У Дії запрацював цифровий гаманець із документами європейського зразка",
-      "published_at": "2026-12-24T14:33:07+00:00",
-      "published_raw": "Thu, 24 Dec 2026 16:33:07 +0200",
-      "fetched_at": "2026-12-24T17:44:20+00:00",
-      "description": "Цифровий гаманець доступний для українців, які мають реєстраційний номер облікової картки платника податків та ID-картку або біометричний закордонний паспорт",
-      "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
       "id": "ae8771c032ee1252",
       "source_id": "lb",
       "source": "LB.ua",
@@ -16807,7 +16847,7 @@
         "Франківські новини",
         "Біжучий рядок",
         "Життя",
-        "Марія Сіділєва"
+        "Варвара Квочак"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -50727,6 +50767,12 @@
       "at": "2026-12-25T03:05:47+00:00",
       "fetched": 1674,
       "added": 55,
+      "errors": 5
+    },
+    {
+      "at": "2026-12-25T05:59:44+00:00",
+      "fetched": 1604,
+      "added": 2,
       "errors": 5
     }
   ]

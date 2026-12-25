@@ -77,7 +77,7 @@
     }
   },
   "2026-12": {
-    "characters": 35690,
+    "characters": 40134,
     "editions": {
       "2026-12-01": {
         "characters": 838,
@@ -161,6 +161,10 @@
       },
       "2026-12-24": {
         "characters": 4988,
+        "provider": "elevenlabs"
+      },
+      "2026-12-25": {
+        "characters": 4444,
         "provider": "elevenlabs"
       }
     }
