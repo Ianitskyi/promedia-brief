@@ -22,6 +22,9 @@ from .normalize import WORD, norm_word, numbers, stem
 
 MONTHS = ["січ", "лют", "берез", "квіт", "трав", "черв", "лип", "серп", "верес", "жовт", "листопад", "груд"]
 WEEKDAYS = ["понеділ", "вівтор", "серед", "четвер", "п'ятниц", "субот", "неділ"]
+# Words that only begin like a month or a weekday: «серед них», «середній», «травмовані» (26.12.2026: a good
+# retelling was rejected for «Серед них» = Wednesday, and a broken source sentence was read instead).
+DATE_FORMS = {"серед": r"серед(?:а|и|і|у|ою)(?![\w'])", "трав": r"трав(?!м)"}
 QUOTE = re.compile(r"«([^»]{3,})»|“([^”]{3,})”|\"([^\"]{3,})\"")
 IGNORED_NAMES = {"brief"}
 
@@ -38,8 +41,9 @@ def name_claims(text):
         w = m.group(0)
         if w[:1].isupper() and not prev_end_punct and norm_word(w) not in IGNORED_NAMES and len(w) > 1:
             out.append(w)
-        after = text[m.end():m.end() + 3]
-        prev_end_punct = re.match(r"\s*[.!?:«\"“(]", after) is not None
+        after = text[m.end():m.end() + 4]
+        # «…«Карфаген». Ідеться…»: the sentence may end after a closing quote or bracket (26.12.2026)
+        prev_end_punct = re.match(r"[»”\")]*\s*[.!?:«\"“(]", after) is not None
     return out
 
 
@@ -54,7 +58,7 @@ def extract_claims(text):
         claims.append({"type": "name", "value": w})
     low = text.lower()
     for m in MONTHS + WEEKDAYS:
-        if re.search(r"(?<![\w'])" + m, low):
+        if re.search(r"(?<![\w'])" + DATE_FORMS.get(m, m), low):
             claims.append({"type": "date", "value": m})
     seen, out = set(), []
     for c in claims:
@@ -96,7 +100,7 @@ def _found(claim, evidence_text):
         p = norm_word(v)[: max(4, len(v) - 3)]
         return any(norm_word(w).startswith(p) for w in WORD.findall(evidence_text))
     if t == "date":
-        return bool(re.search(r"(?<![\w'])" + v, evidence_text.lower()))
+        return bool(re.search(r"(?<![\w'])" + DATE_FORMS.get(v, v), evidence_text.lower()))
     return False
 
 
