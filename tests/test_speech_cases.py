@@ -61,3 +61,11 @@ def test_number_word_in_source_confirms_digit():
 def test_missile_x_is_read_iks(text, spoken):
     from brief.speech import speech_text
     assert speech_text(text, spell_digits=True) == spoken
+
+
+def test_ova_is_one_word():
+    # owner, 26.12.2026: newsreaders say «ова», not «о-ве-а»; КМВА and МВА stay letter by letter
+    from brief import speech
+    assert speech.speech_text("повідомила Херсонська ОВА.") == "повідомила Херсонська ова."
+    assert "о\u0301ва" in speech.speech_text("повідомила Херсонська ОВА.", stress=speech.load_stress())
+    assert speech.speech_text("повідомили КМВА та МВА") == "повідомили ка-ем-ве-а та ем-ве-а"
