@@ -275,3 +275,12 @@ def test_two_named_blocks_with_jingles(root, cli, monkeypatch):
 def test_world_candidates_concern_ukraine(title, world):
     from brief.world import is_world
     assert is_world([title]) is world
+
+
+def test_editions_every_day():
+    # owner, 26.12.2026: weekends too; the settings and the schedule must agree
+    import pathlib
+    root = pathlib.Path(__file__).resolve().parents[1]
+    daily = json.loads((root / "config" / "editorial.json").read_text(encoding="utf-8"))["daily"]
+    assert daily["edition_weekdays"] == list(range(7))
+    assert '- cron: "41 5 * * *"' in (root / ".github" / "workflows" / "daily-edition.yml").read_text(encoding="utf-8")

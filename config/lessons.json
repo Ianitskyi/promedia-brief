@@ -246,6 +246,12 @@
       "complaint": "«ОВА» диктори читали по літерах («о-ве-а»); ведучі кажуть одним словом — «ова».",
       "editor": "",
       "enforced_by": "config/lexicon.json (ОВА → «ова») і config/stress.json (наголос на «а»: ова́ — уточнення власника); у тексті лишається «ОВА». Тест test_ova_is_one_word"
+    },
+    {
+      "date": "2026-12-26",
+      "complaint": "Випуски потрібні й у вихідні: тариф ElevenLabs тепер дозволяє. «ОДА» — одним словом, ода́.",
+      "editor": "",
+      "enforced_by": "daily.edition_weekdays [пн–нд] і розклад daily-edition.yml (скасовує рішення 03.12.2026); config/lexicon.json, config/stress.json. Тест test_editions_every_day"
     }
   ]
 }
