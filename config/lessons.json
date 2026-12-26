@@ -245,7 +245,7 @@
       "date": "2026-12-26",
       "complaint": "«ОВА» диктори читали по літерах («о-ве-а»); ведучі кажуть одним словом — «ова».",
       "editor": "",
-      "enforced_by": "config/lexicon.json (ОВА → «ова») і config/stress.json (наголос на «о»); у тексті лишається «ОВА». Тест test_ova_is_one_word"
+      "enforced_by": "config/lexicon.json (ОВА → «ова») і config/stress.json (наголос на «а»: ова́ — уточнення власника); у тексті лишається «ОВА». Тест test_ova_is_one_word"
     }
   ]
 }
