@@ -67,5 +67,5 @@ def test_ova_is_one_word():
     # owner, 26.12.2026: newsreaders say «ова», not «о-ве-а»; КМВА and МВА stay letter by letter
     from brief import speech
     assert speech.speech_text("повідомила Херсонська ОВА.") == "повідомила Херсонська ова."
-    assert "о\u0301ва" in speech.speech_text("повідомила Херсонська ОВА.", stress=speech.load_stress())
+    assert "ова\u0301." in speech.speech_text("повідомила Херсонська ОВА.", stress=speech.load_stress())
     assert speech.speech_text("повідомили КМВА та МВА") == "повідомили ка-ем-ве-а та ем-ве-а"
