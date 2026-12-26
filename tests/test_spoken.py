@@ -18,6 +18,7 @@ def root(approved, monkeypatch):  # noqa: F811
     monkeypatch.setattr(spoken, "EDITIONS", approved / "editions")
     monkeypatch.setattr(spoken, "USAGE", approved / "data" / "tts-usage.json")
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    monkeypatch.setattr(spoken, "ask_proofreader", lambda *a, **k: [])
     return approved
 
 
@@ -194,3 +195,35 @@ def test_weekday_in_intro_and_outro_date():
     daily = json.load(open("config/editorial.json", encoding="utf-8"))["daily"]
     assert "{weekday_gen} {date_words_gen}" in daily["intro"]
     assert "{weekday_gen} {date_words_gen}" in daily["outro"]
+
+
+def test_proofreader_fixes_typos_but_not_facts(monkeypatch):
+    # owner, 26.12.2026: both broken lines came word for word from the sources
+    lines = ["САП повідомиили про нові підозри двом учасникам.",
+             "Їх звинувачують, які привласнили понад 21,5 млн грн на закупівлі вугілля для військових частин.",
+             "Поранені 5 людей, повідомила поліція.",
+             "Влада не вважає інцидент навмисною атакою."]
+    item = {"ids": ["a"], "lines": list(lines)}
+    good = ["САП повідомили про нові підозри двом учасникам.",
+            "Їх звинувачують у тому, що вони привласнили понад 21,5 млн грн на закупівлі вугілля для військових частин."]
+    monkeypatch.setattr(spoken, "ask_proofreader", lambda *a: [
+        {"n": 0, "text": good[0]}, {"n": 1, "text": good[1]},
+        {"n": 2, "text": "Поранені 6 людей, повідомила поліція."},
+        {"n": 3, "text": "Влада вважає інцидент навмисною атакою."}, {"n": 99, "text": "зайве"}])
+    log = spoken.proofread([item], lambda r: {"src": " ".join(lines)}, "test")
+    assert item["lines"] == good + lines[2:]
+    assert len(log["fixed"]) == 2 and len(log["refused"]) == 2
+
+    def down(*a):
+        raise RuntimeError("no network")
+    monkeypatch.setattr(spoken, "ask_proofreader", down)
+    assert "error" in spoken.proofread([item], lambda r: {}, "test") and item["lines"][0] == good[0]
+
+
+def test_among_is_not_wednesday_and_a_sentence_may_end_after_a_quote():
+    # 26.12.2026: two good retellings were rejected for these, and the broken source lines were read
+    ev = {"a": "НАБУ повідомило про підозри у справі «Карфаген». Підозрюють посадовця і двох представників фірми."}
+    assert spoken.check_text("НАБУ повідомило про підозри у справі «Карфаген». Ідеться про посадовця.", ev) == []
+    assert spoken.check_text("Підозрюють трьох. Серед них посадовець. Є травмовані.", ev) == []
+    assert spoken.check_text("Підозрюють посадовця, засідання в середу.", ev)
+    assert spoken.check_text("Підозрюють посадовця, суд у травні.", ev)
