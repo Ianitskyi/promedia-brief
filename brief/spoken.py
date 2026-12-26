@@ -80,6 +80,16 @@ SYSTEM = """Ти — редактор українського аудіовип�
 Удари доби: найбільшу атаку (загиблі у великому місті, удар по мостах, світлу, теплу) подай першим \
 сюжетом і назви всі міста, де є загиблі. Повідомлення про наслідки російських ударів (загиблі, поранені) у різних областях переказуй окремими сюжетами, а не одним: перше речення — де стався удар і що сталося. Програма сама складе з них одне зведення й порахує перевірену суму.
 
+Випуск має два блоки приблизно однакового обсягу (головний редактор, 26.12.2026). Кожному сюжету постав section:
+- «ukraine» — події в Україні. Бери ті, що важать для країни загалом і були б зрозумілі й важливі навіть \
+закордонному слухачеві: великі удари, фронт, рішення влади, економіка, гучні розслідування. Дрібні місцеві \
+пригоди, робочі поїздки посадовців і побутова рутина — ні.
+- «world» — події у світі, які стосуються України: зброя й гроші від союзників, санкції, перемовини, рішення ЄС, \
+НАТО, США, дії Росії проти інших країн, зміни в країнах-партнерах, що впливають на Україну. Поясни зв'язок з \
+Україною, якщо він є в джерелі. Закордонні новини без такого зв'язку не бери.
+На кожен блок — приблизно половина обсягу і, якщо вистачає новин, 4–6 сюжетів. Порядок за важливістю — \
+всередині кожного блоку. Одну подію подавай лише в одному блоці. В анонсі має бути бодай одна тема з блоку «world».
+
 Стиль: 2–4 речення на сюжет. Сюжети в масиві stories — у порядку важливості, найважливіший перший.
 
 Приклад гарного сюжету (стиль, не факти):
@@ -106,10 +116,11 @@ SCHEMA = {
             "type": "object",
             "properties": {
                 "story_ids": {"type": "array", "items": {"type": "string"}},
+                "section": {"type": "string", "enum": ["ukraine", "world"]},
                 "title": {"type": "string"},
                 "text": {"type": "string"},
             },
-            "required": ["story_ids", "title", "text"],
+            "required": ["story_ids", "section", "title", "text"],
             "additionalProperties": False,
         }},
     },
@@ -249,11 +260,12 @@ def context_for(seg, ev):
 
 
 def request_text(date, stories, evidence, budget):
-    lines = [f"Дата випуску: {date}. Обсяг усіх сюжетів разом — не більше {budget} символів; "
+    lines = [f"Дата випуску: {date}. Обсяг усіх сюжетів разом — не більше {budget} символів, "
+             f"тобто приблизно по {budget // 2} на блок «ukraine» і блок «world»; "
              "якщо всі не вміщаються, залиш найважливіші. Використай цей обсяг якомога повніше: "
              "краще більше коротких сюжетів, ніж кілька довгих.", ""]
     for seg in stories:
-        lines.append(f"### Сюжет {seg['id']} (блок {seg['block']}; про цю подію писали медіа: "
+        lines.append(f"### Сюжет {seg['id']} ({'ймовірно, world' if seg.get('scope') == 'world' else 'ймовірно, ukraine'}; про цю подію писали медіа: "
                      f"{seg.get('coverage') or seg.get('independent_sources', 1)})")
         for iid, txt in story_evidence(seg, evidence, with_context=False).items():
             lines.append(f"Джерело {iid}: {txt}")
@@ -372,6 +384,47 @@ def proofread(items, evidence_of, model):
     return log
 
 
+# --- two blocks (owner, 2026-12-26) -------------------------------------------------------
+
+SECTIONS = ("ukraine", "world")
+
+
+def _length(r):
+    return sum(len(t) for t in r["lines"])
+
+
+def shorten_block(items, section, keep=1):
+    """items without the least important story of the block; the strike summary and the first `keep` stories
+    stay. None when nothing may go."""
+    own = [r for r in items if r["section"] == section]
+    for r in reversed(own[keep:]):
+        if not r.get("digest"):
+            return [x for x in items if x is not r]
+    return None
+
+
+def longer_block(items):
+    size = {s: sum(_length(r) for r in items if r["section"] == s) for s in SECTIONS}
+    return max(SECTIONS, key=lambda s: size[s]), size
+
+
+def balance(items, ratio, floor=0):
+    """Drop the least important stories of the longer block until the blocks are about the same length,
+    but never make the balance worse nor the edition shorter than `floor` characters."""
+    while True:
+        big, size = longer_block(items)
+        small = min(size.values())
+        if not small or size[big] <= ratio * small:
+            return items
+        new = shorten_block(items, big, keep=2)
+        if new is None:
+            return items
+        cut = size[big] - longer_block(new)[1][big]
+        if abs(size[big] - cut - small) >= size[big] - small or sum(size.values()) - cut < floor:
+            return items
+        items = new
+
+
 # --- build --------------------------------------------------------------------------------
 
 def _segment(seg_id, kind, block, lines, title=None, sources=None):
@@ -402,7 +455,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         answer = None
         log["llm_error"] = "no ANTHROPIC_API_KEY" if use_llm else "disabled"
 
-    used, editor_place = set(), {}
+    used, editor_place, editor_section = set(), {}, {}
     teaser, teaser_parts = None, []
     if answer:
         for k, part in enumerate(answer.get("teaser_parts") or []):
@@ -420,13 +473,14 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             problems = check_text(st["text"], ev, merged=len(ids) > 1)
             if problems:
                 log["rejected"].append({"story_ids": ids, "text": st["text"], "problems": problems})
+                editor_section.update((i, st.get("section")) for i in ids)
                 for i in ids:  # read verbatim, but where the editor put it (17.11.2026: Kyiv bridges ended up last)
                     editor_place[i] = len(retold) - 0.5
                 continue
             used.update(ids)
             sources = [src for i in ids for src in by_id[i]["sources"]]
             # the editor's order (news values), not the program's score (owner, 2026-11-17)
-            retold.append({"ids": ids, "title": st["title"].strip(" ."), "lines": sentences_of(st["text"]),
+            retold.append({"ids": ids, "section": st.get("section"), "title": st["title"].strip(" ."), "lines": sentences_of(st["text"]),
                            "sources": sources, "rank": len(retold), "retold": True})
         teaser = answer["teaser"].strip(" .") or None
     # Stories whose retelling failed the check (or all of them, without Claude): read from their
@@ -439,7 +493,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         if RELATIVE_TIME.search(" ".join(lines)):  # «сьогодні» in the source is wrong a day later
             log.setdefault("dropped_relative_time", []).append(seg["id"])
             continue
-        retold.append({"ids": [seg["id"]], "title": seg.get("title"), "lines": lines,
+        retold.append({"ids": [seg["id"]], "section": editor_section.get(seg["id"]), "title": seg.get("title"), "lines": lines,
                        "sources": seg["sources"], "retold": False,
                        "rank": editor_place.get(seg["id"], (100 if answer else 0) + stories.index(seg))})
         if answer:
@@ -463,6 +517,15 @@ def build(date, use_llm=True, budget=None, provider_name=None):
 
         log["proofread"] = proofread(retold, evidence_of, cfg.get("llm_model", "claude-opus-5-5"))
 
+    # Two blocks, Ukraine first; the editor's order inside each. The strike summary is always Ukraine.
+    for r in retold:
+        if r.get("digest"):
+            r["section"] = "ukraine"
+        elif r.get("section") not in SECTIONS:
+            r["section"] = "world" if all(by_id[i].get("scope") == "world" for i in r["ids"]) else "ukraine"
+    retold.sort(key=lambda r: SECTIONS.index(r["section"]))
+    labels = cfg.get("sections") or {}
+
     words = date_words(date)
     # Owner, 27.11.2026: intro and outro name the weekday too («станом на ранок п'ятниці 27 листопада»).
     # Owner, 18.11.2026: the outro repeats the intro's "as of the morning", not just the date.
@@ -477,9 +540,15 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         intro_line = cfg.get("intro", "Це BRIEF. Головне за {date_words}").format(
             date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date)) + (f": {teaser}." if teaser else ".")
         segs = [_segment("intro", "intro", "intro", [intro_line])]
+        named = {r["section"] for r in items} == set(SECTIONS)  # one block alone needs no name
+        previous = None
         for n, r in enumerate(items, 1):
+            if named and r["section"] != previous and labels.get(r["section"]):
+                segs.append(_segment(f"section-{r['section']}", "section", "national", [labels[r["section"]]]))
+            previous = r["section"]
             segs.append(_segment(f"story-{n}", "story", "national", r["lines"], title=r["title"], sources=r["sources"]))
             segs[-1]["retold"] = r["retold"]
+            segs[-1]["section"] = r["section"]
             segs[-1]["from_stories"] = r["ids"]
             if r.get("digest"):
                 segs[-1]["digest"] = r["digest"]
@@ -501,9 +570,14 @@ def build(date, use_llm=True, budget=None, provider_name=None):
     items = list(retold)
     segs = assemble(items, teaser)
     while len(items) > cfg.get("min_stories", 2) and characters(segs) > budget:
-        items.pop()
+        big, _ = longer_block(items)  # the longer block gives way first, so both keep their share
+        shorter = shorten_block(items, big) or shorten_block(items, SECTIONS[1 - SECTIONS.index(big)])
+        items = shorter if shorter is not None else items[:-1]
         segs = assemble(items, teaser)
-    log["cut_for_budget"] = [r["ids"] for r in retold[len(items):]]
+    items = balance(items, cfg.get("block_ratio", 1.35), cfg.get("target_min_characters", 0))
+    segs = assemble(items, teaser)
+    log["cut_for_budget"] = [r["ids"] for r in retold if not any(r is x for x in items)]
+    log["block_characters"] = longer_block(items)[1]
     # Still over with only min_stories left: shorten the stories from their ends (the lead of each stays).
     # Lesson 10.12.2026: 1376 characters for a budget of 1209 sent the edition to the free voice, its
     # audio check failed and nothing came out — a shorter paid edition is better than none.

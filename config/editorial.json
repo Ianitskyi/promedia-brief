@@ -17,6 +17,8 @@
     ],
     "must_include_national": 3,
     "_national_other_comment": "Owner, 2026-12-02: the edition is not only about the war. Besides the war stories, the most widely reported story of each of these subjects is always a candidate (brief/edition.py); Claude picks and orders.",
+    "_world_comment": "Owner, 2026-12-26: Ukraine and the world (as far as it concerns Ukraine) are two blocks of about the same length; at least this many world candidates reach the editor (brief/world.py).",
+    "world_stories": 14,
     "national_other_topics": ["Політика", "Економіка", "Бізнес", "Міжнародне", "Технології та AI", "Суспільство", "Культура"],
     "national_other_min_sources": 3,
     "max_sentences_per_story": 2,
@@ -30,6 +32,7 @@
     "tts_service_voice": "female_3",
     "tts_service_kinds": [
       "intro",
+      "section",
       "reminder",
       "outro"
     ],
@@ -582,6 +585,12 @@
     "_length_comment": "Owner, 2026-12-02: an edition of 2 to 5 minutes. ~17 characters a second: 2 min ≈ 2000, 5 min ≈ 5000. The day's share of monthly_credits decides within that; below target_min_characters the plan is too small.",
     "target_min_characters": 2000,
     "max_characters": 5000,
+    "_sections_comment": "Owner, 2026-12-26: two blocks named aloud, each after a jingle, of about the same length. block_ratio: the longer block may be at most this many times the shorter one.",
+    "sections": {
+      "ukraine": "Новини України.",
+      "world": "Новини світу."
+    },
+    "block_ratio": 1.35,
     "min_stories": 2,
     "min_paid_characters": 600,
     "intro": "Це BRIEF. Головне за добу станом на ранок {weekday_gen} {date_words_gen}",

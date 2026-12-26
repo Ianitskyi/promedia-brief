@@ -13,11 +13,11 @@ Length: approximately 2.5–4 seconds.
 - no voiceover
 
 ## 2. Mid-roll bumper
-Length: approximately 1–1.5 seconds.
+Length: approximately 2.5–3 seconds (owner, 2026-12-26: 1.3 s was too short).
 
 - shortest recognisable version of the same motif
 - instrumental only
-- used once near the natural midpoint of an 8–12 minute edition
+- daily edition: before «Новини України», «Новини світу» and the weather
 - never interrupts a story
 
 ## 3. Outro
@@ -42,7 +42,7 @@ Length: approximately 3–4 seconds.
 ## Current working assets
 
 - intro: short version of the selected BRIEF Pulse motif
-- bumper: approximately 1.2 seconds
+- bumper: approximately 2.9 seconds, cut from the intro (motif) and the outro (resolution), so the sound is the same
 - outro: approximately 3.7 seconds
 
 ## Product rule
