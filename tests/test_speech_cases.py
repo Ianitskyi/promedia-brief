@@ -68,4 +68,5 @@ def test_ova_is_one_word():
     from brief import speech
     assert speech.speech_text("повідомила Херсонська ОВА.") == "повідомила Херсонська ова."
     assert "ова\u0301." in speech.speech_text("повідомила Херсонська ОВА.", stress=speech.load_stress())
+    assert "ода\u0301." in speech.speech_text("повідомила Львівська ОДА.", stress=speech.load_stress())
     assert speech.speech_text("повідомили КМВА та МВА") == "повідомили ка-ем-ве-а та ем-ве-а"
