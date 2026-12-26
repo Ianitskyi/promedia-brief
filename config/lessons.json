@@ -240,6 +240,12 @@
       "complaint": "Довший випуск треба структурувати: анонс, відбивка, Україна, відбивка, світ; блоки назвати голосом, зробити приблизно однаковими; у «Світі» — те, що стосується України. Відбивка 1,3 с закоротка.",
       "editor": "",
       "enforced_by": "spoken.SYSTEM (section), spoken.balance (daily.block_ratio), brief/world.py (кандидати), render.py (відбивки), audio/bumper.mp3 (довша, з того самого мотиву). Тести test_blocks_are_balanced…, test_two_named_blocks_with_jingles, test_world_candidates_concern_ukraine"
+    },
+    {
+      "date": "2026-12-26",
+      "complaint": "«ОВА» диктори читали по літерах («о-ве-а»); ведучі кажуть одним словом — «ова».",
+      "editor": "",
+      "enforced_by": "config/lexicon.json (ОВА → «ова») і config/stress.json (наголос на «о»); у тексті лишається «ОВА». Тест test_ova_is_one_word"
     }
   ]
 }
