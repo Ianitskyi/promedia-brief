@@ -1,0 +1,2083 @@
+{
+  "date": "2026-12-26",
+  "kind": "spoken",
+  "made_at": "2026-12-26T06:27:53+00:00",
+  "approved_sha256": "4123d9f9296117baf4d0b667e975a0ad950cb0c4d33be4cf04e7b7459f735848",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок суботи двадцять шостого грудня: атака на Київ і відсутність води, рух Керченським мостом та допомога родинам загиблих цивільних."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Атака на Київ",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "У Києві 11 людей постраждали внаслідок російської балістичної атаки в ніч проти 26 грудня."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "Через удар по об'єкту інфраструктури немає водопостачання на лівому березі та в частині правого берега, повідомили КМВА та міський голова Віталій Кличко."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "У Деснянському районі пошкоджено п'ятиповерховий житловий будинок."
+        },
+        {
+          "id": "story-1-s4",
+          "kind": "story",
+          "text": "Атака сталася одразу після завершення різдвяного перемир'я."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "a2dc464d1369c032",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199016-vnaslidok-raketnoi-ataki-na-kiiv-postrazdali-sonajmense-11-ludej-u-kilkoh-rajonah-vidsutne-vodopostacanna.html",
+          "title": "Внаслідок ракетної атаки на Київ постраждали щонайменше 11 людей, у кількох районах відсутнє водопостачання",
+          "published_at": "2026-12-26T02:33:00+00:00"
+        },
+        {
+          "item_id": "fd12275fc5162680",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069473",
+          "title": "Через російський обстріл Києва постраждали 11 людей, лівий берег лишився без води",
+          "published_at": "2026-12-26T02:43:00+00:00"
+        },
+        {
+          "item_id": "f5fb35ae3de4b14f",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/bezpeka/kyyevi-11-postrazhdalyx-cherez-rosijsku-ataku-chastyna-mista-vody",
+          "title": "У Києві 11 постраждалих через російську атаку, частина міста без води",
+          "published_at": "2026-12-26T02:53:51+00:00"
+        },
+        {
+          "item_id": "e208a64fadc4228c",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258138.html",
+          "title": "Внаслідок атаки на Київ постраждали 11 людей, на лівому березі немає водопостачання – влада",
+          "published_at": "2026-12-26T03:37:58+00:00"
+        },
+        {
+          "item_id": "8b07777768249286",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276575-vnochi-rosiiany-atakuvaly-kyyiv-balistykoiu-narazi-u-stolytsi-vidomo-pro-11-postrazdalykh",
+          "title": "Вночі росіяни атакували Київ балістикою — наразі у столиці відомо про 11 постраждалих",
+          "published_at": "2026-12-26T05:17:00+00:00"
+        },
+        {
+          "item_id": "426b42d5526d3ad1",
+          "name": "Букви",
+          "url": "https://bukvy.org/u-kyyevi-pislya-nichnoyi-ataky-poshkodzheno-zhytlovyj-budynok-chastyna-stolytsi-bez-vody",
+          "title": "У Києві після нічної атаки пошкоджено житловий будинок: частина столиці без води",
+          "published_at": "2026-12-26T05:48:36+00:00"
+        },
+        {
+          "item_id": "ba3f2812e1420dc7",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199009-kiiv-vdruge-za-nic-pid-masovanou-atakou-balistiki.html",
+          "title": "Київ вдруге за ніч під масованою атакою балістики",
+          "published_at": "2026-12-26T00:16:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "4802e108282ff1ec",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html",
+          "title": "Одразу після завершення перемир’я Росія атакувала Київ балістикою, лівий берег і частина правого — без води, є поранені",
+          "published_at": "2026-12-26T05:16:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "8f6420d206072645",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/26/791058_rosiya_vdruge_nich_atakuvala.html",
+          "title": "Росія вдруге за ніч атакувала Київ балістикою",
+          "published_at": "2026-12-26T05:05:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "d219eabc9f4660ad",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/25/u-kyievi-ta-na-kyivshchyni-sytuatsiia-zi-svitlom-zalyshaietsia-skladnoiu",
+          "title": "У Києві та на Київщині ситуація зі світлом залишається складною",
+          "published_at": "2026-12-25T11:38:42+00:00",
+          "related": true
+        },
+        {
+          "item_id": "5552fe8cda35b654",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/avarijni-vidklyuchennya-ne-zastosovuyutsya-ale-u-kyyevi-skladna-sytuatsiya-i576852",
+          "title": "Укренерго: аварійні відключення не застосовуються, але у Києві - складна ситуація",
+          "published_at": "2026-12-25T10:55:46+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ec9372e5d6e5a8c8",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313929-na-rizdvo-najskladnisha-situaciya-zi-svitlom-lishaetsya-v-kievi-ta-oblasti-ukrenergo",
+          "title": "На Різдво найскладніша ситуація зі світлом лишається в Києві та області – Укренерго",
+          "published_at": "2026-12-25T10:03:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "8aa83a4b650eaf8d",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258132.html",
+          "title": "У Деснянському районі Києва внаслідок атаки пошкоджено п'ятиповерховий будинок – КМВА",
+          "published_at": "2026-12-26T00:49:22+00:00",
+          "related": true
+        },
+        {
+          "item_id": "df23b34c9552e86c",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/bezpeka/kyyiv-vdruhe-nich-obstrilyaly-balistykoyu-vidomo-pro-naslidky-ataky",
+          "title": "Київ вдруге за ніч обстріляли балістикою: що відомо про наслідки атаки",
+          "published_at": "2026-12-26T00:44:43+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-426b42d5526d3ad1"
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Керченський міст",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "Росія 25 грудня заявила про відновлення автомобільного руху Керченським мостом за тимчасовою схемою."
+        },
+        {
+          "id": "story-2-s2",
+          "kind": "story",
+          "text": "Про це повідомив віцепрем'єр РФ Марат Хуснуллін; автомобілі не їздили мостом з 17 листопада."
+        },
+        {
+          "id": "story-2-s3",
+          "kind": "story",
+          "text": "За даними Мінтрансу РФ, машини об'їжджають пошкоджену ділянку по одній із залізничних колій, а вантажівкам і електромобілям проїзд заборонено."
+        },
+        {
+          "id": "story-2-s4",
+          "kind": "story",
+          "text": "Після опівдня рух знову перекрили, а згодом відновили."
+        },
+        {
+          "id": "story-2-s5",
+          "kind": "story",
+          "text": "Ні Україна, ні світ не визнають цей міст, бо Росія збудувала його незаконно після окупації Криму."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "d0cbe9e53671c823",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/na-krimskomu-mostu-vidnovili-ruh-avtomobiliv-za-timchasovoju-shemoju-husnullin",
+          "title": "На Кримському мосту відновили рух автомобілів за тимчасовою схемою – Хуснуллін",
+          "published_at": "2026-12-25T07:24:16+00:00"
+        },
+        {
+          "item_id": "141f198a6e357b34",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/za-tymchasovoyu-shemoyu-vitse-prem-yer-rf-zayavyv-shho-krymskym-mostom-zapushheno-avtomobilnyj-ruh-i576838",
+          "title": "\"За тимчасовою схемою\": віце-прем'єр РФ заявив, що Кримським мостом запущено автомобільний рух",
+          "published_at": "2026-12-25T07:56:53+00:00"
+        },
+        {
+          "item_id": "4c1058e8cc5d9ab1",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/poshkodzhenim-krimskim-mostom-zapustili-ruh-avtomobiliv-za-timchasovoyu-shemoyu-shcho-vidomo-50670881.html",
+          "title": "Росіяни відновили автомобільний рух пошкодженим Кримським мостом за «тимчасовою схемою»",
+          "published_at": "2026-12-25T07:59:00+00:00"
+        },
+        {
+          "item_id": "e49b0f3eb414dfc6",
+          "name": "Гривна",
+          "url": "https://grivna.ua/news/krymskyj-mist-rosiya-zapustyla-ruh-avto-zaliznychnoyu-chastynoyu",
+          "title": "Кримський міст: Росія запустила рух авто залізничною частиною",
+          "published_at": "2026-12-25T08:00:30+00:00"
+        },
+        {
+          "item_id": "88a94791f7899e87",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1469856-rosiani-zaavili-so-vidnovili-avtomobilne-spolucenna-mostom-cerez-kercensku-protoku",
+          "title": "Росіяни заявили, що відновили автомобільне сполучення мостом через Керченську протоку",
+          "published_at": "2026-12-25T08:15:36+00:00"
+        },
+        {
+          "item_id": "753773aa76d2764b",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/vlada-rf-stverdzuje-shho-vidnovili-avtomobilnii-rux-kercenskim-mostom",
+          "title": "Влада РФ стверджує, що відновили автомобільний рух Керченським мостом",
+          "published_at": "2026-12-25T08:48:59+00:00"
+        },
+        {
+          "item_id": "55d13736cc9ad08b",
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/news-rosiyska-vlada-stverdzhuye-avtomobilnyy-rukh-kerchenskym-mostom/33927683.html",
+          "title": "Російська влада стверджує, що автомобільний рух Керченським мостом відновлено за тимчасовою схемою",
+          "published_at": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "item_id": "d4bd1defd345e354",
+          "name": "Букви",
+          "url": "https://bukvy.org/rosiyany-chastkovo-vidnovyly-ruh-avto-na-kerchenskomu-mostu",
+          "title": "Росіяни частково відновили рух авто на Керченському мосту",
+          "published_at": "2026-12-25T09:10:59+00:00"
+        },
+        {
+          "item_id": "546d5bcb088f7281",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/25/okupanty-zaiavliaiut-shcho-vidnovyly-rukh-avtomobiliv-kerchenskym",
+          "title": "Окупанти заявляють, що відновили рух автомобілів Керченським мостом “за тимчасовою схемою”",
+          "published_at": "2026-12-25T09:27:03+00:00"
+        },
+        {
+          "item_id": "9e0f4b5626a9f80a",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/bezpeka/okupanty-zayavyly-zapustyly-avtomobilnyj-rux-zrujnovanym-krymskym-mostom",
+          "title": "Окупанти заявили, що запустили автомобільний рух зруйнованим Кримським мостом",
+          "published_at": "2026-12-25T09:31:12+00:00"
+        },
+        {
+          "item_id": "e473407dac2327bd",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kerchenskyy-mist-avto-rukh/33927746.html",
+          "title": "Влада РФ заявила про запуск автомобільного руху Керченським мостом за тимчасовою схемою",
+          "published_at": "2026-12-25T10:27:57+00:00"
+        },
+        {
+          "item_id": "aab2f36401343cb8",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1469963-cerez-kilka-godin-pisla-vidkritta-okupanti-znovu-perekrili-mist-cerez-kercensku-protoku",
+          "title": "Через кілька годин після відкриття окупанти знову перекрили міст через Керченську протоку",
+          "published_at": "2026-12-25T11:10:57+00:00"
+        },
+        {
+          "item_id": "fdbd333081a7b201",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/okupanti-chastkovo-vidnovili-rukh-avtomobiliv-po-krimskomu-mostu",
+          "title": "Окупанти частково відновили рух автомобілів по Кримському мосту",
+          "published_at": "2026-12-25T13:04:20+00:00"
+        },
+        {
+          "item_id": "e60ba56b34088791",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/u-merezhi-pokazali-shcho-rosiyani-zrobili-z-krimskim-mostom-zaradi-zapusku-avtomobilnogo-ruhu-50670949.html",
+          "title": "Росіяни запустили рух автомобілів через залізничний проліт Кримського мосту — супутниковий знімок",
+          "published_at": "2026-12-25T13:36:00+00:00"
+        },
+        {
+          "item_id": "729364f288559ef8",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/znovu-perekrivali-rux-avtomobiliv-krimskim-mostom-cerez-kilka-godin-pislia-vidnovlennia",
+          "title": "Знову перекривали рух автомобілів Кримським мостом через кілька годин після відновлення",
+          "published_at": "2026-12-25T13:58:17+00:00"
+        },
+        {
+          "item_id": "f003dc1f6e4e51e7",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1470122-okupanti-znovu-vidnovili-avtomobilnij-ruh-mostom-cerez-kercensku-protoku",
+          "title": "Окупанти знову відновили автомобільний рух мостом через Керченську протоку",
+          "published_at": "2026-12-25T18:52:39+00:00"
+        },
+        {
+          "item_id": "4950f76b79faa6d0",
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/c27fec1e-6482-4eeb-b47f-613f4787064a",
+          "title": "Окупанти відкрили ділянку для проїзду автомобілів на нещодавно пошкодженому Керченському мосту",
+          "published_at": "2026-12-25T09:28:22+00:00",
+          "related": true
+        },
+        {
+          "item_id": "51dc105ab972e6b0",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/25/790882_okupanti_ogolosili_pro_zapusk.html",
+          "title": "Окупанти оголосили про запуск автомобільного руху Керченським мостом і попередили про обшуки авто і особистих речей",
+          "published_at": "2026-12-25T07:29:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ed4d4bde41f46fac",
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-2026-rik-top-10-udariv-obyekty-rosiyi-holovna-pyatirka-radary-kerchenskyy-mist/33927144.html",
+          "title": "Від радарів до Керченського мосту: топ-10 ударів по об'єктах Росії в Криму у 2026 році (головна п'ятірка)",
+          "published_at": "2026-12-25T08:15:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ed4d4bde41f46fac",
+          "name": "Крим.Реалії",
+          "url": "https://ua.krymr.com/a/krym-2026-rik-top-10-udariv-obyekty-rosiyi-holovna-pyatirka-radary-kerchenskyy-mist/33927144.html",
+          "title": "Від радарів до Керченського мосту: топ-10 ударів по об'єктах Росії в Криму у 2026 році (головна п'ятірка)",
+          "published_at": "2026-12-25T08:15:00+00:00"
+        },
+        {
+          "item_id": "f003dc1f6e4e51e7",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/crimea/1470122-okupanti-znovu-vidnovili-avtomobilnij-ruh-mostom-cerez-kercensku-protoku",
+          "title": "Окупанти знову відновили автомобільний рух мостом через Керченську протоку",
+          "published_at": "2026-12-25T18:52:39+00:00",
+          "related": true
+        },
+        {
+          "item_id": "389c11f41111c3c1",
+          "name": "Радіо Свобода Україна",
+          "url": "https://radiosvoboda.org/a/krym-izolyatsiya-udary-zsu/33927829.html",
+          "title": "Крим відрізають від Росії: після ударів ЗСУ по мостах люди почали залишати півострів",
+          "published_at": "2026-12-25T16:28:10+00:00",
+          "related": true
+        },
+        {
+          "item_id": "4e8b7a4eb32122fb",
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/video/post/803b721c-502a-488a-a642-4e17e54d3b2f",
+          "title": "Не просто майно, а обрив зв'язку з домом: як Росія витісняє українців із Криму через земельний шантаж",
+          "published_at": "2026-12-25T16:02:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-141f198a6e357b34",
+        "regional-c-ed4d4bde41f46fac"
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Ракета над Фінляндією",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-3-s1",
+          "kind": "story",
+          "text": "Фінляндія збила російську крилату ракету Х-101, яка пів години перебувала в її повітряному просторі."
+        },
+        {
+          "id": "story-3-s2",
+          "kind": "story",
+          "text": "Це перший такий випадок у країні з часів Другої світової війни."
+        },
+        {
+          "id": "story-3-s3",
+          "kind": "story",
+          "text": "Влада Фінляндії наразі не вважає інцидент навмисною атакою на країну."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "ade8e473a9f94fd5",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276550-finliandiia-vpershe-z-chasiv-druhoyi-svitovoyi-zbyla-povitrianu-tsil-vyiavylosia-tse-rosiyska-raketa-kh-101",
+          "title": "Фінляндія вперше з часів Другої світової збила повітряну ціль. Виявилося, це російська ракета Х-101",
+          "published_at": "2026-12-25T11:28:00+00:00"
+        },
+        {
+          "item_id": "2833ac86628adef5",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/finljandija-zbila-rosijsku-raketu-kh-101-jaka-piv-hodini-perebuvala-v-jiji-povitrjanomu-prostori.html",
+          "title": "Фінляндія збила російську ракету Х-101, яка пів години перебувала в її повітряному просторі",
+          "published_at": "2026-12-25T12:01:00+00:00"
+        },
+        {
+          "item_id": "547242dacbe87e15",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132774-u-finlyandiji-ymovirno-zbili-rosiysku-krilatu-raketu-h-101-ce-pershiy-takiy-vipadok-iz-chasiv-drugoji-svitovoji-viyni",
+          "title": "У Фінляндії, ймовірно, збили російську крилату ракету Х-101. Це перший такий випадок із часів Другої світової війни",
+          "published_at": "2026-12-25T12:12:41+00:00"
+        },
+        {
+          "item_id": "cbb9a0e0f5a5624c",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313940-u-finlyandiyi-vpershe-z-chasiv-drugoyi-svitovoyi-zbili-rosijsku-raketu",
+          "title": "У Фінляндії вперше з часів Другої світової збили російську ракету",
+          "published_at": "2026-12-25T13:07:00+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-2833ac86628adef5"
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Ракети Patriot",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-4-s1",
+          "kind": "story",
+          "text": "Президент США Дональд Трамп пообіцяв, що Україна отримає кілька ракет для систем ППО Patriot через союзників по НАТО."
+        },
+        {
+          "id": "story-4-s2",
+          "kind": "story",
+          "text": "За словами Трампа, Україна «відчайдушно» потребує цих ракет, а оплачує їх НАТО."
+        },
+        {
+          "id": "story-4-s3",
+          "kind": "story",
+          "text": "Він сказав це 24 грудня у своїй резиденції Мар-а-Лаго."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "9e113e29df814c5c",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/25/790874_tramp_poobitsyav_prodati_raketi.html",
+          "title": "Трамп пообіцяв продати ракети для систем Patriot на потреби України",
+          "published_at": "2026-12-25T06:04:00+00:00"
+        },
+        {
+          "item_id": "9958e11e8b9d023d",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-tramp-rakety-ukrayina-ppo/33927630.html",
+          "title": "«НАТО оплачує їхню вартість». Трамп підтвердив передачу Україні ракет до Patriot",
+          "published_at": "2026-12-25T06:39:33+00:00"
+        },
+        {
+          "item_id": "3158fed1b8622906",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/tramp-ukrayina-otrymaye-rakety-patriot-cherez-yevropejskyh-soyuznykiv-po-nato-i576830",
+          "title": "Трамп: Україна отримає ракети Patriot через європейських союзників по НАТО",
+          "published_at": "2026-12-25T06:55:49+00:00"
+        },
+        {
+          "item_id": "645bfed9f6475c31",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/25/tramp-poobitsiav-novi-rakety-patriot-dlia-ukrainy-cherez-soiuznykiv",
+          "title": "Трамп пообіцяв нові ракети Patriot для України через союзників по НАТО",
+          "published_at": "2026-12-25T08:48:53+00:00"
+        },
+        {
+          "item_id": "475fa60a983c116a",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/tramp-poobitsiav-ukraini-kilka-raket-dlia-patriot-koshtom-nato",
+          "title": "Трамп пообіцяв Україні «кілька» ракет для Patriot коштом НАТО",
+          "published_at": "2026-12-25T10:14:41+00:00"
+        },
+        {
+          "item_id": "d8f8b32b1301f236",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313935-tramp-poobicyav-ukrayini-partiyu-raket-do-patriot",
+          "title": "Трамп пообіцяв Україні партію ракет до Patriot",
+          "published_at": "2026-12-25T11:45:00+00:00"
+        },
+        {
+          "item_id": "17f3d1ea5febd60a",
+          "name": "Одеське життя",
+          "url": "https://odessa-life.od.ua/news/99-atak-vo-vremya-peremiriya-1200-km%c2%b2-osvobozhdennyh-territorij-i-rakety-patriot-glavnoe-o-vojne",
+          "title": "99 атак во время перемирия, 1200 км² освобожденных территорий и ракеты Patriot: главное о войне",
+          "published_at": "2026-12-25T06:29:36+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-3158fed1b8622906"
+      ]
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Порушення перемир'я",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-5-s1",
+          "kind": "story",
+          "text": "Різдвяне перемир'я завершилося, і за 48 годин Росія порушила його 7383 рази, за даними Генштабу ЗСУ."
+        },
+        {
+          "id": "story-5-s2",
+          "kind": "story",
+          "text": "За 24 грудня на фронті відбулося 101 бойове зіткнення."
+        },
+        {
+          "id": "story-5-s3",
+          "kind": "story",
+          "text": "Окупанти того дня застосували 4033 дрони-камікадзе та здійснили 665 обстрілів."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "7bd7d786c591ef06",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276538-popry-oholoshene-peremyria-rosiiany-ne-prypynyly-shturmy-ta-obstrily-na-fronti-bulo-ponad-100-zitknen-henshtab",
+          "title": "Попри оголошене перемир'я, росіяни не припинили штурмів та обстрілів. На фронті було понад 100 зіткнень — Генштаб",
+          "published_at": "2026-12-25T06:18:00+00:00"
+        },
+        {
+          "item_id": "53aca1f823a96b43",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/popri-peremirja-rosijani-ne-pripinjali-shturmovikh-dij-ta-obstriliv-henshtab.html",
+          "title": "Попри перемир'я росіяни не припиняли штурмових дій та обстрілів — Генштаб",
+          "published_at": "2026-12-25T06:25:00+00:00"
+        },
+        {
+          "item_id": "b1999f59f88d3ee3",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/25/peremyr-ya-ne-zupynylo-rosijski-ataky-na-fronti-zafiksuvaly-ponad-100-zitknen",
+          "title": "Перемир’я не зупинило російські атаки: на фронті зафіксували понад 100 зіткнень",
+          "published_at": "2026-12-25T06:59:46+00:00"
+        },
+        {
+          "item_id": "c204b8a215595fba",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataky-rf-front-henshtab-zsu/33927639.html",
+          "title": "Війська РФ не припиняють боїв, попри перемир’я. Генштаб ЗСУ заявив про атаки на восьми напрямках фронту",
+          "published_at": "2026-12-25T07:00:26+00:00"
+        },
+        {
+          "item_id": "45c25149161c1378",
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/25/genshtab-na-fronti-vidbulosya-101-boyezitknennya-zsu-znyshhyly-ponad-tysyachu-okupantiv",
+          "title": "Генштаб: на фронті відбулося 101 боєзіткнення, ЗСУ знищили понад тисячу окупантів",
+          "published_at": "2026-12-25T07:09:10+00:00"
+        },
+        {
+          "item_id": "5a45afbf421eec4c",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/peremir-ya-mizh-ukrajinoyu-ta-rf-ponad-100-boyovih-zitknen-i-masovani-ataki-50670873.html",
+          "title": "Під час різдвяного перемир’я на фронті відбулося 101 бойове зіткнення — Генштаб ЗСУ",
+          "published_at": "2026-12-25T07:17:00+00:00"
+        },
+        {
+          "item_id": "b6398e4bb9205533",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/popry-oholoshenyi-rezhym-prypynennia-vohniu-zafiksovano-101-boiove-zitknennia-henshtab",
+          "title": "Попри оголошений режим припинення вогню зафіксовано 101 бойове зіткнення – Генштаб",
+          "published_at": "2026-12-25T10:09:11+00:00"
+        },
+        {
+          "item_id": "b04b36f8f0daa1b7",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276576-rizdviane-peremyria-zakinchylosia-za-48-hodyn-prypynennia-vohniu-rosiia-porushyla-yoho-7-383-razy-henshtab",
+          "title": "Різдвяне перемирʼя закінчилося. За 48 годин припинення вогню росія порушила його 7383 рази — Генштаб",
+          "published_at": "2026-12-26T05:45:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0b7bebece55ec712",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414097-u-zsu-rozpovily-skilky-raziv-rosiya-porushyla-peremyrya-u-pershyj-den",
+          "title": "У ЗСУ розповіли, скільки разів Росія порушила перемир’я у перший день",
+          "published_at": "2026-12-25T11:13:57+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c3c6609d02a24ec7",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/25/8069466",
+          "title": "Перше різдвяне перемир'я завершилось: з початку доби росіяни здійснили 38 атак на фронті",
+          "published_at": "2026-12-25T21:21:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-45c25149161c1378"
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-6-s1",
+          "kind": "story",
+          "text": "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 3 людини, ще щонайменше 9 людей поранено."
+        },
+        {
+          "id": "story-6-s2",
+          "kind": "story",
+          "text": "Найбільше постраждалих на Донеччині та Запоріжжі."
+        },
+        {
+          "id": "story-6-s3",
+          "kind": "story",
+          "text": "На Донеччині 24 грудня внаслідок російських обстрілів загинули 2 людини, ще 6 поранені, повідомила поліція області."
+        },
+        {
+          "id": "story-6-s4",
+          "kind": "story",
+          "text": "На Запоріжжі за добу російські війська завдали 516 ударів по 47 населених пунктах."
+        },
+        {
+          "id": "story-6-s5",
+          "kind": "story",
+          "text": "На Херсонщині 25 грудня внаслідок російських атак поранені 5 людей, повідомила Херсонська ОВА."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "bf99f4df5b8a292f",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/dvoye-lyudej-zagynuly-shestero-distaly-poranennya-naslidky-rosijskyh-obstriliv-donechchyny-foto",
+          "title": "Двоє людей загинули, шестеро дістали поранення – наслідки російських обстрілів Донеччини (фото)",
+          "published_at": "2026-12-25T07:56:17+00:00"
+        },
+        {
+          "item_id": "e044faa46ec4e47d",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/25/790886_naperedodni_rizdva_rosiya_vbila.html",
+          "title": "Напередодні Різдва Росія вбила двох мешканців Донеччини",
+          "published_at": "2026-12-25T08:02:00+00:00"
+        },
+        {
+          "item_id": "1140502ec2013f68",
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/dvoje-liudei-zaginuli-sestero-zaznali-poranen-vnaslidok-obstriliv-doneccini",
+          "title": "Двоє людей загинули, шестеро зазнали поранень внаслідок обстрілів Донеччини",
+          "published_at": "2026-12-25T08:04:00+00:00"
+        },
+        {
+          "item_id": "a972061c437433d3",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rf-za-mynulu-dobu-obstrilyala-7-naselenyh-puntkiv-donechchyny-i576840",
+          "title": "РФ за минулу добу обстріляла 7 населених пунктів Донеччини",
+          "published_at": "2026-12-25T08:20:59+00:00"
+        },
+        {
+          "item_id": "af0fadf46e5c7ec5",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257860.html",
+          "title": "На Донеччині за минулу добу двоє людей загинуло, шістьох поранено – поліція",
+          "published_at": "2026-12-25T08:29:59+00:00"
+        },
+        {
+          "item_id": "9c552c835bb25623",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1469864-na-doneccini-zaginuli-dvoe-ludej-cerez-rosijski-obstrili-u-persij-den-rizdvanogo-peremira",
+          "title": "На Донеччині загинули двоє людей через російські обстріли у перший день різдвяного «перемирʼя»",
+          "published_at": "2026-12-25T08:39:13+00:00"
+        },
+        {
+          "item_id": "347d303ea8ac85a6",
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/dvoye-zagyblyh-i-shestero-poranenyh-rosijski-drony-atakuvaly-slovyansk-ta-gromady-donechchyny",
+          "title": "Двоє загиблих і шестеро поранених: російські дрони атакували Слов’янськ та громади Донеччини",
+          "published_at": "2026-12-25T10:45:03+00:00"
+        },
+        {
+          "item_id": "530f97279bac82a9",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126263-rosiiski-droni-atakuvali-doneccinu-dvoje-zagiblix-i-sestero-poranenix",
+          "title": "Унаслідок атак РФ на Донеччині загинули двоє людей",
+          "published_at": "2026-12-25T11:32:00+00:00"
+        },
+        {
+          "item_id": "77c3c9cd9dbb5dff",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/za-pershu-dobu-peremyruia-vid-rosiiskykh-atak-na-donechchyni-zahynuly-dvoie-liudei-shche-shestero-distaly-poranen",
+          "title": "За першу добу “перемирʼя” від російських атак на Донеччині загинули двоє людей, ще шестеро — дістали поранень",
+          "published_at": "2026-12-25T12:05:46+00:00"
+        },
+        {
+          "item_id": "36d6c849e2107928",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/pid-chas-rizdvianoho-peremyr-ia-rosiiany-vbyly-dvokh-tsyvilnykh-na-donechchyni",
+          "title": "Під час різдвяного перемир’я росіяни вбили двох цивільних на Донеччині",
+          "published_at": "2026-12-25T11:02:35+00:00",
+          "related": true
+        },
+        {
+          "item_id": "052b061e15edfed4",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/u-pershyi-den-peremyruia-z-donechchyny-evakuiuvaly-123-liudyny-chastynu-shliakhu-vony-dolaly-pishky",
+          "title": "У перший день “перемирʼя” з Донеччини евакуювали 123 людини: частину шляху вони долали пішки",
+          "published_at": "2026-12-25T13:12:56+00:00",
+          "related": true
+        },
+        {
+          "item_id": "47023ec0bcff6f54",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/palaly-budynky-ta-mashyna-vnaslidok-vorozhyh-udariv-po-zaporizhzhyu-ta-peredmistyu",
+          "title": "Палали будинки та машина внаслідок ворожих ударів по Запоріжжю та передмістю",
+          "published_at": "2026-12-25T08:54:15+00:00",
+          "related": true
+        },
+        {
+          "item_id": "469d2383c13325e0",
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/popri-rizdvianie-pieriemiria-rosiiani-vbili-dvokh-liudiei-na-doniechchini-shchie-shistokh-poranili",
+          "title": "Попри різдвяне перемир'я, росіяни вбили двох людей на Донеччині, ще шістьох поранили",
+          "published_at": "2026-12-25T10:26:24+00:00",
+          "related": true
+        },
+        {
+          "item_id": "3a86889761083daa",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/na-donechchyni-za-dobu-z-liniyi-frontu-evakujovano-212-lyudej-ova-i576843",
+          "title": "На Донеччині за добу з лінії фронту евакуйовано 212 людей - ОВА",
+          "published_at": "2026-12-25T09:21:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "43bdb956950168da",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/countries/papa-rimskiy-lev-xiv-zgadav-ditey-ukrajini-pid-chas-rizdvyanogo-poslannya-urbi-et-orbi-50671029.html",
+          "title": "Папа Римський згадав українських дітей у своєму різдвяному посланні",
+          "published_at": "2026-12-26T05:43:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "3fb5d3c9df652b29",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1470116-papa-rimskij-zgadav-pro-ukrainu-u-svoemu-tradicijnomu-rizdvanomu-poslanni",
+          "title": "Папа Римський згадав про Україну у своєму традиційному різдвяному посланні",
+          "published_at": "2026-12-25T17:58:45+00:00",
+          "related": true
+        },
+        {
+          "item_id": "5fd1a6d124f086e0",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/svit/papa-rymskyj-zhadav-pro-ukrayinu-svoyemu-rizdvyanomu-zvernenni-ta-zaklykav-myru",
+          "title": "Папа Римський згадав про Україну у своєму різдвяному зверненні та закликав до миру",
+          "published_at": "2026-12-25T15:54:49+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0b7bebece55ec712",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414097-u-zsu-rozpovily-skilky-raziv-rosiya-porushyla-peremyrya-u-pershyj-den",
+          "title": "У ЗСУ розповіли, скільки разів Росія порушила перемир’я у перший день",
+          "published_at": "2026-12-25T11:13:57+00:00",
+          "related": true
+        },
+        {
+          "item_id": "75bca471c6504504",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/bezpeka/henshtab-zayavyv-pro-sotnyu-atak-rosiyan-fronti-rizdvyane-peremyrya",
+          "title": "Генштаб заявив про сотню атак росіян на фронті попри різдвяне перемир'я",
+          "published_at": "2026-12-25T08:38:48+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c36f74218c7cfa5c",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/25/u-pershyj-den-peremyr-ia-na-fronti-vidbulosia-101-boiezitknennia-henshtab",
+          "title": "У перший день «перемир’я» на фронті відбулося 101 боєзіткнення, – Генштаб",
+          "published_at": "2026-12-25T08:08:19+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c920277609c1b9c2",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/peremir-ya-mizh-ukrajinoyu-ta-rf-vnaslidok-obstriliv-zaporizhzhya-poraneno-chotiroh-osib-50670866.html",
+          "title": "Попри перемирʼя росіяни за добу завдали 516 ударів по 47 населених пунктах на Запоріжжі, є поранені",
+          "published_at": "2026-12-25T06:39:00+00:00"
+        },
+        {
+          "item_id": "0af3e3ce9cf7fac9",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/25/poraneni-na-zaporizhzhi-j-hersonshhyni",
+          "title": "Загиблі на Донеччині, поранені на Запоріжжі й Херсонщині: наслідки атак рф під час “різдвяного перемир’я”",
+          "published_at": "2026-12-25T07:23:27+00:00"
+        },
+        {
+          "item_id": "7e84b812d7666936",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/rizdvyane-peremyrya-516-udariv-zavdala-rosijska-armiya-po-zaporozkij-oblasti-za-dobu",
+          "title": "«Різдвяне перемир’я»: 516 ударів завдала російська армія по Запорозькій області за добу",
+          "published_at": "2026-12-25T07:25:56+00:00"
+        },
+        {
+          "item_id": "8bb8adfdda688d1c",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368672-rizdviane-peremyria-pid-obstrilamy-rosiiany-atakuvaly-try-regiony-ukrainy-ie-zagybli-i-poraneni.html",
+          "title": "«Різдвяне перемир’я» під обстрілами: росіяни атакували три регіони України, є загиблі й поранені",
+          "published_at": "2026-12-25T07:28:46+00:00"
+        },
+        {
+          "item_id": "db7c7bf3432a2af5",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html",
+          "title": "Перемир’я під обстрілами: війська РФ за добу завдали 516 ударів по Запорізькій області, четверо поранених",
+          "published_at": "2026-12-25T07:40:00+00:00"
+        },
+        {
+          "item_id": "47023ec0bcff6f54",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/palaly-budynky-ta-mashyna-vnaslidok-vorozhyh-udariv-po-zaporizhzhyu-ta-peredmistyu",
+          "title": "Палали будинки та машина внаслідок ворожих ударів по Запоріжжю та передмістю",
+          "published_at": "2026-12-25T08:54:15+00:00"
+        },
+        {
+          "item_id": "68e936cbdda4b787",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/26/791066_zaporizhzhi_vnaslidok_rosiyskih.html",
+          "title": "На Запоріжжі внаслідок російських атак загинула жінка, ще двоє чоловіків поранені",
+          "published_at": "2026-12-26T05:13:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "36d6c849e2107928",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/pid-chas-rizdvianoho-peremyr-ia-rosiiany-vbyly-dvokh-tsyvilnykh-na-donechchyni",
+          "title": "Під час різдвяного перемир’я росіяни вбили двох цивільних на Донеччині",
+          "published_at": "2026-12-25T11:02:35+00:00",
+          "related": true
+        },
+        {
+          "item_id": "5d199b92c6ec748f",
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-za-tyzhden-poshkodyla-ponad-200-bagatopoverhivok-u-zaporizhzhi-koretskyj",
+          "title": "РФ за тиждень пошкодила понад 200 багатоповерхівок у Запоріжжі – Корецький",
+          "published_at": "2026-12-25T21:56:11+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a5ee3a8934b41164",
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/rosijani-atakuvali-cholovika-jakij-jihav-na-mopedi-v-darjivtsi",
+          "title": "Росіяни атакували чоловіка, який їхав на мопеді в Дар’ївці",
+          "published_at": "2026-12-25T10:25:17+00:00"
+        },
+        {
+          "item_id": "a85e9afb7a51d6a9",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/pid-cas-rizdvianogo-peremiria-na-xersonshhini-rosiiskii-dron-atakuvav-colovika",
+          "title": "Під час «різдвяного перемир’я» на Херсонщині російський дрон атакував чоловіка",
+          "published_at": "2026-12-25T10:39:19+00:00"
+        },
+        {
+          "item_id": "e77554d35edff85a",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1469944-vijskovi-rf-atakuvali-dronom-55-ricnogo-vodia-mopeda-u-darivci-na-hersonsini-vin-u-likarni",
+          "title": "Військові РФ атакували дроном 55-річного водія мопеда у Дар'ївці на Херсонщині: він у лікарні",
+          "published_at": "2026-12-25T10:40:36+00:00"
+        },
+        {
+          "item_id": "d61936d6bc177367",
+          "name": "Гривна",
+          "url": "https://grivna.ua/news/popry-ogoloshenyj-rezhym-tyshi-rosiyany-atakuvaly-cholovika-na-hersonshhyni",
+          "title": "Попри оголошений режим тиші, росіяни атакували чоловіка на Херсонщині",
+          "published_at": "2026-12-25T10:55:47+00:00"
+        },
+        {
+          "item_id": "a7fee66ee941c707",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276549-pid-chas-prypynennia-vohniu-na-rizdvo-rosiyskyy-dron-atakuvav-cholovika-na-mopedi-na-khersonshchyni",
+          "title": "Під час припинення вогню на Різдво російський дрон атакував чоловіка на мопеді на Херсонщині",
+          "published_at": "2026-12-25T11:51:00+00:00"
+        },
+        {
+          "item_id": "84e3d442169a4556",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/25/na-khersonshchyni-dron-rf-poranyv-55-richnoho-cholovika",
+          "title": "На Херсонщині дрон РФ поранив 55-річного чоловіка",
+          "published_at": "2026-12-25T12:13:00+00:00"
+        },
+        {
+          "item_id": "cd002b693d9bfcc3",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/25/na-rizdvo-rosiiany-atakuvaly-dronamy-tsyvilnykh-na-khersonshchyni-ie-poraneni",
+          "title": "На Різдво росіяни атакували дронами цивільних на Херсонщині: є поранені",
+          "published_at": "2026-12-25T15:29:56+00:00"
+        },
+        {
+          "item_id": "f5c13b689f63a67d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199026-vorog-za-dobu-atakuvav-14-naselenih-punktiv-na-hersonsini-poraneni-patero-ludej.html",
+          "title": "Ворог за добу атакував 14 населених пунктів на Херсонщині, поранені п'ятеро людей",
+          "published_at": "2026-12-26T05:51:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f2754ae2d982a2fc",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/25/790990_rizdvyane_peremirya_rosiya.html",
+          "title": "\"Різдвяне перемир'я\": Росія упродовж дня поранила п'ятьох цивільних на Херсонщині",
+          "published_at": "2026-12-25T15:47:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "3f4b3620af9fcd5a",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/na-drugii-den-peremiria-na-xersonshhini-poranennia-distali-piatero-liudei",
+          "title": "На другий день перемир’я на Херсонщині поранення дістали п’ятеро людей",
+          "published_at": "2026-12-25T18:17:08+00:00",
+          "related": true
+        },
+        {
+          "item_id": "476d4ff0ec66c6c9",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataki-rf-v-hersonskiy-oblasti-pid-chas-rizdvyanogo-peremir-ya-p-yatero-civilnih-buli-poraneni-50670978.html",
+          "title": "Попри перемир’я. Унаслідок російських атак у Херсонській області поранені п’ятеро людей",
+          "published_at": "2026-12-25T17:09:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-1140502ec2013f68",
+        "national-c-0af3e3ce9cf7fac9",
+        "national-c-84e3d442169a4556"
+      ],
+      "digest": {
+        "killed": 3,
+        "injured": 9,
+        "regions": {
+          "donetsk": {
+            "killed": {
+              "n": 2,
+              "clause": "На Донеччині загинули двоє людей через російські обстріли у перший день різдвяного «перемир'я»",
+              "item_id": "9c552c835bb25623",
+              "source": "Суспільне Новини",
+              "url": "https://suspilne.media/donbas/1469864-na-doneccini-zaginuli-dvoe-ludej-cerez-rosijski-obstrili-u-persij-den-rizdvanogo-peremira",
+              "reported": [
+                2
+              ]
+            }
+          },
+          "zaporizhzhia": {
+            "injured": {
+              "n": 4,
+              "clause": "області внаслідок ворожих обстрілів постраждали четверо людей",
+              "item_id": "c920277609c1b9c2",
+              "source": "NV",
+              "url": "https://nv.ua/ukr/ukraine/events/peremir-ya-mizh-ukrajinoyu-ta-rf-vnaslidok-obstriliv-zaporizhzhya-poraneno-chotiroh-osib-50670866.html",
+              "reported": [
+                2,
+                4
+              ]
+            },
+            "killed": {
+              "n": 1,
+              "clause": "На Запоріжжі внаслідок російських атак загинула жінка",
+              "item_id": "68e936cbdda4b787",
+              "source": "LB.ua",
+              "url": "https://lb.ua/society/2026/12/26/791066_zaporizhzhi_vnaslidok_rosiyskih.html",
+              "reported": [
+                1
+              ]
+            }
+          },
+          "kherson": {
+            "injured": {
+              "n": 5,
+              "clause": "поранені п'ятеро людей",
+              "item_id": "f5c13b689f63a67d",
+              "source": "Укрінформ",
+              "url": "https://ukrinform.ua/rubric-regions/4199026-vorog-za-dobu-atakuvav-14-naselenih-punktiv-na-hersonsini-poraneni-patero-ludej.html",
+              "reported": [
+                1,
+                3,
+                5
+              ]
+            }
+          }
+        },
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "apart": [
+          "national-c-426b42d5526d3ad1"
+        ],
+        "skipped": [
+          {
+            "item_id": "bf99f4df5b8a292f",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "e044faa46ec4e47d",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "1140502ec2013f68",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "a972061c437433d3",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "af0fadf46e5c7ec5",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "347d303ea8ac85a6",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "530f97279bac82a9",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "77c3c9cd9dbb5dff",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "36d6c849e2107928",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "052b061e15edfed4",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "47023ec0bcff6f54",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "469d2383c13325e0",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "3a86889761083daa",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "43bdb956950168da",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "3fb5d3c9df652b29",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "5fd1a6d124f086e0",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "0b7bebece55ec712",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "75bca471c6504504",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "c36f74218c7cfa5c",
+            "skipped": "інша дата в тексті: 24 грудня"
+          },
+          {
+            "item_id": "0af3e3ce9cf7fac9",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "7e84b812d7666936",
+            "skipped": "інша дата в тексті: 23 грудня"
+          },
+          {
+            "item_id": "8bb8adfdda688d1c",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "5d199b92c6ec748f",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "a5ee3a8934b41164",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "a85e9afb7a51d6a9",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "a7fee66ee941c707",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "84e3d442169a4556",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "3f4b3620af9fcd5a",
+            "skipped": "не про російський удар"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога родинам",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-7-s1",
+          "kind": "story",
+          "text": "З 1 січня 2027 року родини цивільних, які загинули внаслідок російської агресії, зможуть отримати одноразову допомогу 100 тисяч гривень."
+        },
+        {
+          "id": "story-7-s2",
+          "kind": "story",
+          "text": "Виплачуватиме її Пенсійний фонд."
+        },
+        {
+          "id": "story-7-s3",
+          "kind": "story",
+          "text": "Експериментальний проєкт діятиме 2 роки."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "9a2fedac63a02fdc",
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/z-sicnia-zaprovadzuiut-dopomogu-rodinam-civilnix-zagiblix-vnaslidok-rosiiskoyi-agresiyi",
+          "title": "З січня запроваджують допомогу родинам цивільних, загиблих внаслідок російської агресії",
+          "published_at": "2026-12-25T15:02:39+00:00"
+        },
+        {
+          "item_id": "8c90ae409f5899ad",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368696-z-1-sichnia-v-ukraini-rodynam-zagyblykh-cherez-agresiu-rf-vyplachuvatymut-po-100-tysiach-gryven.html",
+          "title": "З 1 січня в Україні родинам загиблих через агресію РФ виплачуватимуть по 100 тисяч гривень",
+          "published_at": "2026-12-25T17:00:05+00:00"
+        },
+        {
+          "item_id": "c54de6a9341a9cad",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198966-z-1-sicna-rodinam-civilnih-aki-zaginuli-cerez-agresiu-rf-viplacuvatimut-po-100-000-dopomogi.html",
+          "title": "З 1 січня родинам цивільних, які загинули через агресію РФ, виплачуватимуть по ₴100 000 допомоги",
+          "published_at": "2026-12-25T17:38:00+00:00"
+        },
+        {
+          "item_id": "c94479f79b0f9af2",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126295-rodini-zagiblix-civilnix-ukrayinciv-zmozut-otrimati-100-tisiac-griven",
+          "title": "Сім’ям загиблих цивільних виплатять 100 тисяч гривень",
+          "published_at": "2026-12-25T19:29:00+00:00"
+        },
+        {
+          "item_id": "6bcd4e836c2e597a",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313957-rodini-zagiblih-civilnih-zmozhut-otrimati-100-tisyach-grn-vid-derzhavi-hto-mae-pravo-na-dopomogu-i-yak",
+          "title": "родини загиблих цивільних зможуть отримати 100 тисяч грн від держави: хто має право на допомогу і як її оформити",
+          "published_at": "2026-12-25T19:47:00+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-6bcd4e836c2e597a"
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "ШІ в судах",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-8-s1",
+          "kind": "story",
+          "text": "Уряд підтримав пілотний проєкт судового ШІ-помічника для справ про порушення правил дорожнього руху."
+        },
+        {
+          "id": "story-8-s2",
+          "kind": "story",
+          "text": "Штучний інтелект готуватиме проєкт постанови, а суддя вирішуватиме, підписати, відредагувати чи відхилити його."
+        },
+        {
+          "id": "story-8-s3",
+          "kind": "story",
+          "text": "Водії зможуть ознайомитися зі справою, погодитися на розгляд без своєї участі і сплатити штраф у застосунку «Дія»."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "83e9fce5334362fa",
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/v-ukrayini-zapustyat-pilotnyj-proyekt-sudovogo-shi-pomichnyka-yak-vin-praczyuvatyme",
+          "title": "В Україні запустять пілотний проєкт судового ШІ-помічника: як він працюватиме",
+          "published_at": "2026-12-25T08:37:44+00:00"
+        },
+        {
+          "item_id": "0e2108a1dacb7605",
+          "name": "Букви",
+          "url": "https://bukvy.org/shi-bude-dopomagaty-sudam-rozglyadaty-spravy-pro-porushennya-pdr",
+          "title": "ШІ буде допомагати судам розглядати справи про порушення ПДР",
+          "published_at": "2026-12-25T08:42:17+00:00"
+        },
+        {
+          "item_id": "e1b41810eccaad35",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/telecom/1257868.html",
+          "title": "Уряд підтримав запуск пілотного проєкту зі створення ШІ-помічника для суддів",
+          "published_at": "2026-12-25T08:54:50+00:00"
+        },
+        {
+          "item_id": "dc986be1d1d3bdeb",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132767-v-ukrajini-zapustyat-shi-pomichnika-dlya-suddiv-spravi-pro-porushennya-pdr-mozhna-bude-virishuvati-cherez-diyu",
+          "title": "В Україні запустять ШІ-помічника для суддів. Справи про порушення ПДР можна буде вирішувати через «Дію»",
+          "published_at": "2026-12-25T09:11:17+00:00"
+        },
+        {
+          "item_id": "43246207e577c21f",
+          "name": "SPEKA",
+          "url": "https://speka.ua/news/shi-pomichnyk-dlya-suddiv-spravy-pdr-pkkqne",
+          "title": "ШІ-помічник для суддів: як водії закриють справу про ПДР у Дії",
+          "published_at": "2026-12-25T09:42:00+00:00"
+        },
+        {
+          "item_id": "91950c71ec5649c2",
+          "name": "LB.ua",
+          "url": "https://lb.ua/pravo/2026/12/25/790896_uryad_pidtrimav_zapusk.html",
+          "title": "Уряд підтримав запуск ШІ-помічника для швидшого розгляду справ про порушення ПДР",
+          "published_at": "2026-12-25T09:42:00+00:00"
+        },
+        {
+          "item_id": "083629a4065f168b",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/v-ukrayini-zapustiat-sudovogho-shi-pomichnika-shcho-priskorit-rozghliad-okriemikh-sprav-pro-porushiennia-pdr",
+          "title": "В Україні запустять судового ШІ-помічника, що прискорить розгляд окремих справ про порушення ПДР",
+          "published_at": "2026-12-25T10:01:35+00:00"
+        },
+        {
+          "item_id": "0a60154b052ff9fa",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/suspilstvo/shi-dopomahatyme-suddyam-shtrafuvaty-ukrayincziv-porushennya-pdr-mincyfry",
+          "title": "ШІ допомагатиме суддям штрафувати українців за порушення ПДР – Мінцифри",
+          "published_at": "2026-12-25T11:11:47+00:00"
+        },
+        {
+          "item_id": "5690e30a460a9ba8",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/public/328465-ukraini-zapuskaiut-shi-pomichnyka-suddiv-yakyi-dopomahatyme",
+          "title": "В Україні запускають ШІ-помічника для суддів, який допомагатиме розглядати справи про порушення ПДР",
+          "published_at": "2026-12-25T11:56:00+00:00"
+        },
+        {
+          "item_id": "cee47e0916d39f6b",
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/25/v-ukrayini-testuvatymut-shi-pomichnyka-dlya-suddiv-u-spravah-porushennya-pdr",
+          "title": "В Україні тестуватимуть ШІ-помічника для суддів у справах порушення ПДР",
+          "published_at": "2026-12-25T12:23:00+00:00"
+        },
+        {
+          "item_id": "a8b3ee0e616fdfb6",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4199004-v-ukraini-zapuskaut-sudovogo-sipomicnika-dla-sprav-pro-porusenna-pdr.html",
+          "title": "В Україні запускають судового ШІ-помічника для справ про порушення ПДР",
+          "published_at": "2026-12-26T00:51:00+00:00"
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-083629a4065f168b"
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Корецький у Запоріжжі",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-9-s1",
+          "kind": "story",
+          "text": "Прем'єр-міністр Сергій Корецький 25 грудня відвідав у Запоріжжі підземну школу, дві лікарні та пошкоджені будинки."
+        },
+        {
+          "id": "story-9-s2",
+          "kind": "story",
+          "text": "Він заявив, що уряд готує окремий план відновлення Запоріжжя та інших прифронтових регіонів, бо передбачених коштів недостатньо."
+        },
+        {
+          "id": "story-9-s3",
+          "kind": "story",
+          "text": "За словами Корецького, за тиждень російські атаки пошкодили понад 200 багатоквартирних будинків у місті."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "d9474d6726eb2a5f",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198968-koreckij-u-zaporizzi-vidvidav-odnu-z-pidzemnih-skil.html",
+          "title": "Корецький у Запоріжжі відвідав одну з підземних шкіл",
+          "published_at": "2026-12-25T18:01:00+00:00"
+        },
+        {
+          "item_id": "9a211be7d186a95d",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/zaporizhzhia/1470115-do-zaporizza-z-robocim-vizitom-pribuv-premer-ministr-ukraini-sergij-koreckij-so-vidomo",
+          "title": "До Запоріжжя з робочим візитом прибув прем'єр-міністр України Сергій Корецький: що відомо",
+          "published_at": "2026-12-25T18:08:56+00:00"
+        },
+        {
+          "item_id": "60209f86aa103567",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258108.html",
+          "title": "Корецький у Запоріжжі: необхідно прискорити облаштування повноцінних операційних в укриттях",
+          "published_at": "2026-12-25T18:36:07+00:00"
+        },
+        {
+          "item_id": "caa3546194f94b36",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258113.html",
+          "title": "Уряд готує окремий план відновлення Запоріжжя та прифронтових регіонів – Корецький",
+          "published_at": "2026-12-25T19:22:04+00:00"
+        },
+        {
+          "item_id": "5d199b92c6ec748f",
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-za-tyzhden-poshkodyla-ponad-200-bagatopoverhivok-u-zaporizhzhi-koretskyj",
+          "title": "РФ за тиждень пошкодила понад 200 багатоповерхівок у Запоріжжі – Корецький",
+          "published_at": "2026-12-25T21:56:11+00:00",
+          "related": true
+        },
+        {
+          "item_id": "8a194b51535f1f8b",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/25/412733_yevrejska-gromada-zaporizhzhya-gotuyetsya-vyvozyty-lyudej-do-dnipra-the-jerusalem-post",
+          "title": "Єврейська громада Запоріжжя готується вивозити людей до Дніпра — The Jerusalem Post",
+          "published_at": "2026-12-25T07:21:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "d57eae4eec0c25b9",
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/pravoberezhzhya-osypenkivskyj-hortyczya-yaka-sytuacziya-z-vidnovlennyam-svitla-pislya-atak-rf",
+          "title": "Правобережжя, Осипенківський, Хортиця: яка ситуація з відновленням світла після атак РФ",
+          "published_at": "2026-12-25T11:47:36+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "regional-c-60209f86aa103567"
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "НАБУ та САП повідомили про нові підозри двом учасникам справи «Карфаген»",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-10-s1",
+          "kind": "story",
+          "text": "Національне антикорупційне бюро України (НАБУ) та Спеціалізована антикорупційна прокуратура (САП) повідомиили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген»."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "f2e1b15fec013126",
+          "name": "LB.ua",
+          "url": "https://lb.ua/pravo/2026/12/25/790898_operatsiya_karfagen.html",
+          "title": "Операція «Карфаген»: правоохоронці повідомили про нові підозри двом особам",
+          "published_at": "2026-12-25T09:55:00+00:00"
+        },
+        {
+          "item_id": "c0f5a3718ef1a3af",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-karfahen-sprava-sap-novi-pidozry/33927728.html",
+          "title": "Операція «Карфаген»: САП повідомила про підозру ще двом людям",
+          "published_at": "2026-12-25T10:01:03+00:00"
+        },
+        {
+          "item_id": "8042ed8fdeeb9948",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198824-operacii-karfagen-antikorupcijni-organi-ogolosili-novi-pidozri.html",
+          "title": "Операція «Карфаген»: антикорупційні органи оголосили нові підозри",
+          "published_at": "2026-12-25T10:05:00+00:00"
+        },
+        {
+          "item_id": "95a89cf6022e70e8",
+          "name": "Букви",
+          "url": "https://bukvy.org/operatsiya-karfagen-nabu-ta-sap-povidomyly-pro-novi-pidozry-dvom-uchasnykam",
+          "title": "Операція «Карфаген»: НАБУ та САП повідомили про нові підозри двом учасникам",
+          "published_at": "2026-12-25T10:10:36+00:00"
+        },
+        {
+          "item_id": "eb29061b953ff085",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257914.html",
+          "title": "У межах операції \"Карфаген\" САП та НАБУ повідомили про підозру ще двом фігурантам",
+          "published_at": "2026-12-25T10:11:11+00:00"
+        },
+        {
+          "item_id": "ff59f3f7dff831f5",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15666-khabari-pravookhorontsyam-ta-katuvannya-nabu-i-sap-oholosyly-novi-pidozry-u-spravi-karfahen",
+          "title": "Хабарі правоохоронцям та катування: НАБУ і САП оголосили нові підозри у справі \"Карфаген\"",
+          "published_at": "2026-12-25T10:19:15+00:00"
+        },
+        {
+          "item_id": "698ffd4d9346ec2f",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/polityka/operacziya-karfahen-nabu-ta-sap-povidomyly-pro-pidozru-shhe-dvom-osobam",
+          "title": "Операція «Карфаген»: НАБУ та САП повідомили про підозру ще двом особам",
+          "published_at": "2026-12-25T10:30:17+00:00"
+        },
+        {
+          "item_id": "7af15f5502f0c343",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132771-operaciya-karfagen-2-nabu-i-sap-povidomili-pro-novi-pidozri-yegoru-burkinu-i-pidleglomu-kriminala",
+          "title": "Операція «Карфаген-2»: НАБУ і САП повідомили про підозри Єгору Буркіну і підлеглому «Кримінала» Путілову",
+          "published_at": "2026-12-25T10:31:24+00:00"
+        },
+        {
+          "item_id": "a015fff992766a00",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1469949-nabu-ta-sap-povidomili-pro-novi-pidozri-dvom-ucasnikam-spravi-karfagen",
+          "title": "НАБУ та САП повідомили про нові підозри двом учасникам справи «Карфаген»",
+          "published_at": "2026-12-25T10:45:45+00:00"
+        },
+        {
+          "item_id": "66baae300fd16e22",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276545-operatsiia-karfahen-nabu-ta-sap-povidomyly-pro-pidozry-pidozry-burkinu-ta-pidlehlomu-kryminala",
+          "title": "Операція «Карфаген»: НАБУ та САП повідомили про підозри Буркіну та підлеглому «Кримінала»",
+          "published_at": "2026-12-25T10:55:00+00:00"
+        },
+        {
+          "item_id": "16eb9686bb0271c5",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/operatsiia-karfahen-2-nabu-povidomylo-pro-novi-pidozry",
+          "title": "Операція «Карфаген 2»: НАБУ повідомило про нові підозри",
+          "published_at": "2026-12-25T11:33:50+00:00"
+        },
+        {
+          "item_id": "6747c75ee8e4b6c9",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/25/operatsiia-karfahen-nabu-ta-sap-povidomyly-pro-novi-pidozry",
+          "title": "Операція «Карфаген»: НАБУ та САП повідомили про нові підозри",
+          "published_at": "2026-12-25T11:55:28+00:00"
+        },
+        {
+          "item_id": "62a5191e3bf4d6be",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126267-sprava-karfagen-nabu-i-sap-ogolosili-novi-pidozri-u-spravi-pro-krisuvannia-saxraiskix-kolcentriv",
+          "title": "НАБУ і САП повідомили нові підозри у справі «Карфаген»",
+          "published_at": "2026-12-25T12:12:00+00:00"
+        },
+        {
+          "item_id": "3e6fb6f6286923da",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/25/8069420",
+          "title": "Операція \"Карфаген\": НАБУ та САП оголосили підозри \"Мексиканцю\" та \"Паші\" – джерела",
+          "published_at": "2026-12-25T12:35:00+00:00"
+        },
+        {
+          "item_id": "92c29e87d7bcf09b",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-spravi-karfagen-z-yavylysya-novi-pidozry-i576865",
+          "title": "У справі \"Карфаген\" з'явилися нові підозри",
+          "published_at": "2026-12-25T12:50:00+00:00"
+        },
+        {
+          "item_id": "abe6980a1ee7db73",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/25/operatsiia-karfahen-nabu-oholosylo-novi-pidozry-dvom-fihurantam",
+          "title": "Операція «Карфаген»: НАБУ оголосило нові підозри двом фігурантам",
+          "published_at": "2026-12-25T15:51:58+00:00"
+        },
+        {
+          "item_id": "38749d84f8b576b2",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/anticorruption/u-mezhakh-spravi-karfahen-pidozri-otrimali-shche-dva-fihuranta.html",
+          "title": "У межах справи «Карфаген» два фігуранти отримали нові підозри: ZN.UA дізналося їхні імена",
+          "published_at": "2026-12-25T10:21:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": false,
+      "from_stories": [
+        "national-c-16eb9686bb0271c5"
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Зекономили на вугіллі: ДБР заявило про викриття схеми на понад 21,5 млн грн під час закупівель для ЗСУ",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-11-s1",
+          "kind": "story",
+          "text": "ДБР повідомила про підозру посадовцю Київського квартирно-експлуатаційного управління та двом представникам приватного підприємства."
+        },
+        {
+          "id": "story-11-s2",
+          "kind": "story",
+          "text": "Їх звинувачують, які привласнили понад 21,5 млн грн на закупівлі вугілля для військових частин."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "4814648c7ea582e2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1257892.html",
+          "title": "Правоохоронці викрили розтрату понад 21,5 млн грн на закупівлі неякісного вугілля для ЗСУ",
+          "published_at": "2026-12-25T09:33:26+00:00"
+        },
+        {
+          "item_id": "ac69af20b2f78af7",
+          "name": "Букви",
+          "url": "https://bukvy.org/troh-dilkiv-pidozryuyut-v-roztrati-21-5-mln-na-zakupivli-neyakisnogo-vugillya-dlya-zsu",
+          "title": "Трьох ділків підозрюють в розтраті ₴21,5 млн на закупівлі неякісного вугілля для ЗСУ",
+          "published_at": "2026-12-25T09:41:27+00:00"
+        },
+        {
+          "item_id": "1ef8887791e15762",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1469905-zekonomili-na-vugilli-dbr-zaavilo-pro-vikritta-shemi-na-ponad-215-mln-grn-pid-cas-zakupivel-dla-zsu",
+          "title": "Зекономили на вугіллі: ДБР заявило про викриття схеми на понад 21,5 млн грн під час закупівель для ЗСУ",
+          "published_at": "2026-12-25T10:10:41+00:00"
+        },
+        {
+          "item_id": "03300d363efb2786",
+          "name": "Курс",
+          "url": "https://kurs.if.ua/u-kyyevi-na-zakupivli-vugillya-dlya-zsu-roztratyly-ponad-215-mln-grn",
+          "title": "У Києві на закупівлі вугілля для ЗСУ розтратили понад 21,5 млн грн",
+          "published_at": "2026-12-25T12:28:00+00:00"
+        },
+        {
+          "item_id": "520cb0b9a18daef3",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/na-zakupivli-vuhillia-dlia-zsu-pereplatyly-ponad-215-mln-hrn-trom-fihurantam-oholosyly-pidozry",
+          "title": "На закупівлі вугілля для ЗСУ переплатили понад 21,5 млн грн: трьом фігурантам оголосили підозри",
+          "published_at": "2026-12-25T15:01:17+00:00"
+        },
+        {
+          "item_id": "9cdbc9433c095eb1",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4198822-policia-vikrila-roztratu-ponad-215-miljona-na-vugilli-dla-zsu.html",
+          "title": "Поліція викрила розтрату понад ₴21,5 мільйона на вугіллі для ЗСУ",
+          "published_at": "2026-12-25T22:38:00+00:00"
+        }
+      ],
+      "retold": false,
+      "from_stories": [
+        "national-c-03300d363efb2786"
+      ]
+    },
+    {
+      "id": "story-12",
+      "kind": "story",
+      "block": "national",
+      "title": "Вибух у кав'ярні",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-12-s1",
+          "kind": "story",
+          "text": "У Подільському районі Києва 25 грудня в кав'ярні на вулиці Хорива стався вибух і пожежа, загинула людина, повідомили в ДСНС."
+        },
+        {
+          "id": "story-12-s2",
+          "kind": "story",
+          "text": "За попередньою інформацією, вибухнув газовий балон."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "0d2641f9d04bebe5",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/25/8069447",
+          "title": "На Подолі у Києві стався вибух у кав'ярні: загинула людина",
+          "published_at": "2026-12-25T15:55:00+00:00"
+        },
+        {
+          "item_id": "745a220297271960",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/25/na-podoli-u-kyievi-stavsia-vybukh-u-kaviarni-zahynula-liudyna",
+          "title": "На Подолі у Києві стався вибух у кав’ярні: загинула людина",
+          "published_at": "2026-12-25T16:06:05+00:00"
+        },
+        {
+          "item_id": "122dd168d829b048",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4198949-u-kiivskij-kavarni-stavsa-vibuh-i-pozeza-zaginula-ludina.html",
+          "title": "У київській кавʼярні стався вибух і пожежа, загинула людина",
+          "published_at": "2026-12-25T16:09:00+00:00"
+        },
+        {
+          "item_id": "c1573da84c0433a8",
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/25/791000_kiievi_stavsya_vibuh_odniy.html",
+          "title": "У Києві стався вибух в одній із кав'ярень. Є загибла",
+          "published_at": "2026-12-25T16:30:00+00:00"
+        },
+        {
+          "item_id": "e2b151b28b6f53e4",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/276563-u-kyyivskiy-kaviarni-na-podoli-stalasia-pozeza-tam-zahynula-liudyna-ymovirno-mih-vybukhnuty-balon",
+          "title": "У київській кавʼярні на Подолі сталася пожежа — там загинула людина. Ймовірно, міг вибухнути балон",
+          "published_at": "2026-12-25T16:47:00+00:00"
+        },
+        {
+          "item_id": "2e3cade1be1742cc",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/vibuh-u-kiyevi-25-grudnya-vnaslidok-incidentu-u-kav-yarni-bilya-kontraktovoji-ploshchi-zaginula-lyudina-50670977.html",
+          "title": "В Подільському районі Києва стався вибух у кав’ярні, людина загинула",
+          "published_at": "2026-12-25T16:50:00+00:00"
+        },
+        {
+          "item_id": "7fd60d2f8d87a80d",
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/u-kijevi-vibukh-sprichiniv-pozhezhu-v-kavjarni-je-zahiblij.html",
+          "title": "У Києві вибух спричинив пожежу в кав’ярні: є загиблий",
+          "published_at": "2026-12-25T16:50:00+00:00"
+        },
+        {
+          "item_id": "83db84e5d71736f5",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/25/novyna/suspilstvo/odnij-kavyaren-kyyeva-stavsya-vybux-pozhezha-ye-zhertva",
+          "title": "В одній з кавʼярень Києва стався вибух і пожежа, є жертва",
+          "published_at": "2026-12-25T17:07:52+00:00"
+        },
+        {
+          "item_id": "f4ded5bac58b0d0c",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/25/v-odniy-z-kyivskykh-kav-iaren-stavsia-vybukh-z-pozhezheiu-zahynula-liudyna-foto-video",
+          "title": "В одній з київських кав’ярень стався вибух з пожежею, загинула людина (ФОТО, ВІДЕО)",
+          "published_at": "2026-12-25T17:58:32+00:00"
+        },
+        {
+          "item_id": "175d726be86bf651",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1470105-na-podoli-pid-cas-pozezi-v-kavarni-zaginula-ludina",
+          "title": "На Подолі під час пожежі в кав'ярні загинула людина",
+          "published_at": "2026-12-25T18:11:13+00:00"
+        },
+        {
+          "item_id": "feea5bccfe2d042d",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15684-na-podoli-prolunav-vybukh-u-kavyarni-ryatuvalnyky-znayshly-tilo",
+          "title": "На Подолі пролунав вибух у кав'ярні: рятувальники знайшли тіло",
+          "published_at": "2026-12-25T16:45:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "from_stories": [
+        "national-c-0d2641f9d04bebe5"
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "include": true,
+      "sentences": [
+        {
+          "id": "morning-s1",
+          "kind": "morning",
+          "text": "О восьмій ранку в Києві — 0 градусів, сніжна крупа."
+        },
+        {
+          "id": "morning-s2",
+          "kind": "morning",
+          "text": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "title": "О восьмій ранку в Києві — 0 градусів, сніжна крупа."
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates",
+          "title": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок суботи двадцять шостого грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "a2dc464d1369c032": "Внаслідок ракетної атаки на Київ постраждали щонайменше 11 людей, у кількох районах відсутнє водопостачання. через влучання в об'єкт інфраструктури.",
+    "fd12275fc5162680": "Через російський обстріл Києва постраждали 11 людей, лівий берег лишився без води. Внаслідок удару по об'єкту інфраструктури у Києві постраждали 11 людей, на лівому та частині правого берега зникла вода.",
+    "f5fb35ae3de4b14f": "У Києві 11 постраждалих через російську атаку, частина міста без води. Унаслідок російської атаки на Київ постраждали 11 людей. Через удар по інфраструктурі без води залишилися лівий берег і частина правого берега столиці.",
+    "e208a64fadc4228c": "Внаслідок атаки на Київ постраждали 11 людей, на лівому березі немає водопостачання – влада. Внаслідок нічної російської атаки на Київ постраждали 11 людей, а через удар по об'єкту інфраструктури на лівому березі та в частині правого берега немає водопостачання, повідомили КМВА та міський голова Віталій Кличко.",
+    "8b07777768249286": "Вночі росіяни атакували Київ балістикою — наразі у столиці відомо про 11 постраждалих. ",
+    "426b42d5526d3ad1": "У Києві після нічної атаки пошкоджено житловий будинок: частина столиці без води. У Києві внаслідок нічної російської атаки постраждали щонайменше 11 людей. Також через удар по об’єкту інфраструктури зникло водопостачання на лівому та частині правого берега столиці. Запис У Києві після нічної атаки пошкоджено житловий будинок: частина столиці без води спершу з'явиться на Букви .",
+    "ba3f2812e1420dc7": "Київ вдруге за ніч під масованою атакою балістики. , у столиці пролунала серія вибухів.",
+    "4802e108282ff1ec": "Одразу після завершення перемир’я Росія атакувала Київ балістикою, лівий берег і частина правого — без води, є поранені. Увечері 25 грудня Повітряні сили ЗСУ попередили про загрозу застосування балістичного озброєння. Ракети атакували Київ, пошкоджено об'єкт інфраструктури, в Деснянському районі пошкоджено 5-поверховий житловий будинок, відсутнє водопостачання на лівому та частині правого берега Києва.",
+    "8f6420d206072645": "Росія вдруге за ніч атакувала Київ балістикою. Попередньо удари були спрямовані на об'єкти енергетики, зокрема ТЕЦ.",
+    "d219eabc9f4660ad": "У Києві та на Київщині ситуація зі світлом залишається складною. Станом на ранок 25 грудня нових знеструмлень через обстріли не зафіксовано. У Києві та Київській області продовжують діяти мережеві обмеження внаслідок масованої атаки 23 грудня. Про це повідомляє НЕК «Укренерго» у Фейсбуці. «Станом на ранок нових знеструмлень через обстріли немає. Аварійні відключення не застосовуються. Водночас складною залишається ситуація з електропостачанням у Києві та Київській області»,... Запис У Києві та на Київщині ситуація зі світлом залишається складною спершу з'явиться на Громадське радіо .",
+    "5552fe8cda35b654": "Укренерго: аварійні відключення не застосовуються, але у Києві - складна ситуація. \"Ситуація в енергосистемі станом на ранок 25 грудня. На Різдво енергетики продовжують відновлювати обладнання, пошкоджене внаслідок російських атак. Станом на ранок нових знеструмлень через обстріли немає. Аварійні відключення не застосовуються\", - повідомили в \"Укренерго\". Зазначається, що...",
+    "ec9372e5d6e5a8c8": "На Різдво найскладніша ситуація зі світлом лишається в Києві та області – Укренерго. Нових знеструмлень через обстріли немає, але в частині областей діятимуть графіки відключень",
+    "8aa83a4b650eaf8d": "У Деснянському районі Києва внаслідок атаки пошкоджено п'ятиповерховий будинок – КМВА. Внаслідок російської атаки в Деснянському районі Києва пошкоджено 5-поверховий житловий будинок, повідомляє Київська міська військова адміністрація.",
+    "df23b34c9552e86c": "Київ вдруге за ніч обстріляли балістикою: що відомо про наслідки атаки. У ніч проти 26 грудня росіяни спрямували балістичну ракету на Київ. У Деснянському районі пошкоджено п’ятиповерховий житловий будинок.",
+    "d0cbe9e53671c823": "На Кримському мосту відновили рух автомобілів за тимчасовою схемою – Хуснуллін. Вранці 25 грудня на незаконно збудованому Кримському мосту відновили автомобільний рух за тимчасовою схемою. Про це повідомив віцепрем’єр Росії Марат Хуснуллін, пишуть російські медіа. Що саме передбачає тимчасова схема руху, російський посадовець не уточнив. У Мінтрансі РФ також заявили про відновлення проїзду. За повідомленням відомства, на під’їздах до мосту й надалі проводитимуть обов’язковий огляд транспорту, [...] Запис На Кримському мосту відновили рух автомобілів за тимчасовою схемою – Хуснуллін спершу з'явиться на Мост .",
+    "141f198a6e357b34": "\"За тимчасовою схемою\": віце-прем'єр РФ заявив, що Кримським мостом запущено автомобільний рух. \"Сьогодні вранці запущено автомобільний рух Кримським мостом за тимчасовою схемою\", - написав вранці, 25 грудня, віце-прем'єр РФ Марат Хуснуллін у своєму Telegram-каналі. Примітно, що перед цим росЗМІ повідомили, що Хуснуллін сказав, що ремонт Кримського мосту йде швидкими темпами. \"Як будемо...",
+    "4c1058e8cc5d9ab1": "Росіяни відновили автомобільний рух пошкодженим Кримським мостом за «тимчасовою схемою». Окупанти вперше з 17 листопада відновили автомобільний рух незаконно збудованим Росією Кримським мостом. За даними OSINT-аналітиків, для цього росіяни демонтували одну із залізничних колій і облаштували на її місці тимчасове дорожнє покриття.",
+    "e49b0f3eb414dfc6": "Кримський міст: Росія запустила рух авто залізничною частиною. Через пошкодження автомобільної частини Керченського мосту окупанти змінили схему руху транспорту. Для відновлення проїзду автомобілів тимчасово задіяли частину залізничної інфраструктури мосту. Про це 25 грудня повідомляють російські Telegram-канали з посиланням…",
+    "88a94791f7899e87": "Росіяни заявили, що відновили автомобільне сполучення мостом через Керченську протоку. 25 грудня Росія відновила автомобільний рух мостом через Керченську протоку за тимчасовою схемою. Окупанти запровадили огляд транспорту та пасажирів і заборонили проїзд вантажівкам та електромобілям",
+    "753773aa76d2764b": "Влада РФ стверджує, що відновили автомобільний рух Керченським мостом. Російська влада стверджує, що автомобільний рух Керченським мостом відновили за тимчасовою схемою.",
+    "55d13736cc9ad08b": "Російська влада стверджує, що автомобільний рух Керченським мостом відновлено за тимчасовою схемою. Незалежно підтвердити фактичний стан мосту та безпеку руху по ньому поки що не можна",
+    "d4bd1defd345e354": "Росіяни частково відновили рух авто на Керченському мосту. Російська влада стверджує, що частково відновила автомобільний рух Керченським мостом за тимчасовою схемою. Після українських атак автотранспорт понад місяць не їздив через цю переправу. Запис Росіяни частково відновили рух авто на Керченському мосту спершу з'явиться на Букви .",
+    "546d5bcb088f7281": "Окупанти заявляють, що відновили рух автомобілів Керченським мостом “за тимчасовою схемою”. Російська окупаційна влада заявила про відновлення автомобільного руху Керченським мостом, який зазнав руйнувань та пошкоджень унаслідок українських ракетних та дронових ударів. Наразі проїзд організували за “тимчасовою схемою”. Про це повідомив віцепрем’єр РФ Марат Хуснуллін. Як пише моніторинговий канал “Кримський вітер”, для організації руху спорудили дві перемички між автомобільними та залізничними прольотами мосту, а на арковій […] The post Окупанти заявляють, що відновили рух автомобілів Керченським мостом “за тимчасовою схемою” first appeared on Новинарня .",
+    "9e0f4b5626a9f80a": "Окупанти заявили, що запустили автомобільний рух зруйнованим Кримським мостом. У п'ятницю вранці, 25 грудня, росіяни оголосили про запуск автомобільного руху Кримським мостом за так званою тимчасовою схемою.",
+    "e473407dac2327bd": "Влада РФ заявила про запуск автомобільного руху Керченським мостом за тимчасовою схемою. Водночас не уточнюється, якою є тимчасова схема руху",
+    "aab2f36401343cb8": "Через кілька годин після відкриття окупанти знову перекрили міст через Керченську протоку. 25 грудня окупанти знову перекрили автомобільний рух мостом через Керченську протоку. Зранку Росія заявила про відновлення проїзду за тимчасовою схемою, але після опівдня повідомила про його закриття",
+    "fdbd333081a7b201": "Окупанти частково відновили рух автомобілів по Кримському мосту. Країна-агресор Росія відновила рух автомобільного транс",
+    "e60ba56b34088791": "Росіяни запустили рух автомобілів через залізничний проліт Кримського мосту — супутниковий знімок. Росіяни організували рух автомобілів через Кримський міст, пошкоджений ударами Сил оборони України, розібравши одну із залізничних колій.",
+    "729364f288559ef8": "Знову перекривали рух автомобілів Кримським мостом через кілька годин після відновлення. Влада Кремля 25 грудня 2026 року знову зупинила рух автомобілів Керченським мостом. Його відновили вранці після перерви, яка тривала понад місяць.",
+    "f003dc1f6e4e51e7": "Окупанти знову відновили автомобільний рух мостом через Керченську протоку. Окупанти 25 грудня знову відновили автомобільний рух мостом через Керченську протоку. Повноцінне залізничне сполучення з Кримом досі не відновили.",
+    "4950f76b79faa6d0": "Окупанти відкрили ділянку для проїзду автомобілів на нещодавно пошкодженому Керченському мосту. Автомобілі на Керченському мосту тепер об’їжджають пошкоджену ділянку залізничною частиною – для цього пристосували одну з колій, повідомили у «Мінтрансі РФ».Зазначається, що з «неушкодженої ділянки автомобільної дороги» машини спеціальними перемичками з’їжджають на залізничну колію, а потім повертаються на трасу. Тимчасова схема діятиме цілодобово. Електрички та катери-пороми продовжать курсувати.",
+    "51dc105ab972e6b0": "Окупанти оголосили про запуск автомобільного руху Керченським мостом і попередили про обшуки авто і особистих речей. Після атак Сил оборони проїхати переправою могли лише рейсові автобуси.",
+    "ed4d4bde41f46fac": "Від радарів до Керченського мосту: топ-10 ударів по об'єктах Росії в Криму у 2026 році (головна п'ятірка). Крим. Реалії склали рейтинг українських атак: місця з п’ятого по перше",
+    "5994896fae260a69": "На Львівщині попрощаються з військовим Романом Дідухом. У п'ятницю, 25 грудня, на Львівщині попрощаються з Романом Дідухом, який загинув у російсько-українській війні, повідомляє військова адміністрація регіону.",
+    "5d581b00ad007486": "Львівщина прощається із загиблим на Донеччині захисником Романом Дідухом. У п’ятницю, 25 грудня, на Львівщині прощаються із 32-річним військовослужбовцем Романом Дідухом. Про це повідомили у Львівській ОВА. Роман Дідух був жителем села Рихтичі Дрогобицької громади. Він обіймав посаду сержанта та командира взводу матеріального забезпечення військової частини А3719. Загинув 19 грудня поблизу населеного пункту Майдан Донецької області. Як уточнили у Дрогобицькій міській раді, життя воїна … Continue reading Львівщина прощається із загиблим на Донеччині захисником Романом Дідухом →",
+    "c871559c70ed0e4c": "На Львівщині попрощаються із військовим Романом Дідухом. 25 грудня на Львівщині відбудеться прощання із воїном 63 окремої механізованої Лиманської бригади Романом Дідухом. Воїну було 32 роки. Що про нього відомо?",
+    "3eece283b97338e3": "Львівщина втратила ще одного захисника: на Донеччині загинув 32-річний Герой. На Львівщині попрощаються із Героєм, який загинув, захищаючи Україну від російських окупантів.",
+    "c920277609c1b9c2": "Попри перемирʼя росіяни за добу завдали 516 ударів по 47 населених пунктах на Запоріжжі, є поранені. Попри заяви росіян про дотримання ними перемир’я, протягом доби в Запоріжжі та області внаслідок ворожих обстрілів постраждали четверо людей.",
+    "0af3e3ce9cf7fac9": "Загиблі на Донеччині, поранені на Запоріжжі й Херсонщині: наслідки атак рф під час “різдвяного перемир’я”. Війська рф протягом доби атакували Запорізьку, Донецьку та Херсонську області. Унаслідок обстрілів двоє жителів Донеччини загинули, ще 14 людей у трьох регіонах дістали поранення. На Запоріжжі зафіксували 516 ударів по 47 населених пунктах, а в Херсоні під час різдвяної ночі російський безпілотник спричинив пожежу в багатоповерхівці. Про це повідомляють голова Ради оборони Запорізької області Іван […] The post Загиблі на Донеччині, поранені на Запоріжжі й Херсонщині: наслідки атак рф під час “різдвяного перемир’я” appeared first on Рубрика .",
+    "7e84b812d7666936": "«Різдвяне перемир’я»: 516 ударів завдала російська армія по Запорозькій області за добу. Попри оголошене різдвяне перемир’я (з 23:01 23 грудня й до 23:01 25 грудня) російська армія завдала 516 ударів по 47 містах та селах Запорізької області. Зафіксовано 155 повідомлень про руйнування будинків, квартир та автомобілів. Внаслідок... The post «Різдвяне перемир’я»: 516 ударів завдала російська армія по Запорозькій області за добу first appeared on Перший Запорізький .",
+    "8bb8adfdda688d1c": "«Різдвяне перемир’я» під обстрілами: росіяни атакували три регіони України, є загиблі й поранені. Під ударом були Херсон, Запоріжжя та населені пункти Запорізької й Донецької областей",
+    "db7c7bf3432a2af5": "Перемир’я під обстрілами: війська РФ за добу завдали 516 ударів по Запорізькій області, четверо поранених. Впродовж доби окупанти завдали 516 ударів по 47 населених пунктах Запорізької області. 4 людини зазнали поранень внаслідок ворожих атак по Запоріжжю та Запорізькому району.",
+    "47023ec0bcff6f54": "Палали будинки та машина внаслідок ворожих ударів по Запоріжжю та передмістю. Впродовж 24 грудня у Запоріжжі та передмісті сталося три пожежі через російські атаки. Про це повідомили у ДСНС в Запорізькій області. У четвер внаслідок російських атак Запоріжжя спалахнула машина. Ще за однієї адресою загорівся будинок.... The post Палали будинки та машина внаслідок ворожих ударів по Запоріжжю та передмістю first appeared on Перший Запорізький .",
+    "68e936cbdda4b787": "На Запоріжжі внаслідок російських атак загинула жінка, ще двоє чоловіків поранені. Упродовж доби російські війська завдали 631 удару по 41 населеному пункту Запорізької області. Внаслідок обстрілів пошкоджені житлові будинки, квартири та автомобілі.",
+    "36d6c849e2107928": "Під час різдвяного перемир’я росіяни вбили двох цивільних на Донеччині. Ірта-fax - Інформаційний портал Упродовж 24 грудня, під час дії різдвяного перемир’я, російські окупанти атакували сім населених пунктів Донецької області. Внаслідок ударів безпілотників загинули двоє цивільних - у Слов’янську та Малотаранівці. Денис Молотов",
+    "5d199b92c6ec748f": "РФ за тиждень пошкодила понад 200 багатоповерхівок у Запоріжжі – Корецький. За останній тиждень російські атаки пошкодили понад 200 багатоквартирних будинків у Запоріжжі. Запис РФ за тиждень пошкодила понад 200 багатоповерхівок у Запоріжжі – Корецький спершу з'явиться на Букви .",
+    "bf99f4df5b8a292f": "Двоє людей загинули, шестеро дістали поранення – наслідки російських обстрілів Донеччини (фото). Протягом 24 грудня війська рф атакували сім населених пунктів Донеччини. Внаслідок обстрілів двоє людей загинули, ще шестеро дістали поранення Запис Двоє людей загинули, шестеро дістали поранення – наслідки російських обстрілів Донеччини (фото) спершу з'явиться на Антикризовий медіа-центр .",
+    "e044faa46ec4e47d": "Напередодні Різдва Росія вбила двох мешканців Донеччини. Шестеро людей поранені.",
+    "1140502ec2013f68": "Двоє людей загинули, шестеро зазнали поранень внаслідок обстрілів Донеччини. 24 грудня зафіксовано влучання в 7 населених пунктах: містах Краматорськ, Слов’янськ, селищах Билбасівка, Малотаранівка, Мирне, Олександрівка, Ясногірка.",
+    "a972061c437433d3": "РФ за минулу добу обстріляла 7 населених пунктів Донеччини. \"24 грудня зафіксовано влучання в 7 населених пунктах: містах Краматорськ, Слов’янськ, селищах Билбасівка, Малотаранівка, Мирне, Олександрівка, Ясногірка. Руйнувань зазнали 14 цивільних об’єктів, з них 2 житлових будинки\", - повідомляє поілція Донеччини. ▪️По...",
+    "af0fadf46e5c7ec5": "На Донеччині за минулу добу двоє людей загинуло, шістьох поранено – поліція. За минулу добу, 24 грудня, зафіксовано влучання у семи населених пунктах Донеччини.",
+    "9c552c835bb25623": "На Донеччині загинули двоє людей через російські обстріли у перший день різдвяного «перемирʼя». Двоє людей загинули через російські обстріли Донеччини у перший день «перемирʼя» на Різдво між Україною та Росією. Окупанти вбили людей у Словʼянську та Малотаранівці",
+    "347d303ea8ac85a6": "Двоє загиблих і шестеро поранених: російські дрони атакували Слов’янськ та громади Донеччини. У перший день різдвяного перемир’я внаслідок російських ударів загинули двоє людей, ще шестеро дістали поранення. Найбільше постраждалих — у Слов’янську та Ясногірці. Про це повідомляють Вчасні Новини з посиланням на пресслужбу поліції Донецької області. Протягом доби російські війська атакували сім населених пунктів області: Краматорськ, Слов’янськ, Билбасівку, Малотаранівку, Мирне, Олександрівку та Ясногірку. Під ударами опинилися житлові […]",
+    "530f97279bac82a9": "Унаслідок атак РФ на Донеччині загинули двоє людей. Російські війська 24 грудня атакували сім населених пунктів Донецької області. Двоє людей загинули, ще шестеро зазнали поранень.",
+    "77c3c9cd9dbb5dff": "За першу добу “перемирʼя” від російських атак на Донеччині загинули двоє людей, ще шестеро — дістали поранень. Упродовж 24 грудня, попри оголошене “перемирʼя”, правоохоронці зафіксували влучання в семи населених пунктах області. У чотирьох із них постраждали люди: двоє загинули і шестеро дістали поранень. Про це повідомили в поліції Донеччини. За їхніми даними, минулої доби влучання були у Словʼянську, Билбасівці, Мирному, Краматорську, Малотаранівці,…",
+    "052b061e15edfed4": "У перший день “перемирʼя” з Донеччини евакуювали 123 людини: частину шляху вони долали пішки. Гуманітарна місія “Проліска” 24 грудня евакуювала з небезпечних районів 190 людей, з них 123 — з Донеччини. Через зруйновані російськими авіабомбами мости частину маршруту людям довелося долати пішки. Про це повідомив керівник Гуманітарної місії “Проліска” Євген Каплін. За його словами, у перший день оголошеного “перемирʼя”…",
+    "469d2383c13325e0": "Попри різдвяне перемир'я, росіяни вбили двох людей на Донеччині, ще шістьох поранили. Поліція Донеччини зафіксувала 13 обстрілів за 24 грудня попри різдвяне перемир'я: є загиблі та поранені, пошкоджено 14 цивільних об'єктів",
+    "3a86889761083daa": "На Донеччині за добу з лінії фронту евакуйовано 212 людей - ОВА. \"Всього за добу росіяни 13 разів обстріляли населені пункти Донеччини. З лінії фронту евакуйовано 212 людей, у тому числі 41 дитину\", - повідомив очільник Донецької ОВА Вадим Філашкін. Нагадаємо, РФ за 24 грудня РФ за минулу добу ообстріляла 7 населених пунтків Донеччини.",
+    "43bdb956950168da": "Папа Римський згадав українських дітей у своєму різдвяному посланні. Папа Римський Лев XIV під час виголошення різдвяного послання Urbi et Orbi 25 грудня згадав українських дітей, які страждають через війну країни-агресора Росії, пише Vatican News.",
+    "3fb5d3c9df652b29": "Папа Римський згадав про Україну у своєму традиційному різдвяному посланні. Папа Римський Лев XIV у різдвяному посланні згадав про дітей, які потерпають від війни в Україні, секторі Гази та Судані, і закликав покласти кра «темряві людства»",
+    "5fd1a6d124f086e0": "Папа Римський згадав про Україну у своєму різдвяному зверненні та закликав до миру. Папа Римський Лев XIV виступив перед парафіянами з традиційним різдвяним зверненням, наголосивши на стражданнях українських дітей та зростанні кількості жертв серед цивільного населення.",
+    "0b7bebece55ec712": "У ЗСУ розповіли, скільки разів Росія порушила перемир’я у перший день. 24 грудня російська армія, попри оголошений режим припинення вогню, не припиняла штурмових дій, масованих ударів дронами-камікадзе та обстрілів позицій українських військ і населених пунктів. Про це повідомили у пресслужбі Генерального штабу ЗСУ. За минулу добу зафіксували 101 бойове зіткнення. Окупанти застосували 4033 дрони-камікадзе та здійснили 665 обстрілів населених пунктів і позицій ЗСУ, з них дев’ять […]",
+    "75bca471c6504504": "Генштаб заявив про сотню атак росіян на фронті попри різдвяне перемир'я. Попри оголошений режим припинення вогню, російські окупанти 24 грудня не припиняв штурмових дій, масованих ударів дронами-камікадзе, а також обстрілів позицій українських військ і населених пунктів.",
+    "c36f74218c7cfa5c": "У перший день «перемир’я» на фронті відбулося 101 боєзіткнення, – Генштаб. В Україні розпочалась 1766-та доба повномасштабного вторгнення. Попри оголошений режим припинення вогню, росіяни 24 грудня не припиняли штурмових дій, масованих ударів дронами-камікадзе та обстрілів позицій українських військ і населених пунктів. Відбиваючи ці атаки, Сили оборони України завдали ворогу втрат. Про це йдеться у ранковому зведенні Генштабу за 25 грудня. У відомстві зазначили, що протягом минулої … Continue reading У перший день «перемир’я» на фронті відбулося 101 боєзіткнення, – Генштаб →",
+    "a5ee3a8934b41164": "Росіяни атакували чоловіка, який їхав на мопеді в Дар’ївці. 25 грудня близько 10:50 російські військові атакували безпілотником чоловіка, який їхав на мопеді в Дар’ївці. Про це повідомили у Херсонській ОВА. У 55-річного місцевого жителя діагностували уламкові поранення ніг, контузію, вибухову та закриту черепно-мозкову травми. Бригада екстреної медичної допомоги доправила постраждалого до лікарні. Його стан оцінюють як середньої тяжкості. Запис Росіяни атакували чоловіка, який їхав на мопеді в Дар’ївці спершу з'явиться на Мост .",
+    "a85e9afb7a51d6a9": "Під час «різдвяного перемир’я» на Херсонщині російський дрон атакував чоловіка. Російські військові близько 10:50 25 грудня 2026 року атакували безпілотником чоловіка, який їхав на мопеді в Дар’ївці на Херсонщині.",
+    "e77554d35edff85a": "Військові РФ атакували дроном 55-річного водія мопеда у Дар'ївці на Херсонщині: він у лікарні. 25 грудня близько 10:50 російські військові атакували безпілотником 55-річного чоловіка, який їхав на мопеді в Дар'ївці на Херсонщині. Він отримав поранення",
+    "d61936d6bc177367": "Попри оголошений режим тиші, росіяни атакували чоловіка на Херсонщині. Сьогодні, у Дар’ївці Херсонського району внаслідок російської атаки постраждав 55-річний місцевий житель. Чоловіка госпіталізували, медики оцінюють його стан як середньої тяжкості. Як повідомили у Херсонській ОВА, атака сталася близько 10:50.…",
+    "a7fee66ee941c707": "Під час припинення вогню на Різдво російський дрон атакував чоловіка на мопеді на Херсонщині. ",
+    "84e3d442169a4556": "На Херсонщині дрон РФ поранив 55-річного чоловіка. У різдвяний день, 25 грудня, російські військові на Херсонщині атакували безпілотником чоловіка, який їхав на мопеді. Про це повідомила Херсонська ОВА. «Сьогодні близько 10:50 російські військові атакували безпілотником чоловіка, який їхав на мопеді в Дар’ївці», – йдеться в повідомленні. Зазначається, що у 55-річного місцевого жителя діагностували уламкові поранення ніг, контузію, вибухову та закриту черепно-мозкову травми.... Запис На Херсонщині дрон РФ поранив 55-річного чоловіка спершу з'явиться на Громадське радіо .",
+    "cd002b693d9bfcc3": "На Різдво росіяни атакували дронами цивільних на Херсонщині: є поранені. На Різдво, 25 грудня, російські війська атакували безпілотниками цивільних у двох населених пунктах Херсонщини. Унаслідок ударів постраждали троє людей. Про це повідомили у Херсонській ОВА. Так, близько 10:50 окупанти скинули вибухівку з дрона на 55-річного чоловіка, який їхав на мопеді у Дар’ївці. Він дістав уламкові поранення ніг, контузію, вибухову та закриту черепно-мозкову травми. Потерпілого доправили … Continue reading На Різдво росіяни атакували дронами цивільних на Херсонщині: є поранені →",
+    "f5c13b689f63a67d": "Ворог за добу атакував 14 населених пунктів на Херсонщині, поранені п'ятеро людей. Російські загарбники за минулу добу атакували дронами та з артилерії 14 населених пунктів на Херсонщині, поранені п'ятеро людей.",
+    "f2754ae2d982a2fc": "\"Різдвяне перемир'я\": Росія упродовж дня поранила п'ятьох цивільних на Херсонщині. 25 грудня російські військові атакували безпілотниками Херсон, Комишани та Дар’ївку.",
+    "3f4b3620af9fcd5a": "На другий день перемир’я на Херсонщині поранення дістали п’ятеро людей. У Херсонській області 25 грудня станом на 17:30 внаслідок російської агресії поранено п’ятеро людей.",
+    "476d4ff0ec66c6c9": "Попри перемир’я. Унаслідок російських атак у Херсонській області поранені п’ятеро людей. Попри різдвяне перемир’я з Росією, яке має тривати до 23:01 25 грудня, у Херсонській області через російські атаки були поранені п’ятеро цивільних людей.",
+    "9a2fedac63a02fdc": "З січня запроваджують допомогу родинам цивільних, загиблих внаслідок російської агресії. З 1 січня 2027 року в Україні запрацює механізм надання одноразової грошової допомоги сім’ям цивільних, які загинули або померли внаслідок російської збройної агресії. Розмір допомоги становитиме 100 тисяч гривень на одну загиблу (померлу) людину.",
+    "8c90ae409f5899ad": "З 1 січня в Україні родинам загиблих через агресію РФ виплачуватимуть по 100 тисяч гривень. З 1 січня 2027 року родини загиблих цивільних зможуть отримати 100 тис. грн. Хто має право, яка черговість, куди подавати заяву та які документи потрібні.",
+    "c54de6a9341a9cad": "З 1 січня родинам цивільних, які загинули через агресію РФ, виплачуватимуть по ₴100 000 допомоги. В Україні з 1 січня запрацює механізм надання одноразової грошової допомоги сім’ям цивільних, які загинули або померли внаслідок повномасштабного вторгнення РФ.",
+    "c94479f79b0f9af2": "Сім’ям загиблих цивільних виплатять 100 тисяч гривень. Із 1 січня 2027 року родичі жертв російської агресії зможуть звернутися по допомогу до Пенсійного фонду. Хто має право на кошти та які документи потрібні.",
+    "6bcd4e836c2e597a": "родини загиблих цивільних зможуть отримати 100 тисяч грн від держави: хто має право на допомогу і як її оформити. Експериментальний проєкт діятиме протягом двох років, виплачуватиме допомогу Пенсійний фонд",
+    "afab09f704ec1364": "У Києві досі висока аварійність на всіх ланках електромереж. Над відновленням світла працюють 66 бригад.",
+    "117f6584d19177a2": "«Світло після обстрілу повинно з’явитись у всіх. Хоча б раз»: Коваленко про ситуацію з електрикою в Києві. За даними гендиректора Yasno, 66 бригад енергетиків працюють без перерви, щоб зʼявилась відносна стабільність",
+    "89ca36e096927837": "66 бригад працюють без перерви: у Києві намагаються стабілізувати електропостачання після обстрілів. У п'ятницю, 25 грудня, електроенергія має хоча б один раз і ненадовго з'явитися в усіх абонентів Києва. Однак після останніх російських обстрілів енергетикам поки не вдалося повернутися до графіків погодинних відключень. Наразі фахівці працюють над стабілізацією електропостачання та відновленням пошкодженого обладнання. Про це у Фейсбуці повідомив генеральний директор енергопостачальної компанії Yasno Сергій Коваленко, передає Рубрика. […] The post 66 бригад працюють без перерви: у Києві намагаються стабілізувати електропостачання після обстрілів appeared first on Рубрика .",
+    "7bd7d786c591ef06": "Попри оголошене перемир'я, росіяни не припинили штурмів та обстрілів. На фронті було понад 100 зіткнень — Генштаб. ",
+    "53aca1f823a96b43": "Попри перемир'я росіяни не припиняли штурмових дій та обстрілів — Генштаб. Відбулося понад сотню бойових зіткнень.",
+    "b1999f59f88d3ee3": "Перемир’я не зупинило російські атаки: на фронті зафіксували понад 100 зіткнень. Минулої доби, 24 грудня, найгарячіше було на Покровському та Костянтинівському напрямках. Загалом на фронті відбулося 101 бойове зіткнення: втрати окупантів склали 1167 осіб. Про це пише Рубрика з посиланням на зведення Генштабу ЗСУ. \"Навіть в умовах оголошеного режиму припинення вогню противник не припиняє штурмів і намагається просуватися вперед. Дотримуючись взятих зобов'язань, Сили оборони України відбивають ці атаки та завдають […] The post Перемир’я не зупинило російські атаки: на фронті зафіксували понад 100 зіткнень appeared first on Рубрика .",
+    "c204b8a215595fba": "Війська РФ не припиняють боїв, попри перемир’я. Генштаб ЗСУ заявив про атаки на восьми напрямках фронту. За даними штабу, протягом минулої доби зафіксовано 101 бойове зіткнення",
+    "45c25149161c1378": "Генштаб: на фронті відбулося 101 боєзіткнення, ЗСУ знищили понад тисячу окупантів. В умовах оголошеного режиму припинення вогню росіяни не припиняють штурмів і намагається просуватися вперед. Протягом минулої доби, 24 грудня, на фронті зафіксували 101 бойове зіткнення, інформує Генеральний штаб Збройних сил України.",
+    "5a45afbf421eec4c": "Під час різдвяного перемир’я на фронті відбулося 101 бойове зіткнення — Генштаб ЗСУ. Попри оголошене перемир’я, армія РФ не припиняла штурмових дій, масованих ударів дронами-камікадзе та обстрілів українських позицій і населених пунктів. Протягом доби зафіксовано 101 бойове зіткнення.",
+    "b6398e4bb9205533": "Попри оголошений режим припинення вогню зафіксовано 101 бойове зіткнення – Генштаб. The post Попри оголошений режим припинення вогню зафіксовано 101 бойове зіткнення – Генштаб appeared first on Фарватер. Схід .",
+    "b04b36f8f0daa1b7": "Різдвяне перемирʼя закінчилося. За 48 годин припинення вогню росія порушила його 7383 рази — Генштаб. ",
+    "c3c6609d02a24ec7": "Перше різдвяне перемир'я завершилось: з початку доби росіяни здійснили 38 атак на фронті. Перший етап різдвяного перемир'я закінчився, російські війська здійснили 38 атак по позиціях Сил оборони України. Наступне перемир'я – на Новий рік.",
+    "0d2641f9d04bebe5": "На Подолі у Києві стався вибух у кав'ярні: загинула людина. У Подільському районі Києва людина загинула внаслідок пожежі у закладі громадського харчування. За попередньою інформацією, вибухнув газовий балон.",
+    "745a220297271960": "На Подолі у Києві стався вибух у кав’ярні: загинула людина. У Подільському районі Києва людина загинула внаслідок пожежі у закладі громадського харчування. Про це повідомили в ДСНС увечері 25 грудня. Як зазначили рятувальники, повідомлення про вибух із подальшим загорянням на вулиці Хорива надійшло о 15:51. Загоряння сталось в одній із кав’ярень. Під час гасіння пожежі рятувальники виявили тіло людини. О 16:26 пожежу ліквідували на площі 100 […] The post На Подолі у Києві стався вибух у кав’ярні: загинула людина first appeared on Новинарня .",
+    "122dd168d829b048": "У київській кавʼярні стався вибух і пожежа, загинула людина. У Подільському районі Києва під час гасіння пожежі в кавʼярні рятувальники виявили тіло загиблої людини.",
+    "c1573da84c0433a8": "У Києві стався вибух в одній із кав'ярень. Є загибла. У Подільському районі Києва 25 грудня стався вибух в одній із кав’ярень на вулиці Хорива.",
+    "e2b151b28b6f53e4": "У київській кавʼярні на Подолі сталася пожежа — там загинула людина. Ймовірно, міг вибухнути балон. ",
+    "2e3cade1be1742cc": "В Подільському районі Києва стався вибух у кав’ярні, людина загинула. У Подільському районі Києва, неподалік від Контрактової площі, 25 грудня людина загинула внаслідок пожежі в закладі громадського харчування. За попередньою версією подій, у кав’ярні вибухнув газовий балон.",
+    "7fd60d2f8d87a80d": "У Києві вибух спричинив пожежу в кав’ярні: є загиблий. Загоряння виникло у Подільському районі столиці.",
+    "83db84e5d71736f5": "В одній з кавʼярень Києва стався вибух і пожежа, є жертва. У Подільському районі Києва 25 грудня стався вибух із подальшим загорянням в одній із кав’ярень на вулиці Хорива. У результаті інциденту загинула людина.",
+    "f4ded5bac58b0d0c": "В одній з київських кав’ярень стався вибух з пожежею, загинула людина (ФОТО, ВІДЕО). У Подільському районі Києва під час гасіння пожежі в кавʼярні рятувальники виявили тіло загиблої людини. Про це повідомило Головне управління ДСНС у Києві. Інформація про вибух із подальшим загорянням на вулиці Хорива надійшла рятувальникам о 15:51 у п’ятницю, 25 грудня. На місці вогнеборці встановили, що загоряння виникло в одній із кавʼярень. Під час гасіння пожежі... Запис В одній з київських кав’ярень стався вибух з пожежею, загинула людина (ФОТО, ВІДЕО) спершу з'явиться на Громадське радіо .",
+    "175d726be86bf651": "На Подолі під час пожежі в кав'ярні загинула людина. У Подільському районі Києва сталася пожежа в кав'ярні на вулиці Хорива. Рятувальники виявили тіло людини та ліквідували загоряння на площі 100 квадратних метрів. Причину пожежі встановлюють правоохоронці",
+    "feea5bccfe2d042d": "На Подолі пролунав вибух у кав'ярні: рятувальники знайшли тіло. У медіа пишуть, що причиною вибуху став газовий балон.",
+    "83e9fce5334362fa": "В Україні запустять пілотний проєкт судового ШІ-помічника: як він працюватиме. Уряд підтримав запуск пілотного проєкту судового ШІ-помічника, який допомагатиме розглядати справи про порушення правил дорожнього руху. Водії зможуть ознайомлюватися з матеріалами справи, подавати заяву про її розгляд без своєї участі та сплачувати штраф у застосунку «Дія» Запис В Україні запустять пілотний проєкт судового ШІ-помічника: як він працюватиме спершу з'явиться на Антикризовий медіа-центр .",
+    "0e2108a1dacb7605": "ШІ буде допомагати судам розглядати справи про порушення ПДР. Уряд підтримав запуск пілотного проєкту судового ШІ-помічника. Це допоможе суддям швидше розглядати типові справи про порушення ПДР, а водіям – вирішувати все онлайн у \"Дії\". Запис ШІ буде допомагати судам розглядати справи про порушення ПДР спершу з'явиться на Букви .",
+    "e1b41810eccaad35": "Уряд підтримав запуск пілотного проєкту зі створення ШІ-помічника для суддів. Кабінет міністрів України підтримав запуск пілотного проєкту судового ШІ-помічника в межах якого, судді зможуть швидше розглядати окремі справи про порушення правил дорожнього руху( ПДР), а водії в застосунку \"Дія\" зможуть ознайомитися з обставинами справи та підтвердити Дія. Підписом заяву про її розгляд без своєї участі , йдеться у повідомленні Міністерства цифрової трансформації.",
+    "dc986be1d1d3bdeb": "В Україні запустять ШІ-помічника для суддів. Справи про порушення ПДР можна буде вирішувати через «Дію». ",
+    "43246207e577c21f": "ШІ-помічник для суддів: як водії закриють справу про ПДР у Дії. Водіям, яких оштрафують за порушення ПДР, не доведеться їхати до суду: уряд підтримав пілот судового ШІ-помічника, який готує проєкт постанови, а водій погоджується на розгляд без своєї участі просто в застосунку, повідомляє Мінцифри 25 грудня 2026 року.",
+    "91950c71ec5649c2": "Уряд підтримав запуск ШІ-помічника для швидшого розгляду справ про порушення ПДР. Штучний інтелект готуватиме чернетку для судді, той перевірятиме її і вирішуватиме: підписати підготовлений ШІ проєкт, відредагувати його або відхилити й розглянути справу у звичайному порядку.",
+    "083629a4065f168b": "В Україні запустять судового ШІ-помічника, що прискорить розгляд окремих справ про порушення ПДР. Скоро українцям не доведеться витрачати час на поїздки до с",
+    "0a60154b052ff9fa": "ШІ допомагатиме суддям штрафувати українців за порушення ПДР – Мінцифри. Мінцифри оголосило про запуск пілотного проєкту судового ШІ-помічника, який дозволить суддям прискорити розгляд типових справ про порушення ПДР. Водії зможуть отримувати судові рішення та сплачувати штрафи через застосунок Дія.",
+    "5690e30a460a9ba8": "В Україні запускають ШІ-помічника для суддів, який допомагатиме розглядати справи про порушення ПДР. В Україні запускають пілотний проєкт штучного інтелекту для суддів. Він має допомогти скоротити час розгляду типових адміністративних справ, зокрема щодо порушень правил дорожнього руху.",
+    "cee47e0916d39f6b": "В Україні тестуватимуть ШІ-помічника для суддів у справах порушення ПДР. Уряд підтримав запуск пілотного проєкту судового ШІ-помічника, який допомагатиме розглядати типові справи про порушення правил дорожнього руху. Водії зможуть ознайомлюватися з матеріалами справи та підтверджувати згоду на її розгляд без особистої присутності через «Дію», повідомили в Міністерстві цифрової трансформації України.",
+    "a8b3ee0e616fdfb6": "В Україні запускають судового ШІ-помічника для справ про порушення ПДР. Кабінет міністрів підтримав запуск пілотного проєкту судового ШІ-помічника, який аналізуватиме справи та готуватиме проєкти постанов для суддів.",
+    "f2e1b15fec013126": "Операція «Карфаген»: правоохоронці повідомили про нові підозри двом особам. Цих людей підозрюють створенні злочинної оргназації та участь у ній, катуванні, підробці іноземної валюти та інших злочинах.",
+    "c0f5a3718ef1a3af": "Операція «Карфаген»: САП повідомила про підозру ще двом людям. Один із підозрюваних – організатор структурної частини злочинної організації, інший – його підлеглий",
+    "8042ed8fdeeb9948": "Операція «Карфаген»: антикорупційні органи оголосили нові підозри. Національне антикорупційне бюро України та Спеціалізована антикорупційна прокуратура повідомили про підозру організатору структурної частини та підлеглому організатора злочинної організації, викритої в межах операції «Карфаген».",
+    "95a89cf6022e70e8": "Операція «Карфаген»: НАБУ та САП повідомили про нові підозри двом учасникам. НАБУ та САП повідомили про підозри ще двом учасникам злочинної організації, викритої в межах операції \"Карфаген\". Йдеться про організатора одного зі структурних підрозділів угруповання та його підлеглого. Запис Операція «Карфаген»: НАБУ та САП повідомили про нові підозри двом учасникам спершу з'явиться на Букви .",
+    "eb29061b953ff085": "У межах операції \"Карфаген\" САП та НАБУ повідомили про підозру ще двом фігурантам. У межах операції \"Карфаген\" детективи НАБУ за процесуального керівництва прокурорів САП повідомили про підозру ще двом особам, повідомляє пресслужба Спеціалізованої антикорупційної прокуратури.",
+    "ff59f3f7dff831f5": "Хабарі правоохоронцям та катування: НАБУ і САП оголосили нові підозри у справі \"Карфаген\". Двом фігурантам справи інкримінують причетність до діяльності злочинної організації, корупції та підроблення іноземної валюти.",
+    "698ffd4d9346ec2f": "Операція «Карфаген»: НАБУ та САП повідомили про підозру ще двом особам. НАБУ та САП повідомили про підозру ще двом особам у межах операції «Карфаген». За даними «Слово і діло», одним із підозрюваних є Єгор Буркін на прізвисько «Мексиканець».",
+    "7af15f5502f0c343": "Операція «Карфаген-2»: НАБУ і САП повідомили про підозри Єгору Буркіну і підлеглому «Кримінала» Путілову. ",
+    "a015fff992766a00": "НАБУ та САП повідомили про нові підозри двом учасникам справи «Карфаген». Національне антикорупційне бюро України (НАБУ) та Спеціалізована антикорупційна прокуратура (САП) повідомиили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген»",
+    "66baae300fd16e22": "Операція «Карфаген»: НАБУ та САП повідомили про підозри Буркіну та підлеглому «Кримінала». ",
+    "16eb9686bb0271c5": "Операція «Карфаген 2»: НАБУ повідомило про нові підозри. Ірта-fax - Інформаційний портал Детективи Національного антикорупційного бюро України (НАБУ) розширили коло підозрюваних у справі про діяльність злочинної організації, яка, за даними слідства, діяла під прикриттям правоохоронців. Денис Молотов",
+    "6747c75ee8e4b6c9": "Операція «Карфаген»: НАБУ та САП повідомили про нові підозри. НАБУ та САП повідомили про підозру організатору структурної частини та підлеглому організатора злочинної організації, викритої в межах операції «Карфаген». Про це повідомляє НАБУ. Першому повідомили про підозру у створенні злочинної організації та організації надання неправомірної вигоди високопосадовцям правоохоронних органів. Його дії кваліфіковано за ч. 1 ст. 255 та ч. 3 ст. 27, ч. 3 ст.... Запис Операція «Карфаген»: НАБУ та САП повідомили про нові підозри спершу з'явиться на Громадське радіо .",
+    "62a5191e3bf4d6be": "НАБУ і САП повідомили нові підозри у справі «Карфаген». Національне антикорупційне бюро (НАБУ) та Спеціалізована антикорупційна прокуратура (САП) повідомили про нові підозри двом учасникам злочинної організації, викритої раніше під час спецоперації «Карфаген». Йдеться про організатора однієї зі структурних ланок угруповання та його підлеглого.",
+    "3e6fb6f6286923da": "Операція \"Карфаген\": НАБУ та САП оголосили підозри \"Мексиканцю\" та \"Паші\" – джерела. Детективи НАБУ за процесуального керівництва прокурорів САП повідомили про підозру ще двом особам у межах операції \"Карфаген 2\", а саме організатору структурної частини злочинної організації та його підлеглому.",
+    "92c29e87d7bcf09b": "У справі \"Карфаген\" з'явилися нові підозри. \"НАБУ та САП повідомили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген»\", - повідомило 25 грудня антикорупційне бюро у своємо тг-каналі. Йдеться про організатора структурної частини злочинної організації та підлеглого організатора. \"Першому...",
+    "abe6980a1ee7db73": "Операція «Карфаген»: НАБУ оголосило нові підозри двом фігурантам. НАБУ та САП повідомили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген». Йдеться про організатора структурної частини угруповання та підлеглого організатора. Про це повідомили у пресслужбі НАБУ. Першому фігуранту інкримінують створення злочинної організації та організацію надання неправомірної вигоди високопосадовцям правоохоронних органів (ч. 1 ст. 255, ч. 3 ст. 27, ч. 3 … Continue reading Операція «Карфаген»: НАБУ оголосило нові підозри двом фігурантам →",
+    "38749d84f8b576b2": "У межах справи «Карфаген» два фігуранти отримали нові підозри: ZN.UA дізналося їхні імена. ",
+    "ade8e473a9f94fd5": "Фінляндія вперше з часів Другої світової збила повітряну ціль. Виявилося, це російська ракета Х-101. ",
+    "2833ac86628adef5": "Фінляндія збила російську ракету Х-101, яка пів години перебувала в її повітряному просторі. Влада країни наразі не вважає, що інцидент був навмисною атакою на Фінляндію.",
+    "547242dacbe87e15": "У Фінляндії, ймовірно, збили російську крилату ракету Х-101. Це перший такий випадок із часів Другої світової війни. ",
+    "cbb9a0e0f5a5624c": "У Фінляндії вперше з часів Другої світової збили російську ракету. Влада країни наразі не вважає, що інцидент був навмисною атакою на Фінляндію",
+    "7ea61d243bc0bd2c": "У Південній Кореї повідомили про витік даних митниці, що торкнувся близько 860 тисяч мандрівників. Наразі триває розслідування, яке має встановити точний масштаб витоку та обставини його виникнення.",
+    "9ecaae3ef18e44e9": "У Південній Кореї через ШІ-атаку стався витік даних 860 тисяч мандрівників. З митної системи зникли паспортні відомості й декларації",
+    "ddbc550c417a0a67": "У Південній Кореї внаслідок кібератаки стався витік даних 860 тисяч мандрівників. У Південній Кореї хакери зламали онлайн-систему митного декларування, ймовірно, з використанням штучного інтелекту. Внаслідок кібератаки стався витік персональних даних близько 860 тисяч мандрівників.",
+    "d76535d87b054a66": "У Південній Кореї через імовірну кібератаку з використанням ШІ могли викрасти дані 860 тисяч мандрівників. ",
+    "a3b2b556f0f0826f": "Грузія екстрадувала до Південної Кореї українця, підозрюваного у хакерських атаках на університети та інші компанії. ",
+    "b13d2254366c5009": "У Південноукраїнську лікарня заявила про розголошення медичних даних пацієнтів. У Південноукраїнську лікарня заявила на лікарку, яка винесла з медзакладу журнал із персональними даними пацієнтів і використала його у трудовому спорі.",
+    "4814648c7ea582e2": "Правоохоронці викрили розтрату понад 21,5 млн грн на закупівлі неякісного вугілля для ЗСУ. Правоохоронці викрили схему заволодіння понад 21,5 млн грн бюджетних коштів під час закупівлі твердого палива для потреб військових частин та оголосили про підозру посадовцю Київського квартирно-експлуатаційного управління (КЕУ) та двом комерсантам: керівнику приватної фірми-постачальника та фактичному власнику бізнес.",
+    "ac69af20b2f78af7": "Трьох ділків підозрюють в розтраті ₴21,5 млн на закупівлі неякісного вугілля для ЗСУ. Посадовця Київського квартирно-експлуатаційного управління та двох представників приватного підприємства підозрюють у привласненні понад 21,5 млн грн на закупівлі неякісного вугілля для військових частин. Запис Трьох ділків підозрюють в розтраті ₴21,5 млн на закупівлі неякісного вугілля для ЗСУ спершу з'явиться на Букви .",
+    "1ef8887791e15762": "Зекономили на вугіллі: ДБР заявило про викриття схеми на понад 21,5 млн грн під час закупівель для ЗСУ. ДБР повідомила про підозру посадовцю Київського квартирно-експлуатаційного управління та двом представникам приватного підприємства. Їх звинувачують, які привласнили понад 21,5 млн грн на закупівлі вугілля для військових частин",
+    "03300d363efb2786": "У Києві на закупівлі вугілля для ЗСУ розтратили понад 21,5 млн грн. Трьом фігурантам повідомили про підозру в розтраті понад 21,5 млн грн під час закупівлі неякісного вугілля для потреб Збройних Сил України, пише КУРС з посиланням на Національну поліцію України. Корупційну схему викрили оперативники управління стратегічних розслідувань у місті Києві Нацполіції спільно зі слідчими територіального управління ДБР у Києві. Як встановили правоохоронці, у серпні 2025 року […]",
+    "520cb0b9a18daef3": "На закупівлі вугілля для ЗСУ переплатили понад 21,5 млн грн: трьом фігурантам оголосили підозри. The post На закупівлі вугілля для ЗСУ переплатили понад 21,5 млн грн: трьом фігурантам оголосили підозри appeared first on Фарватер. Схід .",
+    "9cdbc9433c095eb1": "Поліція викрила розтрату понад ₴21,5 мільйона на вугіллі для ЗСУ. Правоохоронці повідомили про підозру трьом особам у справі про розтрату понад 21,5 млн грн на закупівлі неякісного вугілля для Збройних сил України.",
+    "9e113e29df814c5c": "Трамп пообіцяв продати ракети для систем Patriot на потреби України. У листопаді український президент казав, що Київ очікував на 48 ракет, які не могли передати через відсутність рішення голови Пентагону.",
+    "9958e11e8b9d023d": "«НАТО оплачує їхню вартість». Трамп підтвердив передачу Україні ракет до Patriot. «Ми допоможемо їм отримати кілька ракет (ракети) для систем Patriot. Вони запитували, чи можливо це, і ми надамо їм певну кількість»",
+    "3158fed1b8622906": "Трамп: Україна отримає ракети Patriot через європейських союзників по НАТО. США допоможуть Україні отримати додаткові ракети для зенітних ракетних комплексів Patriot, яких Київ «відчайдушно потребує». Про це заявив президент США Дональд Трамп під час спілкування з журналістами у своїй резиденції Мар-а-Лаго напередодні Різдва. Про це йдеться у звіті пулу...",
+    "645bfed9f6475c31": "Трамп пообіцяв нові ракети Patriot для України через союзників по НАТО. Україна отримає невелику партію американських ракет-перехоплювачів для систем ППО Patriot через союзників по НАТО. Про це заявив президент США Дональд Трамп, наголосивши, що Україна “відчайдушно” потребує цих боєприпасів. Про це він сказав в інтерв’ю Bloomberg у своєму маєтку Мар-а-Лаго у Флориді 24 грудня. “Ми збираємося допомогти їм (Україні – “Н”) отримати кілька ракет Patriot. […] […] The post Трамп пообіцяв нові ракети Patriot для України через союзників по НАТО first appeared on Новинарня .",
+    "475fa60a983c116a": "Трамп пообіцяв Україні «кілька» ракет для Patriot коштом НАТО. Ірта-fax - Інформаційний портал Сполучені Штати допоможуть Україні отримати додаткові ракети для зенітних ракетних комплексів «Patriot». Фінансуватиме їх постачання НАТО, заявив президент США Дональд Трамп під час спілкування з журналістами у четвер, 24 грудня. Денис Молотов",
+    "d8f8b32b1301f236": "Трамп пообіцяв Україні партію ракет до Patriot. Президент США уточнив, що ракети спочатку направляють до Європи для НАТО, а звідти частина озброєння надійде Україні",
+    "17f3d1ea5febd60a": "99 атак во время перемирия, 1200 км² освобожденных территорий и ракеты Patriot: главное о войне. Дональд Трамп пообещал Украине дополнительные ракеты для Patriot и прокомментировал перспективы прекращения огня. Тем временем российские войска продолжили наступление и за сутки 99 раз атаковали украинские позиции. В Минобороны также сообщили о результатах наступательных операций 2026 года: 73 освобожденных населенных пункта и более 1200 квадратных километров территории возвращены под контроль Украины. Сообщение 99 атак во время перемирия, 1200 км² освобожденных территорий и ракеты Patriot: главное о войне появились сначала на Одеське життя .",
+    "cd1fd41202f9be6d": "В Одесі з нагоди Різдва відбулася спільна коляда. В Одесі 25 грудня 2026 року відбулася спільна коляда. Сотні людей пройшлися середмістям, співаючи колядки та тримаючи в руках різдвяні зірки.",
+    "f35d9397af22f467": "Масштабна коляда відбулась на Різдво в Одесі. В Одесі 25 грудня на Різдво вдруге провели спільну коляду – учасники пройшли середмістям із різдвяними зірками.",
+    "bda2c68de0ff7ef2": "Сотні людей об’єднала різдвяна коляда у центрі Одеси. У центрі Одеси відбулася різдвяна хода, яка об’єднала сотні одеситів та гостей міста. Про це повідомили у пресслужбі Одеської міської ради. Родини з дітьми, молодь та люди старшого віку зібралися разом, щоб заспівати традиційних колядок і привітати одне одного з Різдвом. Маршрут ходи спланували з урахуванням безпекової ситуації — обирали локації поблизу укриттів, якими учасники могли скористатися у разі повітряної Сообщение Сотні людей об’єднала різдвяна коляда у центрі Одеси появились сначала на Новини Одеси - Odesa Online .",
+    "d242f9cba32a5ba8": "В Одесі відбулася спільна різдвяна коляда: фоторепортаж. В Одесі на Різдво містяни зібралися на спільну коляду. Учасники прийшли з різдвяними зірками, вдягнули святкове вбрання та разом співали українських колядок. Як це було — дивіться у фоторепортажі МОСТа. Запис В Одесі відбулася спільна різдвяна коляда: фоторепортаж спершу з'явиться на Мост .",
+    "0c2477b3ffe89d46": "З різдвяними зірками та колядками в Одесі влаштували масштабну ходу. На Різдво в Одесі за новою традицією другий рік поспіль провели спільну коляду. Понад тисячу людей долучилися до святкової ходи із різдвяними зірками та співали колядки.",
+    "30c6b745abe8dcc0": "На Різдво в Одесі вдруге провели “Спільну коляду”. 25 грудня, у день Різдва Христового, понад 1500 людей зібралися в центрі Одеси на «Спільну коляду. Різдво на узбережжі свободи», щоб разом співати колядки, нести різдвяні зірки та ділитися радістю Різдва. Уже другий рік поспіль агенція розвитку культури Півдня «Узбережжя свободи» об’єднує містян і гостей Одеси навколо давньої традиції колядування, започатковуючи водночас нову міську традицію [...]",
+    "c319becc1f2f4de2": "Двоє людей загинули внаслідок ДТП у Приморському районі Одеси. Увечері 25 грудня на проспекті Шевченка в Одесі сталася смертельна дорожньо-транспортна пригода. Про це повідомили у пресслужбі ГУНП в Одеській області. За попередніми даними поліції, водій автомобіля Audi не впорався з керуванням та врізався в дерево. Внаслідок аварії двоє людей загинули, ще двоє отримали травми. На місці ДТП працюють слідчо-оперативна група та патрульні. Правоохоронці встановлюють усі обставини події та вирішують Сообщение Двоє людей загинули внаслідок ДТП у Приморському районі Одеси появились сначала на Новини Одеси - Odesa Online .",
+    "079ca8e76885148f": "В Одесі відбулася прем’єра нової музичної версії відомої колядки. «Добрий вечір тобі, пане господарю».",
+    "e306d13309c59551": "Ринки у Чернівцях на Новий рік: графік роботи 31 грудня та 1 січня. Як працюватимуть Калинівський, Центральний та Верхній ринки у Чернівцях у Новий рік 31 грудня і 1 січня. Графік роботи на новорічні свята",
+    "d7f2703e38bf51a7": "Калинівський ринок у Чернівцях не працюватиме 1 січня. В інші дні торговельний майданчик працюватиме за звичним графіком. Калинівський ринок у Чернівцях матиме два вихідних дні під час різдвяно-новорічних свят. Торговельний майданчик не працюватиме 25 грудня, на Різдво Христове, та 1 січня, у Новий рік. Про це повідомили на... The post Калинівський ринок у Чернівцях не працюватиме 1 січня appeared first on Шпальта .",
+    "7f43aa0fa9753763": "У Чернівцях повідомили графік роботи Калинівського ринку на різдвяно-новорічні свята. Калинівський ринок у Чернівцях не працюватиме на Різдво та Новий рік. Про це пише С4 із посиланням на Калинівський ринок у Facebook. Вихідними на ринку будуть два святкові дні: 25 грудня — Різдво Христове; 1 січня — Новий рік. В усі інші дні Калинівський ринок працюватиме за звичним графіком. Слідкуйте за нами у Telegram",
+    "2d9eaf555b542831": "У Чернівцях п’ять ринків зупинили роботу за останні п'ть років: яка причина. Замість двох ринків у місті з'являться готель та багатоповерхівки",
+    "500da001a71e288d": "У Чернівцях через ремонтні роботи вимкнуть воду на низці вулиць: адреси. Води не буде з 13:00 до 18:00",
+    "2be562d020777b9f": "Серіал «Гаррі Поттер» від HBO виходить в Україні: усе, що потрібно знати перед прем’єрою. Перший сезон на вісім серій стартує 25 грудня на HBO Max і MEGOGO.",
+    "9c4fe0ef01c5e8bc": "HBO випустила перші два епізоди нового серіалу про Гаррі Поттера. Стримінговий сервіс HBO Max 25 грудня представив перші два епізоди серіалу \"Гаррі Поттер і філософський камінь\", знятого за мотивами однойменної книги Джоан Ролінґ. Перший сезон складатиметься з восьми серій, які",
+    "0235d5370666c46f": "HBO випустив перші два епізоди серіалу про Гаррі Поттера. ",
+    "e0af5410aceb98c1": "Що ми забули про світ Гаррі Поттера: історії та деталі, які варто згадати перед виходом нового серіалу. ZN.UA зібрало цікаві подробиці книжкового світу, які не потрапили до фільмів, а також факти про масштаби виробництва нового серіалу HBO.",
+    "2299eb122db9a6d8": "HBO нарешті випустив серіал про Гаррі Поттера. А ви цю історію читали чи дивилися? Якщо думаєте, що різниці немає, то у нас до вас десять запитань. Різдвяний тест «Бабеля». Сьогодні на екрани вийшли перші дві серії серіалу «Гаррі Поттер і філософський камінь» від HBO. Двадцять пʼять років тому режисер Кріс Коламбус назавжди повʼязав історію про хлопчика, що вижив, із Різдвом, щоправда, саму історію довелося добряче скоротити — одні сцени не вмістилися у фільм, а інші з тодішніми спецефектами було неможливо зняти. Творці серіалу обіцяють показати все, що залишилося за кадром, і навіть додати локації та сюжетні лінії, яких не було в книгах. А ви памʼятаєте, як усе було в книжці і що змінили для фільму? Перевірте себе в різдвяному тесті «Бабеля».",
+    "2ab8307fbea49282": "Волдеморт із фільмів про Гаррі Поттера. Рейф Файнз звернувся до українців на Різдво. Британський актор Рейф Файнз підтримав українців на Різдво. Відео з актором з’явилося на сторінці громадської організації Ukraine WOW в Instagram.",
+    "0083f3952b6de294": "На Харківщині продовжаться погодинні відключення світла: оновлений графік. Через складну ситуацію, яку спричинили російські атаки по Об’єднаній енергосистемі, у п’ятницю 25 грудня, з 00:00 до 24:00 у Харківській області діятимуть графіки погодинних відключень.",
+    "6149ae0c7643cc95": "У Харківській області 26 грудня діятимуть графіки погодинних відключень електроенергії. Для промисловості та бізнесу з 00:00 до 24:00 діятимуть графіки обмеження потужності (ГОП).",
+    "9d9ead784403bbfb": "Перемир’я на Харківащині: жодного обстрілу, але 101 бойове зіткнення. Українські підрозділи відбили атаки противника на Південно-Слобожанському та Куп’янському напрямках.",
+    "897d6fe41f972951": "Якою буде погода на Харківщині у суботу 26 грудня. 26 грудня у Харкові буде хмарно, температура підніметься до чотирьох градусів тепла вдень. Прогнозують слабкий туман та ожеледь. Про це повідомили у Харківському регіональному гідрометеоцентрі. В області також очікується туман, ожеледь, на дорогах ожеледиця. Температура коливатиметься від нуля до пʼяти градусів тепла. Вітер північно-східний, 5 – 10 м/с. Нагадаємо, 24 грудня вулицями Харкова ходили колядники з різдвяною зіркою, козою, чортом і янголом. Вони заходили до кав’ярень, співали колядок і розігрували традиційний вертеп.",
+    "2ca8461e3b31ee0f": "Понад 13 годин без світла на добу: як діють графіки відключень на Харківщині. Ситуація з енергетикою залишається складною.",
+    "519490ee89a6e48a": "Кому не вимикатимуть світло 26 грудня на Харківщині: графік по чергах. 26 грудня на Харківщині діятимуть погодинні відключення, але підчерги 2.1, 4.1 та 4.2 не вимикатимуться. Коли не буде світла в інших чергах — дивіться графік",
+    "29c7308dab3775ac": "На Одещині військовий у СЗЧ випадково підірвав гранату в будинку: загинула жінка. В Одеській області поліція затримала військовослужбовця, який підірвав гранату у власному будинку, внаслідок чого загинула жінка.",
+    "4db5f4c01f62a77f": "На Одещині військовий підірвав гранату в будинку: загинула жінка. У Біляївській громаді Одещини 25 грудня 2026 року в будинку вибухнула граната. Жінка загинула, а двоє чоловіків зазнали травм. Боєприпас підірвав військовий. Йому загрожує до семи років ув'язнення.",
+    "46a0bc0027537f1a": "На Одещині військовослужбовець підірвав гранату у власному будинку, є жертва. В Одеській області затримали 32-річного військовослужбовця у СОЧ, який підірвав ручну гранату. Внаслідок інциденту загинула жінка.",
+    "9b10fb91d91e90e0": "На Одещині чоловік підірвав гранату під час застілля: є загибла. Йому загрожує до семи років ув’язнення.",
+    "60f4bda8966506ab": "Військовий у СЗЧ випадково підірвав гранату в будинку на Одещині, загинула жінка. Вночі 25 грудня на Одещині 32-річний військовий, який самовільно залишив частину, підірвав гранату в будинку, де перебував разом зі ще двома своїми односельцями. Внаслідок вибуху загинула жінка. Про це повідомила поліція Одещини вдень у п’ятницю. За даними правоохоронців, подія сталася в одному з сіл Біляївського району. Про неї поліціянтам повідомив сам військовий. Поліція попередньо встановила,... Запис Військовий у СЗЧ випадково підірвав гранату в будинку на Одещині, загинула жінка спершу з'явиться на Громадське радіо .",
+    "6595a4678cc8c332": "Військовий у СЗЧ підірвав гранату на Одещині, загинула жінка. В Одеській області правоохоронці затримали військовослужбовця, який підірвав гранату у будинку. Внаслідок вибуху загинула жінка.",
+    "cf2967f49bd9f03d": "На Одещині затримали військового, через вибух гранати в його будинку загинула жінка – поліція. На Одещині поліцейські затримали 32-річного військовослужбовця, через необережне поводження якого з гранатою в його будинку загинула жінка, повідомляє ГУНП в Одеській області.",
+    "a3b2817d92893177": "На Одещині під час застілля вибухнула граната, загинула жінка. В одному із сіл на Одещині під час застілля вибухнула граната. Через вибух загинула 34-річна жінка, ще двоє чоловіків дістали поранення.",
+    "d513fee489e67a6e": "На Одещині судитимуть чоловіка, який встановлював GPS-трекери на військову техніку. Чоловік збирав для російських спецслужб інформацію про вантажні потяги та військові об’єкти, а також встановлював GPS-трекери на транспорт.",
+    "69ae74d28244f7aa": "На Одещині у ДТП за участю п'яного водія травмувалися двоє людей. У селищі Саврань на Одещині 24 грудня 2026 року зіткнулися два легковики. Обидва керманичі травмувалися. Один із чоловіків у момент аварії був п'яний: кількість алкоголю в його крові всемеро перевищила допустиму норму.",
+    "fc0ba6a5d8ecb223": "Прикордоннику з Одещини присвоїли посмертно звання Героя України. Штаб-сержанту Руслану Арабаджи посмертно присвоєно звання Героя України з врученням ордена «Золота Зірка». Відповідний Указ Глава держави підписав 24 грудня 2026 року. Високу державну нагороду військовослужбовцю присвоєно за особисту мужність і героїзм, виявлені під час захисту державного суверенітету та територіальної цілісності України, а також за самовіддане служіння Українському народові. Руслан Арабаджи народився 7 серпня 1995 [...]",
+    "e8f7b69b5a02683b": "Прикордоннику Руслану Арабаджи з Орлівки посмертно присвоїли звання Героя України. Штаб-сержанту Руслану Арабаджи, уродженцю села Орлівка Ренійської громади, посмертно присвоїли звання Героя України з удостоєнням ордена «Золота Зірка». Відповідний указ №1277/2026 Президент Володимир Зеленський підписав 24 грудня. Про це повідомляє інтернет-видання «Махала» з посиланням на документ. Захисника відзначили за особисту мужність і героїзм, виявлені під час захисту державного суверенітету та територіальної цілісності України, а також […] Запис Прикордоннику Руслану Арабаджи з Орлівки посмертно присвоїли звання Героя України спершу з'явиться на Махала .",
+    "795efe380d073131": "Прикордоннику з Одещини Руслану Арабаджи присвоїли звання Герой України. Прикордоннику Руслану Арабаджи з Одещини посмертно присвоїли звання Герой України. Відповідний указ підписав президент Володимир Зеленський. Військовий загинув 7 лютого 2025 року в Курській області. Понад рік його вважали зниклим.",
+    "459901d83009ffde": "Втрати Волині: на Харківщині, Донеччині і Сумщині загинули ще п'ятеро бійців. У боях з РФ на Сумщині, Харківщині і Донеччині загинули ще п'ятеро волинян: Андрій Члек, Іван Мусій, В'ячеслав Лещук, Володимир Корельчук і Віктор Савіцький",
+    "d1e2ae0133d5ddbb": "На Сумщині загинув воїн із Торчинської громади Володимир Корельчук. 24 квітня під час виконання бойового завдання на Сумщині загинув захисник із селища Торчин Володимир Корельчук. Про це повідомляють на сторінці Торчинської громади у «Фейсбук». «У ці світлі різдвяні дні, коли хочеться говорити про радість, надію та життя, ми знову отримуємо страшні звістки. Війна не дає забути про свою жорстоку ціну. І сьогодні ця ціна […] The post На Сумщині загинув воїн із Торчинської громади Володимир Корельчук appeared first on Волинь Online .",
+    "7b75e8ff7e2bf2af": "У громаді на Черкащині проведуть в останню путь солдата, який загинув на Сумщині. У селищі Драбів на Черкащині попрощаються із солдатом Анатолієм Михликом, який загинув на Сумщині. Йому було 45 років. У Драбові просять утворити живий коридор",
+    "bb00e77f878a0e40": "На фронті загинув Сергій Байдак з Сумщини. Сергій Байдак з Глухова загинув на полі бою 13 липня 2025 р. До тепер вважався зниклим безвісти. Сергій Вікторович Байдак народився 12.07.1984 на Донеччині, у селі Златоустівка Волноваського району. Після школи здобув фах водія та розпочав свій трудовий шлях. У 2013 році, коли в родині народилася друга дитина, Сергій Вікторович разом із близькими переїхав до […]",
+    "dea5c2d6d2f2570e": "На Полтавщині оновили графік погодинних відключень світла на 25 грудня: які зміни. Полтаваобленерго оновило графік погодинних відключень світла на Полтавщині на 25 грудня. Коли вимикатимуть електроенергію для всіх 6 черг і 12 підгруп",
+    "d2af64c83046f558": "На Полтавщині оновили графік відключень світла на 25 грудня. 25 грудня у Полтавській області оновили графік погодинних відключень світла. Для більшості черг змінили час знеструмлень, а для деяких підгруп скоригували тривалість періодів без світла. Про це повідомили на сайті «Полтаваобленерго». Перевірити свою адресу можна за посиланням. Дізнатися години відключень за своєю чергою можна тут: 1 черга, 1 підгрупа 13:00–16:00 19:00–21:00 1 черга, 2 підгрупа [...] Запис На Полтавщині оновили графік відключень світла на 25 грудня спершу з'явиться на У Полтаві .",
+    "c80dbe7c7c586805": "Як на Полтавщині 26 грудня відключатимуть світло: графік. 25 грудня на Полтавщині відключатимуть світло за графіком. Обмеження пов'язані з дефіцитом потужності в енергосистемі внаслідок обстрілів РФ. Світла не буде від 2 до 2,5 годин на добу",
+    "ff5b7fba533b1778": "«Люблю екстрим і хочу рятувати людей»: 10-річний полтавець мріє стати рятувальником. У Полтаві 10-річний Мирон Притула мріє про професію рятувальника. Хлопчик уже добре орієнтується у пожежно-рятувальній справі: знає, як користуватися вогнегасниками, розмотувати пожежні рукави та в’язати рятувальні вузли. На Різдво його привітали начальник Головного управління ДСНС у Полтавській області Андрій Хижняк та виконувачка обов’язків міського голови Полтави Катерина Ямщикова. Мирон навчається у п’ятому класі Полтавської гімназії [...] Запис «Люблю екстрим і хочу рятувати людей»: 10-річний полтавець мріє стати рятувальником спершу з'явиться на У Полтаві .",
+    "4fab59587a6f6ccb": "На Полтавщині 25 грудня прогнозують туман: оголосили жовтий рівень небезпеки. Уночі та в першій половині дня видимість на дорогах може знизитися до 200–500 метрів Сообщение На Полтавщині 25 грудня прогнозують туман: оголосили жовтий рівень небезпеки появились сначала на Кременчуцький Телеграф .",
+    "bbb7ee9f15f4e885": "Семеро полтавців отримуватимуть президентські стипендії. Семеро юних науковиць та науковців із Полтави стали стипендіатками й стипендіатами Президента України. Про це повідомили в Полтавській міській раді.... Запис Семеро полтавців отримуватимуть президентські стипендії спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "5e59cff3ee2c0f36": "У Полтаві вперше проведуть різдвяний забіг «Звіздарі»: збиратимуть кошти для ЗСУ. 26 грудня у Полтаві відбудеться різдвяний благодійний забіг «Звіздарі». Учасники подолають дистанцію 5–6 кілометрів у легкому темпі, а під час заходу збиратимуть донати на підтримку Сил оборони України. У Полтаві такий формат організують уперше. Про це повідомили в Полтавській міській раді. Старт забігу запланували на 10:00. До участі запрошують усіх охочих незалежно від рівня фізичної [...] Запис У Полтаві вперше проведуть різдвяний забіг «Звіздарі»: збиратимуть кошти для ЗСУ спершу з'явиться на У Полтаві .",
+    "d9474d6726eb2a5f": "Корецький у Запоріжжі відвідав одну з підземних шкіл. Прем’єр-міністр Сергій Корецький у Запоріжжі відвідав одну з підземних шкіл, де навчаються до восьмисот дітей. Також Прем'єр відвідав дві міські лікарні.",
+    "9a211be7d186a95d": "До Запоріжжя з робочим візитом прибув прем'єр-міністр України Сергій Корецький: що відомо. 25 грудня прем'єр-міністр України Сергій Корецький приїхав до Запоріжжя з робочим візитом та відвідав одну з підземних шкіл, дві лікарні та пошкоджені обстрілами будинки",
+    "60209f86aa103567": "Корецький у Запоріжжі: необхідно прискорити облаштування повноцінних операційних в укриттях. Прем'єр-міністр Сергій Корецький відвідав у Запоріжжі дві міські лікарні, в одній з яких триває реконструкція, наголосив на необхідності \"суттєво прискорити роботи\", зокрема облаштувати повноцінні операційні в укриттях.",
+    "caa3546194f94b36": "Уряд готує окремий план відновлення Запоріжжя та прифронтових регіонів – Корецький. Кабінет міністрів України працює над окремим планом відновлення Запоріжжя та інших прифронтових регіонів, оскільки передбачених коштів недостатньо, заявив прем'єр-міністр Сергій Корецький.",
+    "8a194b51535f1f8b": "Єврейська громада Запоріжжя готується вивозити людей до Дніпра — The Jerusalem Post. У Запоріжжі єврейська громада вирішила терміново вивозити людей до Дніпра через посилення російських обстрілів. Сообщение Єврейська громада Запоріжжя готується вивозити людей до Дніпра — The Jerusalem Post появились сначала на inform.zp.ua .",
+    "d57eae4eec0c25b9": "Правобережжя, Осипенківський, Хортиця: яка ситуація з відновленням світла після атак РФ. У Запоріжжі усіх мешканців Осипенківського мікрорайону повернули до централізованого електропостачання. На правобережжі за допомогою генераторів повернули світло 2,8 тисячі родин, роботи тривають цілодобово. Продовжується відновлення електропостачання на Хортиці, де наразі відновили частину обладнання. Про це... The post Правобережжя, Осипенківський, Хортиця: яка ситуація з відновленням світла після атак РФ first appeared on Перший Запорізький .",
+    "ac6955000e52f3ca": "Суд постановив стягнути з РФ 1 млн грн за вимушену евакуацію фізособи з Маріуполя через військову агресію. Вінницький міський суд Вінницької області в рамках відшкодування моральної шкоди, завданої військовою агресією проти України, постановив стягнути з РФ на користь фізичної особи 1 млн грн.",
+    "51ee2a497bd2b136": "Суд стягнув із Росії 1 млн грн моральної шкоди на користь переселенця з Маріуполя. Вінницький міський суд частково задовольнив позов людини, яка через російські обстріли була змушена залишити квартиру в Маріуполі.",
+    "e8a3f2e924025261": "Вінницький суд постановив стягнути із Росії 1 млн грн на користь позивача за вимушений переїзд із Маріуполя. Суд частково задовольнив позов про відшкодування моральної шкоди.",
+    "4e4434f709abdc8b": "До шкіл окупованого Маріуполя масово завозять підручники з «духовно-моральної культури Росії». «До шкіл міського округу надходять нові підручники з курсу \"Духовно-моральна культура Росії\" для учнів 5-х класів — постачання відбувається в межах централізованого забезпечення навчальних закладів», — написав «мер» міста Антон Кольцов. За його версією, нові...",
+    "eb0d0ec2486d1454": "На Буковині 26 грудня прогнозують дощ та сніг у горах. У суботу, 26 грудня, у Чернівцях та області буде хмарно з проясненнями. Температура повітря на Буковині сягатиме шести градусів тепла. Про це пише С4 із посиланням на Чернівецький обласний центр з гідрометеорології. В області вночі та вранці прогнозують невеликий дощ, у горах — мокрий сніг та сніг. Вдень опади очікуються лише в гірській місцевості. Температура повітря протягом […]",
+    "3fed6718f79f9a9f": "Дощ уночі та до 6 градусів тепла: якою буде погода у Чернівцях та області 26 грудня. 26 грудня у Чернівцях прогнозують невеликий дощ та до +4°. На Буковині температура становитиме до +6°, у горах очікують мокрий сніг та сніг",
+    "075ebecc7868f4f0": "Плюсова температура і хмарно: якою буде погода на Буковині у вихідні. 26 грудня прогнозується невеликий дощ, в гірській місцевості мокрий сніг",
+    "01095e88d59a8cae": "Погода на Буковині 26 грудня. ",
+    "97247152351b8c8e": "Оновлений графік відключень ДТЕК на 25 грудня: години для всіх груп. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині змінили графік погодинних відключень електроенергії на 25 грудня. Про це повідомили у ДТЕК. Увага! О 10:20 ДТЕК оновив графік відключень на 25 грудня: актуальний графік тут. Перевірте свою чергу відключення світла в Дніпрі за адресою. Відключення застосовуватимуть за таким графіком: Група 1.1: 16:30–20:30. Група 2.1: 16:30–20:30. Група 3.1: 16:30–20:30. […] The post Оновлений графік відключень ДТЕК на 25 грудня: години для всіх груп appeared first on Dnipro.media .",
+    "6013984c7c756772": "На Дніпропетровщині о 10:20 оновили графік ДТЕК для групи 15.1 на 25 грудня. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині змінили графік погодинних відключень електроенергії на 25 грудня. Про це повідомили у ДТЕК. Увага! О 16:50 ДТЕК оновив графік відключень на 25 грудня: актуальний графік тут. Перевірте свою чергу відключення світла в Дніпрі за адресою. Відключення застосовуватимуть за таким графіком: Група 1.1: 16:30–20:30. Група 2.1: 16:30–20:30. Група 3.1: 16:30–20:30. […] The post На Дніпропетровщині о 10:20 оновили графік ДТЕК для групи 15.1 на 25 грудня appeared first on Dnipro.media .",
+    "b9c7bad82cc84d14": "У ДТЕК ще раз змінили графік відключень на 25 грудня: оновлення о 13:05. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині змінили графік погодинних відключень електроенергії на 25 грудня. Про це повідомили у ДТЕК. Увага! О 16:50 ДТЕК оновив графік відключень на 25 грудня: актуальний графік тут. Перевірте свою чергу відключення світла в Дніпрі за адресою. Відключення застосовуватимуть за таким графіком: Група 4.1: 06:00–08:30. Група 5.1: 20:00–00:00. Група 6.1: 00:00–03:00, […] The post У ДТЕК ще раз змінили графік відключень на 25 грудня: оновлення о 13:05 appeared first on Dnipro.media .",
+    "a5a80d3967f7a597": "Графік відключень світла у Дніпрі та області на 25 грудня знову змінився о 16:50. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині змінили графік погодинних відключень електроенергії на 25 грудня. Про це повідомили у ДТЕК. Відключення застосовуватимуть за таким графіком: Група 4.1: 06:00–08:30. Група 6.1: 00:00–03:00. Група 10.1: 02:30–06:30. Група 13.1: 00:00–03:00, 06:00–10:00, 16:30–20:30. Група 14.1: 00:00–03:00, 06:00–08:30, 09:30–13:30. Група 15.1: 00:00–06:30, 10:00–13:30, 20:00–00:00. Група 16.1: 00:00–06:30, 09:30–17:00.",
+    "356d9b99759ef704": "Коли вимикатимуть світло у Дніпрі 26 грудня: графік ЦЕК. Для споживачів ЦЕК на Дніпропетровщині 26 грудня за розпорядженням НЕК «Укренерго» застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ЦЕК. Відключення застосовуватимуть за таким графіком: Черга 1.1: 08:00–10:00. Черга 1.2: 08:00–10:00. Черга 2.1: 17:00–20:00. Черга 2.2: 17:00–20:30. Черга 3.1: 10:00–13:30. Черга 3.2: 10:00–13:30, 20:30–00:00. Черга 5.1: 13:30–17:00. Черга 5.2: 13:30–17:00. Протягом доби графік можуть […] The post Коли вимикатимуть світло у Дніпрі 26 грудня: графік ЦЕК appeared first on Dnipro.media .",
+    "203549a6b56e493d": "Погода в Дніпрі на суботу, 26 грудня: хмарно, до +4°. У Дніпрі 26 грудня очікується хмарна погода без істотних опадів, можливий слабкий туман. Удень температура коливатиметься в межах +2..+4°. The post Погода в Дніпрі на суботу, 26 грудня: хмарно, до +4° appeared first on Dnipro.media .",
+    "cfaad3fd695ba7b5": "Різдво, другий день перемирʼя, різдвяні колядування. Головні новини Дніпра та області 25 грудня. Оперативні новини Дніпра та Дніпропетровської області за 25 грудня 2026 року читайте в хроніці подій від редакції Суспільне Дніпро",
+    "0a7717706d53cd28": "Різдвяний вертеп, а також святкові концерти та вистави. Куди піти на вихідних у Дніпрі 26 та 27 грудня. Суспільне зробило добірку інформації про те, куди можна піти у Дніпрі цими вихідними. 26 та 27 грудня на містян чекають театральні вистави, різдвяний вертеп, майстер-клас із виготовлення свічок, концерт та лекція у планетарії",
+    "a0452391515565cd": "У Жмеринці попрощалися з Ольгою Джурою-Соколовською, яка отримала травми під час атаки РФ 21 грудня. 25 грудня у Жмеринці попрощалися з 52-річною Ольгою Джурою-Соколовською, яка померла в лікарні після тяжких поранень внаслідок російської атаки 21 грудня",
+    "389c11f41111c3c1": "Крим відрізають від Росії: після ударів ЗСУ по мостах люди почали залишати півострів. «Люди вже вимушено починають виїжджати за межі Криму» – Іскандер Барієв",
+    "4e8b7a4eb32122fb": "Не просто майно, а обрив зв'язку з домом: як Росія витісняє українців із Криму через земельний шантаж. Понад 12 років окупаційного режиму у Криму Росія веде боротьбу не лише за територію, а й за людську пам’ять та право господарювати на власній землі. У новому відео на «Голосі Криму» ведучий Владислав Селезньов разом з експертом із захисту прав людини й міжнародного права ГО «Регіональний центр прав людини» Микитою Петровцем розібрали системну політику Кремля з вилучення земельних ділянок в українців, з’ясували її колонізаційну мету, довгострокові загрози для деокупації та підстави для притягнення Владіміра Путіна до відповідальності в Міжнародному кримінальному суді.",
+    "e3c3906d8ce7ceed": "Російські обстріли пошкодили понад 11 000 будинків у Харкові: скільки вже відновили. Мер закликає пришвидшити темпи відбудови.",
+    "291ec6d29d21d91f": "У Харкові внаслідок обстрілів пошкоджено понад 11 тисяч житлових будинків – Терехов. Понад 4 тисячі будинків уже вдалося відновити за час повномасштабної війни.",
+    "d69c7a71a1783079": "«Таке диво» – Терехов про дні без обстрілів у Харкові (відео). Мер Харкова Ігор Терехов в етері нацмарафону констатував, що у місті не фіксували ворожих ударів...",
+    "5b3a053a0b8790a6": "Росіяни атакували Синельниківський район Дніпропетровщини: виникла пожежа, є руйнування. Ворожий дрон влучив на територію приватного домоволодіння.",
+    "8102d8f6514b9ad9": "Внаслідок атак дронів пошкоджено житло у Вінниці та на Дніпропетровщині – ОВА. Уночі російські дрони атакували Вінницю та Синельниківський район Дніпропетровщини, пошкоджено житловий сектор і міську інфраструктуру, повідомили місцеві посадовці.",
+    "50141cf334b055e8": "Протягом першої доби перемирʼя обстрілів та провокацій РФ на прикордонні Чернігівщини не було. Протягом першої доби перемирʼя на прикордонні Чернігівської області порушень повітряного простору, обстрілів та інших провокацій з боку російських військ не фіксували",
+    "55acccc5f960d14c": "Штурми під час “перемир’я”: на Сумщині росіяни атакували на 4-х напрямках. Попри оголошене перемир’я, 25 грудня на Сумщині ворог штурмував, але без успіху, на напрямках Уланового, Сопича, Коренька та Товстодубового Есманьської громади. Про це Кордон. Медіа відомо з власних джерел. Ворожі війська є в таких громадах: Хотінська громада: Володимирівка, Новомиколаївка, Олексіївка, Веселівка, Журавка, Біловоди, Водолаги, Кіндратівка, Костянтинівка та Андріївка. Юнаківська громада: Яблунівка, Варачине, Басівка, Локня, Новеньке та […] The post Штурми під час “перемир’я”: на Сумщині росіяни атакували на 4-х напрямках appeared first on Kordon Media .",
+    "69353819fe33c6ea": "Загинув Захисник із Ратнівської громади В’ячеслав Лещук. 24 грудня загинув Захисник України — солдат В’ячеслав Миколайович Лещук, житель села Броди. Про це у «Фейсбук» повідомляє Ратнівський селищний голова Віталій Бірук. «Ще одне життя обірвала війна. Ще одна родина переживає непоправну втрату, а наша громада втратила свого Захисника. Ратнівська громада висловлює щирі співчуття рідним, близьким, друзям та всім, хто знав В’ячеслава. Розділяємо ваш […] The post Загинув Захисник із Ратнівської громади В’ячеслав Лещук appeared first on Волинь Online .",
+    "4e686489054a25f9": "Ківерцівська громада попрощалася з Героєм Віталієм Бродовичем. Сьогодні, 24 грудня, Ківерцівська громада у глибокій скорботі провела в останню дорогу свого земляка, Захисника України Бродовича Віталія Васильовича, який загинув 18 грудня 2026 року під час виконання бойового завдання на Донеччині. Про це повідомляють на сторінці Ківерцівцівської міської ради у “Фейсбук”. Віталій народився 1 березня 1988 року в місті Ківерці, навчався у Ківерцівській загальноосвітній школі […] The post Ківерцівська громада попрощалася з Героєм Віталієм Бродовичем appeared first on Волинь Online .",
+    "9c39310316eca791": "Локачинська громада зустріне полеглого Захисника Руслана Линінського. Прибуття скорботного кортежу із загиблим Захисником Линінським Русланом Ярославовичем очікують завтра, 25 грудня в другій половині дня. Про це повідомляють на сторінці Локачинської селищної ради у “Фейсбук”. Зустріч Героя – на в’їзді в Локачі (блокпост біля АЗС) орієнтовно в другій половині дня. Потім процесія пішою ходою відправиться вулицями Миру-Героїв Майдану. Опісля кортеж відправиться до села […] The post Локачинська громада зустріне полеглого Захисника Руслана Линінського appeared first on Волинь Online .",
+    "e737c43aad921be7": "На Волині рятувальники ліквідували пожежу в відпочинковому комплексі. Сьогодні, 24 грудня, після опівночі трапилася пожежа на території відпочинкового комплексу у Луцькому районі. Про це повідомляють на сторінці рятувальників у “Фейсбук”. Вогонь охопив банно-спортивну будівлю комплексу на площі близько 700 кв. м. Існувала загроза поширення пожежі на розташовані поруч готель і житловий будинок. Евакуацію розпочав персонал закладу, до неї долучилися рятувальники. Спільними зусиллями евакуювали […] The post На Волині рятувальники ліквідували пожежу в відпочинковому комплексі appeared first on Волинь Online .",
+    "efb7dbcb9746f9e8": "Воїна із Локачинської громади посмертно нагородили орденом «За мужність». Указом Президента України В. Зеленського від 13 жовтня 2026 року № 1043/2026 волинянина, який віддав своє життя за Незалежність та Суверенітет нашої Держави – Соболя Олександра Миколайовича нагородили орденом «За мужність» ІІІ ступеня посмертно. Про це повідомляють на сторінці Локачинської селищної ради у «Фейсбук». «Сьогодні селищний голова Богдан Іус та представник відділення цивільно-військового співробітництва Першого […] The post Воїна із Локачинської громади посмертно нагородили орденом «За мужність» appeared first on Волинь Online .",
+    "a54e958ccd581032": "У Турійській громаді вшанували пам’ять Захисників України Олександра Євтушка та Віктора Сохацького. 24 грудня — день, який буде позначений для Турійської громади втратою і сумом. Рік тому в цей день війна забрала життя двох земляків — мужніх Захисників України Олександра Євтушка та Віктора Сохацького. Двох воїнів, які різними дорогами прийшли до одного рішення — стати на захист рідної землі й боротися за її свободу. Про це повідомляють […] The post У Турійській громаді вшанували пам’ять Захисників України Олександра Євтушка та Віктора Сохацького appeared first on Волинь Online .",
+    "26bcbdf74e726d6c": "У Любешівському ліцеї ожили «Вечори на хуторі біля Диканьки». Днями на сцені Любешівського ліцею ожили герої Миколи Гоголя. Учні 10-Г, 10-Б та 8-В класів під керівництвом Алли Петровської показали глядачам виставу «Вечори на хуторі біля Диканьки». Театральна зустріч мала благодійну мету. На час вистави ліцейна сцена перетворилася на український хутір із його різдвяними звичаями, колоритними персонажами та дотепними жартами. Про постановку розповіли в учнівському […]",
+    "1b7e5c569d306c23": "НАЗЯВО просить Міносвіти позбавити професора Волинського університету Кравчука наукового ступеня за плагіат. Національне агентство із забезпечення якості вищої освіти (НАЗЯВО) просить Міністерство освіти і науки України позбавити професора кафедри конституційного адміністративного та міжнародного права юридичного факультету Волинського національного університету імені Лесі Українки Володимира Кравчука наукового ступеня за академічний плагіат в дисертації.",
+    "598fa80c54185aa8": "Відключення світла на Хмельниччині: повідомили графік на 26 грудня. Завтра, 26 грудня, на Хмельниччині буде діяти графік погодинних відключень світла. Крім того, для промислових споживачів функціонуватиме графік обмеження споживання електричної потужності",
+    "4cb3cc945eb232ae": "Графік погодинних відключень світла у Хмельницькій області на 26 грудня. Електроенергію вимикатимуть у 5 підчергах із 12.",
+    "a2d544f653da120e": "На Хмельниччину надійшла друга партія безкоштовної вакцини від грипу: хто може отримати щеплення. Насамперед вакцинуватимуть медиків та людей із груп ризику.",
+    "295b06547cd98661": "Погода на завтра: якою вона буде на Хмельниччині 26 грудня. Температура повітря не опускатиметься нижче нуля.",
+    "5e6cef61505b118c": "Скільки коштує гектар землі в Хмельницькій області. Ціна на землю протягом року то зростала, то знижувалася.",
+    "6a31b0cb0fc990e6": "Хто на Хмельниччині може безкоштовно вакцинуватися від грипу та скільки доз отримала область. Понад сто тисяч доз безкоштовної вакцини від грипу отримала Україна від Франції. Її розподіляють між регіонами для щеплення військових, медиків та людей із груп ризику. На Хмельниччині, зокрема, отримали чергову партію препарату",
+    "75741905503b2479": "У Хмельницькому 26 грудня відбудуться різдвяний ярмарок та коляда. Спершу відбудеться «Коляда для Героїв», хода прямуватиме до скверу Шевченка, де розпочнеться загальноміська коляда.",
+    "4229bb60a0eda784": "Хмельницькі синоптики дали прогноз погоди на 26 грудня. За прогнозами синоптиків, у Хмельницькій області завтра, 26 грудня, буде хмарно, без опадів. Температура повітря в регіоні коливатиметься від 0° до 5° тепла",
+    "c872936efc5511b6": "Документи автора «Щедрика» Миколи Леонтовича зберігаються у фонді архіву на Хмельниччині. У фонді Державного архіву Хмельницької області віднайшли два документи українського композитора Миколи Леонтовича. Це копії свідоцтва про закінчення Подільської духовної семінарії у Кам’янці-Подільському",
+    "3c75f75ce527a659": "На Хмельниччині чоловіка обвинувачують у побитті людини. Правоохоронці оголосили підозру чоловікові, який, за даними слідства, під час сварки побив 26-річного місцевого жителя Нетішина, що на Хмельниччині. Медики діагностували у нього перелом",
+    "9e4307e1bbb15dd9": "На міжнародній автотрасі поблизу Звягеля зіштовхнулися легковики: двоє людей у лікарні. На міжнародній автодорозі Київ — Чоп поблизу Звягеля напередодні Різдва зіштовхнулися 2 легковики. Внаслідок ДТП водія та пасажирку одного із них із травмими доправили до лікарні. Поліція встановюлє обставини",
+    "7cd0f721edea4bd4": "ДТП на трасі між Ужгородом і Мукачевом: семеро людей у лікарні. Люди постраждали внаслідок зіткнення двох легковиків на трасі Київ — Чоп.",
+    "496fe46f4309a781": "На трасі Київ - Чоп поблизу столиці планують встановити «розумні» світлофори. На автодорозі М-06 Київ – Чоп у передмісті столиці планують встановити інтелектуальну систему світлофорного регулювання.",
+    "4b1a91d232141117": "Костянтинівське профучилище доплатить 38,8 млн грн за додаткові роботи в Хусті: робитимуть укриття. Державний навчальний заклад “Костянтинівське вище професійне училище”, яке релокувалося на Закарпаття, планує замовити додаткові роботи з реконструкції своєї будівлі в Хусті. Виконати роботи має той самий підрядник, що й основні роботи. Про це журналісти Вільного Радіо дізналися з оголошення в системі Prozorro. Переговорну процедуру закупівлі…",
+    "e1770ad92ff2b31c": "Під час застілля вдарив ножем старшого брата: в Ужгороді затримали 18-річного підозрюваного. За підозрою в нанесенні ножових поранень старшому братові в Ужгороді затримали 18-річного юнака. За даними поліції, вночі 25 грудня під час сварки вдома він тричі вдарив ножем 22-річного брата.",
+    "599afe4c151872ec": "18-річний хлопець в Ужгороді тричі вдарив ножем старшого брата під час сварки. В Ужгороді поліцейські затримали 18-річного місцевого жителя, якого підозрюють у завданні ножових поранень рідному братові. Під час конфлікту вдома юнак тричі вдарив 22-річного чоловіка ножем. Потерпілого госпіталізували та прооперували."
+  },
+  "budget_characters": 5000,
+  "below_target": false,
+  "characters": 4937,
+  "stories": 12,
+  "retold": 10,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 41290,
+      "output_tokens": 5362,
+      "request_id": "req_011CiPryAnVZHX5Hmn9DSKp5"
+    },
+    "rejected": [
+      {
+        "story_ids": [
+          "national-c-16eb9686bb0271c5"
+        ],
+        "text": "НАБУ та САП повідомили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген». Ідеться про організатора структурної частини угруповання та його підлеглого. Першого підозрюють, зокрема, у створенні злочинної організації та організації неправомірної вигоди високопосадовцям правоохоронних органів.",
+        "problems": [
+          "не знайдено в джерелах: name «Ідеться»"
+        ]
+      },
+      {
+        "story_ids": [
+          "national-c-03300d363efb2786"
+        ],
+        "text": "Трьом фігурантам повідомили про підозру в розтраті понад 21,5 млн грн на закупівлі неякісного вугілля для ЗСУ. Серед них посадовець Київського квартирно-експлуатаційного управління і двоє представників приватної фірми. Схему викрили Нацполіція і ДБР.",
+        "problems": [
+          "не знайдено в джерелах: date «серед»"
+        ]
+      }
+    ],
+    "fallback": [
+      "national-c-16eb9686bb0271c5",
+      "national-c-03300d363efb2786"
+    ],
+    "left_out": [
+      "national-c-3eece283b97338e3",
+      "national-c-117f6584d19177a2",
+      "national-c-7ea61d243bc0bd2c",
+      "national-c-0c2477b3ffe89d46",
+      "national-c-7f43aa0fa9753763",
+      "national-c-0235d5370666c46f",
+      "regional-c-0083f3952b6de294",
+      "regional-c-29c7308dab3775ac",
+      "regional-c-459901d83009ffde",
+      "regional-c-c80dbe7c7c586805",
+      "regional-c-075ebecc7868f4f0",
+      "regional-c-356d9b99759ef704",
+      "regional-c-a0452391515565cd",
+      "regional-c-e3c3906d8ce7ceed",
+      "regional-c-5b3a053a0b8790a6",
+      "regional-c-50141cf334b055e8",
+      "regional-c-55acccc5f960d14c"
+    ],
+    "freshened": [],
+    "strikes_digest": {
+      "merged": true,
+      "stories": 3,
+      "killed": 3,
+      "injured": 9,
+      "apart": [
+        "national-c-426b42d5526d3ad1"
+      ]
+    },
+    "glosses": [],
+    "morning": {
+      "weather": {
+        "temperature_c": 0.4,
+        "weather_code": 77,
+        "hour": "2026-12-26T08:00"
+      },
+      "rates": {
+        "USD": 44.9557,
+        "EUR": 48.0318
+      }
+    },
+    "cut_for_budget": [
+      [
+        "regional-c-51ee2a497bd2b136"
+      ]
+    ]
+  },
+  "script_sha256": "1e6abf05a00b84a9a9348566f97bfe7713d71d7f7e41c3ff9cc1e281d85f4929",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок суботи двадцять шостого грудня: атака на Київ і відсутність води, рух Керченським мостом та допомога родинам загиблих цивільних.\nУ Києві 11 людей постраждали внаслідок російської балістичної атаки в ніч проти 26 грудня.\nЧерез удар по об'єкту інфраструктури немає водопостачання на лівому березі та в частині правого берега, повідомили КМВА та міський голова Віталій Кличко.\nУ Деснянському районі пошкоджено п'ятиповерховий житловий будинок.\nАтака сталася одразу після завершення різдвяного перемир'я.\nРосія 25 грудня заявила про відновлення автомобільного руху Керченським мостом за тимчасовою схемою.\nПро це повідомив віцепрем'єр РФ Марат Хуснуллін; автомобілі не їздили мостом з 17 листопада.\nЗа даними Мінтрансу РФ, машини об'їжджають пошкоджену ділянку по одній із залізничних колій, а вантажівкам і електромобілям проїзд заборонено.\nПісля опівдня рух знову перекрили, а згодом відновили.\nНі Україна, ні світ не визнають цей міст, бо Росія збудувала його незаконно після окупації Криму.\nФінляндія збила російську крилату ракету Х-101, яка пів години перебувала в її повітряному просторі.\nЦе перший такий випадок у країні з часів Другої світової війни.\nВлада Фінляндії наразі не вважає інцидент навмисною атакою на країну.\nПрезидент США Дональд Трамп пообіцяв, що Україна отримає кілька ракет для систем ППО Patriot через союзників по НАТО.\nЗа словами Трампа, Україна «відчайдушно» потребує цих ракет, а оплачує їх НАТО.\nВін сказав це 24 грудня у своїй резиденції Мар-а-Лаго.\nРіздвяне перемир'я завершилося, і за 48 годин Росія порушила його 7383 рази, за даними Генштабу ЗСУ.\nЗа 24 грудня на фронті відбулося 101 бойове зіткнення.\nОкупанти того дня застосували 4033 дрони-камікадзе та здійснили 665 обстрілів.\nКрім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 3 людини, ще щонайменше 9 людей поранено.\nНайбільше постраждалих на Донеччині та Запоріжжі.\nНа Донеччині 24 грудня внаслідок російських обстрілів загинули 2 людини, ще 6 поранені, повідомила поліція області.\nНа Запоріжжі за добу російські війська завдали 516 ударів по 47 населених пунктах.\nНа Херсонщині 25 грудня внаслідок російських атак поранені 5 людей, повідомила Херсонська ОВА.\nЗ 1 січня 2027 року родини цивільних, які загинули внаслідок російської агресії, зможуть отримати одноразову допомогу 100 тисяч гривень.\nВиплачуватиме її Пенсійний фонд.\nЕкспериментальний проєкт діятиме 2 роки.\nУряд підтримав пілотний проєкт судового ШІ-помічника для справ про порушення правил дорожнього руху.\nШтучний інтелект готуватиме проєкт постанови, а суддя вирішуватиме, підписати, відредагувати чи відхилити його.\nВодії зможуть ознайомитися зі справою, погодитися на розгляд без своєї участі і сплатити штраф у застосунку «Дія».\nПрем'єр-міністр Сергій Корецький 25 грудня відвідав у Запоріжжі підземну школу, дві лікарні та пошкоджені будинки.\nВін заявив, що уряд готує окремий план відновлення Запоріжжя та інших прифронтових регіонів, бо передбачених коштів недостатньо.\nЗа словами Корецького, за тиждень російські атаки пошкодили понад 200 багатоквартирних будинків у місті.\nНаціональне антикорупційне бюро України (НАБУ) та Спеціалізована антикорупційна прокуратура (САП) повідомиили про нові підозри двом учасникам злочинної організації, викритої в межах операції «Карфаген».\nДБР повідомила про підозру посадовцю Київського квартирно-експлуатаційного управління та двом представникам приватного підприємства.\nЇх звинувачують, які привласнили понад 21,5 млн грн на закупівлі вугілля для військових частин.\nУ Подільському районі Києва 25 грудня в кав'ярні на вулиці Хорива стався вибух і пожежа, загинула людина, повідомили в ДСНС.\nЗа попередньою інформацією, вибухнув газовий балон.\nО восьмій ранку в Києві — 0 градусів, сніжна крупа.\nОфіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки.\nЦе був BRIEF станом на ранок суботи двадцять шостого грудня. Посилання на першоджерела — на сайті BRIEF."
+}
