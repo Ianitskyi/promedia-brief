@@ -227,3 +227,51 @@ def test_among_is_not_wednesday_and_a_sentence_may_end_after_a_quote():
     assert spoken.check_text("Підозрюють трьох. Серед них посадовець. Є травмовані.", ev) == []
     assert spoken.check_text("Підозрюють посадовця, засідання в середу.", ev)
     assert spoken.check_text("Підозрюють посадовця, суд у травні.", ev)
+
+
+def _item(section, n, size, digest=None):
+    return {"ids": [f"{section}{n}"], "section": section, "lines": ["а" * size], **({"digest": digest} if digest else {})}
+
+
+def test_blocks_are_balanced_and_the_strike_summary_stays():
+    # owner, 26.12.2026: Ukraine and the world of about the same length
+    items = [_item("ukraine", n, 400) for n in range(6)] + [_item("ukraine", 6, 400, {"killed": 1})] \
+        + [_item("world", n, 400) for n in range(4)]
+    out = spoken.balance(items, 1.35)
+    ids = [r["ids"][0] for r in out]
+    assert "ukraine6" in ids and "ukraine5" not in ids and ids[:2] == ["ukraine0", "ukraine1"]
+    size = spoken.longer_block(out)[1]
+    assert size["world"] == 1600 and size["ukraine"] <= 1.35 * size["world"]
+    assert spoken.balance(items, 1.35, floor=4400) == items  # not at the price of a too short edition
+    only = [r for r in items if r["section"] == "ukraine"]
+    assert spoken.balance(only, 1.35) == only  # a day without world news
+
+
+@needs_ffmpeg
+def test_two_named_blocks_with_jingles(root, cli, monkeypatch):
+    first, second = _stories(root)[:2]
+    monkeypatch.setattr(spoken, "ask_claude", _claude({"teaser": "", "teaser_parts": [], "stories": [
+        {"story_ids": [first["id"]], "section": "world", "title": "А", "text": first["sentences"][0]["text"]},
+        {"story_ids": [second["id"]], "section": "ukraine", "title": "Б", "text": second["sentences"][0]["text"]}]}))
+    s = spoken.build(DATE, budget=5000)
+    assert [x["id"] for x in s["segments"]] == ["intro", "section-ukraine", "story-1", "section-world", "story-2", "outro"]
+    assert s["segments"][1]["sentences"][0]["text"] == "Новини України."
+    assert s["segments"][2]["from_stories"] == [second["id"]]
+    cli(root, "render", "--date", DATE, "--provider", "mock", "--script", "spoken", "--variant", "daily")
+    m = json.loads((root / "editions" / DATE / "render-daily.json").read_text())
+    from brief import audio
+    jingles = {k: audio.duration(root / "audio" / f"{k}.mp3") for k in ("intro", "bumper", "outro")}
+    want = sum(x["duration_sec"] for x in m["segments"]) + jingles["intro"] + jingles["outro"] + 3 * (jingles["bumper"] + 0.25)
+    assert abs(m["full"]["duration_sec"] - want) < 1  # before each block and before the sign-off
+
+
+@pytest.mark.parametrize("title,world", [
+    ("Трамп пообіцяв нові ракети Patriot для України через союзників по НАТО", True),
+    ("Фінляндія збила російську ракету Х-101", True),
+    ("Литва заборонила росіянам купувати нерухомість", True),  # pressure on Russia
+    ("Японія виділить рекордні 78,5 млрд доларів на оборону", False),  # does not concern Ukraine
+    ("У Києві 11 постраждалих через російську атаку", False),
+])
+def test_world_candidates_concern_ukraine(title, world):
+    from brief.world import is_world
+    assert is_world([title]) is world

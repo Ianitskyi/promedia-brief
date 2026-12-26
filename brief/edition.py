@@ -16,6 +16,7 @@ from .collect import load_pool
 from .factcheck import check_sentence
 from .normalize import content_stems, split_sentences
 from .score import factors, importance
+from .world import is_world
 from .speech import date_words, load_lexicon, speech_text, speech_warnings
 from .util import KYIV, ROOT, config, iso, kyiv_date, load_json, now_utc, sha256_text, write_json, write_text
 
@@ -515,7 +516,17 @@ def build(date, now=None):
                  and c["independent_sources"] >= ed_cfg.get("national_other_min_sources", 3)]
         other += take(cands, 1, "national", used={c["id"] for c, _ in lead + national + other},
                       prior=lead + national + other)
-    national = sorted(lead + national + other, key=lambda p: -p[0]["score"])
+    # Half of the edition is the world as far as it concerns Ukraine (owner, 2026-12-26): its own candidates.
+    def world(c):
+        ms = [items_by_id[i] for i in c["item_ids"]]
+        return is_world([m["title"] for m in ms], [f"{m['title']}. {m.get('description', '')}" for m in ms],
+                        c.get("primary_region"))
+
+    chosen = lead + national + other
+    missing = ed_cfg.get("world_stories", 0) - sum(world(c) for c, _ in chosen)
+    abroad = take([c for c in subjects if world(c)], max(0, missing), "national",
+                  used={c["id"] for c, _ in chosen}, prior=chosen)
+    national = sorted(chosen + abroad, key=lambda p: -p[0]["score"])
     used = {c["id"] for c, _ in national}
     roundup = take(sorted((c for c in clusters if c["primary_region"] and c["id"] not in used),
                           key=lambda c: -c["score"]), ed_cfg["regional_roundup_stories"], "regional",
@@ -571,7 +582,7 @@ def build(date, now=None):
                 "rank": rank, "cluster_id": c["id"], "title": story["title"], "topics": c["topics"],
                 "regions": c["regions"], "score": c["score"], "score_breakdown": c["score_breakdown"],
                 "independent_sources": c["independent_sources"], "coverage": c.get("coverage"),
-                "must_include": must,
+                "must_include": must, "scope": "world" if world(c) else "ukraine",
                 "sentences": story["sentences"], "sources": story["sources"], "include": True}
 
     evidence = {}

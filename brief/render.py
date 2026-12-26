@@ -24,6 +24,8 @@ from .util import ROOT, config, iso, now_utc, write_json
 PAUSE_SENTENCE_MS = 300
 PAUSE_STORY_MS = 1300
 PAUSE_CHUNK_MS = 120
+PAUSE_SECTION_MS = 700  # after the name of a block («Новини світу.»)
+PAUSE_BUMPER_MS = 250   # between the jingle and the voice after it
 SONIC = {"intro": ROOT / "audio" / "intro.mp3", "bumper": ROOT / "audio" / "bumper.mp3",
          "outro": ROOT / "audio" / "outro.mp3"}
 
@@ -136,7 +138,7 @@ def render(date, provider_name="mock", voice=None, out_dir=None, cache_dir=None,
                         parts.append(("pause", PAUSE_CHUNK_MS))
                 if si < len(seg["sentences"]) - 1:
                     parts.append(("pause", PAUSE_SENTENCE_MS))
-            parts.append(("pause", PAUSE_STORY_MS if seg["kind"] == "story" else PAUSE_SENTENCE_MS))
+            parts.append(("pause", {"story": PAUSE_STORY_MS, "section": PAUSE_SECTION_MS}.get(seg["kind"], PAUSE_SENTENCE_MS)))
             dst = out_dir / f"{seg['id']}.mp3"
             dur = audio.assemble(parts, dst, work / seg["id"])
             rendered.append({
@@ -150,13 +152,21 @@ def render(date, provider_name="mock", voice=None, out_dir=None, cache_dir=None,
         # Default full edition: intro sting, national, reminder, bumper, regional roundup, outro.
         by_id = {r["id"]: r for r in rendered}
         order = [("file", SONIC["intro"])]
+        bumper = [("file", SONIC["bumper"]), ("pause", PAUSE_BUMPER_MS)]
+        # Blocks named aloud (owner, 2026-12-26): a jingle before each of them and before the weather.
+        sections = any(seg["kind"] == "section" for seg in approved["segments"])
         for seg in approved["segments"]:
+            if seg["kind"] == "section" and seg["id"] in by_id:
+                order += bumper
             if seg["block"] in ("intro", "national", "reminder") and seg["id"] in by_id:
                 order.append(("file", ROOT / by_id[seg["id"]]["file"]))
             if seg["kind"] == "transition":
                 order.append(("file", SONIC["bumper"]))
         for seg in approved["segments"]:
             if seg["block"] in ("regional", "outro") and seg["id"] in by_id:
+                if sections:  # once, before the weather or, without it, the sign-off
+                    order += bumper
+                    sections = False
                 order.append(("file", ROOT / by_id[seg["id"]]["file"]))
         order.append(("file", SONIC["outro"]))
         full = out_dir / f"brief-{date}.mp3"
