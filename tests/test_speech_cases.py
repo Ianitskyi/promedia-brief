@@ -45,3 +45,19 @@ def test_number_word_in_source_confirms_digit():
     assert _found({"type": "number", "value": "4"}, src)
     assert _found({"type": "number", "value": "2"}, src)
     assert not _found({"type": "number", "value": "5"}, src)
+
+
+@pytest.mark.parametrize("text, spoken", [
+    # owner, 26.12.2026: «Х-101» sounded as «хі»; it must be «ікс»
+    ("збила ракету Х-101, яка летіла", "збила ракету ікс сто один, яка летіла"),
+    ("збила ракету X-101.", "збила ракету ікс сто один."),  # Latin X
+    ("ракети Kh-22", "ракети ікс двадцять два"),
+    ("ракетами Х-59/69", "ракетами ікс п'ятдесят дев'ять, ікс шістдесят дев'ять"),
+    ("Х-101/Х-555", "ікс сто один, ікс п'ятсот п'ятдесят п'ять"),
+    ("до Х-101.", "до ікс сто один."),  # a name, not «до ста одного»
+    ("5 ракет Х-101", "п'ять ракет ікс сто один"),
+    ("на вулиці Хорива, 12", "на вулиці Хорива, дванадцять"),
+])
+def test_missile_x_is_read_iks(text, spoken):
+    from brief.speech import speech_text
+    assert speech_text(text, spell_digits=True) == spoken
