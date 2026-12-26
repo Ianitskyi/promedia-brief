@@ -405,8 +405,23 @@ def auto_stress(text):
     return re.sub(r"[\w'’\u0301]+", one_vowel, marked)
 
 
+# Russian air-launched missiles: Х-101, Х-59/69, Х-31П, also typed with a Latin X or as Kh.
+_MISSILE = re.compile(r"(?<![\w'’-])(?:[ХхXx]|Kh)[-–‑](\d{2,3}(?:/(?:[ХхXx][-–‑])?\d{2,3})*)(?!\d)")
+
+
+def missile_names(text, spell_digits=False):
+    """«Х-101» -> «ікс сто один» (owner, 2026-12-26: the voice read the Cyrillic Х as «хі»).
+    The number is a name, so it never takes the case of the preposition before it."""
+    def repl(m):
+        numbers = re.findall(r"\d+", m[1])
+        return ", ".join("ікс " + (cardinal(int(n)) if spell_digits else n) for n in numbers)
+
+    return _MISSILE.sub(repl, text)
+
+
 def speech_text(text, entries=None, spell_digits=False, lowercase=False, transliterate=False, stress=None):
-    out = apply_lexicon(text, entries if entries is not None else load_lexicon())
+    out = missile_names(text, spell_digits)  # before the lexicon, which knows only the Latin «X»
+    out = apply_lexicon(out, entries if entries is not None else load_lexicon())
     if stress:
         out = apply_stress(out, stress)
     if spell_digits:
