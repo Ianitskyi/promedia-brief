@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-27T06:00:01+00:00",
+  "generated_at": "2026-12-27T07:13:52+00:00",
   "source_count": 106,
-  "item_count": 1904,
+  "item_count": 1908,
   "items": [
     {
       "id": "79d399597fa29954",
@@ -17,6 +17,25 @@
       "fetched_at": "2026-12-27T00:47:16+00:00",
       "description": "26 грудня росіяни вдарили по п'ятиповерховому будинку у Слов'янську. Загинула жінка, чоловіка дістали з-під завалів, ще трьом людям надали домедичну допомогу. Рятувальні роботи завершені",
       "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2a8a14ca5046d320",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/war/porjatunok-na-svjatvechir-robot-viviz-chotirokh-ljudej-iz-sela-v-kharkivskij-oblasti.html",
+      "title": "Порятунок на Святвечір: робот вивіз чотирьох людей із села в Харківській області",
+      "published_at": "2026-12-26T21:54:57+00:00",
+      "published_raw": "Sat, 26 Dec 2026 23:54:57 +0200",
+      "fetched_at": "2026-12-27T07:13:52+00:00",
+      "description": "Машиною керували дистанційно, бо в зоні до 30 км від фронту дрони полюють на все, що рухається.",
+      "categories": [
+        "Війна"
+      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -314,6 +333,44 @@
       "status": "new"
     },
     {
+      "id": "85c7e78d2621ce8d",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/SPORT/ukrajinskij-napadnik-viddav-holovu-peredachu-u-peremozhnomu-matchi-apl.html",
+      "title": "Український нападник віддав гольову передачу у переможному матчі АПЛ",
+      "published_at": "2026-12-26T21:35:03+00:00",
+      "published_raw": "Sat, 26 Dec 2026 23:35:03 +0200",
+      "fetched_at": "2026-12-27T07:13:52+00:00",
+      "description": "У чемпіонаті Англії відбулося українське дербі.",
+      "categories": [
+        "Спорт"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "854ee169f50991c6",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/europe/u-serbiji-zbili-dron-bilja-zrujnovanoho-zavodu-vibukhivki.html",
+      "title": "У Сербії збили дрон біля зруйнованого заводу вибухівки",
+      "published_at": "2026-12-26T21:34:00+00:00",
+      "published_raw": "Sat, 26 Dec 2026 23:34:00 +0200",
+      "fetched_at": "2026-12-27T07:13:52+00:00",
+      "description": "Інцидент стався на тлі повідомлень про можливу причетність російської військової розвідки до масштабної трагедії на підприємстві.",
+      "categories": [
+        "Європа"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
       "id": "9f76d12f22d86983",
       "source_id": "map-940",
       "source": "Букви",
@@ -529,6 +586,25 @@
         "Економіка",
         "відновлення",
         "відбудова"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "338471cacc883f62",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/WORLD/stratehija-anakondi-jak-kitaj-tisne-na-tajvan-iz-morja.html",
+      "title": "«Стратегія анаконди»: як Китай тисне на Тайвань із моря",
+      "published_at": "2026-12-26T21:12:00+00:00",
+      "published_raw": "Sat, 26 Dec 2026 23:12:00 +0200",
+      "fetched_at": "2026-12-27T07:13:52+00:00",
+      "description": "Пекін вивчає маршрути суден і може вдатися до перевірки вантажів та зброї.",
+      "categories": [
+        "Світ"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -930,7 +1006,8 @@
       "description": "До пошуків уламків залучили військові пошуково-рятувальні групи, поліцію та військову жандармерію",
       "categories": [
         "Новини | Міжнародні",
-        "Новини"
+        "Новини",
+        "Новини | Важливі"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -1538,8 +1615,8 @@
       "source_region": null,
       "url": "https://zn.ua/ukr/POLITICS/rosijski-miljardi-mozhut-zminiti-perebih-vijni-britanija-napoljahaje-na-vikoristanni-rosijskikh-aktiviv.html",
       "title": "Російські мільярди можуть змінити перебіг війни: Британія наполягає на використанні російських активів",
-      "published_at": "2026-12-26T20:17:33+00:00",
-      "published_raw": "Sat, 26 Dec 2026 22:17:33 +0200",
+      "published_at": "2026-12-26T20:17:00+00:00",
+      "published_raw": "Sat, 26 Dec 2026 22:17:00 +0200",
       "fetched_at": "2026-12-26T20:53:34+00:00",
       "description": "Британський прем'єр-міністр закликає європейських союзників знайти «інноваційні» способи використання заморожених мільярдів.",
       "categories": [
@@ -36895,6 +36972,12 @@
       "fetched": 1230,
       "added": 2,
       "errors": 14
+    },
+    {
+      "at": "2026-12-27T07:13:52+00:00",
+      "fetched": 955,
+      "added": 4,
+      "errors": 6
     }
   ]
 }
