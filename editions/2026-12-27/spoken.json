@@ -1,0 +1,2060 @@
+{
+  "date": "2026-12-27",
+  "kind": "spoken",
+  "made_at": "2026-12-27T06:03:46+00:00",
+  "approved_sha256": "689901049c7c965f161a9234aec216c5dcfd6fba43be48b85f0125c193ed6949",
+  "approved_by": "BRIEF auto (без редактора)",
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "intro-s1",
+          "kind": "intro",
+          "text": "Це BRIEF. Головне за добу станом на ранок неділі двадцять сьомого грудня: удар по Києву після різдвяного перемир'я, знеструмлення Дніпра та російський дрон у Польщі."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "section-ukraine",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "section-ukraine-s1",
+          "kind": "section",
+          "text": "Новини України."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по Києву",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-1-s1",
+          "kind": "story",
+          "text": "Росія вдарила балістичними ракетами по Києву в ніч на 26 грудня, одразу після завершення різдвяного перемир'я."
+        },
+        {
+          "id": "story-1-s2",
+          "kind": "story",
+          "text": "У Дніпровському районі загинула людина, кількість постраждалих зросла до 14, семеро з них у тяжкому стані."
+        },
+        {
+          "id": "story-1-s3",
+          "kind": "story",
+          "text": "На лівому березі та в частині правого зникло водопостачання."
+        },
+        {
+          "id": "story-1-s4",
+          "kind": "story",
+          "text": "За даними ДТЕК, енергетики зранку повернули світло в 265 тисяч осель, але частина лівого берега залишалася знеструмленою."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "91f1ed31189cbe47",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199042-u-kievi-vnaslidok-rosijskoi-ataki-odna-ludina-zaginula-i-13-postrazdali.html",
+          "title": "У Києві внаслідок російської атаки одна людина загинула і 13 постраждали",
+          "published_at": "2026-12-26T06:59:00+00:00"
+        },
+        {
+          "item_id": "6f7a6904f96e787c",
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/26/u-kyievi-vnaslidok-nichnoi-rosijskoi-ataky-zahynula-liudyna-shche-13-otrymaly-poranennia",
+          "title": "У Києві внаслідок нічної російської атаки загинула людина, ще 13 отримали поранення",
+          "published_at": "2026-12-26T07:04:26+00:00"
+        },
+        {
+          "item_id": "be38e777bb8946dd",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-dsns-utochnila-naslidki-ta-povidomila-pro-zagiblogo-i-13-poranenih-novini-kiyeva-50671038.html",
+          "title": "Вирва на дорозі та пошкоджені будинки: рятувальники показали наслідки нічного удару балістикою по Києву — фото",
+          "published_at": "2026-12-26T07:13:00+00:00"
+        },
+        {
+          "item_id": "40485c55d0dd50ed",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vnochi-vorog-byv-po-kyyevu-balistykoyu-ye-vluchannya-v-ob-yekt-infrastruktury-zagynula-lyudyna-i576891",
+          "title": "Вночі ворог бив по Києву балістикою: загинула людина, ще 14 постраждало, є влучання в обʼєкт інфраструктури",
+          "published_at": "2026-12-26T07:16:00+00:00"
+        },
+        {
+          "item_id": "50f5d47433a20b8d",
+          "name": "Букви",
+          "url": "https://bukvy.org/unaslidok-nichnoyi-ataky-na-kyyiv-zagynula-lyudyna-shhe-13-postrazhdaly",
+          "title": "Унаслідок нічної атаки на Київ загинула людина, ще 13 постраждали",
+          "published_at": "2026-12-26T07:20:23+00:00"
+        },
+        {
+          "item_id": "1b549d957fb4d72d",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-kyyiv-zahybli-postrazhdali/33928191.html",
+          "title": "ДСНС: у Києві через нічну атаку РФ загинула людина, ще 13 – постраждали",
+          "published_at": "2026-12-26T07:21:06+00:00"
+        },
+        {
+          "item_id": "4226530599a02d29",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069485",
+          "title": "Унаслідок ударів по Києву одна людина загинула, ще 13 постраждали – ДСНС",
+          "published_at": "2026-12-26T07:32:00+00:00"
+        },
+        {
+          "item_id": "2be56633fb5b1707",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/u-kyievi-zahynula-liudyna-shche-13-postrazhdaly-vnaslidok-nichnoi-rosiyskoi-ataky",
+          "title": "У Києві загинула людина, ще 13 — постраждали внаслідок нічної російської атаки",
+          "published_at": "2026-12-26T07:32:25+00:00"
+        },
+        {
+          "item_id": "2a5f6d1e30cdcfca",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258160.html",
+          "title": "У Києві загинув чоловік, ще 13 людей поранено внаслідок обстрілу в ніч на суботу",
+          "published_at": "2026-12-26T07:41:40+00:00"
+        },
+        {
+          "item_id": "047a9502185868f0",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/26/u-kyievi-vnaslidok-raketnoi-ataky-rosii-odrazu-pislia-peremyria",
+          "title": "У Києві внаслідок ракетної атаки Росії одразу після “перемир’я” загинула людина, також є постраждалі",
+          "published_at": "2026-12-26T07:45:55+00:00"
+        },
+        {
+          "item_id": "1bd20a3c9107f40a",
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/vnaslidok-ataky-na-kyyiv-26-grudnya-odna-lyudyna-zagynula-shhe-13-postrazhdaly",
+          "title": "Внаслідок атаки на Київ 26 грудня одна людина загинула, ще 13 постраждали",
+          "published_at": "2026-12-26T08:08:55+00:00"
+        },
+        {
+          "item_id": "27d1a5c76d992a0d",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/bezpeka/kyyevi-vnaslidok-nichnoyi-ataky-zahynula-lyudyna-kilkist-postrazhdalyx-zrosla",
+          "title": "У Києві внаслідок нічної атаки загинула людина, кількість постраждалих зросла",
+          "published_at": "2026-12-26T08:21:54+00:00"
+        },
+        {
+          "item_id": "2e9eebdee91800ff",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199073-u-kievi-do-14-zrosla-kilkist-postrazdalih-cerez-rosijsku-ataku-odna-ludina-zaginula.html",
+          "title": "У Києві до 14 зросла кількість постраждалих через російську атаку, одна людина загинула",
+          "published_at": "2026-12-26T08:46:48+00:00"
+        },
+        {
+          "item_id": "8fbbd9708acd95ac",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1460777-nicna-ataka-na-kiiv-zaginula-ludina-castina-mista-bez-svitla-j-vodi",
+          "title": "Нічна атака на Київ: загинула людина, частина міста без світла й води",
+          "published_at": "2026-12-26T08:51:02+00:00"
+        },
+        {
+          "item_id": "8652f88fd7510edb",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368707-unaslidok-udariv-po-kyievu-odna-ludyna-zagynula-shche-13-postrazhdaly-dsns.html",
+          "title": "Унаслідок ударів по Києву одна людина загинула, ще 13 постраждали – ДСНС",
+          "published_at": "2026-12-26T09:40:57+00:00"
+        },
+        {
+          "item_id": "23b6c7793238f417",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126308-u-kijevi-vnaslidok-nicnoyi-ataki-rosiyi-zaginula-liudina-shhe-13-postrazdali",
+          "title": "Атака на Київ: одна людина загинула, 13 постраждали",
+          "published_at": "2026-12-26T11:15:00+00:00"
+        },
+        {
+          "item_id": "963526dc074cad66",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/u-kyievi-pislia-nichnoi-ataky-rf-pomer-cholovik-shche-13-liudej-postrazhdaly",
+          "title": "У Києві після нічної атаки рф помер чоловік, ще 13 людей постраждали",
+          "published_at": "2026-12-26T11:52:12+00:00"
+        },
+        {
+          "item_id": "b41d2b14da2a2b2d",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/bezpeka/rosiya-zapustyla-po-ukrayini-73-drony-ta-balistychni-rakety-yak-vidpracyuvala-ppo",
+          "title": "Росія запустила по Україні 73 дрони та балістичні ракети: як відпрацювала ППО",
+          "published_at": "2026-12-26T08:50:01+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c028552504ffb402",
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-rosiyani-atakuvali-kiiv-balistikoyu-pislya-zavershennya-peremirya-11-lyudey-postrazhdali-liviy-bereg-zalishivsya-bez-vodi",
+          "title": "Росіяни атакували Київ балістикою та БПЛА після завершення перемир’я: загинула людина, є постраждалі",
+          "published_at": "2026-12-26T18:28:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6fc2cc9971e08eac",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-rosiyany-zastosuvaly-proty-ukrayiny-11-balistychnyh-raket-sered-nyh-vyrobnytstva-i576935",
+          "title": "Зеленський: росіяни застосували проти України 11 балістичних ракет, серед них виробництва Північної Кореї",
+          "published_at": "2026-12-26T15:37:30+00:00",
+          "related": true
+        },
+        {
+          "item_id": "26c7580a775c5047",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199185-u-solomanskomu-rajoni-kieva-vnaslidok-padinna-ulamkiv-vinikla-pozeza.html",
+          "title": "У Соломʼянському районі Києва внаслідок падіння уламків виникла пожежа",
+          "published_at": "2026-12-26T17:50:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "1aaea499c1703f1c",
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/26/791168_kiievi_padinnya_ulamkiv_bpla.html",
+          "title": "У Києві падіння уламків БпЛА зафіксували у трьох районах. Є постраждала (оновлено)",
+          "published_at": "2026-12-26T17:46:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "4802e108282ff1ec",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html",
+          "title": "Одразу після завершення перемир’я Росія атакувала Київ балістикою, є загиблий і 15 поранених, столиця частково без води та світла — головне",
+          "published_at": "2026-12-26T15:58:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "bc911f1fcfac9169",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/chastyna-livoho-bereha-dosi-bez-svitla-po-vsomu-kyievu-diiut-ekstreni-vidkliuchennia-dtek",
+          "title": "Частина лівого берега досі без світла, по всьому Києву діють екстрені відключення, — ДТЕК",
+          "published_at": "2026-12-26T08:01:27+00:00",
+          "related": true
+        },
+        {
+          "item_id": "e6269fd3d351bcf9",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/vidnovlennya-elektropostachannya-u-kiyevi-265-tisyach-osel-znovu-zi-svitlom-pislya-udariv-50671044.html",
+          "title": "Енергетики повернули світло у 265 тисяч осель у Києві, знеструмлених внаслідок удару РФ — ДТЕК",
+          "published_at": "2026-12-26T07:48:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "2f6d79003eb35596",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258161.html",
+          "title": "Частина лівого берега досі без світла, по Києву діють екстрені відключення – ДТЕК",
+          "published_at": "2026-12-26T07:42:07+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-047a9502185868f0"
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Дніпро без світла",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-2-s1",
+          "kind": "story",
+          "text": "Дніпро, Дніпровський, Самарівський і Кам'янський райони, а також частково Кривий Ріг залишилися без світла через атаку на енергооб'єкт у суботу ввечері, повідомили в ДТЕК."
+        },
+        {
+          "id": "story-2-s2",
+          "kind": "story",
+          "text": "Енергетики насамперед заживлюють критичну інфраструктуру."
+        },
+        {
+          "id": "story-2-s3",
+          "kind": "story",
+          "text": "За словами голови ОВА Олександра Ганжі, станом на 18:30 в області поранені 6 людей."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "b072076c6b3a5016",
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/u-dnipropetrovshchyni-stalasya-avariya-na-energetychnomu-obyekti-cherez-2026",
+          "title": "У Дніпропетровщині сталася аварія на енергетичному обʼєкті через атаку, без світла кілька районів",
+          "published_at": "2026-12-26T17:55:10+00:00"
+        },
+        {
+          "item_id": "25248d62397d1a50",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258256.html",
+          "title": "Через атаку на енергооб'єкт знеструмлені Дніпро та три райони Дніпропетровщини – ДТЕК",
+          "published_at": "2026-12-26T18:06:17+00:00"
+        },
+        {
+          "item_id": "c4d5f218b755ee23",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosijskyj-udar-znestrumyv-dnipro-ta-chastynu-dnipropetrovshhyn-i576949",
+          "title": "Російський удар знеструмив Дніпро та частину Дніпропетровщин",
+          "published_at": "2026-12-26T18:16:21+00:00"
+        },
+        {
+          "item_id": "f8fcfe95b8783bf7",
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-rosiya-vdarila-po-devyatipoverkhivtsi-v-zaporizhzhi-pozhezha-okhopila-tri-poverkhi-u-kvartirakh-mozhut-buti-lyudi",
+          "title": "Росія атакує регіони України: є загиблі в Запоріжжі, Слов'янську й Харкові, на Дніпровщині масштабні знеструмлення",
+          "published_at": "2026-12-26T18:23:00+00:00"
+        },
+        {
+          "item_id": "947cbcda94ad8f19",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199192-na-dnipropetrovsini-masstabne-znestrumlenna-cerez-rosijsku-ataku.html",
+          "title": "На Дніпропетровщині - масштабне знеструмлення через російську атаку",
+          "published_at": "2026-12-26T18:27:00+00:00"
+        },
+        {
+          "item_id": "2b314ab017cef821",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/suspilstvo/dnipropetrovshhyni-stalysya-masshtabni-znestrumlennya-cherez-ataku-enerhetyku",
+          "title": "На Дніпропетровщині сталися масштабні знеструмлення через атаку на енергетику",
+          "published_at": "2026-12-26T18:30:28+00:00"
+        },
+        {
+          "item_id": "ae3193bf9183ca9d",
+          "name": "Букви",
+          "url": "https://bukvy.org/na-dnipropetrovshhyni-cherez-ataku-rf-na-energoob-yekt-znestrumylo-dnipro-ta-kilka-rajoniv",
+          "title": "На Дніпропетровщині через атаку РФ на енергооб’єкт знеструмило Дніпро та кілька районів",
+          "published_at": "2026-12-26T18:45:42+00:00"
+        },
+        {
+          "item_id": "5ca671f8443d5679",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791282_dnipropetrovschini_cherez.html",
+          "title": "На Дніпропетровщині через обстріли РФ постраждав 27-річний чоловік",
+          "published_at": "2026-12-27T05:51:00+00:00"
+        },
+        {
+          "item_id": "a607e388118ee1b2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258305.html",
+          "title": "На Дніпропетровщині внаслідок атаки дронів постраждав чоловік, у Кривому Розі вдарили по енергооб'єкту",
+          "published_at": "2026-12-27T05:59:01+00:00"
+        },
+        {
+          "item_id": "0d6c3791d3187241",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368734-uprodovzh-dnia-rosiiany-atakuvaly-ukrainu-187-dronamy-ie-vluchannia-na-22-lokaciiakh.html",
+          "title": "Упродовж дня росіяни атакували Україну 187 дронами: є влучання на 22 локаціях",
+          "published_at": "2026-12-26T18:59:14+00:00",
+          "related": true
+        },
+        {
+          "item_id": "125e8ec3a2f8cc72",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199177-na-dnipropetrovsini-vnaslidok-rosijskih-atak-postrazdali-sestero-ludej.html",
+          "title": "На Дніпропетровщині внаслідок російських атак постраждали шестеро людей",
+          "published_at": "2026-12-26T17:10:57+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c9fc69b0344bc678",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258203.html",
+          "title": "ДСНС розгорнула пункти допомоги мешканцям пошкоджених будинків у Дніпровському районі Києва",
+          "published_at": "2026-12-26T11:48:10+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-25248d62397d1a50"
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "У ГУР доповіли про підготовку масованого удару РФ на останні дні цього року — Зеленський",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-3-s1",
+          "kind": "story",
+          "text": "За словами Зеленського, очільник Кремля Путін свідомо вчиняє дії, які направлені на дискредитацію дипломатичних зусиль американської сторони та ускладнення життя людей в українських містах навіть у час погодженої тиші."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "820457dcd50188ec",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/zelenskyy-proviv-selektor-shchodo-sytuatsii-v-ukrainskykh-oblastiakh-pislia-rosiyskykh-udariv",
+          "title": "Зеленський провів селектор щодо ситуації в українських областях після російських ударів",
+          "published_at": "2026-12-26T12:54:26+00:00"
+        },
+        {
+          "item_id": "38c9a479ccbcf8e2",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-proviv-selektor-shhodo-rosijskyh-udariv-balistyku-znovu-zastosuvaly-proty-energetyky-i576925",
+          "title": "Зеленський провів селектор щодо російських ударів: \"Балістику знову застосували проти енергетики, водопостачання та обʼєктів логістики\"",
+          "published_at": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "item_id": "ac2ba645a33198cf",
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-rf-atakuvala-energetiku-11-balistichnimi-raketami-sered-nikh-buli-pivnichnokoreyski-zelenskiy",
+          "title": "РФ використала для ударів по енергетиці 11 балістичних ракет, серед них були північнокорейські, – Зеленський",
+          "published_at": "2026-12-26T13:01:00+00:00"
+        },
+        {
+          "item_id": "ed2da1c6fa465b60",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1470278-u-gur-dopovili-pro-pidgotovku-masovanogo-udaru-rf-na-ostanni-dni-cogo-roku-zelenskij",
+          "title": "У ГУР доповіли про підготовку масованого удару РФ на останні дні цього року — Зеленський",
+          "published_at": "2026-12-26T13:20:54+00:00"
+        },
+        {
+          "item_id": "57157e95b3d84e17",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126339-rosiia-gotuje-novii-masovanii-udar-za-kilka-dniv-do-novogo-roku-zelenskii-poperediv-ukrayinciv-pro-dani-gur",
+          "title": "Росія готує масований удар по Україні перед Новим роком",
+          "published_at": "2026-12-26T15:00:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "ef221c3d5691ae01",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313970-zelenskij-poperediv-pro-pidgotovku-rosieyu-novogo-masovanogo-udaru-do-novogo-roku",
+          "title": "Зеленський попередив про підготовку росією нового масованого удару до Нового року",
+          "published_at": "2026-12-26T17:10:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6fc2cc9971e08eac",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-rosiyany-zastosuvaly-proty-ukrayiny-11-balistychnyh-raket-sered-nyh-vyrobnytstva-i576935",
+          "title": "Зеленський: росіяни застосували проти України 11 балістичних ракет, серед них виробництва Північної Кореї",
+          "published_at": "2026-12-26T15:37:30+00:00",
+          "related": true
+        }
+      ],
+      "retold": false,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-38c9a479ccbcf8e2"
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-4-s1",
+          "kind": "story",
+          "text": "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 4 людини, ще щонайменше 10 людей поранено."
+        },
+        {
+          "id": "story-4-s2",
+          "kind": "story",
+          "text": "Найбільше постраждалих на Донеччині та Запоріжжі."
+        },
+        {
+          "id": "story-4-s3",
+          "kind": "story",
+          "text": "У Запоріжжі російський удар влучив у 9-поверхівку в Хортицькому районі, загинув чоловік."
+        },
+        {
+          "id": "story-4-s4",
+          "kind": "story",
+          "text": "У Слов'янську внаслідок російських авіаударів 26 грудня загинули 2 людини, є поранені, повідомив начальник МВА Вадим Лях."
+        },
+        {
+          "id": "story-4-s5",
+          "kind": "story",
+          "text": "У Київському районі Харкова російський дрон влучив в автомобіль поблизу АЗС, водій загинув."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "6f9c96ad1d33d986",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258162.html",
+          "title": "В Запоріжжі пожежа у багатоповрехівці через ворожий удар – обладміністрація",
+          "published_at": "2026-12-26T07:42:30+00:00"
+        },
+        {
+          "item_id": "a98f18e4844c7e18",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ataka-rf-zaporizhzhya-bahatopoverkhivka/33928200.html",
+          "title": "ОВА: сили РФ вдарили по багатоповерхівці в Запоріжжі, є поранені",
+          "published_at": "2026-12-26T07:49:47+00:00"
+        },
+        {
+          "item_id": "61e0e8683ebd568b",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/cherez-vorozhyj-udar-po-9-poverhivtsi-v-zaporizhzhi-gorily-try-verhni-poverhy-u-kvartyrah-mozhut-i576896",
+          "title": "Через ворожий удар по 9-поверхівці в Запоріжжі горіли три верхні поверхи, у квартирах можуть бути заблоковані люди",
+          "published_at": "2026-12-26T07:55:00+00:00"
+        },
+        {
+          "item_id": "4db1df08b639839a",
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-udaryla-po-9-poverhivtsi-v-zaporizhzhi-ye-postrazhdali",
+          "title": "РФ ударила по 9-поверхівці в Запоріжжі, є загиблий і постраждалі (ОНОВЛЕНО)",
+          "published_at": "2026-12-26T08:04:43+00:00"
+        },
+        {
+          "item_id": "2187cf43c8748395",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258169.html",
+          "title": "В Запоріжжі 5 людей постраждало через удар ворога по багатоповерхівці",
+          "published_at": "2026-12-26T08:40:14+00:00"
+        },
+        {
+          "item_id": "a5b20e89ee66cf9f",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/peremyria-zakinchylosia-rosiia-atakuvala-kyiv-ta-oblasti-vid-skhodu-do-zakhodu-shcho-vidomo-pro-naslidky",
+          "title": "Перемир’я закінчилося: Росія атакувала Київ та області від сходу до заходу – що відомо про наслідки",
+          "published_at": "2026-12-26T09:06:03+00:00"
+        },
+        {
+          "item_id": "3085086ae342a21f",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/rosiiany-vdaryly-po-9-poverkhivtsi-u-khortytskomu-rayoni-zaporizhzhia-zahynuv-cholovik-ie-poraneni",
+          "title": "Росіяни вдарили по 9-поверхівці у Хортицькому районі Запоріжжя: загинув чоловік, є поранені",
+          "published_at": "2026-12-26T09:08:36+00:00"
+        },
+        {
+          "item_id": "13292abe5905b55e",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258174.html",
+          "title": "В Запоріжжі загинула людина через вороже влучання у багатоповерхівку",
+          "published_at": "2026-12-26T09:39:51+00:00"
+        },
+        {
+          "item_id": "3a7dfab7303b9e1f",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/kilkist-poranenyh-u-zaporizhzhi-zrosla-ye-zagyblyj-i576908",
+          "title": "Кількість поранених у Запоріжжі зросла, є загиблий",
+          "published_at": "2026-12-26T09:47:00+00:00"
+        },
+        {
+          "item_id": "b5b05899b0bee814",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069492",
+          "title": "У Запоріжжі росіяни атакували 9-поверхівку: є загиблий та поранені",
+          "published_at": "2026-12-26T10:48:00+00:00"
+        },
+        {
+          "item_id": "fecc1df7ea276ab5",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258195.html",
+          "title": "Кількість поранених внаслідок атаки на Запоріжжя збільшилась до 6 людей, серед них дитина",
+          "published_at": "2026-12-26T11:45:34+00:00"
+        },
+        {
+          "item_id": "2a85f6fe94649fdb",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/26/412867_rf-vdaryla-po-9-poverhivczi-u-hortyczkomu-rajoni-zaporizhzhya-vynykla-pozhezha",
+          "title": "РФ вдарила по 9-поверхівці у Хортицькому районі Запоріжжя: виникла пожежа",
+          "published_at": "2026-12-26T14:03:00+00:00"
+        },
+        {
+          "item_id": "04016150ea985351",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/noviy-udar-rosiji-po-bagatopoverhivci-u-hortickomu-rayoni-zaporizhzhya-vinikla-pozhezha-50671134.html",
+          "title": "Росія вдарила по багатоповерхівці у Запоріжжі, виникла пожежа",
+          "published_at": "2026-12-26T20:38:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "6c1a0753c5b7d3de",
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata",
+          "title": "У Запоріжжі внаслідок російської атаки постраждали четверо людей, понад 50 тисяч споживачів залишилися без світла (ОНОВЛЮЄТЬСЯ)",
+          "published_at": "2026-12-27T05:27:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "69812478bf2bfb71",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276611-u-zaporizzi-vnaslidok-rosiyskoyi-ataky-postrazdala-zinka-ponad-50-tysiach-liudey-zalyshylysia-bez-svitla",
+          "title": "У Запоріжжі внаслідок російської атаки постраждали четверо людей. Понад 50 тисяч людей залишилися без світла",
+          "published_at": "2026-12-26T22:12:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "0d7ecdd3c7dc14dc",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199214-u-zaporizzi-vid-rosijskogo-udaru-zajnalasa-bagatopoverhivka-postrazdala-zinka.html",
+          "title": "У Запоріжжі від російського удару зайнялася багатоповерхівка, четверо постраждалих",
+          "published_at": "2026-12-26T21:29:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "9fb9df86d12cf236",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1470213-vijska-rf-zavdali-aviaudaru-po-slovansku-e-zagiblij-pid-zavalami-mozut-buti-ludi",
+          "title": "Війська РФ завдали авіаудару по Слов'янську: є загиблий, під завалами можуть бути люди",
+          "published_at": "2026-12-26T09:15:26+00:00"
+        },
+        {
+          "item_id": "c714acf833b3ab31",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/rosiiany-vdaryly-po-bahatopoverkhivtsi-ta-pryvatnomu-sektoru-slovianska-ie-zahybla-liudyna",
+          "title": "Росіяни від ранку обстрілюють Слов’янськ: двоє людей загинули, є поранені",
+          "published_at": "2026-12-26T09:53:33+00:00"
+        },
+        {
+          "item_id": "ea8e51adb8f6da1f",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414232-u-slovyansku-pislya-aviaudaru-shhonajmenshe-odyn-zagyblyj-pid-zavalamy-shukayut-lyudej",
+          "title": "У Слов’янську після авіаудару щонайменше один загиблий: під завалами шукають людей",
+          "published_at": "2026-12-26T10:11:51+00:00"
+        },
+        {
+          "item_id": "405cc258a7995060",
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/u-sloviansku-rosiiska-aviabomba-vlucila-u-bagatopoverxivku-je-zagiblii-pid-zavalami-mozut-buti-liudi",
+          "title": "У Слов’янську російська авіабомба влучила у багатоповерхівку: є загиблий, під завалами можуть бути люди",
+          "published_at": "2026-12-26T10:24:00+00:00"
+        },
+        {
+          "item_id": "1172a3923e0bd1a5",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vorog-znovu-atakuye-slov-yansk-vidomo-pro-odnogo-zagyblogo-pid-zavalamy-mozhut-perebuvaty-lyudy-i576915",
+          "title": "Ворог знову атакує Слов’янськ: відомо про одного загиблого, під завалами можуть перебувати люди",
+          "published_at": "2026-12-26T10:27:07+00:00"
+        },
+        {
+          "item_id": "2ef1da98096d0229",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126331-u-sloviansku-dvoje-zagiblix-pid-zavalami-sukaiut-liudei",
+          "title": "У Слов'янську двоє загиблих: під завалами шукають людей",
+          "published_at": "2026-12-26T13:23:00+00:00"
+        },
+        {
+          "item_id": "9728779513e3a446",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/u-sloviansku-vzhie-2-zaghiblikh-takozh-ie-poranieni-pid-zavalami-shukaiut-liudiei-foto-vidieo",
+          "title": "У Слов'янську вже 2 загиблих, також є поранені: під завалами шукають людей (фото, відео)",
+          "published_at": "2026-12-26T13:26:00+00:00"
+        },
+        {
+          "item_id": "5532df49be934d39",
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/26/rosiiany-vdaryly-po-sloviansku",
+          "title": "Росіяни вдарили з авіації по Слов’янську: влучили у п’ятиповерхівку й приватний сектор, є загиблі",
+          "published_at": "2026-12-26T13:44:13+00:00"
+        },
+        {
+          "item_id": "7f6911ebbd2131f7",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069525",
+          "title": "Слов'янськ під суцільним обстрілом: є загиблі та поранені, під завалами можуть бути люди",
+          "published_at": "2026-12-26T14:11:00+00:00"
+        },
+        {
+          "item_id": "b00d3386b430a58b",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/rehiony/276593-rosiiany-obstriliuiut-sloviansk-aviabombamy-ye-zahybli-pid-zavalamy-mozut-buty-liudy",
+          "title": "росіяни обстрілюють Слов’янськ авіабомбами — є загиблі, під завалами можуть бути люди",
+          "published_at": "2026-12-26T14:53:00+00:00"
+        },
+        {
+          "item_id": "0a2ce4b52193023f",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/26/masovanyj-obstril-slov-yanska",
+          "title": "Масований обстріл Слов’янська: двоє людей загинули, тривають пошуки під завалами багатоповерхівки",
+          "published_at": "2026-12-26T15:39:56+00:00"
+        },
+        {
+          "item_id": "b215affdc16ae076",
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/26/dvoye-lyudej-zagynuly",
+          "title": "РФ атакувала Слов’янськ авіабомбами: двоє людей загинули, пошкоджено понад 20 будинків",
+          "published_at": "2026-12-26T15:39:56+00:00"
+        },
+        {
+          "item_id": "440c997c511a5c3d",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-slovyansk-ataka-rosiya/33928323.html",
+          "title": "Лях: кількість загиблих через обстріл Слов’янська зросла до двох, є поранені",
+          "published_at": "2026-12-26T15:48:00+00:00"
+        },
+        {
+          "item_id": "5394417c5ffdf816",
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/rosiiany-vdaryly-aviabombamy-po-slov-iansku-zrujnovano-bahatopoverkhivku-ie-zahyblyj",
+          "title": "росіяни вдарили авіабомбами по Слов’янську: зруйновано багатоповерхівку, є загиблий",
+          "published_at": "2026-12-26T15:55:55+00:00"
+        },
+        {
+          "item_id": "2a40958493e2fa9d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199223-bili-angoli-za-dva-rizdvani-dni-evakuuvali-z-doneccini-246-ludej.html",
+          "title": "«Білі янголи» за два різдвяні дні евакуювали з Донеччини 246 людей",
+          "published_at": "2026-12-27T01:41:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a607e388118ee1b2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258305.html",
+          "title": "На Дніпропетровщині внаслідок атаки дронів постраждав чоловік, у Кривому Розі вдарили по енергооб'єкту",
+          "published_at": "2026-12-27T05:59:01+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f607f78b81c0056e",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069566",
+          "title": "У Слов'янську росіяни зруйнували житловий будинок: загинула жінка, четверо постраждали",
+          "published_at": "2026-12-26T23:14:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "33fbab28848eb931",
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/odna-liudyna-zahynula-cherez-udar-rosiiskoho-drona-iak-mynulo-25-hrudnia-na-donechchyni-zvedennyu",
+          "title": "Одна людина загинула через удар російського дрона: як минуло 25 грудня на Донеччині (ЗВЕДЕННЯ)",
+          "published_at": "2026-12-26T09:16:09+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7e84df6da90e8836",
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414214-obstrily-donechchyny-u-slovyansku-poshkodzheno-kramnyczyu-j-poshtomat-ye-zagyblyj",
+          "title": "Обстріли Донеччини: у Слов’янську пошкоджено крамницю й поштомат, є загиблий",
+          "published_at": "2026-12-26T08:34:21+00:00",
+          "related": true
+        },
+        {
+          "item_id": "886c7d2fdbbf5e38",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258289.html",
+          "title": "Внаслідок авіаудару по Слов'янську загинула жінка, з-під завалів врятували чоловіка – ДСНС",
+          "published_at": "2026-12-26T22:09:30+00:00",
+          "related": true
+        },
+        {
+          "item_id": "79d399597fa29954",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budinku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula",
+          "title": "Ввечері 26 грудня війська РФ завдали авіаудару по будинку у Слов'янську — одну людину дістали з-під руїн, одна загинула",
+          "published_at": "2026-12-26T21:59:25+00:00",
+          "related": true
+        },
+        {
+          "item_id": "9ae7ad6c69610a79",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/udary-po-slov-iansku-ie-zahybli-ta-ruynuvannia",
+          "title": "Удари РФ по Словʼянську: є загиблі та руйнування",
+          "published_at": "2026-12-26T15:49:11+00:00",
+          "related": true
+        },
+        {
+          "item_id": "473b96ea3e0d22d8",
+          "name": "Букви",
+          "url": "https://bukvy.org/slov-yansk-perebuvaye-pid-sutsilnym-obstrilom-ye-zagybli-i-poraneni",
+          "title": "Слов’янськ перебуває під суцільним обстрілом, є загиблі і поранені",
+          "published_at": "2026-12-26T15:02:26+00:00",
+          "related": true
+        },
+        {
+          "item_id": "b487ab232dcc3001",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/26/rosiiany-masovano-obstrilialy-slov-iansk-ie-zahybli-ta-poraneni",
+          "title": "Росіяни масовано обстріляли Слов’янськ: є загиблі та поранені",
+          "published_at": "2026-12-26T14:46:56+00:00",
+          "related": true
+        },
+        {
+          "item_id": "2e9cd7a0fb904f6c",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/uchora-rosiiani-5-raziv-obstriliali-kramatorskii-raion-na-doniechchini-z-liniyi-frontu-ievakuiovano-shchie-24-ditini",
+          "title": "Учора росіяни 5 разів обстріляли Краматорський район на Донеччині: з лінії фронту евакуйовано ще 24 дитини",
+          "published_at": "2026-12-26T08:53:29+00:00",
+          "related": true
+        },
+        {
+          "item_id": "372c0e241d74c768",
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/u-kramatorsku-fpv-dron-potsiliv-po-avtodorozi-v-avtivtsi-zaghinula-liudina",
+          "title": "У Краматорську FPV-дрон поцілив по автодорозі: в автівці загинула людина",
+          "published_at": "2026-12-26T08:42:53+00:00",
+          "related": true
+        },
+        {
+          "item_id": "9dd51f1a0403bd95",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/na-donechchyni-vid-rosijskyh-udariv-zagynula-lyudyna-ye-novi-rujnuvannya-i576900",
+          "title": "На Донеччині від російських ударів загинула людина, є нові руйнування",
+          "published_at": "2026-12-26T08:12:03+00:00",
+          "related": true
+        },
+        {
+          "item_id": "63c52760c0f86ce7",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/26/791172_harkovi_cherez_ataku_vorozhogo.html",
+          "title": "У Харкові через атаку ворожого БпЛА загинула людина",
+          "published_at": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "item_id": "1eeb2693e2285dc2",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1470264-rosiani-atakuvali-dronom-kiivskij-rajon-harkova-zaginula-ludina",
+          "title": "Росіяни атакували дроном Київський район Харкова: загинула людина",
+          "published_at": "2026-12-26T12:25:55+00:00"
+        },
+        {
+          "item_id": "8e535201802a8a09",
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/vorozhyy-dron-vbyv-lyudynu-u-kharkovi",
+          "title": "Ворожий дрон вбив людину у Харкові",
+          "published_at": "2026-12-26T12:32:13+00:00"
+        },
+        {
+          "item_id": "02d635a11dabaf3c",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199126-vorog-atakuvav-dronom-avtomobil-u-harkovi-e-zagiblij.html",
+          "title": "Ворог атакував дроном автомобіль у Харкові, є загиблий",
+          "published_at": "2026-12-26T12:35:00+00:00"
+        },
+        {
+          "item_id": "b6daaaa98e525356",
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/26/rosijskyj-fpv-vbyv-lyudynu-v-pivnichnomu-peredmisti-harkova",
+          "title": "Російський FPV вбив людину в північному передмісті Харкова",
+          "published_at": "2026-12-26T14:23:19+00:00"
+        },
+        {
+          "item_id": "cb4821513e9db42e",
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/rosiiany-atakuvaly-avtomobil-u-kharkovi-ye-zahyblyi",
+          "title": "росіяни атакували автомобіль у Харкові: є загиблий",
+          "published_at": "2026-12-26T14:52:48+00:00"
+        },
+        {
+          "item_id": "20801e35621886fd",
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/26/po-harkovu-vdariv-dron-poperedno-ye-zagiblij",
+          "title": "По Харкову вдарив дрон: загинув водій (фото)",
+          "published_at": "2026-12-26T15:33:50+00:00"
+        },
+        {
+          "item_id": "426677dffc73a0c8",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/na-harkivshchini-droni-rf-atakuvali-civilni-avtomobili-zaginuli-lyudi-50671089.html",
+          "title": "У Харкові та передмісті російські безпілотники атакували цивільні авто: є загиблі",
+          "published_at": "2026-12-26T15:47:00+00:00"
+        },
+        {
+          "item_id": "cdb380a0c45e5cb0",
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/obstril-harkova-26-grudna-poblizu-azs-zaginuv-vodij-avtomobila.html",
+          "title": "У Харкові внаслідок російського удару поблизу АЗС загинув водій автомобіля",
+          "published_at": "2026-12-26T15:54:00+00:00"
+        },
+        {
+          "item_id": "af04f9faee7972a9",
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/26/rosijskyj-udar-po-pivnichnomu-peredmistyu-harkova-pryjshovsya-v-rajon-azs",
+          "title": "Російський удар по північному передмістю Харкова прийшовся в район АЗС",
+          "published_at": "2026-12-26T16:26:16+00:00"
+        },
+        {
+          "item_id": "2e562ac3e478c7db",
+          "name": "Букви",
+          "url": "https://bukvy.org/rosijskyj-bezpilotnyk-vluchyv-poblyzu-azs-u-harkovi-ye-zagyblyj",
+          "title": "Російський безпілотник влучив поблизу АЗС у Харкові: є загиблий",
+          "published_at": "2026-12-26T17:28:59+00:00"
+        },
+        {
+          "item_id": "a607e388118ee1b2",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258305.html",
+          "title": "На Дніпропетровщині внаслідок атаки дронів постраждав чоловік, у Кривому Розі вдарили по енергооб'єкту",
+          "published_at": "2026-12-27T05:59:01+00:00",
+          "related": true
+        },
+        {
+          "item_id": "f34bae391540a8ae",
+          "name": "KHARKIV Today",
+          "url": "https://2day.kh.ua/ua/kharkow/u-kharkivskomu-metro-vidkryly-vystavku-skulptur-iz-metalobrukhtu-ta-detaley-viyskovoyi",
+          "title": "У харківському метро відкрили виставку скульптур із металобрухту та деталей військової техніки",
+          "published_at": "2026-12-26T13:43:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "c87588809c49e3c7",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/26/rosijskyj-dron-atakuvav-avtomobil-u-kharkovi-ie-zahyblyj",
+          "title": "Російський дрон атакував автомобіль у Харкові: є загиблий",
+          "published_at": "2026-12-26T16:47:45+00:00",
+          "related": true
+        },
+        {
+          "item_id": "dffa8a0c6bea98e2",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/rosiiany-atakuvaly-kharkiv-bpla-odna-liudyna-zahynula",
+          "title": "Росіяни атакували Харків БпЛА: одна людина загинула",
+          "published_at": "2026-12-26T13:57:25+00:00",
+          "related": true
+        },
+        {
+          "item_id": "5dd5f9f8c9b85f80",
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/dron-rf-atakuvav-kyivskyy-rayon-kharkova-odna-liudyna-zahynula",
+          "title": "Дрон рф атакував Київський район Харкова: одна людина загинула",
+          "published_at": "2026-12-26T12:42:04+00:00",
+          "related": true
+        },
+        {
+          "item_id": "b13ff1ec84175afb",
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/minuloyi-dobi-cherez-pobutovi-pozhezhi-na-harkivshini-zaginulo-dvi-lyudini",
+          "title": "Минулої доби через побутові пожежі на Харківщині загинуло дві людини",
+          "published_at": "2026-12-26T14:11:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "896b47c499a780a0",
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/news/suspilstvo/situacia-na-harkivsini-26-grudna-obstrili-pozezi-ta-evakuacia.html",
+          "title": "На Харківщині за добу не зафіксували обстрілів, на побутових пожежах загинули двоє людей",
+          "published_at": "2026-12-26T07:51:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "38ddf10f88040a51",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1470162-dvoe-ludej-zaginuli-vnaslidok-pobutovih-pozez-na-harkivsini-protagom-dobi",
+          "title": "Двоє людей загинули внаслідок побутових пожеж на Харківщині протягом доби",
+          "published_at": "2026-12-26T06:24:39+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-13292abe5905b55e",
+        "regional-c-0a2ce4b52193023f",
+        "regional-c-02d635a11dabaf3c"
+      ],
+      "digest": {
+        "killed": 4,
+        "injured": 10,
+        "regions": {
+          "zaporizhzhia": {
+            "injured": {
+              "n": 5,
+              "clause": "В Запоріжжі 5 людей постраждало через удар ворога по багатоповерхівці",
+              "item_id": "2187cf43c8748395",
+              "source": "Інтерфакс-Україна",
+              "url": "https://interfax.com.ua/news/general/1258169.html",
+              "reported": [
+                4,
+                5,
+                6
+              ]
+            },
+            "killed": {
+              "n": 1,
+              "clause": "загинув чоловік",
+              "item_id": "3085086ae342a21f",
+              "source": "Громадське радіо",
+              "url": "https://hromadske.radio/news/2026/12/26/rosiiany-vdaryly-po-9-poverkhivtsi-u-khortytskomu-rayoni-zaporizhzhia-zahynuv-cholovik-ie-poraneni",
+              "reported": [
+                1
+              ]
+            }
+          },
+          "donetsk": {
+            "killed": {
+              "n": 2,
+              "clause": "двоє людей загинули",
+              "item_id": "c714acf833b3ab31",
+              "source": "Вільне радіо",
+              "url": "https://freeradio.com.ua/rosiiany-vdaryly-po-bahatopoverkhivtsi-ta-pryvatnomu-sektoru-slovianska-ie-zahybla-liudyna",
+              "reported": [
+                1,
+                2
+              ]
+            },
+            "injured": {
+              "n": 4,
+              "clause": "четверо постраждали",
+              "item_id": "f607f78b81c0056e",
+              "source": "Українська правда",
+              "url": "https://pravda.com.ua/news/2026/12/27/8069566",
+              "reported": [
+                4
+              ]
+            }
+          },
+          "dnipropetrovsk": {
+            "injured": {
+              "n": 1,
+              "clause": "На Дніпропетровщині внаслідок атаки дронів постраждав чоловік",
+              "item_id": "a607e388118ee1b2",
+              "source": "Інтерфакс-Україна",
+              "url": "https://interfax.com.ua/news/general/1258305.html",
+              "reported": [
+                1
+              ]
+            }
+          },
+          "kharkiv": {
+            "killed": {
+              "n": 1,
+              "clause": "У Харкові загинула людина",
+              "item_id": "8e535201802a8a09",
+              "source": "KHARKIV Today",
+              "url": "https://2day.kh.ua/ua/kharkow/vorozhyy-dron-vbyv-lyudynu-u-kharkovi",
+              "reported": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "apart": [
+          "national-c-047a9502185868f0",
+          "national-c-25248d62397d1a50"
+        ],
+        "skipped": [
+          {
+            "item_id": "6f9c96ad1d33d986",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "a98f18e4844c7e18",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "4db1df08b639839a",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "a5b20e89ee66cf9f",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "2a85f6fe94649fdb",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "04016150ea985351",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "2ef1da98096d0229",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "9728779513e3a446",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "b00d3386b430a58b",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "440c997c511a5c3d",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "2a40958493e2fa9d",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "33fbab28848eb931",
+            "skipped": "інша дата в тексті: 25 грудня"
+          },
+          {
+            "item_id": "9ae7ad6c69610a79",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "2e9cd7a0fb904f6c",
+            "skipped": "немає однозначної цифри"
+          },
+          {
+            "item_id": "372c0e241d74c768",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "9dd51f1a0403bd95",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "63c52760c0f86ce7",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "1eeb2693e2285dc2",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "02d635a11dabaf3c",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "b6daaaa98e525356",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "cb4821513e9db42e",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "20801e35621886fd",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "426677dffc73a0c8",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "cdb380a0c45e5cb0",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "2e562ac3e478c7db",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "f34bae391540a8ae",
+            "skipped": "не про російський удар"
+          },
+          {
+            "item_id": "c87588809c49e3c7",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "dffa8a0c6bea98e2",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "5dd5f9f8c9b85f80",
+            "skipped": "регіон не визначено однозначно"
+          },
+          {
+            "item_id": "896b47c499a780a0",
+            "skipped": "інша дата в тексті: 25 грудня"
+          },
+          {
+            "item_id": "38ddf10f88040a51",
+            "skipped": "не про російський удар"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Удари по залізниці",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-5-s1",
+          "kind": "story",
+          "text": "Після завершення перемир'я росіяни вдарили по трьох підстанціях, мостах та іншій інфраструктурі Укрзалізниці, повідомив голова правління компанії Олександр Перцовський."
+        },
+        {
+          "id": "story-5-s2",
+          "kind": "story",
+          "text": "Залізничники й пасажири не постраждали, поїзди продовжують рух."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "5b909935f194f435",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiya-vdarila-po-pidstanciyah-ta-mostah-zaliznici-novini-ukrajini-50671085.html",
+          "title": "Російські війська одразу після завершення перемир’я атакували підстанції та мости Укрзалізниці",
+          "published_at": "2026-12-26T12:50:00+00:00"
+        },
+        {
+          "item_id": "50839ed95ad32a70",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069537",
+          "title": "РФ атакувала три підстанції \"Укрзалізниці\" та залізничні мости",
+          "published_at": "2026-12-26T16:04:00+00:00"
+        },
+        {
+          "item_id": "7f21143cd8bc7a5e",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276599-rosiiany-zavdaly-udariv-po-obyektakh-ukrzaliznytsi-sered-nykh-try-pidstantsiyi-ta-mosty",
+          "title": "росіяни завдали ударів по об’єктах «Укрзалізниці», серед них — три підстанції та мости",
+          "published_at": "2026-12-26T16:44:00+00:00"
+        },
+        {
+          "item_id": "44ebe064bcde99d3",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1470340-rf-nanesla-udari-po-troh-pidstanciah-mostah-ta-insij-infrastrukturi-ukrzaliznici-percovskij",
+          "title": "РФ нанесла удари по трьох підстанціях, мостах та іншій інфраструктурі «Укрзалізниці» — Перцовський",
+          "published_at": "2026-12-26T17:34:44+00:00"
+        },
+        {
+          "item_id": "345cc1e2bca071f3",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258268.html",
+          "title": "Росіяни вдарили по трьох підстанціях і мостах залізниці після завершення перемир'я",
+          "published_at": "2026-12-26T18:38:44+00:00",
+          "related": true
+        },
+        {
+          "item_id": "7dd906b9ec6b71a3",
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/26/vid-samoho-ranku-zafiksovano-vzhe-4-ataky-na-zaliznychnu-infrastrukturu-v-riznykh-rehionakh-krainy-ukrzaliznytsia",
+          "title": "Від самого ранку зафіксовано вже 4 атаки на залізничну інфраструктуру в різних регіонах країни, — «Укрзалізниця»",
+          "published_at": "2026-12-26T11:58:31+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-44ebe064bcde99d3"
+      ]
+    },
+    {
+      "id": "section-world",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "section-world-s1",
+          "kind": "section",
+          "text": "Новини світу."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Дрон у Польщі",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-6-s1",
+          "kind": "story",
+          "text": "Польща привела в готовність сили протиповітряної оборони через російські удари по Україні, повідомило Оперативне командування польської армії."
+        },
+        {
+          "id": "story-6-s2",
+          "kind": "story",
+          "text": "Увечері 26 грудня російський реактивний дрон «Шахед» залетів у Польщу з Волинської області."
+        },
+        {
+          "id": "story-6-s3",
+          "kind": "story",
+          "text": "У Люблінському воєводстві оголошували повітряну тривогу."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "3a1461a955c26200",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258271.html",
+          "title": "Польща привела в готовність сили ППО через російські удари по Україні – командування",
+          "published_at": "2026-12-26T18:40:45+00:00"
+        },
+        {
+          "item_id": "442723789fb74194",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368735-polshcha-pryvela-ppo-v-gotovnist-cherez-ataku-rf-na-ukrainu-vorozha-cil-rukhaietsia-do-kordonu.html",
+          "title": "Польща привела ППО в готовність через атаку РФ на Україну: ворожа ціль рухається до кордону",
+          "published_at": "2026-12-26T18:41:00+00:00"
+        },
+        {
+          "item_id": "effeca7423b70750",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/26/791248_polscha_ogolosila_povitryanu.html",
+          "title": "Польща оголосила повітряну тривогу в частині Люблінського воєводства: ППО привели в готовність",
+          "published_at": "2026-12-26T18:46:00+00:00"
+        },
+        {
+          "item_id": "bdf170279b0f92b6",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/rosiyskiy-shahed-imovirno-zaletiv-u-polshchu-povitryana-trivoga-ogoloshena-v-lyublinskomu-voyevodstvi-50671126.html",
+          "title": "У Польщі впав російський дрон, повітряну тривогу огошували у Люблінському воєводстві",
+          "published_at": "2026-12-26T19:28:00+00:00"
+        },
+        {
+          "item_id": "51a1e89340d22955",
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/27/rosijskyj-bezpilotnyk-porushyv-povitryanyj-prostir-polshhi-shho-vidomo",
+          "title": "Російський безпілотник порушив повітряний простір Польщі: що відомо",
+          "published_at": "2026-12-27T05:46:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-3a1461a955c26200"
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Інциденти у Фінляндії",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-7-s1",
+          "kind": "story",
+          "text": "Фінляндія розслідує ймовірне порушення свого повітряного простору російським літаком Ан-124."
+        },
+        {
+          "id": "story-7-s2",
+          "kind": "story",
+          "text": "За даними прикордонної служби, воно тривало близько 2 хвилин, у повітря піднімали винищувачі."
+        },
+        {
+          "id": "story-7-s3",
+          "kind": "story",
+          "text": "Раніше над Фінляндією збили об'єкт, який був російською крилатою ракетою Х-101."
+        },
+        {
+          "id": "story-7-s4",
+          "kind": "story",
+          "text": "Польща і Німеччина висловили солідарність із Фінляндією та закликали посилити східний фланг НАТО."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "3f43919947b9f051",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-rosiyskyy-litak-prostir-finlyandiya-porushennya/33928217.html",
+          "title": "У Фінляндії заявили про нове ймовірне порушення повітряного простору – тепер літаком РФ",
+          "published_at": "2026-12-26T08:51:16+00:00"
+        },
+        {
+          "item_id": "8b1f811a80667e8e",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/26/8069511",
+          "title": "У Фінляндії порахували, скільки тривало порушення повітряного простору літаком РФ",
+          "published_at": "2026-12-26T11:36:00+00:00"
+        },
+        {
+          "item_id": "a4fadfaaf6727303",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/countries/porushennya-povitryanogo-prostoru-finlyandiji-ymovirniy-prolit-litaka-an-124-z-rosiji-50671083.html",
+          "title": "Фінські прикордонники розповіли, скільки тривало порушення повітряного простору російським літаком",
+          "published_at": "2026-12-26T12:49:00+00:00"
+        },
+        {
+          "item_id": "046eaacf77a7d686",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276609-ministr-oborony-finliandiyi-prypuskaye-shcho-rosiyska-raketa-vypadkovo-zaletila-v-povitrianyy-prostir-krayiny",
+          "title": "Міністр оборони Фінляндії припустив, що російська ракета випадково залетіла в повітряний простір країни",
+          "published_at": "2026-12-26T22:45:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "3a2cb2f4ad3ce2d4",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/incident-iz-raketoyu-nad-finlyandiyeyu-finlyandiya-vede-peregovori-z-rosiyeyu-50671145.html",
+          "title": "Фінляндія зв’язалася з Росією через інцидент із ракетою, яка порушила її повітряний простір",
+          "published_at": "2026-12-26T23:59:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "480d035d06bb69b9",
+          "name": "Еспресо",
+          "url": "https://espreso.tv/svit-transportniy-litak-rf-pidozryuyut-u-porushenni-povitryanogo-prostoru-finlyandii-v-povitrya-pidnimali-vinishchuvachi",
+          "title": "Транспортний літак РФ підозрюють у порушенні повітряного простору Фінляндії: країна піднімала винищувачі",
+          "published_at": "2026-12-26T14:03:00+00:00",
+          "related": true
+        },
+        {
+          "item_id": "a60dfd306a767f5d",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-culture/4199222-ukrainski-muzejniki-v-mezah-navcalnoi-programi-vidvidali-kulturni-ustanovi-polsi-j-nimeccini.html",
+          "title": "Українські музейники в межах навчальної програми відвідали культурні установи Польщі й Німеччини",
+          "published_at": "2026-12-27T00:14:00+00:00"
+        },
+        {
+          "item_id": "8d65a0b1a311a34e",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/pislya-raketi-rf-nad-finlyandiyeyu-varshava-ta-berlin-zaklikali-posiliti-shidniy-flang-alyansu-50671105.html",
+          "title": "Польща та Німеччина закликали посилити східний фланг НАТО після інциденту з російською ракетою у Фінляндії",
+          "published_at": "2026-12-26T15:24:00+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-3f43919947b9f051",
+        "national-c-a60dfd306a767f5d"
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "Рф поспішає відправити останні партії скрапленого газу до Європи перед забороною – Bloomberg",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-8-s1",
+          "kind": "story",
+          "text": "Російські танкери зі скрапленим газом поспішають прибути до ЄС до кінця року."
+        },
+        {
+          "id": "story-8-s2",
+          "kind": "story",
+          "text": "З 1 січня набуває чинності заборона на морський імпорт російського СПГ."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "f1b08182a11aa0b4",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/26/791212_bloomberg_tankeri_zi_zridzhenim.html",
+          "title": "Bloomberg: танкери зі зрідженим газом поспішають дістатися до ЄС до Нового року",
+          "published_at": "2026-12-26T15:40:00+00:00"
+        },
+        {
+          "item_id": "68a51e51e4f1bc4e",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/svit/rf-pospishaye-vidpravyty-ostanni-partiyi-skraplenoho-hazu-yevropy-pered-zaboronoyu-bloomberg",
+          "title": "Рф поспішає відправити останні партії скрапленого газу до Європи перед забороною – Bloomberg",
+          "published_at": "2026-12-26T21:53:01+00:00"
+        }
+      ],
+      "retold": false,
+      "section": "world",
+      "from_stories": [
+        "national-c-68a51e51e4f1bc4e"
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Британія і відбудова",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-9-s1",
+          "kind": "story",
+          "text": "Британія планує запустити нову програму відбудови України у 2027 році."
+        },
+        {
+          "id": "story-9-s2",
+          "kind": "story",
+          "text": "Сторони обговорили відбудову інфраструктури, постачання автобусів, модульні мости й модернізацію морських об'єктів."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "1add2d8a61fc8ca2",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/26/novyna/svit/brytaniya-planuye-zapustyty-novu-prohramu-vidbudovy-ukrayiny-2027-roczi",
+          "title": "Британія планує запустити нову програму відбудови України у 2027 році",
+          "published_at": "2026-12-26T07:57:04+00:00"
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-1add2d8a61fc8ca2"
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "НАТО про ССО",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-10-s1",
+          "kind": "story",
+          "text": "Командування сил спеціальних операцій НАТО відзначило професіоналізм і стійкість українських Сил спеціальних операцій."
+        },
+        {
+          "id": "story-10-s2",
+          "kind": "story",
+          "text": "Там назвали їх прикладом для спецпідрозділів усього Альянсу."
+        },
+        {
+          "id": "story-10-s3",
+          "kind": "story",
+          "text": "У Генштабі ЗСУ заявили, що це результат багаторічної співпраці України з НАТО."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "c047ccb5c3e1ad28",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258187.html",
+          "title": "Сили спеціальних операцій України отримали високу оцінку командування ССО НАТО",
+          "published_at": "2026-12-26T10:43:35+00:00"
+        },
+        {
+          "item_id": "270b7e25215f641a",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/26/791142_komanduvannya_sso_nato.html",
+          "title": "Командування ССО НАТО відзначило українські Сили спеціальних операцій",
+          "published_at": "2026-12-26T10:52:00+00:00"
+        },
+        {
+          "item_id": "c0e6e9e23ae4a11c",
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyskovi-novyny-komanduvannya-sil-spetsoperatsiy-nato-vidznachilo-ukrainski-sso",
+          "title": "Командування сил спецоперацій НАТО відзначило українські ССО",
+          "published_at": "2026-12-26T12:11:00+00:00"
+        },
+        {
+          "item_id": "72affd7b948f6e66",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4199123-elitni-spromoznosti-ta-nepohitna-risucist-u-nato-vidznacili-profesionalizm-sil-specoperacij-zsu.html",
+          "title": "«Елітні спроможності та непохитна рішучість»: у НАТО відзначили професіоналізм Сил спецоперацій ЗСУ",
+          "published_at": "2026-12-26T12:13:00+00:00"
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-270b7e25215f641a"
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "include": true,
+      "sentences": [
+        {
+          "id": "morning-s1",
+          "kind": "morning",
+          "text": "О восьмій ранку в Києві — мінус 1 градус, хмарно."
+        },
+        {
+          "id": "morning-s2",
+          "kind": "morning",
+          "text": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "title": "О восьмій ранку в Києві — мінус 1 градус, хмарно."
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates",
+          "title": "Офіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "include": true,
+      "sentences": [
+        {
+          "id": "outro-s1",
+          "kind": "outro",
+          "text": "Це був BRIEF станом на ранок неділі двадцять сьомого грудня. Посилання на першоджерела — на сайті BRIEF."
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "evidence": {
+    "b072076c6b3a5016": "У Дніпропетровщині сталася аварія на енергетичному обʼєкті через атаку, без світла кілька районів. У Дніпропетровській області через атаку на енергетичний обʼєкт сталася аварія, внаслідок якої без світла залишились кілька районів. Про це повідомили у ДТЕК. Фото: ДТЕК Без світла залишилися Дніпро, Дніпровський, Самарівський та Камʼянський райони, а також частково Кривий Ріг і Криворізький район. Енергетики ДТЕК працюють над якнайшвидшим відновленням електропостачання, першочергово забезпечуючи критичну інфраструктуру. Паралельно здійснюється робота […] The post У Дніпропетровщині сталася аварія на енергетичному обʼєкті через атаку, без світла кілька районів appeared first on Dnipro.media .",
+    "25248d62397d1a50": "Через атаку на енергооб'єкт знеструмлені Дніпро та три райони Дніпропетровщини – ДТЕК. Через атаку на енергетичний об'єкт на Дніпропетровщині в суботу ввечері сталася аварія, знеструмлені Дніпро, три райони області, а також частково Кривий Ріг, повідомляє енергохолдинг ДТЕК.",
+    "c4d5f218b755ee23": "Російський удар знеструмив Дніпро та частину Дніпропетровщин. Унаслідок російського удару по енергетичному об’єкту в Дніпропетровській області без електропостачання залишилися Дніпро, три райони області та частина Кривого Рогу. Про це повідомляють місцева влада та енергетичні служби регіону. За попередніми даними, внаслідок атаки обладнання...",
+    "f8fcfe95b8783bf7": "Росія атакує регіони України: є загиблі в Запоріжжі, Слов'янську й Харкові, на Дніпровщині масштабні знеструмлення. Про наслідки атак повідомили місцеві органи влади та екстрені служби. Дніпровщина: знеструмлення та шестеро поранених Через атаку на енергетичний об'єкт без світла залишилися Дніпро, Дніпровський, Самарівський та Кам'янський райони, а також частково Кривий Ріг і Криворізький район, повідомили в ДТЕК. Енергетики насамперед заживлять критичну інфраструктуру та паралельно повертатимуть світло в оселі. Станом на 18:30 внаслідок ворожих атак в області поранені шестеро людей, повідомив голова ОВА Олександр Ганжа.",
+    "947cbcda94ad8f19": "На Дніпропетровщині - масштабне знеструмлення через російську атаку. У Дніпропетровській області через атаку на енергетичний обʼєкт сталася аварія – без світла залишилися Дніпро, Дніпровський, Самарівський та Камʼянський райони, частково Кривий Ріг і Криворізький район.",
+    "2b314ab017cef821": "На Дніпропетровщині сталися масштабні знеструмлення через атаку на енергетику. У Дніпропетровській області через атаку на енергетичний об'єкт сталася аварія, внаслідок якої Дніпро та низка районів залишилися без світла.",
+    "ae3193bf9183ca9d": "На Дніпропетровщині через атаку РФ на енергооб’єкт знеструмило Дніпро та кілька районів. На Дніпропетровщині сталася аварія в енергосистемі внаслідок російської атаки на енергетичний об’єкт. Без електропостачання залишилися Дніпро та кілька районів області. Запис На Дніпропетровщині через атаку РФ на енергооб’єкт знеструмило Дніпро та кілька районів спершу з'явиться на Букви .",
+    "5ca671f8443d5679": "На Дніпропетровщині через обстріли РФ постраждав 27-річний чоловік. Під ударом ворога опинилися Дніпровський і Синельниківський райони, а також Кривий Ріг.",
+    "a607e388118ee1b2": "На Дніпропетровщині внаслідок атаки дронів постраждав чоловік, у Кривому Розі вдарили по енергооб'єкту. Росіяни атакували Дніпропетровщину дев'ятьма безпілотниками, повідомив начальник Дніпропетровської ОВА Олександр Ганжа.",
+    "0d6c3791d3187241": "Упродовж дня росіяни атакували Україну 187 дронами: є влучання на 22 локаціях. Росіяни застосували ударні безпілотники типу Shahed, дрони \"Гербера\" та безпілотники-імітатори \"Пародія\".",
+    "125e8ec3a2f8cc72": "На Дніпропетровщині внаслідок російських атак постраждали шестеро людей. В Дніпропетровській області унаслідок російських атак 26 грудня постраждали шестеро людей.",
+    "c9fc69b0344bc678": "ДСНС розгорнула пункти допомоги мешканцям пошкоджених будинків у Дніпровському районі Києва. Рятувальники розгорнули пункти надання допомоги на місці російського удару в Дніпровському районі Києва, де мешканці пошкоджених будинків можуть зігрітися, зарядити мобільні пристрої та випити гарячого чаю, повідомляє Державна служба України з надзвичайних ситуацій.",
+    "91f1ed31189cbe47": "У Києві внаслідок російської атаки одна людина загинула і 13 постраждали. У Дніпровському районі Києва внаслідок російської атаки одна людина загинула і ще тринадцятеро постраждали.",
+    "6f7a6904f96e787c": "У Києві внаслідок нічної російської атаки загинула людина, ще 13 отримали поранення. У ніч проти 26 грудня російські війська знову атакували Київ. У Дніпровському районі столиці внаслідок удару загинула одна людина, ще 13 отримали поранення та потребували медичної допомоги. За інформацією рятувальників, ворожий боєприпас влучив у проїжджу частину дороги. Вибуховою хвилею та уламками пошкоджено розташовані поруч багатоповерхові житлові будинки й заклад освіти. Постраждалих передали медикам для госпіталізації. […]",
+    "be38e777bb8946dd": "Вирва на дорозі та пошкоджені будинки: рятувальники показали наслідки нічного удару балістикою по Києву — фото. У Києві внаслідок російської атаки вночі у суботу, 26 грудня, загинула одна людина, 13 — дістали поранення, повідомляє Державна служба з надзвичайних ситуацій.",
+    "40485c55d0dd50ed": "Вночі ворог бив по Києву балістикою: загинула людина, ще 14 постраждало, є влучання в обʼєкт інфраструктури. \"Проти ночі 26 грудня ворог знову атакував столицю. У Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. На жаль, від отриманих травм одна людина загинула, ще тринадцять осіб постраждали. Їх передали медикам для...",
+    "50f5d47433a20b8d": "Унаслідок нічної атаки на Київ загинула людина, ще 13 постраждали. У ніч проти 26 грудня російські війська атакували Київ. Унаслідок удару в Дніпровському районі загинула одна людина, ще 13 осіб постраждали. Запис Унаслідок нічної атаки на Київ загинула людина, ще 13 постраждали спершу з'явиться на Букви .",
+    "1b549d957fb4d72d": "ДСНС: у Києві через нічну атаку РФ загинула людина, ще 13 – постраждали. Раніше було відомо про 11 постраждалих",
+    "4226530599a02d29": "Унаслідок ударів по Києву одна людина загинула, ще 13 постраждали – ДСНС. Унаслідок удару РФ по Дніпровському району Києва пошкоджено багатоповерхівки та заклад освіти. Рятувальники розгорнули пункти допомоги.",
+    "2be56633fb5b1707": "У Києві загинула людина, ще 13 — постраждали внаслідок нічної російської атаки. У ніч на 26 грудня російські окупанти знову атакували Київ. Одна людина загинула, ще тринадцять осіб постраждали внаслідок нічного ворожого удару. Про це повідомили у ДСНС. Там розповіли, що у Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджені поруч розташовані багатоповерхівки та заклад освіти. Від отриманих травм одна людина загинула, ще тринадцять осіб постраждали.... Запис У Києві загинула людина, ще 13 — постраждали внаслідок нічної російської атаки спершу з'явиться на Громадське радіо .",
+    "2a5f6d1e30cdcfca": "У Києві загинув чоловік, ще 13 людей поранено внаслідок обстрілу в ніч на суботу. У Києві внаслідок ворожого обстрілу одна людина загинула, 13 поранені, повідомила столична поліція у Телеграмі.",
+    "047a9502185868f0": "У Києві внаслідок ракетної атаки Росії одразу після “перемир’я” загинула людина, також є постраждалі. Внаслідок російської атаки на Київ після завершення 48-годинного “режиму тиші” загинула людина, іще щонайменше 13 постраждали. Про це повідомляє Державна служба з надзвичайних ситуацій вранці в суботу, 26 грудня. У Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. На місці ворожого удару рятувальники встановили пункти надання допомоги, де […] The post У Києві внаслідок ракетної атаки Росії одразу після “перемир’я” загинула людина, також є постраждалі first appeared on Новинарня .",
+    "1bd20a3c9107f40a": "Внаслідок атаки на Київ 26 грудня одна людина загинула, ще 13 постраждали. Ворожий снаряд влучив на проїжджу частину дороги в Дніпровському районі столиці The post Внаслідок атаки на Київ 26 грудня одна людина загинула, ще 13 постраждали appeared first on \"Репортер\" .",
+    "27d1a5c76d992a0d": "У Києві внаслідок нічної атаки загинула людина, кількість постраждалих зросла. Внаслідок ракетної атаки росії на Київ уночі 26 грудня загинула одна людина, ще 13 постраждали. Пошкоджені багатоповерхівки та заклад освіти.",
+    "2e9eebdee91800ff": "У Києві до 14 зросла кількість постраждалих через російську атаку, одна людина загинула. У Києві до 14 зросла кількість постраждалих внаслідок російської атаки, і семеро з них перебувають у тяжкому стані.",
+    "8fbbd9708acd95ac": "Нічна атака на Київ: загинула людина, частина міста без світла й води. Унаслідок російської атаки на Київ 26 грудня загинула людина, ще 14 постраждали. Пошкоджені 11 житлових будинків та інфраструктура. Частина столиці без світла й води",
+    "8652f88fd7510edb": "Унаслідок ударів по Києву одна людина загинула, ще 13 постраждали – ДСНС. У ніч на 26 грудня Росія двічі вдарила по Києву: загинув чоловік, 13 людей поранені, пошкоджені багатоповерхівки й школа, рятувальники розгорнули пункти допомоги",
+    "23b6c7793238f417": "Атака на Київ: одна людина загинула, 13 постраждали. Унаслідок нічної російської атаки на Київ загинула одна людина, ще 14 постраждали. У Дніпровському районі пошкоджені багатоповерхівки та заклад освіти.",
+    "963526dc074cad66": "У Києві після нічної атаки рф помер чоловік, ще 13 людей постраждали. Ірта-fax - Інформаційний портал Унаслідок російської ракетної атаки на Київ у ніч проти суботи, 26 грудня, загинув 52-річний чоловік. Ще 13 людей віком від 23 до 86 років зазнали травм. Денис Молотов",
+    "b41d2b14da2a2b2d": "Росія запустила по Україні 73 дрони та балістичні ракети: як відпрацювала ППО. У ніч проти 26 грудня росія атакувала Україну балістичними ракетами та 73 ударними безпілотниками.",
+    "c028552504ffb402": "Росіяни атакували Київ балістикою та БПЛА після завершення перемир’я: загинула людина, є постраждалі. Про це повідомила Київська міська військова адміністрація. РФ упродовж дня обстрілювала Київ безпілотниками19:40. Мер міста повідомив, що у Соломʼянському районі уламки впали на нежитлову будівлю. Виникло загоряння. Екстрені служби прямують на місце.13:51. Віталій Кличко повідомив, що в Соломʼянському районі уламки БПЛА впали на відкритій території біля 9-поверхового житлового будинку. Попередньо, постраждала жінка. У Дніпровському районі уламки впали на території біля приватного житлового будинку. Також уламки безпілотника впали у воду неподалік від Південного мосту.",
+    "6fc2cc9971e08eac": "Зеленський: росіяни застосували проти України 11 балістичних ракет, серед них виробництва Північної Кореї. Російські війська поновили ракетні удари та атаки авіабомбами одразу після завершення погодженого на Різдво режиму тиші. Про це заявив президент України Володимир Зеленський у своєму вечірньому зверненні, наголосивши, що РФ вдарила і напередодні перемир'я, і одразу після нього. За словами глави...",
+    "26c7580a775c5047": "У Соломʼянському районі Києва внаслідок падіння уламків виникла пожежа. У Соломʼянському районі Києва уламки ворожої цілі впали на нежитлову будівлю – виникло загоряння.",
+    "1aaea499c1703f1c": "У Києві падіння уламків БпЛА зафіксували у трьох районах. Є постраждала (оновлено). Уламки російського безпілотника впали поблизу житлових будинків у Солом’янському, Дніпровському та Дарницькому районах столиці.",
+    "4802e108282ff1ec": "Одразу після завершення перемир’я Росія атакувала Київ балістикою, є загиблий і 15 поранених, столиця частково без води та світла — головне. Вночі у суботу, 26 грудня, через годину після закінчення різдвяного перемир'я, Росія атакувала Київ балістичними ракетами, є загиблий і поранені. Пошкоджено об'єкт інфраструктури, п'ятиповерховий житловий будинок. На лівому березі та у частині правого відсутнє водопостачання.",
+    "bc911f1fcfac9169": "Частина лівого берега досі без світла, по всьому Києву діють екстрені відключення, — ДТЕК. Внаслідок удару російських окупантів, у ніч на суботу 26 грудня, частина лівого берега Києва залишається без світла. По всьому місту діють екстрені відключення. Про це повідомили у ДТЕК. Там розповіли, що вночі ворог знову завдав ударів по критичній інфраструктурі. На ранок енергетики вже повернули світло у 265 тисяч осель, знеструмлених через обстріли, зазначили у ДТЕК.... Запис Частина лівого берега досі без світла, по всьому Києву діють екстрені відключення, — ДТЕК спершу з'явиться на Громадське радіо .",
+    "e6269fd3d351bcf9": "Енергетики повернули світло у 265 тисяч осель у Києві, знеструмлених внаслідок удару РФ — ДТЕК. Енергетики зранку 26 грудня повернули світло у 265 тисяч осель жителів Києва, знеструмлених через російські удари по об’єктах критичної інфраструктури.",
+    "2f6d79003eb35596": "Частина лівого берега досі без світла, по Києву діють екстрені відключення – ДТЕК. Внаслідок ракетного удару РФ в ніч на суботу частина лівого берега Києва залишається без світла, по всьому місту діють екстрені відключення, повідомляє ДТЕК.",
+    "a5ffcdcb18d686f1": "Корецький: на антидроновий захист Запоріжжя виділили 210 млн грн. Глава уряду обговорив із запорізьким бізнесом підтримку прифронтових громад.",
+    "e0628c7d8a516e04": "У Запоріжжі посилюють захист інфраструктури від російських атак: на переправи й антидроновий захист доріг виділили кошти. У Запоріжжі посилюють захист транспортної та критичної інфраструктури від російських атак. Зокрема, споруджують тимчасові переправи через Дніпро та впроваджують заходи антидронового захисту доріг. На ці потреби цьогоріч передбачили 210 млн грн. Про це повідомив прем’єр-міністр України Сергій Корецький за підсумками зустрічі із запорізькими підприємцями, ветеранами та представниками громадськості.",
+    "300ae1dc2596a13c": "У Запоріжжі триває будівництво тимчасових переправ через Дніпро. На антидронову оборону міста цьогоріч виділили 210 млн грн — Корецький. ",
+    "7f515d05de0e2c45": "У Запоріжжі будують тимчасові переправи через Дніпро, а на захист від дронів виділили 210 млн грн, – Корецький. Про це 26 грудня повідомив прем'єр-міністр України Сергій Корецький. Як уряд підтримає прифронтове Запоріжжя\"Росіяни щодня тероризують Запоріжжя: б'ють по мостах, енергетиці, житлових будинках, намагаються знищити місто й залякати людей\", – наголосив Корецький. За його словами, в ніч на 26 грудня, вже в перші години після різдвяного припинення вогню, місто знову зазнало масованої атаки.",
+    "75e16495a3b88f4b": "У Запоріжжі триває спорудження тимчасових переправ через Дніпро – Корецький. У Запоріжжі також посилюють захист доріг від дронів. Загалом на антидронову оборону Запоріжжя цього року виділено 210 млн грн",
+    "3be7ef68e1360abe": "Тимчасові переправи через Дніпро будують в Запоріжжі замість пошкоджених мостів – прем'єр. Прем'єр-міністр України Сергій Корецький повідомив про будівництво тимчасових переправ в місті Запоріжжя через річку Дніпро замість пошкоджених обстрілами мостів.",
+    "4cd64fc5914f923c": "У Дніпрі планують витратити 6,7 млн грн на лабораторні дослідження. Комунальне некомерційне підприємство «Дніпровський центр первинної медико-санітарної допомоги №11» оголосило закупівлю послуг із проведення лабораторних досліджень у межах програми «Скринінг здоров’я 40+». Про це журналісти Dnipro.media дізналися із тендеру Prozorro. ЯКІ АНАЛІЗИ ЗАМОВЛЯЮТЬ Згідно з тендерною документацією, замовник планує придбати послуги з проведення шести видів лабораторних досліджень. Загалом ідеться про десятки тисяч аналізів. Зокрема, передбачені: […] The post У Дніпрі планують витратити 6,7 млн грн на лабораторні дослідження appeared first on Dnipro.media .",
+    "820457dcd50188ec": "Зеленський провів селектор щодо ситуації в українських областях після російських ударів. Президент Володимир Зеленський провів селектор щодо ситуації в українських областях після російських ударів. Про це він повідомив у соціальних мережах. «Путін свідомо робить усе, щоб дискредитувати дипломатичні зусилля Американської сторони і щоб людям у наших містах та громадах було дуже непросто навіть у час погодженої тиші. Росіяни завдали масованого ракетного удару чітко напередодні першого етапу... Запис Зеленський провів селектор щодо ситуації в українських областях після російських ударів спершу з'явиться на Громадське радіо .",
+    "38c9a479ccbcf8e2": "Зеленський провів селектор щодо російських ударів: \"Балістику знову застосували проти енергетики, водопостачання та обʼєктів логістики\". \"Провів селектор по ситуації в українських областях після російських ударів. Путін свідомо робить усе, щоб дискредитувати дипломатичні зусилля Американської сторони і щоб людям у наших містах та громадах було дуже непросто навіть у час погодженої тиші. Росіяни завдали масованого ракетного удару...",
+    "ac2ba645a33198cf": "РФ використала для ударів по енергетиці 11 балістичних ракет, серед них були північнокорейські, – Зеленський. Про це повідомив президент України Володимир Зеленський за підсумками селектора щодо ситуації в областях після російських ударів. Основними цілями атак стали об'єкти енергетики, водопостачання та логістична інфраструктура. Зеленський зазначив, що внаслідок обстрілів уражені електростанції, система передачі електроенергії та одна з насосних станцій, задіяна у забезпеченні Києва водою. \"Відучора та по цей ранок росіяни застосували 11 балістичних ракет та десятки реактивних дронів. І знову проти енергетики, водопостачання та об'єктів логістики.",
+    "ed2da1c6fa465b60": "У ГУР доповіли про підготовку масованого удару РФ на останні дні цього року — Зеленський. За словами Зеленського, очільник Кремля Путін свідомо вчиняє дії, які направлені на дискредитацію дипломатичних зусиль американської сторони та ускладнення життя людей в українських містах навіть у час погодженої тиші",
+    "57157e95b3d84e17": "Росія готує масований удар по Україні перед Новим роком. Українська воєнна розвідка отримала підтверджену інформацію про те, що Росія готується завдати нового масованого ракетно-дронового удару по Україні наприкінці року – орієнтовно за кілька днів до Нового року.",
+    "ef221c3d5691ae01": "Зеленський попередив про підготовку росією нового масованого удару до Нового року. Він закликав США проявити більш активні дії для захисту дипломатичних зусиль",
+    "b54c02b252f49e2f": "У Тернополі дрон влучив у багатоквартирний будинок, травмовано жінку. Уночі російський дрон влучив у багатоквартирний житловий будинок у Тернополі, травмовано жінку, також на Тернопільщині уражено об'єкт енергетичної інфраструктури, повідомив начальник Тернопільської ОВА Тарас Пастух.",
+    "2608cc7ad70a1056": "На Тернопільщині є влучання в об'єкт енергетичної інфраструктури. Тривають роботи з ліквідації наслідків атаки. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
+    "f540c489cf50ff61": "Росіяни вдарили по Тернополю та області: пошкоджено багатоповерхівку та енергооб'єкт. Російські окупаційні війська у суботу, 26 грудня, атакували Тернопіль та область. Внаслідок удару пошкоджено багатоповерхівку та об'єкт енергетичної інфраструктури.",
+    "0fa13871c66d6363": "Росіяни вночі атакували Тернопільщину, пошкоджений енергооб’єкт. На Тернопільщині через російську атаку уражено об’єкт енергетичної інфраструктури.",
+    "93c56ca67fa6826d": "Уражено об'єкт енергетичної інфраструктури через атаку БпЛА на Тернопільщині. Про це повідомив Голова Тернопільської ОВА Тарас Пастух. — На Тернопільщині уражено об'єкт енергетичної інфраструктури. Тривають роботи з ліквідації наслідків атаки, — йдеться у повідомленні. Як повідомив «20 хвилин» голова громади, інформації про потерпілих немає. Нагадаємо, раніше «20 хвилин» повідомляли, що у Тернополі внаслідок ворожої атаки пошкоджена багатоповерхівка, є поранена. Не ігноруйте сигнали повітряної тривоги. Переходьте у безпечні місця та залишайтеся там до відбою тривоги.",
+    "47a43d9fa7035403": "«Людей попросили покинути будинок»: міський голова Тернополя розповів про наслідки повітряної атаки РФ. Зранку 26 грудня Росія атакувала Тернопільщину безпілотниками, внаслідок чого був пошкоджений об'єкт енергетичної інфраструктури та багатоквартирний житловий будинок в Тернополі",
+    "7c6d7120be929194": "Російський дрон влучив у житловий будинок у Тернополі: є постраждала. У ніч на суботу, 26 грудня, російський безпілотник атакував багатоквартирний житловий будинок у Тернополі. Внаслідок удару виникла пожежа, травмувалася жінка. Також під ударом опинився об’єкт енергетичної інфраструктури на Тернопільщині. Про це повідомив начальник Тернопільської ОВА Тарас Пастух. «Удар БпЛА завдано по житловому багатоквартирному будинку в м. Тернополі. Внаслідок удару виникла пожежа. Зруйновано перекриття між технічним … Continue reading Російський дрон влучив у житловий будинок у Тернополі: є постраждала →",
+    "ee44fd174b4e2cbb": "У Вінниці пошкоджено понад 70 квартир через дронову атаку, двоє людей постраждали. У Вінниці внаслідок атаки російських дронів пошкоджено понад 70 квартир, постраждали 2 людини, повідомляє Державна служба з НС у суботу.",
+    "f56bcd5a8973d9e8": "Атаки РФ на Житомирщину й Тернопіль: є травмований. На Житомирщині після російських атак виникли пожежі на підприємстві та СТО.",
+    "72a87e7de47de536": "Журналісти «20 хвилин» побували всередині пошкодженого після атаки будинку. Пошкодження є на останньому поверсі багатоповерхівки на Східному, а також на дев'ятому і восьмому поверхах. Нагадаємо, раніше «20 хвилин» повідомляли, що вранці 26 грудня російські війська атакували Тернопіль. На масиві «Східний» пошкоджено багатоповерховий житловий будинок. Наразі відомо про одну поранену жінку.",
+    "b1aafb1c3f641536": "Росіяни намагалися прорватися до Дружківки: в «Азові» розповіли, як відбили штурм у напрямку Добропілля. 21 грудня росіяни намагалися прорватися до Дружківки через Добропільський напрямок. «Азов» повідомив про 350 окупантів убитими й пораненими та 142 одиниці втраченої техніки",
+    "c2a3510a44f87c87": "Сили оборони відбили 12-годинний ворожий штурм на підходах до Дружківки. Сили оборони України відбили у Донецькій області дванадцятигодинний російський штурм, загарбники втратили 350 осіб убитими й пораненими.",
+    "2e3a24e99dbcdd66": "Росіяни намагалися прорватися до Дружківки із західного флангу: Сили оборони зупинили масштабний ворожий штурм. 21 грудня російські війська здійснили масштабну спробу штурму в смузі відповідальності угруповання військ (сил) «Азов».",
+    "dc72538d6c0400c8": "Місяць готувалися, за пів доби втратили 350 вояк і 142 одиниці техніки: “Азов” відбив масштабний штурм росіян на Добропільському напрямку. Сили оборони України перед “різдвяним перемир’ям” відбили масштабний російський штурм на Добропільському напрямку, до якого противник готувався впродовж місяця. Про це в суботу, 26 грудня, повідомив 1-й корпус Національної гвардії України “Азов”. Штурм, до якого росіяни готувалися й накопичували сили впродовж місяця, відбувся 21 грудня у смузі відповідальності Угруповання військ (сил) “Азов”. До наступальних дій […] The post Місяць готувалися, за пів доби втратили 350 вояк і 142 одиниці техніки: “Азов” відбив масштабний штурм росіян на Добропільському напрямку first appeared on Новинарня .",
+    "645fdacc82ee69e1": "«Азов» зірвав 12-годинний наступ росіян на західному фланзі Дружківки: ворог втратив 350 військових і понад 140 одиниць техніки. Російські війська після місяця підготовки розпочали масштабний штурм на Донеччині, намагаючись захопити населені пункти на західному фланзі Дружківки. Сили оборони відбили наступ, завдавши противнику значних втрат.",
+    "336d1bae67407717": "Сили оборони відбили 12-годинний російський штурм на підступах до Дружківки. Українські військові відбили масштабний російський штурм на Донеччині, який тривав близько 12 годин. За цей час російська армія втратила 350 військовослужбовців убитими та пораненими, а також десятки одиниць техніки. Про це повідомили у 1-му корпусі Національної гвардії України «Азов». Штурм відбувся 21 грудня у смузі відповідальності Угруповання військ «Азов». Після місяця підготовки та накопичення сил … Continue reading Сили оборони відбили 12-годинний російський штурм на підступах до Дружківки →",
+    "a88bbea61cc012e9": "Росіяни місяць готували масштабний штурм напередодні Різдва і за 12 годин втратили 350 військових – \"Азов\". Сили оборони відбили штурм РФ на Донеччині: 350 втрачених військових і 142 одиниці техніки за 12 годин. Деталі участі підрозділів і напрямків атак.",
+    "e3250794e310f797": "Напередодні Різдва росіяни здійснили спробу штурму, до якого готувалися місяць. Його відбили «Азов» і суміжники. ",
+    "4344f8f627491f01": "Під час 12-годинного штурму на Донеччині росіяни втратили 350 військових і 142 одиниці техніки. The post Під час 12-годинного штурму на Донеччині росіяни втратили 350 військових і 142 одиниці техніки appeared first on Фарватер. Схід .",
+    "6f9c96ad1d33d986": "В Запоріжжі пожежа у багатоповрехівці через ворожий удар – обладміністрація. Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя, повідомив очільник обласної військової адміністрації (ОВА) Михайло Семікін.",
+    "a98f18e4844c7e18": "ОВА: сили РФ вдарили по багатоповерхівці в Запоріжжі, є поранені. За даними ОВА, через влучання зайнялась пожежа від 7 по 9 поверх",
+    "61e0e8683ebd568b": "Через ворожий удар по 9-поверхівці в Запоріжжі горіли три верхні поверхи, у квартирах можуть бути заблоковані люди. \"Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя. Через влучання зайнялась пожежа від 7 по 9 поверх\", - повідомив начальник Запорізької ОВА Михайло Семікін у соцмережах вранці 26 грудня. Попередньо, у квартирах можуть бути заблоковані люди. \"Наразі відомо про 4 поранених людей\",...",
+    "4db1df08b639839a": "РФ ударила по 9-поверхівці в Запоріжжі, є загиблий і постраждалі (ОНОВЛЕНО). Вранці 26 грудня російські окупанти вдарили по 9-поверхівці у Хортицькому районі Запоріжжя. Відомо про поранених. Запис РФ ударила по 9-поверхівці в Запоріжжі, є загиблий і постраждалі (ОНОВЛЕНО) спершу з'явиться на Букви .",
+    "2187cf43c8748395": "В Запоріжжі 5 людей постраждало через удар ворога по багатоповерхівці. Через удар ворога по 9-поверхівці у Хортицькому районі Запоріжжя постраждало 5 людей, повідомив виконувач обов'язків начальника обласної військової адміністрації (ОВА) Михайло Семікін.",
+    "a5b20e89ee66cf9f": "Перемир’я закінчилося: Росія атакувала Київ та області від сходу до заходу – що відомо про наслідки. Ірта-fax - Інформаційний портал Росія уночі та вранці 26 грудня атакували Київ та області від сходу до заходу. Під ударом опинилися у тому числі столичний регіон, Житомирщина, Запоріжжя, Дніпро, Одещина, Донеччина, західні області. Є загиблі і поранені. Про наслідки повідомили у місцевих обласних військових адміністраціях, екстрених службах і Силах оборони. Запоріжжя “Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя. Через […] Ірта-Fax STREAM",
+    "3085086ae342a21f": "Росіяни вдарили по 9-поверхівці у Хортицькому районі Запоріжжя: загинув чоловік, є поранені. У суботу 26 грудня російські окупанти вдарили по девʼятиповерхівці у Хортицькому районі Запоріжжя. Через ворожу атаку є загиблий та поранені. Про це повідомив виконувач обов’язків голови Запорізької обласної військової адміністрації Михайло Семікін. За його даними, через влучання зайнялась пожежа від 7 по 9 поверх. Повідомлялося, що у квартирах можуть бути заблоковані люди. Михайло Семікін повідомляв... Запис Росіяни вдарили по 9-поверхівці у Хортицькому районі Запоріжжя: загинув чоловік, є поранені спершу з'явиться на Громадське радіо .",
+    "13292abe5905b55e": "В Запоріжжі загинула людина через вороже влучання у багатоповерхівку. Через удар ворога по 9-поверхівці у Хортицькому районі Запоріжжя загинула людина, постраждало 5 людей, повідомив виконувач обов'язків начальника обласної військової адміністрації (ОВА) Михайло Семікін.",
+    "3a7dfab7303b9e1f": "Кількість поранених у Запоріжжі зросла, є загиблий. \"Кількість поранених збільшилась до 5 людей. На жаль, одна людина загинула через російську атаку – чоловік\", - повідомив начальник Запорізької ОВА Михайло Семікін у соцмережах 26 грудня. Раніше повідомлялось, що через ворожий удар по 9-поверхівці в Запоріжжі горіли три...",
+    "b5b05899b0bee814": "У Запоріжжі росіяни атакували 9-поверхівку: є загиблий та поранені. Росіяни обстріляли дев'ятиповерхівку у Хортицькому районі Запоріжжя, четверо постраждалих, виникла пожежа. У квартирах можуть залишатися люди.",
+    "fecc1df7ea276ab5": "Кількість поранених внаслідок атаки на Запоріжжя збільшилась до 6 людей, серед них дитина. Кількість поранених від російської атаки на Хортицький район Запоріжжя збільшилась до 6 людей, повідомив виконувач обов'язків начальника обласної військової адміністрації (ОВА) Михайло Семікін.",
+    "2a85f6fe94649fdb": "РФ вдарила по 9-поверхівці у Хортицькому районі Запоріжжя: виникла пожежа. Російські війська влучили в житловий будинок в одному з районів Запоріжжя. На верхніх поверхах почалася пожежа. Сообщение РФ вдарила по 9-поверхівці у Хортицькому районі Запоріжжя: виникла пожежа появились сначала на inform.zp.ua .",
+    "04016150ea985351": "Росія вдарила по багатоповерхівці у Запоріжжі, виникла пожежа. Внаслідок російської атаки у житловій багатоповерхівці в Хортицькому районі Запоріжжя виникла пожежа.",
+    "6c1a0753c5b7d3de": "У Запоріжжі внаслідок російської атаки постраждали четверо людей, понад 50 тисяч споживачів залишилися без світла (ОНОВЛЮЄТЬСЯ). Пізно ввечері 26 грудня російські війська атакували Запоріжжя. Внаслідок удару пошкоджені житлові будинки, четверо людей дістали поранення. Частина обласного центру та Запорізького району залишилася без електропостачання. Сообщение У Запоріжжі внаслідок російської атаки постраждали четверо людей, понад 50 тисяч споживачів залишилися без світла (ОНОВЛЮЄТЬСЯ) появились сначала на inform.zp.ua .",
+    "69812478bf2bfb71": "У Запоріжжі внаслідок російської атаки постраждали четверо людей. Понад 50 тисяч людей залишилися без світла. ",
+    "0d7ecdd3c7dc14dc": "У Запоріжжі від російського удару зайнялася багатоповерхівка, четверо постраждалих. Унаслідок атаки військ РФ у Запоріжжі виникла пожежа в багатоповерховому житловому будинку, травмовані четверо людей.",
+    "5b909935f194f435": "Російські війська одразу після завершення перемир’я атакували підстанції та мости Укрзалізниці. Війська країни-агресора Росії після опівночі суботи, 26 грудня, завдали удару по об'єктах залізничної інфраструктури, повідомив голова правління Укрзалізниці Олександр Перцовський.",
+    "50839ed95ad32a70": "РФ атакувала три підстанції \"Укрзалізниці\" та залізничні мости. ",
+    "7f21143cd8bc7a5e": "росіяни завдали ударів по об’єктах «Укрзалізниці», серед них — три підстанції та мости. ",
+    "44ebe064bcde99d3": "РФ нанесла удари по трьох підстанціях, мостах та іншій інфраструктурі «Укрзалізниці» — Перцовський. Росіяни від опівночі нанесли удари по трьох підстанціях, мостах та іншій інфраструктурі компанії. Внаслідок ситуації залізничники та пасажири не постраждали, а компанія продовжила рух поїздів",
+    "345cc1e2bca071f3": "Росіяни вдарили по трьох підстанціях і мостах залізниці після завершення перемир'я. Одразу після завершення різдвяного перемир'я росіяни відновили атаки на залізницю, від опівночі вдаривши по трьох підстанціях, мостах та іншій інфраструктурі, повідомив голова правління АТ \"Укрзалізниці\" Олександр Перцовський.",
+    "7dd906b9ec6b71a3": "Від самого ранку зафіксовано вже 4 атаки на залізничну інфраструктуру в різних регіонах країни, — «Укрзалізниця». Від ранку 26 грудня зафіксували вже чотири атаки російських окупантів на залізничну інфраструктуру в різних регіонах країни. Про це повідомили в «Укрзалізниці». «Після так званого перемир’я ворог відновив атаки на залізничну інфраструктуру. Від самого ранку зафіксовано вже чотири атаки на залізничну інфраструктуру в різних регіонах країни. Поїзди продовжують рух», — йдеться у повідомленні. Нагадаємо, перший... Запис Від самого ранку зафіксовано вже 4 атаки на залізничну інфраструктуру в різних регіонах країни, — «Укрзалізниця» спершу з'явиться на Громадське радіо .",
+    "28f1aa02c1863788": "Росіяни руйнують Слов’янськ. «Білі Янголи» продовжують евакуацію дітей та дорослих. Масштабна евакуація зі Слов’янська та Черкаської громади: за два дні поліція врятувала 246 людей, з них 45 дітей, повідомляє поліція Донеччини у Телеграм 26 грудня. Рятувальну операцію на різдвяні свята провели поліцейські підрозділу «Білий Янгол» спільно з патрульною поліцією,...",
+    "f508b54e3445109e": "Поліція евакуювала зі Слов’янська та Черкаської громади 246 людей, серед них 45 дітей. За два дні поліція евакуювала зі Слов’янська та Черкаської громади 246 людей, серед них 45 дітей. Операцію проводили за підтримки волонтерів і військової адміністрації. Запис Поліція евакуювала зі Слов’янська та Черкаської громади 246 людей, серед них 45 дітей спершу з'явиться на Антикризовий медіа-центр .",
+    "38ad066574a3cd04": "Поліція Донеччини здійснила масштабну евакуацію зі Слов’янська. Через посилення російських обстрілів зі Слов’янська та Черкаської територіальної громади Донецької області триває масова евакуація цивільного населення. Лише за два дні — 24 та 25 грудня — поліцейські разом із волонтерами вивезли з небезпечних районів 246 людей, серед яких 45 дітей. Про це повідомили в ГУ Нацполіції Донецької області. Евакуаційні заходи на різдвяні свята проводили […]",
+    "661549c4a060fae6": "За два дні зі Слов’янська та Черкаської громади Донеччини евакуювали 246 людей, серед них 45 дітей. Від атак російських безпілотників евакуаційні колони прикривали бійці антидронового батальйону.",
+    "a8c79cf9c7c8c985": "Масштабна евакуація на Різдво: зі Слов’янська та громади за два дні вивезли 246 людей, з них 45 дітей. Різдвяні дні на Донеччині минали під російськими обстрілами, а кількість охочих евакуюватися зі Слов’янська та навколишніх населених пунктів стрімко зростає. Поліцейські, волонтери та військові продовжують рятувати людей, зокрема родини з дітьми. За два дні з двох громад вивезли 246 людей.",
+    "415cdcb6be5670f5": "За два дні «перемир'я» зі Слов'янська та Черкаської громади евакуювали 246 людей, серед них 45 дітей. За 24 та 25 грудня зі Слов'янської та Черкаської громад евакуювали 246 людей, серед них 45 дітей. Через посилення обстрілів кількість заявок на виїзд зростає",
+    "db252f5486105519": "За два дні зі Слов’янської та Черкаської громад евакуювали 246 людей, серед них 45 дітей. Людей вивозили 24 і 25 грудня поліцейські разом із волонтерами. Через посилення російських обстрілів кількість заявок на евакуацію зростає. Про це повідомили у поліції Донецької області. Людям допомагали виїхати екіпажі “Білого Янгола”, патрульні поліцейські та волонтери спільно з Донецькою обласною військовою адміністрацією. Під час евакуації…",
+    "a1d5cff18d2cee43": "Із двох громад Донеччини за два дні евакуювали 246 людей, серед них 45 дітей. За 24 та 25 грудня зі Слов’янської та Черкаської громад Донецької області “Білі Янголи” спільно з патрульною поліцією, волонтерами та Донецькою ВЦА евакуювали 246 цивільних, серед яких 45 дітей. Через посилення обстрілів з боку росії кількість запитів на виїзд зростає, тому евакуаційні рейси тривали навіть у різдвяні дні попри постійну загрозу атак безпілотників. Про це […]",
+    "0672709255cb7a34": "Масштабна евакуація зі Слов’янська та околиць: за два дні «Білі янголи» вивезли 246 людей, з них 45 дітей. Упродовж 24 та 25 грудня, під час «різдвяного перемир’я», зі Слов’янської та Черкаської територіальних громад Донецької області евакуювали 246 людей, серед яких 45 дітей. Евакуацію на різдвяні свята провели поліцейські підрозділу «Білий Янгол» спільно з патрульною поліцією, волонтерами та Донецькою ВЦА під прикриттям антидронового батальйону поліції Донеччини. Про це розповіли у Національній поліції. «Зруйновані, спалені... Запис Масштабна евакуація зі Слов’янська та околиць: за два дні «Білі янголи» вивезли 246 людей, з них 45 дітей спершу з'явиться на Громадське радіо .",
+    "9a813af13c8dc5c7": "Масштабна евакуація зі Слов’янська. За два дні «перемир'я» з двох громад Донеччини вивезли понад 240 людей — поліція. Упродовж 24 та 25 грудня, під час різдвяного перемир’я, яке Росія порушила понад сім тисяч разів, зі Слов’янської та Черкаської громад Донецької області евакуювали 246 людей, серед яких 45 дітей.",
+    "923248a8b43d587b": "Поліцейські з волонтерами евакуювали 246 жителів Донеччини протягом першого рідзвяного перемир'я. Поліцейські підрозділу \"Білий Янгол\" спільно з волонтерами евакуювали з двох прифронтових громад Донецької області 246 людей, серед яких 45 дітей, протягом двох різдвяних днів 24-25 грудня, повідомляється в телеграм-каналі Міністерства внутрішніх справ України в суботу.",
+    "2a40958493e2fa9d": "«Білі янголи» за два різдвяні дні евакуювали з Донеччини 246 людей. Поліцейські підрозділу «Білий янгол» за два різдвяні дні спільно з волонтерами евакуювали з Донецької області 246 людей, серед яких 45 дітей.",
+    "5394417c5ffdf816": "росіяни вдарили авіабомбами по Слов’янську: зруйновано багатоповерхівку, є загиблий. Ірта-fax - Інформаційний портал У суботу, 26 грудня, російські окупаційні війська завдали авіаційного удару по Слов’янську Донецької області. Під обстрілом опинилися багатоповерхова житлова забудова та приватний сектор. Денис Молотов",
+    "f607f78b81c0056e": "У Слов'янську росіяни зруйнували житловий будинок: загинула жінка, четверо постраждали. У Слов'янську на Донеччині після авіаудару з-під завалів дістали загиблу жінку, врятували чоловіка, постраждали ще троє людей. Завершено рятувальні роботи.",
+    "2d6f93bd6dbdd59f": "Сили оборони вночі уразили пункт управління БПЛА та ретранслятор MESH-мережі росіян. Сили оборони України в ніч на 26 грудня уразили ретранслятор MESH-мережі в Брянській області РФ, а також пункт управління безпілотниками російської армії на тимчасово захопленій території Херсонської області.",
+    "026c1fd79feb05d9": "Сили оборони уразили пункт управління російськими дронами на окупованій Херсонщині. У ніч проти 26 грудня Сили оборони України уразили російський пункт управління дронами в районі Верхнього Рогачика на тимчасово окупованій Херсонщині. Про це повідомили у Генеральному штабі ЗСУ. У Генштабі пояснили, що удару завдали у відповідь на неодноразове порушення Росією режиму припинення вогню та активні обстріли. Ракетну небезпеку в Україні оголосили вже в перші хвилини [...] Запис Сили оборони уразили пункт управління російськими дронами на окупованій Херсонщині спершу з'явиться на Мост .",
+    "f0d42090280574d8": "Сили оборони уразили пункт управління російськими БпЛА на Херсонщині та ретранслятор у РФ. The post Сили оборони уразили пункт управління російськими БпЛА на Херсонщині та ретранслятор у РФ appeared first on Фарватер. Схід .",
+    "699a74125b92d318": "Сили оборони уразили пункт управління БпЛА та ретранслятор MESH-мережі. У ніч на 26 грудня Сили оборони уразили пункт управління БпЛА та ретранслятор MESH-мережі – ланки системи, яка веде російські дрони до цілей. Запис Сили оборони уразили пункт управління БпЛА та ретранслятор MESH-мережі спершу з'явиться на Букви .",
+    "86dde7594869ee4b": "Сили оборони України знищили пункт управління окупантів на Херсонщині. У ніч на 26 грудня Сили оборони України уразили пункт управління військ РФ поблизу Верхнього Рогачика на тимчасово окупованій території Херсонщини.",
+    "dcb140640aea78a7": "Сили оборони уразили пункт управління дронів армії РФ у районі Верхнього Рогачика на ТОТ Херсонщини. Підрозділи Сил оборони у ніч на 26 грудня 2026 року уразили пункт управління дронів росіян на тимчасово окупованому лівобережжі Херсонщини. Що відомо",
+    "d090a24d77c75c52": "Генштаб: Сили оборони уразили пункт управління дронами і російський ретранслятор MESH-мережі. Військові кажуть, що на окупованій території Херсонської області уражено пункт управління в районі Верхнього Рогачика",
+    "5bf74a5c38dc8a6c": "ЗСУ завдали ударів по системі управління російськими безпілотниками – Генштаб. У ніч на 26 грудня Сили оборони України уразили два об'єкти, які російські війська використовували для управління безпілотниками та забезпечення зв'язку.",
+    "8c08baf459f52acf": "Сили оборони уразили пункт управління БпЛА та ретранслятор MESH-мережі ворога. Ураження відбулося у ніч на 26 грудня.",
+    "d98b97d93c42e794": "Уразили об’єкти керування дронами РФ у двох областях. У ніч на 26 грудня Сили оборони України уразили два об'єкти, які російські війська використовували для управління безпілотниками та забезпечення зв'язку.",
+    "d690ff42808013b1": "Сили оборони уразили пункт управління БПЛА на Херсонщині та ретранслятор MESH-мережі в Брянській області РФ. Про це повідомили в Генеральному штабі Збройних сил України. Удар по ланках, які ведуть дрони РФ до цілейУ Генштабі нагадали, що Росія неодноразово порушувала режим припинення вогню, а вже в перші хвилини після його завершення в Україні оголосили ракетну небезпеку. Російські війська продовжили активні обстріли. У відповідь Сили оборони, реалізуючи право на самооборону за статтею 51 Статуту ООН, б'ють по військових цілях противника, щоб підірвати його воєнно-економічний потенціал і примусити РФ припинити збройну агресію.",
+    "eec4f6ba48bf4338": "ЗСУ уразили ретранслятор MESH-мережі у Росії та пункт управління дронами на Херсонщині. У ніч на 26 грудня Сили оборони України завдали ударів по військових об’єктах російської армії. Зокрема, у Брянській області РФ уразили ретранслятор MESH-мережі, а на тимчасово окупованій території Херсонщини – пункт управління безпілотниками. Про це повідомив Генеральний штаб Збройних сил України. У Генштабі зазначили, що Росія неодноразово порушувала режим припинення вогню та продовжувала обстріли України. … Continue reading ЗСУ уразили ретранслятор MESH-мережі у Росії та пункт управління дронами на Херсонщині →",
+    "ffd1c95d8f53cbc8": "ЗСУ уразили пункт управління російськими БПЛА на Херсонщині та ретранслятор у Брянській області. У ніч на 26 грудня Сили оборони України уразили пункт управління російськими безпілотниками на окупованій території Херсонської області та ретранслятор MESH-мережі у Брянській області РФ. Про це ввечері 26 грудня повідомив Генеральний штаб ЗСУ. Зокрема, пункт управління БПЛА уразили в районі населеного пункту Верхній Рогачик на тимчасово окупованій території Херсонщини. У населеному пункті Злинка Брянської […] The post ЗСУ уразили пункт управління російськими БПЛА на Херсонщині та ретранслятор у Брянській області first appeared on Новинарня .",
+    "b183d37a94a5d5cb": "Сили оборони завдали ударів по ворожому пункту управління БпЛА та ретранслятору MESH-мережі – Генштаб. Пункт управління БпЛА противника на тимчасово окупованій частині Херсонської області та ворожий ретранслятор MESH-мережі в Брянській області РФ були уражені у ніч на 26 грудня Силами оборони України в рамках позбавлення противника управління і зв'язку.",
+    "f6f4d3e0b290713a": "ЗСУ вдарили по пункту управління БпЛА на окупованій Херсонщині та ретранслятору у Брянській області. Українські військові завдали ударів по елементах системи управління російськими безпілотниками на тимчасово окупованій території Херсонщини та в Брянській області рф. Зокрема, під ураження потрапили пункт управління БпЛА та ретранслятор MESH-мережі, які забезпечують роботу й наведення російських дронів. Про це повідомив Генеральний штаб ЗСУ, пише Рубрика. Як зазначили у військовому командуванні, росія неодноразово порушувала режим припинення […] The post ЗСУ вдарили по пункту управління БпЛА на окупованій Херсонщині та ретранслятору у Брянській області appeared first on Рубрика .",
+    "857ec2980d618c26": "Пункт управління БпЛА та ретранслятор MESH-мережі окупантів: у Генштабі розповіли про нові удари Сил оборони. У ніч на 26 грудня Сили оборони уразили пункт управління БпЛА та ретранслятор MESH-мережі російських окупантів. Про це повідомили у Генеральному штабі ЗСУ. «росія неодноразово порушувала режим припинення вогню, а вже в перші хвилини після його завершення в Україні оголосили ракетну небезпеку. російські війська продовжили активні обстріли. У відповідь Сили оборони України, реалізуючи право на... Запис Пункт управління БпЛА та ретранслятор MESH-мережі окупантів: у Генштабі розповіли про нові удари Сил оборони спершу з'явиться на Громадське радіо .",
+    "b9c9d06f804db67c": "Сили оборони заявили про ураження пункту управління російських БпЛА і ретранслятора MESH-мережі. Сили оборони уразили пункт управління безпілотниками російських військ на тимчасово окупованій території Херсонської області, а також ретранслятор MESH-мережі у Брянській області РФ.",
+    "d164e795e17940d1": "Українські військові уразили пункт управління російських дронів на Херсонщині. У ніч на 26 грудня Сили оборони України у відповідь на російські обстріли під час різдвяного перемир’я уразили пункт управління безпілотниками на тимчасово окупованій території Херсонщини та ретранслятор MESH-мережі у Брянській області РФ.",
+    "9015a0281cd12204": "Росія вночі атакувала Вінницю, пошкоджено підприємства та багатоповерхівки. Війська країни-агресора Росії вночі у суботу, 26 грудня, завдали удару по Вінниці, пошкоджено кілька цивільних підприємств та житлові будинки.",
+    "c2fe7fdd04e1df8d": "Внаслідок атаки на Вінницю пошкоджено підприємства та будинки, двоє людей постраждали. Внаслідок російської атаки на Вінницю пошкоджено кілька цивільних підприємств і житлові будинки, двоє людей постраждали, повідомила начальниця Вінницької ОВА Наталя Заболотна.",
+    "9425722a18ac7764": "Ворог атакував Вінницю: пошкоджено підприємства, будинки та щонайменше 15 автомобілів. У Вінниці внаслідок ворожої атаки пошкоджено кілька цивільних підприємств, житлові будинки та автомобілі. На одній з автостоянок пошкоджено щонайменше 15 машин. Також відомо про двох постраждалих — людей літнього віку, які зазнали гострої реакції на стрес. У багатоповерхівках і приватних будинках вибило вікна, у деяких оселях пошкоджено покрівлі. Медики надали постраждалим необхідну допомогу на місці. Через наслідки атаки у Вінниці тимчасово змінили рух громадського транспорту.",
+    "69756f8ec1b9ba64": "Нічна атака рф на Вінницю: двоє людей постраждали, пошкоджено 15 автомобілів. Унаслідок нічної атаки російських військ на Вінницю 26 грудня постраждали двоє людей літнього віку. У місті зафіксували пошкодження цивільних підприємств, багатоповерхівок, приватних осель і автомобілів. Про наслідки удару повідомила начальниця Вінницької ОВА Наталя Заболотна в Telegram, пише Рубрика. Як зазначила очільниця області, найбільше пошкоджень серед транспортних засобів зафіксували на одній з автостоянок — там понівечені […] The post Нічна атака рф на Вінницю: двоє людей постраждали, пошкоджено 15 автомобілів appeared first on Рубрика .",
+    "dcbc06e3563cfd8a": "Ворог атакував Київ і Вінницю, є постраждалі. Одна людина загинула (оновлене). Про це повідомляють в КМВА та Вінницькій ОВА. Київ За попередньою інформацією, у Деснянському районі внаслідок ворожої атаки пошкоджено 5-поверховий житловий будинок. Про це повідомили в Київській міській військовій адміністрації. Станом на 4.29, відомо по 11 постраждалих внаслідок ворожої атаки. Згодом в ДСНС повідомили, що кількість постраждалих зросла, є жертва. Вінниця 26 грудня ворог атакував Вінницю. Внаслідок атаки є пошкодження на кількох цивільних підприємствах. Про це повідомила голова Вінницької ОВА Наталія Заболотна. Також пошкоджено житлові будинки.",
+    "47367005f49964c5": "Росія атакувала Вінницю й Тернопільщину: є постраждалі, пошкоджені будинки та енергетичний об'єкт. Російські війська 26 грудня атакували Вінницю. Постраждали двоє людей літнього віку: у них виникла гостра реакція на стрес. Медики допомогли їм на місці. Про це повідомляє Вінницька ОВА.",
+    "e2e30cb8c3e270be": "Що залишила після себе російська атака: у Вінниці показали фото пошкоджень. У Вінниці внаслідок російської атаки пошкоджено 71 квартиру у 12 багатоквартирних будинках, чотири приватні будинки, дитячий садок, бібліотеку та амбулаторію сімейної медицини. Також постраждали понад 15 автомобілів і майно кількох підприємств. Фотографії наслідків удару опублікував міський голова Сергій Моргунов. Ворог атакував Вінницю: пошкоджено підприємства, будинки та щонайменше 15 автомобілів За інформацією, яку він оприлюднив станом на 10.20 26 грудня, у житлових будинках вибило вікна та двері, пошкодило балкони й покрівлі. Загалом зареєстрували звернення щодо пошкоджень 71 квартири.",
+    "88af50000de7c476": "Росіяни вдарили по Вінниці: пошкоджені житлові будинки й підприємства, є постраждалі. Росія вдарила по Вінниці вночі 26 січня: пошкоджені цивільні підприємства, житлові будинки та щонайменше 15 авто, є двоє постраждалих літніх людей",
+    "3cfd257d2921c0a9": "У Вінниці ударами російських дронів пошкоджено понад 70 квартир, є постраждалі. Під ударом опинилися житловий сектор, цивільна інфраструктура, кілька підприємств та автомобілі. Вибито вікна та двері у 12 багатоповерхівках і 4 приватних будинках, повідомляє у Телеграм 26 грудня ДСНС України. \"На одній із локацій виникла пожежа. Через загрозу нових атак надзвичайники були...",
+    "bfe8cceb003b129f": "У Вінниці дрони пошкодили будинки та інфраструктуру. У Вінниці внаслідок російської атаки пошкоджені житлові будинки, підприємства та автомобілі.",
+    "854918aa038e8f5b": "ДСНС: У Вінниці через російську атаку пошкоджені понад 70 квартир, постраждали 2 людини. У Вінниці внаслідок атаки російських дронів пошкоджені понад 70 квартир. Через ворожий удар постраждали 2 людей. Про це повідомили у ДСНС. Там розповіли, що під ударом опинилися житловий сектор, цивільна інфраструктура, кілька підприємств та автомобілі. Зокрема, через російський удар вибиті вікна та двері у 12 багатоповерхівках і 4 приватних будинках. На одній із локацій виникла... Запис ДСНС: У Вінниці через російську атаку пошкоджені понад 70 квартир, постраждали 2 людини спершу з'явиться на Громадське радіо .",
+    "9206293d4a432efb": "Росія атакувала Тернопіль, Вінницю, Луцьк і Запоріжжя: є поранені та руйнування. 26 грудня російські війська завдали ударів по кількох містах України. Під атакою опинилися Тернопіль, Вінниця, Луцьк і Запоріжжя. Унаслідок обстрілів є постраждалі, пошкоджені житлові будинки, підприємства та автомобілі. У Тернополі вранці російська атака пошкодила дах багатоповерхового житлового будинку. За повідомленням міського голови Сергія Надала, травмувалася жінка. У Вінниці вибухи лунали вночі. Місцева влада повідомила про […]",
+    "ad99e2f57de4ca7b": "Окупанти тричі вдарили по інфраструктурі Вінниці. Є пошкодження (оновлено). Пошкодження зафіксували в житловому секторі одного з мікрорайонів громади. Постраждалих немає.",
+    "798f96b21126e222": "У Вінниці через атаку РФ пошкоджені амбулаторія, бібліотека та дитсадок. У Вінниці внаслідок атак безпілотників пошкоджені 16 багатоквартирних і приватних будинків, амбулаторія, бібліотека, дитсадок, автівки й майно кількох підприємств.",
+    "dc2ed988b8fcd2fd": "У Кам’янці на Кіровоградщині сталася стрілянина: постраждали неповнолітні. Увечері 25 грудня, близько 22:00, у селищі Кам’янець Кіровоградської області сталася стрілянина, внаслідок якої постраждали неповнолітні. Про це в соцмережі повідомила мати однієї з постраждалих. У Кам’янці на Кіровоградщині сталася стрілянина: постраждали неповнолітні - Інтернет-видання Без Купюр Кропивницький. Автор - Без Купюр",
+    "24e293f81b8b1fe5": "На Кіровоградщині сталась стрілянина: травмовані четверо неповнолітніх. У Кіровоградській області в селищі Кам'янець сталась стрілянина. Про це Суспільному повідомила речниця поліції області Оксана Ковтуненко. За її словами, поліція встановлює обставини та причини події",
+    "97ce7942d141d20f": "Стрілянина на Кіровоградщині: троє поранених підлітків у лікарні. У Кіровоградській області в селищі Кам'янець сталась стрілянина. Про це Суспільному повідомила речниця поліції області Оксана Ковтуненко. За її словами, поліція встановлює обставини та причини події",
+    "30ef0dd0ec3593c0": "На Кіровоградщині під час конфлікту поранили трьох підлітків: стріляли з пістолета Флобера. У селищі Кам’янець Кропивницького району Кіровоградської області під час конфлікту між місцевими жителями троє підлітків дістали вогнепальні поранення. Їх госпіталізували до обласної дитячої лікарні. За попередньою інформацією, стріляли з пістолета системи Флобера. Про це повідомляє “Суспільне” з посиланням на поліцію Кіровоградської області та обласний центр екстреної медичної допомоги. Інцидент стався 25 грудня. На місце викликали […] The post На Кіровоградщині під час конфлікту поранили трьох підлітків: стріляли з пістолета Флобера first appeared on Новинарня .",
+    "24a88e4c70edc5a5": "Під час стрілянини постраждали підлітки в селищі Кам’янець. Під час конфлікту зі стріляниною у селищі Камʼянець Кропивницького району постраждали неповнолітні.",
+    "067a76d2a2b8663a": "На Кіровоградщині сталася стрілянина, постраждали неповнолітні. У селищі Кам’янець Кіровоградської області стався конфлікт зі стріляниною, під час якого постраждали неповнолітні.",
+    "4934d08c11811ad5": "«Моїй дитині з цією кулею жити все життя» — мама дівчини, яку поранили в селищі Кам'янець на Кіровоградщині. 25 грудня під час стрілянини в селищі Кам'янець Кіровоградської області поранення отримала 16-річна донька Юлії Антонюк-Ющенко. Про це вона 26 грудня розповіла Суспільному",
+    "0a32ab242e9ff342": "Конфлікт на Кіровоградщині завершився стріляниною: троє поранених підлітків у лікарні. У селищі Кам’янець Кіровоградської області 25 грудня під час конфлікту між місцевими жителями пролунали постріли з пістолета системи Флобера. Внаслідок інциденту постраждали четверо неповнолітніх, троє з них отримали вогнепальні поранення.",
+    "7830a86e90fb100d": "На Кіровоградщині під час конфлікту зі стріляниною постраждали неповнолітні. Поліція з’ясовує обставини інциденту, який стався 25 грудня в селищі Кам’янець.",
+    "499df78c2a84fea5": "На Кіровоградщині сталася стрілянина: постраждали неповнолітні. У селищі Кам’янець на Кіровоградщині 25 грудня між місцевими мешканцями виник конфлікт зі стріляниною. Під час інциденту постраждали неповнолітні. Запис На Кіровоградщині сталася стрілянина: постраждали неповнолітні спершу з'явиться на Букви .",
+    "90bdbfd29d66222f": "На Кіровоградщині під час конфлікту зі стріляниною постраждали неповнолітні – поліція. На Кіровоградщині поліція з'ясовує обставини конфлікту зі стріляниною, під час якого постраждали неповнолітні, повідомляє поліція області.",
+    "c5ad1064ef8e1355": "В Одесі автомобіль збив чотирьох дітей на пішохідному переході. Увечері 26 грудня на вулиці Академіка Корольова в Одесі сталася ДТП, внаслідок якої постраждали четверо неповнолітніх. Про це повідомили у пресслужбі ГУНП в Одеській області. За попередніми даними, водій автомобіля Chevrolet збив чотирьох неповнолітніх, які переходили дорогу пішохідним переходом. Усіх постраждалих медики доправили до лікарні. На місці події працюють поліцейські. Водія перевірять на стан сп’яніння. Правоохоронці встановлюють усі обставини аварії, Сообщение В Одесі автомобіль збив чотирьох дітей на пішохідному переході появились сначала на Новини Одеси - Odesa Online .",
+    "db410c0f55fddf52": "В Одесі водій збив чотирьох дітей на пішохідному переході. В Одесі ввечері 26 грудня на вулиці Академіка Корольова автомобіль наїхав на чотирьох неповнолітніх, які переходили дорогу по пішохідному переходу.",
+    "024b14574612f27f": "В Одесі водій збив чотирьох дітей на пішохідному переході. Усіх неповнолітніх із травмами доправили до лікарні. Поліція встановлює обставини ДТП.",
+    "f7e649ac7203b69d": "Поліція: в Одесі авто наїхало на чотирьох неповнолітніх. У поліції додали, що водія перевірять на стан сп’яніння",
+    "67881f8ad0664097": "Автомобіль збив чотирьох дітей на пішохідному переході в Одесі. Сьогодні ввечері, 26 грудня, в Одесі водій автомобіля Chevrolet збив чотирьох дітей, які переходили дорогу пішохідним переходом. Усіх постраждалих доправили до лікарні.",
+    "791abc207af18d14": "В Одесі автомобіль збив чотирьох неповнолітніх на пішохідному переході. Увечері 26 грудня в Одесі на вулиці Академіка Корольова сталася ДТП, унаслідок якої постраждали четверо неповнолітніх. Запис В Одесі автомобіль збив чотирьох неповнолітніх на пішохідному переході спершу з'явиться на Букви .",
+    "d56e5d433823e356": "В Одесі водій збив чотирьох дітей на пішохідному переході — фото. В Одесі ввечері 26 грудня на вулиці Академіка Корольова сталася ДТП, унаслідок якої постраждали четверо неповнолітніх. Діти переходили дорогу пішохідним переходом, коли на них наїхав автомобіль.",
+    "72673a47990b32d4": "В Одесі автомобіль здійснив наїзд на чотирьох неповнолітніх на пішохідному переході. Вони в лікарні. ",
+    "38538a1ec90d4e3a": "В Одесі водій збив на пішохідному переході чотирьох неповнолітніх – поліція. В Одесі ввечері суботи водій автомобіля збив чотирьох неповнолітніх на пішохідному переході, повідомляє поліція Одеської області.",
+    "0571f96e8e80e45c": "Двоє загиблих та двоє травмованих: в Одесі затримали водія Audi після смертельної ДТП. В Одесі повідомили про підозру 33-річному водію Audi після смертельної ДТП на проспекті Шевченка 25 грудня. В аварії загинули двоє пасажирів. Водію загрожує до десяти років ув'язнення",
+    "3a1461a955c26200": "Польща привела в готовність сили ППО через російські удари по Україні – командування. Польща привела в готовність сили та засоби протиповітряної оборони у зв'язку з російськими ударами по Україні, повідомляє Оперативне командування Збройних сил Польщі.",
+    "442723789fb74194": "Польща привела ППО в готовність через атаку РФ на Україну: ворожа ціль рухається до кордону. У командуванні зазначили, що ці дії мають превентивний характер",
+    "effeca7423b70750": "Польща оголосила повітряну тривогу в частині Люблінського воєводства: ППО привели в готовність. Мешканців закликали знайти безпечне місце та виконувати вказівки служб.",
+    "bdf170279b0f92b6": "У Польщі впав російський дрон, повітряну тривогу огошували у Люблінському воєводстві. Ввечері 26 грудня під час російської атаки на Україну один з російських реактивних шахедів залетів у Польщу з Волинської області. У Люблінському воєводстві оголошували повітряну тривогу.",
+    "51a1e89340d22955": "Російський безпілотник порушив повітряний простір Польщі: що відомо. Увечері 26 грудня російський безпілотник порушив повітряний простір Польщі. За попередньою інформацією, він міг потрапити на територію країни внаслідок впливу […]",
+    "c1366d0cc55d1883": "27 грудня в частині областей України вимикатимуть світло за графіками. Графіки погодинних відключень для всіх категорій споживачів (обсягом від 0,5 до 3,5 черги), а також для промисловості діятимуть цілодобово",
+    "2cbcf54fb1142c46": "Графіки відключення світла в неділю діятимуть у більшості областей. У більшості областей України в неділю, 27 грудня, для всіх категорій споживачів цілодобово діятимуть графіки погодинних відключень.",
+    "8a0d59e16048bfc4": "Укренерго повідомило, як відключатимуть світло 27 грудня. У неділю, 27 грудня, у більшості областей України цілодобово діятимуть планові відключення електроенергії. Запис Укренерго повідомило, як відключатимуть світло 27 грудня спершу з'явиться на Букви .",
+    "1908f7f058871413": "Як на Черкащині вимикатимуть електроенергію 27 грудня: повідомили графіки. У Черкасах та по області 27 грудня упродовж доби діятимуть графіки погодинних відключень електроенергії, які застосують за командою НЕК «Укренерго»",
+    "f1b08182a11aa0b4": "Bloomberg: танкери зі зрідженим газом поспішають дістатися до ЄС до Нового року. Два судна, які нещодавно вийшли із російського арктичного заводу «Ямал СПГ», можуть стати останніми танкерами, що прибудуть до ЄС до запровадження обмежень 1 січня.",
+    "68a51e51e4f1bc4e": "Рф поспішає відправити останні партії скрапленого газу до Європи перед забороною – Bloomberg. Російські танкери зі скрапленим газом поспішають прибути до ЄС до кінця року. З 1 січня набуває чинності заборона на морський імпорт російського СПГ.",
+    "98439204a9fa66fa": "НАТО не вистачає кораблів, щоб стежити за російським флотом в Арктиці. Для цього можуть використовувати дрони — Le Monde. ",
+    "8b7e865e7eb850d7": "НАТО бракує кораблів для стеження за російським флотом в Арктиці: Le Monde назвав можливі рішення. Про це пише французьке видання Le Monde. Як зазначають журналісти, важливе стратегічне значення для російського флоту має морський коридор GIUK, розташований між Гренландією та Великою Британією. Через нього російські кораблі можуть виходити до Атлантичного океану. У США вважають, що для контролю над цим маршрутом необхідно прискорити посилення військово-морської авіабази Норфолк, яка є найбільшою у світі. Французький віцеадмірал Жан-Марен д’Ебрай у коментарі Le Monde порівняв наявні можливості спостереження з контролем за цілим континентом за допомогою одного автомобіля.",
+    "ebc0f9a687659fe0": "НАТО бракує кораблів для стеження за флотом рф в Арктиці — ЗМІ. Ірта-fax - Інформаційний портал Країнам НАТО бракує військових кораблів, криголамів та технічних засобів для повноцінного спостереження за військовою активністю росії в Арктиці та Північній Атлантиці. Денис Молотов",
+    "f39ea0887b47f985": "В НАТО не вистачає кораблів, щоб стежити за російськими атомними субмаринами в Арктиці – Le Monde. Одна з головних проблем для альянсу — контроль над стратегічним морським коридором GIUK",
+    "77b78f8671ff552c": "Північна Корея відкрила новий гірськолижний курорт, чекає на туристів із Росії та Китаю. Кім Чен Ин назвав об'єкт «символом прогресу соціалістичної цивілізації».",
+    "0764e7946c3516c5": "Кім Чен Ин відкрив у Північній Кореї новий гірськолижний курорт для туристів з Китаю та Росії — фото. 26 грудня стало відомо, що північнокорейський диктатор Кім Чен Ин відкрив у своїй країні новий гірськолижний курорт у місті Самджійон, неподалік від кордону з Китаєм.",
+    "c047ccb5c3e1ad28": "Сили спеціальних операцій України отримали високу оцінку командування ССО НАТО. Командування сил спеціальних операцій НАТО (NATO Allied SOF Command) відзначило професіоналізм, стійкість і рішучість Сил спеціальних операцій Збройних сил України, назвавши їх прикладом для спецпідрозділів усього Альянсу.",
+    "270b7e25215f641a": "Командування ССО НАТО відзначило українські Сили спеціальних операцій. У НАТО наголосили на стійкості та професіоналізмі українських спецпризначенців.",
+    "c0e6e9e23ae4a11c": "Командування сил спецоперацій НАТО відзначило українські ССО. Про це повідомив Генеральний штаб ЗСУ з посиланням на Командування сил спеціальних операцій НАТО (NATO Allied SOF Command).В Альянсі назвали українських військових прикладом для сил спецоперацій усіх країн НАТО\"Їхні сила, стійкість і рішучість захищати свободу своєї держави та її людей є потужним прикладом для сил спеціальних операцій усього Альянсу. Ми поруч з нашими українськими партнерами\", – йдеться у повідомленні командування. У Генштабі наголосили, що таке визнання стало результатом багаторічної співпраці України з НАТО.",
+    "72affd7b948f6e66": "«Елітні спроможності та непохитна рішучість»: у НАТО відзначили професіоналізм Сил спецоперацій ЗСУ. Командування Сил спеціальних операцій НАТО відзначило професіоналізм та рішучість Сил спецоперацій ЗСУ.",
+    "3f43919947b9f051": "У Фінляндії заявили про нове ймовірне порушення повітряного простору – тепер літаком РФ. Фінляндія розпочала розслідування обставин можливого порушення повітряного простору країни",
+    "8b1f811a80667e8e": "У Фінляндії порахували, скільки тривало порушення повітряного простору літаком РФ. Порушення повітряного простору Фінляндії російським АН-124 могло тривати близько двох хвилин. Розпочато попереднє розслідування інциденту.",
+    "a4fadfaaf6727303": "Фінські прикордонники розповіли, скільки тривало порушення повітряного простору російським літаком. Прикордонна служба Фінляндії заявила, що ймовірне порушення повітряного простору країни російським літаком тривало приблизно дві хвилини.",
+    "046eaacf77a7d686": "Міністр оборони Фінляндії припустив, що російська ракета випадково залетіла в повітряний простір країни. ",
+    "3a2cb2f4ad3ce2d4": "Фінляндія зв’язалася з Росією через інцидент із ракетою, яка порушила її повітряний простір. Прикордонна служба Фінляндії встановила контакт із російською стороною після інциденту з невідомим об'єктом, який 23 грудня порушив повітряний простір країни. Фінські прикордонники заявили, що обговорення відбуваються відповідно до двосторонньої угоди між державами.",
+    "480d035d06bb69b9": "Транспортний літак РФ підозрюють у порушенні повітряного простору Фінляндії: країна піднімала винищувачі. Про це повідомило фінське видання Yle з посиланням на дані міністерства оборони країни. Також інформацію опублікувала Фінська прикордонна служба. Повітряні сили піднімали в повітря винищувачі F/A-18 HornetЗа даними Yle, близько 21:30 винищувачі Hornet помітили в небі над районами Турку та Тампере. У Генеральному штабі Фінляндії підтвердили виданню, що ці польоти були пов’язані з інцидентом поблизу Порвоо. Міністр оборони Фінляндії Антті Хяккянен заявив, що країна серйозно ставиться до ймовірного порушення повітряного простору. Розслідування інциденту розпочали негайно.",
+    "3c8b2fc4a726c583": "Два тарифи на електроенергію: як Україна може скористатися досвідом Німеччини. Пільговий тариф у межах норми, решта — за повною ціною.",
+    "a60dfd306a767f5d": "Українські музейники в межах навчальної програми відвідали культурні установи Польщі й Німеччини. Українські музейники з різних міст узяли участь у двотижневому навчальному візиті до Польщі та ФРН, під час якого ознайомилися з роботою понад 20 музеїв і культурних установ.",
+    "8d65a0b1a311a34e": "Польща та Німеччина закликали посилити східний фланг НАТО після інциденту з російською ракетою у Фінляндії. Польща та Німеччина висловили солідарність із Фінляндією після повідомлень про збиття над її територією об’єкта, який був російською крилатою ракетою Х-101. На тлі інциденту обидві країни закликали посилити оборону східного флангу НАТО.",
+    "552dc98c9cd4dfc4": "WP: Куба могла придбати ударні дрони у Росії та Ірану. Американська розвідка припускає, що Гавана отримала безпілотники, здатні атакувати американські об’єкти в регіоні.",
+    "5dbf482be07231b3": "Куба могла отримати безпілотники від Росії та Ірану — WP. Президент США Дональд Трамп протягом останнього тижня робив суперечливі заяви щодо Куби.",
+    "66b2afdc39ab0427": "Куба могла отримати від росії та Ірану ударні дрони – ЗМІ. За даними американської розвідки, Куба могла отримати ударні безпілотники від росії та Ірану. Вони потенційно можуть становити загрозу для американських об’єктів у регіоні.",
+    "e0ceae1c3a8dc600": "Кандидат у президенти Сербії заявив, що РФ зарано звинувачувати у причетності до вибуху на оборонному заводі. Кандидат у президенти Сербії від Студентського списку, академік Радомир Саїчич заявив, що причина смертоносного вибуху на заводі з виробництва вибухових речовин досі невідома. Він вважає, що передчасно звинувачувати Росію було б неправильно.",
+    "40729ae005ecd35a": "Фаворит президентських виборів у Сербії заявляє, що зарано звинувачувати Росію у вибуху на заводі. Сербський професор хімії Радомир Саїчич, якого вважають одним із фаворитів президентських виборів, що відбудуться в неділю, заявив, що причини смертельного вибуху на заводі з виробництва вибухових речовин досі не встановлені, а звинувачувати Росію передчасно.",
+    "4c8a8178d1b6531d": "У Сербії збили дрон поблизу заводу Prva Iskra, де напередодні стався вибух. Військовослужбовці Збройних сил Сербії перехопили безпілотник у так званій червоній зоні поблизу підприємства Prva Iskra в Баричі. На місце прибули правоохоронці, які виявили уламки апарата.",
+    "4e96c2124ffe6d20": "У Сербії завтра відбудуться дострокові президентські вибори: на посаду претендують троє кандидатів. Александар Вучич достроково склав президентські повноваження у вересні 2026 року.",
+    "704db7426d26e152": "Кінець епохи загравання з Москвою: Сербія обирає нового президента на тлі підозр у російській диверсії. Вперше за багато років головним фаворитом президентських перегонів є не представник старої політичної еліти, а кандидат студентського руху, що прийшов до великої політики через масові протести. Водночас вибори відбуваються на тлі трагедії на військовому заводі, де західні спецслужби підозрюють російський слід. Що варто знати про вибори у Сербії, розповість Еспресо. Російський слід, бойкот Вучича і три кандидати Сербія переживає одну з найважливіших політичних трансформацій за останні десятиліття.",
+    "de3c8ae5879a506b": "Лікарі з Північної Кореї пройшли навчання в Росії. Шестеро лікарів з Північної Кореї завершили навчання в медичному закладі в російському Владивостоці.",
+    "530d1517fe711d8f": "Автори й видавці звинуватили Meta в роздачі 82 ТіБ піратських книг. Компанія нібито робила це протягом 21 місяця. ",
+    "209c54850e7bd099": "Автори звинуватили Meta у роздачі піратських книжок через BitTorrent. ",
+    "9bc7f29b3e4d3f11": "Meta звинуватили у розповсюдженні піратського контенту. Письменники та видавці звинуватили американську компанію Meta у незаконному поширенні піратських книг",
+    "50ef15f9bd6af5c6": "Джоан Ролінґ оцінила серіал про Гаррі Поттера: «Цього разу ми все зробили правильно». Дж. К. Ролінґ поділилася реакцією своєї родини на серіал про Гаррі Поттера від HBO, прем'єра якого відбулася на Різдво. Вона також відповіла на коментарі шанувальників щодо акторського складу",
+    "5aa62ef19d174e2d": "«10 з 10». Джоан Роулінг оцінила новий серіал HBO про Гаррі Поттера. Британська письменниця Джоан Роулінг поділилася своїми враженнями від нового серіалу HBO про Гаррі Поттера. Серіал про Гаррі Поттера вже стартував: 25 грудня вийшли перші дві серії.",
+    "c769057fb6e2c060": "Джоан Роулінг схвально оцінила серіал про Гаррі Поттера. Каже, що цього разу все зробили правильно. ",
+    "2a29c4d0b4f412f2": "Джоан Роулінг оцінила новий серіал про Гаррі Поттера. Роулінг, яка є виконавчою продюсеркою серіалу, розповіла, що переглянула перші два епізоди разом із родиною.",
+    "9052ef23e4aadec6": "«Хто ти зі світу Гаррі Поттера»: як українці реагують на серіал HBO. HBO випустило дві серії серіалу «Гаррі Поттер» в день Різдва, і шанувальники франшизи вже діляться мемами та враженнями щодо нової екранізації, а також асоціють події з Україною",
+    "ee99b484e67347d9": "«Вибачте, міленіали й маленький я». Threads заполонили реакції на нового Гаррі Поттера — відгуки українців. Вранці 25 грудня прихильники Гаррі Поттера по всьому світу отримали довгоочікуваний різдвяний подарунок: вийшли перші дві серії нового серіалу про хлопчика-чарівника від HBO Max.",
+    "1f279a9334629da5": "Джоан Роулінг високо оцінила серіал про Гаррі Поттера. Британська письменниця Джоан Роулінг високо оцінила новий серіал HBO за мотивами її книжок, зокрема акторський склад, та відкинула критику щодо темношкірого актора в ролі Северуса Снейпа.",
+    "1b7a16d428dd144a": "Російські провокації у Фінляндії. Операція \"Сочєльнік\". Уся стратегія країн НАТО з 2022 року зводиться до сподівання, що аби не влучило в дитячій садок з купою трупів чи у торгівельний центр в час пік. Бо тоді доведеться якось це пояснити своєму виборцю. Хоча, думаю, навіть в такому випадку виборець утреться й удасть, що нічого не сталось. А комісія з генералів встановить винуватців років за 5-10 чи одразу після смерті Путіна. Ну, це як тягнули з MH17. Наче все ясно було, але ну от правова колізія тут і там і якось воно тільки у 22-му році після початку повномасштабної війни вилилось у судове рішення.",
+    "dbe0e5d0e786b81f": "“Я підтримую Україну”: британський актор Рейф Файнз, відомий за роллю Волдеморта, звернувся до українців. Британський актор Рейф Файнз, відомий за ролями Волдеморта у фільмах про Гаррі Поттера та кардинала Лоуренса у стрічці \"Конклав\", записав звернення до українців. Відео з актором опублікувала громадська організація Ukraine WOW на своїй сторінці в Instagram. У зверненні актор заявив про солідарність з українським народом та підтримав його боротьбу за незалежність. \"Я хочу висловити солідарність […] The post “Я підтримую Україну”: британський актор Рейф Файнз, відомий за роллю Волдеморта, звернувся до українців appeared first on Рубрика .",
+    "1add2d8a61fc8ca2": "Британія планує запустити нову програму відбудови України у 2027 році. Україна та Британія обговорили відбудову інфраструктури, постачання автобусів, модульні мости й модернізацію морських об’єктів.",
+    "63c52760c0f86ce7": "У Харкові через атаку ворожого БпЛА загинула людина. Ворожий безпілотник атакував Київський район міста.",
+    "1eeb2693e2285dc2": "Росіяни атакували дроном Київський район Харкова: загинула людина. У Київському районі Харкова 26 грудня внаслідок удару російського дрона загорівся легковий автомобіль. Попередньо, одна людина загинула внаслідок влучання",
+    "8e535201802a8a09": "Ворожий дрон вбив людину у Харкові. У Харкові загинула людина.",
+    "02d635a11dabaf3c": "Ворог атакував дроном автомобіль у Харкові, є загиблий. У Київському районі Харкова через атаку дрона спалахнув автомобіль, загинула одна людина.",
+    "b6daaaa98e525356": "Російський FPV вбив людину в північному передмісті Харкова. Влучання в автівку на окружній.",
+    "cb4821513e9db42e": "росіяни атакували автомобіль у Харкові: є загиблий. російські військові атакували безпілотником Київський район Харкова. Внаслідок удару загорівся легковий автомобіль, одна людина загинула. Про це повідомив…",
+    "20801e35621886fd": "По Харкову вдарив дрон: загинув водій (фото). У Київському районі зафіксували «приліт» ворожого БпЛА. Доповнено о 17:33. Наслідки ворожого удару по Київському...",
+    "426677dffc73a0c8": "У Харкові та передмісті російські безпілотники атакували цивільні авто: є загиблі. У Київському районі Харкова 26 грудня російський безпілотник атакував цивільний автомобіль. Внаслідок удару, за попередніми даними, загинула людина.",
+    "cdb380a0c45e5cb0": "У Харкові внаслідок російського удару поблизу АЗС загинув водій автомобіля. У Київському районі Харкова 26 грудня внаслідок атаки російського безпілотника загинула людина. Вибухом знищено автомобіль.",
+    "af04f9faee7972a9": "Російський удар по північному передмістю Харкова прийшовся в район АЗС. Загинула людина в автівці.",
+    "2e562ac3e478c7db": "Російський безпілотник влучив поблизу АЗС у Харкові: є загиблий. Російські військові атакували Київський район Харкова безпілотником. Унаслідок вибуху загинув водій автомобіля. Запис Російський безпілотник влучив поблизу АЗС у Харкові: є загиблий спершу з'явиться на Букви .",
+    "f34bae391540a8ae": "У харківському метро відкрили виставку скульптур із металобрухту та деталей військової техніки. В експозиції представлені роботи творчої студії \"SIRIM\".",
+    "c87588809c49e3c7": "Російський дрон атакував автомобіль у Харкові: є загиблий. У Київському районі Харкова внаслідок удару російського безпілотника загорівся легковий автомобіль. Одна людина загинула. Про це повідомив начальник Харківської ОВА Олег Синєгубов. За його словами, ворожий дрон влучив у Київському районі міста, після чого спалахнув автомобіль. На місці працюють усі екстрені служби. Їх перевели на посилений режим роботи. Дізнавайтеся першими найважливіші і найцікавіші новини Львова … Continue reading Російський дрон атакував автомобіль у Харкові: є загиблий →",
+    "dffa8a0c6bea98e2": "Росіяни атакували Харків БпЛА: одна людина загинула. Удень 26 грудня російські окупанти атакували Харків безпілотником. За попередньою інформацією, одна людина загинула. Про це повідомив голова Харківської обласної державної адміністрації Олег Синєгубов. «В Київському районі зафіксовано ворожий удар дроном. Спалахнув легковий автомобіль. За попередньою інформацією, одна людина загинула», — йдеться у повідомленні Синєгубова. Він також додав, що всі екстрені служби працюють в посиленому... Запис Росіяни атакували Харків БпЛА: одна людина загинула спершу з'явиться на Громадське радіо .",
+    "5dd5f9f8c9b85f80": "Дрон рф атакував Київський район Харкова: одна людина загинула. Після двох діб різдвяного перемир’я російські військові вдень 26 грудня вдарили безпілотником по Київському району Харкова. Загорівся автомобіль, за попередніми даними, загинула одна людина, повідомив начальник Харківскої обласної військової адміністрації Олег Синєгубов. За інформацією голови",
+    "b13ff1ec84175afb": "Минулої доби через побутові пожежі на Харківщині загинуло дві людини. Минулої доби (25-26 грудня) діяло перемир’я і обстріли мирних населених пунктів Харківщини не відбувалися. Однак на фронті ворог не полишав спроби атак і провокацій, втім, безрезультатні. Побутові пожежі забрали життя двох цивільних осіб.",
+    "896b47c499a780a0": "На Харківщині за добу не зафіксували обстрілів, на побутових пожежах загинули двоє людей. Протягом минулої доби, 25 грудня, населені пункти Харківської області не зазнали російських ударів. Водночас унаслідок двох побутових пожеж загинули двоє людей.",
+    "38ddf10f88040a51": "Двоє людей загинули внаслідок побутових пожеж на Харківщині протягом доби. На Харківщині 25 грудня сталися дві побутові пожежі. У Левківцях горіла літня кухня, у Салтівському районі Харкова — речі домашнього вжитку. Загинули двоє людей",
+    "a602fa675ae37a81": "На Різдво на Прикарпатті горіли церква та каплиця (ФОТО). 25 грудня, рятувальники Івано-Франківщини ліквідували дві пожежі у культових спорудах — у селищі Битків Надвірнянського району та селі Старі Богородчани Івано-Франківського району. Про це пише «Галка» з посиланням на ГУ... The post На Різдво на Прикарпатті горіли церква та каплиця (ФОТО) appeared first on Galka.if.ua .",
+    "2211fd96e093927f": "На Різдво на Надвірнянщині горіла церква. Новини ☝️ На Різдво на Надвірнянщині горіла церква. ✅ Інформатор Коломия.",
+    "4597af86cf3593f8": "На Різдво на Прикарпатті горіли дерев’яна церква та каплиця (Фото). Пожежі виникли у селищі Битків Надвірнянського району та селі Старі Богородчани. Причини займання встановлюють фахівці.",
+    "afb5c082544e8983": "На Різдво у Старих Богородчанах спалахнула каплиця. На Різдво прикарпатські рятувальники ліквідували пожежу у каплиці, пише КУРС з посиланням на ДСНС області. 25 грудня у селі Старі Богородчани Івано-Франківського району рятувальники спільно з працівниками місцевої пожежної команди ліквідували пожежу каплиці на території кладовища. Площа пожежі становила 15 м². Причини пожежі встановлюють фахівці. “Рятувальники закликають священнослужителів та парафіян неухильно дотримуватися правил пожежної безпеки […]",
+    "5386a4280b7ab502": "Як харків’яни святкували Різдво під «Зоряним небом» (відео). У Харкові 24 та 25 грудня над вулицею Сумською вмикали святкову ілюмінацію «Зоряне небо». Містяни...",
+    "e5a535ad430a95e5": "Підтвердили загибель воїна з Франківщини Степана Куземка. У грудні 2026 підтвердили загибель військового з Городенківської громади Івано-Франківської області Степана Куземка. Він поліг 1 жовтня 2026 на Донеччині",
+    "8f849dabd10460f7": "На Донеччині внаслідок удару FPV-дрона загинув вої із Прикарпаття Степан Куземко. Після тривалого часу невідомості підтвердилася загибель військовослужбовця Степана Куземка із села Олієво-Королівка Городенківської громади. Про це пише «Галка» з посиланням на Городенківську міську раду. Солдат Степан Куземко народився 9 січня... The post На Донеччині внаслідок удару FPV-дрона загинув вої із Прикарпаття Степан Куземко appeared first on Galka.if.ua .",
+    "8360a67dcb513c3f": "Підтвердилась загибель захисника з Городенківщини Степана Куземка. Підтвердилась загибель захисника з села Олієво-Королівка, що на Городенківщині, Степана Куземка, пише КУРС з посиланням на Городенківську міську раду. Народився боєць 9 січня 1971 року. Солдат загинув 1 жовтня 2026 року, під час виконання бойового завдання, внаслідок удару ворожого FPV-дрона по автомобілю поблизу населеного пункту Біленьке Краматорського району Донецької області. “У ці скорботні дні Городенківська […]",
+    "ad9d182d81b2e112": "Смертельний вибух гранати стався в одній з квартир у Львові. Загинув чоловік. Вибух стався на п'ятому поверсі багатоповерхівки на вулиці Виговського ввечері 26 грудня. За попередніми даними поліції, 42-річний мешканець привів у дію предмет, схожий на гранату.",
+    "ecd598859e7c2067": "У Львові внаслідок вибуху гранати загинув чоловік, жінка поранена. У Львові 26 грудня в квартирі багатоповерхівки на вулиці Виговського стався вибух. За попередніми даними поліції, 42-річний чоловік привів у дію предмет, схожий на гранату. Він загинув, а його 50-річну співмешканку з пораненнями госпіталізували.",
+    "fb0786d83c066d9d": "У Львові чоловік підірвав предмет, схожий на гранату: він загинув, жінка поранена. На місці працювали слідчі, вибухотехніки, криміналісти та патрульні.",
+    "f3b9bdea4d2ed405": "У Львові внаслідок вибуху в квартирі загинув чоловік, жінка отримала травми. Пізно ввечері 26 грудня у квартирі багатоповерхівки на вулиці Виговського трапився вибух боєприпасу. Внаслідок події загинув власник квартири, а його співмешканка отримала поранення. Що відомо?",
+    "078d002988522772": "У Львові внаслідок вибуху в квартирі загинув чоловік, поранено жінку – поліція. У квартирі львівської багатоповерхівки ввечері 26 грудня стався вибух, загинув чоловік, повідомляє поліція Львівської області.",
+    "ce93cf072f89939f": "У Львові вибухнула граната у квартирі: загинув чоловік, його співмешканка постраждала. Увечері 26 грудня у Львові стався вибух у квартирі багатоповерхівки на вулиці Виговського. Унаслідок події загинув 42-річний чоловік, його 50-річна співмешканка отримала поранення. Запис У Львові вибухнула граната у квартирі: загинув чоловік, його співмешканка постраждала спершу з'явиться на Букви .",
+    "36c75c34892939e3": "У Львові внаслідок вибуху в багатоповерхівці загинув чоловік, жінку госпіталізували. У Львові внаслідок вибуху у квартирі багатоповерхового будинку загинув 42-річний чоловік. Його 50-річна співмешканка отримала поранення та перебуває в лікарні.",
+    "1ff0d95d7b8c783c": "У Львові чоловік під час конфлікту поранив знайомого ножем. У Львові 67-річного чоловіка підозрюють у завданні тяжких тілесних ушкоджень 41-річному знайомому. Під час конфлікту він, за даними слідства, вдарив потерпілого ножем у живіт. Пораненого госпіталізували.",
+    "0016ac0dba977817": "У житловому будинку Львова вибухнула граната, є загиблий і поранена. Правоохоронці встановлюють обставини вибуху в житловому будинку у Львові, внаслідок якого загинув чоловік, одна особа дістала поранення.",
+    "3af4f6a5bbbeb256": "У Львові освятять гранати за вірменською традицією: коли відбудеться церемонія. Чин освячення граната започаткував Верховний Патріарх і Католікос Гарегін II близько 15 років тому. У вірменській традиції цей плід уособлює прийдешній рік і родючість.",
+    "17913fa0bc7d74d7": "Росіяни атакували енергооб’єкт у Білоцерківській громаді. У Білоцерківській громаді Київської області росіяни атакували об’єкт енергетичної інфраструктури, виникла пожежа.",
+    "d4b59a7fc75bb248": "Росія атакувала енергооб’єкт у Білоцерківській громаді на Київщині. Мешканців будинків поблизу закликають зачинити вікна й обмежити перебування надворі.",
+    "2d77078a6d68e00c": "Російські війська вдарили по енергооб'єкту у Білоцерківській громаді Київської області. Російські окупаційні війська атакували об’єкт енергетичної інфраструктури у Білоцерківській громаді Київської області. Внаслідок удару виникла пожежа.",
+    "e14dec912ea5164d": "Сьогодні Львівщина прощається із чотирма захисниками. Сьогодні, 26 грудня, Львівщина прощається із чотирма захисниками України. Серед них — Петро Будайчик, Андрій Купецький, Сергій Пославський та Руслан Вовк.",
+    "cf09abad3243f5fc": "На Львівщині 26 грудня попрощаються із чотирма військовими. Петро Будайчик, Андрій Купецький, Сергій Пославський та Руслан Вовк захищали Україну під час повномасштабної війни. Військових поховають на Львівщині. Що про них відомо?",
+    "63cd3ead2c5cf95a": "Львівщина втратила чотирьох захисників: що про них відомо. Сьогодні Львівщина прощається із чотирма захисниками – Петром Будайчиком, Андрієм Купецьким, Сергієм Пославським та Русланом Вовком, які віддали життя за Україну.",
+    "80b1d5fb8bd38a92": "Львівщина прощається з чотирма захисниками. У суботу, 26 грудня, Львівщина проводжає в останню путь чотирьох військових, які загинули на війні з російськими окупантами. Про це Львівському порталу повідомили у Львівській ОВА. Петро Будайчик Уродженець села Погар Стрийського району. Загинув 20 вересня 2025 року поблизу населеного пункту Михайлівка Донецької області. Захисникові був 41 рік. Андрій Купецький Житель міста Сокаль Шептицького району. … Continue reading Львівщина прощається з чотирма захисниками →",
+    "ab7f3d73475c1808": "Вранці РФ атакувала приватне підприємство на Рівненщині. Загорілися вантажівки.",
+    "43d74036f9d464d6": "На Рівненщині рф атакувала приватне підприємство – спалахнули вантажівки. Під час ранкової атаки на Рівненщину ціллю стало приватне цивільне підприємство. Внаслідок удару загорілися вантажівки.",
+    "7c2275b98486214a": "Загорілися вантажівки на цивільному підприємстві через ранкову атаку армії РФ на Рівненщині. Армія РФ атакувала Рівненщину 26 листопада. Поцілили в приватне цивільне підприємство. Внаслідок удару загорілися вантажівки. Люди не травмувались",
+    "1709ac030f7a41a8": "Згоріли 2 фури та 6 причепів: наслідки ворожого удару по Рівненщині (ВІДЕО). Сьогодні, 26 грудня, близько 12:00 у Рівненському районі під ворожою атакою опинилося приватне підприємство. Внаслідок удару загорілися два вантажні автомобілі та шість причепів. Люди не постраждали.",
+    "b63aa3d2815af709": "На Рівненщині внаслідок російської атаки загорілися вантажівки на території підприємства. The post На Рівненщині внаслідок російської атаки загорілися вантажівки на території підприємства appeared first on Фарватер. Схід .",
+    "23e2fdadb95c2d61": "Росіяни атакували приватне підприємство у Рівненській області, спалахнули вантажівки — фото і відео. Росіяни в суботу, 26 грудня, атакували приватне цивільне підприємство в Рівненській області, внаслідок чого загорілися вантажівки.",
+    "071f55b56d0a180b": "РФ атакувала цивільне підприємство на Рівненщині: загорілися вантажівки. 26 грудня російські окупанти завдали удару по Рівненській громаді. Унаслідок атаки на території приватного цивільного підприємства загорілися вантажівки. Запис РФ атакувала цивільне підприємство на Рівненщині: загорілися вантажівки спершу з'явиться на Букви .",
+    "401365ef46d3f5a8": "У Білгороді-Дністровському через атаку РФ загорівся будинок. У Білгороді-Дністровському через атаку РФ 26 грудня загорівся дах приватного житлового будинку. Рятувальники загасили пожежу. За попередніми даними, поранених немає",
+    "1e2fd8b3542e542e": "Внаслідок атаки РФ у Білгород-Дністровському загорівся житловий будинок. РФ знову атакувала цивільну інфраструктуру Одещини. У Білгороді-Дністровському пошкоджено приватний житловий будинок — загорівся дах. Про це повідомили у пресслужбі ДСНС Одещини. Рятувальники оперативно ліквідували пожежу на площі 40 квадратних метрів. До ліквідації наслідків атаки залучили вісьмох вогнеборців. За попередньою інформацією, постраждалих немає. Нагадаємо, 23 грудня внаслідок російської атаки на Одещині пошкоджено чотириповерховий гуртожиток та житловий будинок, виникли пожежі.",
+    "12706d5724d9585c": "У Білгороді-Дністровському через атаку реактивного шахеда загорівся будинок. Зранку 26 грудня під ударом російських реактивних \"шахедів\" опинився Білгород-Дністровський Одеської області. Через атаку загорівся дах приватного житлового будинку",
+    "6478d8e463f518a3": "Окупанти атакували житловий будинок на Одещині. Пошкодження зафіксували у Білгород-Дністровському",
+    "21263bcf1a8a3f9d": "Після завершення різдвяного режиму тиші росія атакувала Одещину: пошкоджено житловий будинок. Після завершення різдвяного режиму припинення вогню російські війська відновили атаки на цивільну інфраструктуру Одещини. Внаслідок ворожого удару у Білгороді-Дністровському пошкоджено приватний житловий будинок, виникла пожежа. Про це повідомляє інтернет-видання «Махала» з посиланням на начальника Одеської ОВА Олега Кіпера та ГУ ДСНС України в Одеській області. Внаслідок російської атаки загорівся дах житлового будинку. Рятувальники оперативно ліквідували […] Запис Після завершення різдвяного режиму тиші росія атакувала Одещину: пошкоджено житловий будинок спершу з'явиться на Махала .",
+    "2cf8a77e06c40255": "На Житомирщині армія РФ атакувала підприємство і СТО. 26 грудня армія РФ атакувала Коростенський район Житомирщини. Внаслідок дронового удару виникли пожежі на підприємстві і на СТО: що відомо",
+    "ba417d7256e9e56a": "Рашисти били по Житомирській і Одеській областях: постраждали СТО, підприємство, житло. \"Житомирщина: у Коростенському районі внаслідок російських атак виникли пожежі на підприємстві та станції техобслуговування автомобілів. Рятувальники працювали на двох локаціях. Роботу ускладнювала загроза повторних атак, через що надзвичайники були змушені відходити в безпечні місця\", - повідомила...",
+    "3bf148f16344ebec": "Російські атаки спричинили пожежі на підприємстві та СТО на Житомирщині. У Коростенському районі Житомирської області внаслідок російських атак виникли пожежі на території підприємства та станції технічного обслуговування автомобілів. Запис Російські атаки спричинили пожежі на підприємстві та СТО на Житомирщині спершу з'явиться на Букви .",
+    "b549eb3ba19f2977": "На Житомирщині через російські атаки спалахнули пожежі на підприємстві та СТО. На Житомирщині ворог атакував цивільну інфраструктуру, у Коростенському районі спалахнули пожежі на підприємстві та СТО.",
+    "1bec6522ab15ca12": "Обстріли підприємств Житомирщині, загибель худоби, погрози посадовиці — події 2026 року. Зупинка роботи кількох підприємств Житомирщини внаслідок обстрілів армії РФ, загибель худоби на підприємстві, погрози посадовиці — Суспільне згадує події року",
+    "9fb9df86d12cf236": "Війська РФ завдали авіаудару по Слов'янську: є загиблий, під завалами можуть бути люди. Росіяни 26 грудня завдали авіаудару по Слов'янську. Влучили у багатоповерхівку та приватний сектор. Відомо про одного загиблого, під завалами можуть бути люди",
+    "c714acf833b3ab31": "Росіяни від ранку обстрілюють Слов’янськ: двоє людей загинули, є поранені. Вранці 26 грудня російська авіація атакувала Слов’янськ. На чотирьох локаціях пошкоджені або зруйновані багатоповерхівки та приватні будинки. Відомо про двох загиблих, під завалами ще можуть перебувати люди. Про це повідомив начальник Слов’янської міської військової адміністрації Вадим Лях. За його словами, удар стався о 08:50. Росіяни,…",
+    "ea8e51adb8f6da1f": "У Слов’янську після авіаудару щонайменше один загиблий: під завалами шукають людей. Російські війська завдали авіаційного удару по Слов’янську Донецької області вранці 26 грудня. Внаслідок атаки є загиблий, також існує загроза, що під завалами зруйнованих будівель можуть перебувати люди. Про це повідомив начальник Слов’янської міської військової адміністрації Вадим Лях. За його даними, удар стався о 08:50. Попередньо, російські окупанти застосували авіаційні бомби типу ФАБ. Влучання зафіксували одразу […]",
+    "405cc258a7995060": "У Слов’янську російська авіабомба влучила у багатоповерхівку: є загиблий, під завалами можуть бути люди. Російські війська продовжують завдавати ударів по Слов’янську, наражаючи на небезпеку мирних жителів. Ситуація в місті залишається складною, а мешканців закликають евакуюватися.",
+    "1172a3923e0bd1a5": "Ворог знову атакує Слов’янськ: відомо про одного загиблого, під завалами можуть перебувати люди. Про це повідомив у соцмережах 26 грудня начальник Слов’янської міської військової адміністрації Вадим Лях Вадим Лях. \"Сьогодні о 08:50 ворог завдав авіаудару по Слов’янську. Ймовірно, застосував авіабомби ФАБ. Є влучання в багатоповерховий будинок у центральній частині міста, також...",
+    "2ef1da98096d0229": "У Слов'янську двоє загиблих: під завалами шукають людей. Слов'янськ від ранку під суцільними авіаударами: двоє людей загинули, під завалами багатоповерхівки шукають мешканців.",
+    "9728779513e3a446": "У Слов'янську вже 2 загиблих, також є поранені: під завалами шукають людей (фото, відео). Сьогодні від ранку Слов'янськ перебуває під суцільними ро",
+    "5532df49be934d39": "Росіяни вдарили з авіації по Слов’янську: влучили у п’ятиповерхівку й приватний сектор, є загиблі. Росія вдарила авіабомбами по Слов’янську на Донеччині: щонайменше двоє людей загинули, є поранені. Внаслідок удару, завданого близько 08:50 суботи, 26 грудня, було влучання у п’ятиповерхівку в центральній частині міста — як повідомив начальник МВА Вадим Лях, там під завалами ще можуть залишатися люди. Одну жінку вже вдалося дістати з-під руїн живою, її доправили до лікарні. […] The post Росіяни вдарили з авіації по Слов’янську: влучили у п’ятиповерхівку й приватний сектор, є загиблі first appeared on Новинарня .",
+    "7f6911ebbd2131f7": "Слов'янськ під суцільним обстрілом: є загиблі та поранені, під завалами можуть бути люди. У Слов'янську 26 грудня від російських обстрілів загинули двоє людей, є поранені. Під завалами будинку можуть залишатися мешканці.",
+    "b00d3386b430a58b": "росіяни обстрілюють Слов’янськ авіабомбами — є загиблі, під завалами можуть бути люди. ",
+    "0a2ce4b52193023f": "Масований обстріл Слов’янська: двоє людей загинули, тривають пошуки під завалами багатоповерхівки. Російські війська від ранку 26 грудня масовано обстрілюють Слов'янськ Донецької області. Внаслідок ударів загинули двоє людей, є поранені. Під завалами зруйнованої багатоповерхівки в центрі міста можуть залишатися люди. Про це повідомив начальник Слов'янської міської військової адміністрації Вадим Лях, пише Рубрика. За його словами, окупанти для ударів по місту застосовують авіабомби. \"Сьогодні, 26 грудня, зранку Словʼянськ […] The post Масований обстріл Слов’янська: двоє людей загинули, тривають пошуки під завалами багатоповерхівки appeared first on Рубрика .",
+    "b215affdc16ae076": "РФ атакувала Слов’янськ авіабомбами: двоє людей загинули, пошкоджено понад 20 будинків. Російські війська від ранку 26 грудня масовано обстрілюють Слов'янськ Донецької області. Внаслідок ударів загинули двоє людей, є поранені. Під завалами зруйнованої багатоповерхівки в центрі міста можуть залишатися люди. Про це повідомив начальник Слов'янської міської військової адміністрації Вадим Лях, пише Рубрика. За його словами, окупанти для ударів по місту застосовують авіабомби. \"Сьогодні, 26 грудня, зранку Словʼянськ […] The post РФ атакувала Слов’янськ авіабомбами: двоє людей загинули, пошкоджено понад 20 будинків appeared first on Рубрика .",
+    "440c997c511a5c3d": "Лях: кількість загиблих через обстріл Слов’янська зросла до двох, є поранені. Під завалами зруйнованого багатоквартирного будинку у центральній частині міста можуть ще залишатися люди",
+    "33fbab28848eb931": "Одна людина загинула через удар російського дрона: як минуло 25 грудня на Донеччині (ЗВЕДЕННЯ). Упродовж минулої доби російські війська пʼять разів обстріляли населені пункти Донеччини. Внаслідок одного з ударів загинула людина. Найактивніше росіяни наступали на Лиманському та Покровському напрямках. Розповідаємо, що відомо про наслідки атак і ситуацію в регіоні. Які населені пункти були під ударами 25 грудня вибухи лунали…",
+    "7e84df6da90e8836": "Обстріли Донеччини: у Слов’янську пошкоджено крамницю й поштомат, є загиблий. Протягом минулої доби російські війська п’ять разів обстріляли населені пункти Донецької області. Внаслідок однієї з атак загинула людина, також зафіксовано пошкодження цивільної інфраструктури та автомобілів. Про це йдеться в оперативному зведенні Донецької обласної військової адміністрації щодо ситуації в регіоні станом на ранок 26 грудня. Найбільше повідомлень про наслідки російських ударів надійшло з Краматорського району. У […]",
+    "886c7d2fdbbf5e38": "Внаслідок авіаудару по Слов'янську загинула жінка, з-під завалів врятували чоловіка – ДСНС. Унаслідок російського авіаудару по п'ятиповерхівці у Слов'янську Донецької області загинула жінка, повідомляє ДСНС.",
+    "79d399597fa29954": "Ввечері 26 грудня війська РФ завдали авіаудару по будинку у Слов'янську — одну людину дістали з-під руїн, одна загинула. 26 грудня росіяни вдарили по п'ятиповерховому будинку у Слов'янську. Загинула жінка, чоловіка дістали з-під завалів, ще трьом людям надали домедичну допомогу. Рятувальні роботи завершені",
+    "9ae7ad6c69610a79": "Удари РФ по Словʼянську: є загиблі та руйнування. Сьогодні, 26 грудня, російські окупанти били по Словʼянську, що на Донеччині. Станом на 15:00 відомо про двох загиблих. Є поранені. Про це повідомив начальник Слов’янської МВА Вадим Лях. «Сьогодні, 26 грудня, зранку Словʼянськ перебуває під суцільним російським обстрілом. Ворог використовує ФАБ-250 і ФАБ-500. Загалом на чотирьох локаціях пошкоджено і зруйновано щонайменше 11 багатоповерхових і 10... Запис Удари РФ по Словʼянську: є загиблі та руйнування спершу з'явиться на Громадське радіо .",
+    "473b96ea3e0d22d8": "Слов’янськ перебуває під суцільним обстрілом, є загиблі і поранені. Від ранку 26 грудня місто Словʼянськ на Донеччині перебуває під \"суцільним\" російським обстрілом. Відомо про двох загиблих, є й поранені. Запис Слов’янськ перебуває під суцільним обстрілом, є загиблі і поранені спершу з'явиться на Букви .",
+    "b487ab232dcc3001": "Росіяни масовано обстріляли Слов’янськ: є загиблі та поранені. У суботу, 26 грудня, російські війська масовано обстрілюють Слов’янськ Донецької області. Внаслідок ударів загинули двоє людей, є поранені. Під завалами зруйнованої багатоповерхівки можуть залишатися люди. Про це повідомив начальник Слов’янської міської військової адміністрації Вадим Лях. За його словами, від ранку місто перебуває під суцільним російським вогнем. Окупанти застосовують авіабомби ФАБ-250 та ФАБ-500. Загалом на чотирьох … Continue reading Росіяни масовано обстріляли Слов’янськ: є загиблі та поранені →",
+    "2e9cd7a0fb904f6c": "Учора росіяни 5 разів обстріляли Краматорський район на Донеччині: з лінії фронту евакуйовано ще 24 дитини. За добу росіяни 5 разів обстріляли населені пункти Донеччи",
+    "372c0e241d74c768": "У Краматорську FPV-дрон поцілив по автодорозі: в автівці загинула людина. Протягом доби вибухи лунали у 5 населених пунктах Донецько",
+    "9dd51f1a0403bd95": "На Донеччині від російських ударів загинула людина, є нові руйнування. \"За добу вибухи пролунали у 5 населених пунктах: містах Краматорськ, Слов’янськ, селищах Красноторка, Олександрівка, селі Кам’янка\", - повідомляє поліція Донеччини у Телеграм 26 грудня. ▪️У Краматорську ворожий FPV-дрон поцілив в автомобіль, в якому загинула...",
+    "9727e51174cedd6a": "У Черкасах зросла кількість постраждалих через ворожу атаку. У Черкасах триває ліквідація наслідків російського обстрілу. Про це повідомив начальник Черкаської ОВА Ігор Табурець. Рятувальникам вдалося локалізувати пожежу складської будівлі. Кількість травмованих зросла до двох. По медичну допомогу звернувся ще один потерпілий, 66-річний чоловік, із травмою голови.",
+    "0113cec997303c90": "У Черкасах зросла кількість постраждалих внаслідок російської атаки: травмувалися двоє чоловіків (ФОТО). У Черкасах кількість травмованих внаслідок російської атаки 26 грудня зросла до двох. Про це повідомив начальник Черкаської ОВА Ігор Табурець. Як йдеться у дописі, по медичну допомогу звернувся ще один чоловік — 66-річний черкасець із травмою голови. Також рятувальники локалізували пожежу складської будівлі, яка виникла внаслідок обстрілу. Ліквідація наслідків атаки триває. Нагадаємо, що по обіді 26 грудня російські військові атакували Черкаси реактивними безпілотниками. Унаслідок обстрілу травмувався 28-річний чоловік, також виникла пожежа на території приватного підприємства.",
+    "79094811f6a20d03": "У Черкасах внаслідок атаки РФ є пошкодження: двоє людей отримали травми. Армія РФ атакувала Черкащину. В області працювали сили та засоби ППО. Вдень 26 грудня у Черкасах та на околицях міста пролунав звук вибуху. Є травмований та пошкодження на двох локаціях",
+    "bb12a64bf71702ec": "\"Білі янголи\" провели масштабну евакуацію зі Слов'янської та Черкаської громад на Донеччині (фото, відео). Протягом 24 та 25 грудня зі Слов'янської та Черкаської громад",
+    "e0dd78ecfa400b53": "Збила пішохідку й врізалася в будинок: у Черкасах затримали водійку Volvo (ФОТО). У Черкасах затримали 46-річну водійку автомобіля Volvo XC-90, яка потрапила в ДТП на вулиці Свято-Макаріївській. В аварії травмувалися кермувальниця та 61-річна черкащанка. Про це повідомили в поліції Черкащини. За інформацією поліцейських, дорожньо-транспортна пригода сталася 25 грудня близько 19:00. Водійка не впоралася з керуванням, виїхала на зустрічну смугу, а потім за межі дороги, де збила жінку-пішохідку. Після цього автомобіль в’їхав у фасад будинку. Унаслідок аварії травмувалися водійка та 61-річна пішохідка, їх госпіталізували.",
+    "7e699ad6c63aa5dc": "Атака реактивних БпЛА на Черкаси: пошкоджено склад і лінію електропередач, є поранений. Російські війська 26 грудня пообіді атакували Черкаси реактивними безпілотниками. Унаслідок удару пошкоджено складське приміщення та лінію електропередач. Також травмувався чоловік. Про це повідомив начальник Черкаської ОВА Ігор Табурець. Наслідки атаки зафіксували на двох локаціях. На території приватного підприємства загорілося складське приміщення. Пожежу ліквідовують. На іншій локації ворожий безпілотник упав на відкритій...",
+    "6a8f7924515798a1": "росіяни атакували Черкаси реактивними БпЛА: є поранений, горить склад. По обіді 26 грудня російські військові атакували Черкаси реактивними безпілотниками. Унаслідок обстрілу травмувався 28-річний чоловік, також виникла пожежа на території приватного підприємства. Про це повідомив начальник Черкаської ОВА Ігор Табурець. Як йдеться у дописі, нині наслідки атаки зафіксували на двох локаціях. На одній із них зайнялося складське приміщення приватного підприємства. Пожежу ліквідовують. На іншій локації російський безпілотник упав на відкритій території. Унаслідок цього пошкоджені дорожнє покриття та лінія електропередач.",
+    "75e3dc4558964205": "У Черкасах під час повітряної тривоги чули звук вибуху. Під час повітряної тривоги у Черкасах місцеві жителі повідомляли про звук вибуху. Перед цим начальник Черкаської ОВА Ігор Табурець попередив про підвищену небезпеку та загрозу застосування російських ударних безпілотників у Черкаському районі. Офіційної інформації про можливі наслідки наразі немає. Повітряна тривога триває. Жителів закликають залишатися в укриттях до відбою.",
+    "f59aa713feebec7b": "Росія атакувала Черкаси, двоє поранених – влада. Наразі рятувальники локалізували пожежу складської будівлі",
+    "e3135979bc0870b9": "РФ сьогодні вдарила по Черкасах: зросла кількість постраждалих (оновлено). На двох локаціях є ушкодження.",
+    "ce6aa65b24b92b4f": "Окупанти атакували Черкаси, відомо про 2 постраждалих – ДСНС. Двоє людей постраждали у місті Черкаси внаслідок російської атаки в суботу, повідомляє Державна служба України з надзвичайних ситуацій в Телеграм.",
+    "45caa82a1f6ecc02": "У Черкасах через російську атаку пошкоджено дитячу музичну школу та будівлі. У Черкасах внаслідок російської атаки 26 грудня пошкоджено дитячу музичну школу, а також вікна, дахи та дорожнє покриття. На території приватного підприємства виникла пожежа. Про це повідомив міський голова Черкас Анатолій Боедаренко. Під час атаки осколкове поранення отримав 28-річний чоловік. Його госпіталізували. Російський обстріл пошкодив цивільну інфраструктуру міста, зокрема заклад, де навчаються діти. Відновлення пошкоджених...",
+    "69870a849b503d2f": "Двоє чоловіків травмувалися внаслідок атаки БпЛА по Миколаєву. Двоє чоловіків травмувалися внаслідок атаки безпілотників ввечері 26 грудня по Миколаєву. Один лікуватиметься амбулаторно, іншого у стані середньої тяжкості госпіталізували, медики надають необхідну допомогу",
+    "005d5c4ef8dd4440": "Росіяни атакували Миколаїв безпілотниками: постраждали двоє чоловіків, пошкоджена АЗС. Увечері 26 грудня російські війська атакували Миколаїв безпілотниками. Внаслідок атаки постраждали двоє чоловіків віком 22 та 63 роки.",
+    "6ca54de35596fa80": "Окупанти атакували Миколаїв дронами: постраждали двоє чоловіків. Одного з поранених госпіталізували у стані середньої тяжкості. Також пошкоджені автозаправка та автомобіль.",
+    "2f74a00d768130f6": "У 2026 році через російські атаки на Кіровоградщині загинули 11 людей, серед них дитина. Упродовж 2026 року внаслідок російських ракетно-дронових атак у Кіровоградській області загинули 11 людей, серед них — одна дитина.",
+    "b6925ab7d8f5f621": "Ворог атакував Прикарпаття, — Онищук. ОНОВЛЕНО. 26 грудня ворог атакував Прикарпаття, пише КУРС з посиланням на голову Івано-Франківської ОВА Світлану Онищук. Наразі тривають роботи з ліквідації наслідків атаки. На місці працюють відповідні служби. “Дякую всім службам за оперативне реагування. Закликаю жителів області не ігнорувати сигнали повітряної тривоги. Дбайте про власну безпеку та перебувайте в безпечних місцях до відбою”, – каже Онищук. […]",
+    "8ad46f792779a7eb": "Онищук: росія атакувала Прикарпаття – триває ліквідація наслідків. В області тривають роботи з ліквідації наслідків удару, на місці працюють усі відповідні служби The post Онищук: росія атакувала Прикарпаття – триває ліквідація наслідків appeared first on \"Репортер\" .",
+    "641c24294e56e8cd": "Росіяни сьогодні атакували Прикарпаття. Наслідки атаки ліквідовують.",
+    "b9dcc10ab2186100": "На Прикарпатті ліквідовують наслідки ворожої атаки. Новини ☝️ На Прикарпатті ліквідовують наслідки ворожої атаки. ✅ Інформатор Коломия.",
+    "195124c5402f9189": "На Прикарпатті ліквідували пожежу спричинену російським ударом. російські війська атакували Івано-Франківську область 26 грудня.",
+    "d061e9beb2156bc2": "На Прикарпатті рятувальники загасили пожежу після ворожої атаки (ФОТОФАКТ). 26 грудня внаслідок ворожого удару по Прикарпаттю виникла пожежа. Рятувальники оперативно ліквідували займання, а піротехніки обстежили територію на наявність вибухонебезпечних предметів. Про це пише «Галка» з посиланням на ГУ ДСНС... The post На Прикарпатті рятувальники загасили пожежу після ворожої атаки (ФОТОФАКТ) appeared first on Galka.if.ua .",
+    "e36daa7816748bc2": "Прикарпатські рятувальники загасили пожежу після обстрілу. На Прикарпатті рятувальники ліквідували пожежу, спричинену ворожим обстрілом 26 грудня, пише КУРС з посиланням на ДСНС області. Внаслідок ворожого удару виникла пожежа, яку рятувальники оперативно ліквідували. Піротехнічні розрахунки ДСНС обстежили територію на наявність вибухонебезпечних предметів. “Рятувальники закликають громадян не ігнорувати сигнали повітряної тривоги, негайно прямувати до укриттів та залишатися там до відбою”, – йдеться у […]",
+    "7adfff959097556c": "Уночі РФ атакувала автівку в Семенівці та деревообробне підприємство в Новгороді-Сіверському. Унаслідок ударів знищено автомобіль.",
+    "decd47d78e0411c5": "Горіли авто та деревообробне підприємство: РФ атакувала Новгород-Сіверський район. Після закінчення першого етапу святкового перемир'я російські війська вночі 26 грудня атакували два міста на прикордонні Чернігівщини. У Семенівці внаслідок атаки пошкоджений автомобіль, а у Новгороді-Сіверському — інфраструктура",
+    "fb2c29fd1af68ca1": "На Чернігівщині через російські атаки горіло деревообробне підприємство. На Чернігівщині через удар дрона знищена автівка у Семенівці, у Новгороді-Сіверському горіло атаковане «Геранню» деревообробне підприємство.",
+    "f592297894545434": "Перші російські атаки після перемирʼя по Чернігівщині: знищена автівка, горіло підприємство. ",
+    "41c758a72effb2fe": "Протягом другої доби перемирʼя обстрілів РФ на прикордонні Чернігівщини не було. Протягом другої доби перемирʼя, що розпочалося 23 грудня о 23:01, на прикордонні Чернігівської області порушень повітряного простору та обстрілів з боку російських військ не було",
+    "9a60d5697233a7b3": "Без мостів, поромів і РЕБ: топ-10 ударів по військових об’єктах Росії в Криму у 2026 році. Крим. Реалії склали рейтинг атак: місця з десятого по шосте",
+    "ed4d4bde41f46fac": "Від радарів до Керченського мосту: топ-10 ударів по об'єктах Росії в Криму у 2026 році (головна п'ятірка). Крим. Реалії склали рейтинг українських атак: місця з п’ятого по перше",
+    "4dbf59abe4d54589": "Колишньому головному бухгалтеру зі Славути збільшили термін ув'язнення, але він у Криму. Слідство довело у суді, що фігурант привласнив понад 2 мільйони гривень шляхом зловживання службовим становищем. Вирок ухвалювали заочно.",
+    "944249d256505b4f": "Логістика окупантів у Крим та незаконні вироки політвʼязням: головні новини тижня (Відео). У підсумках тижня Суспільне Крим — історія 71-річної кримчанки, яка п'ять днів добиралася з окупованого півострова до Києва, зміни в логістиці після операцій Сил оборони та незаконний вирок ювеліру Сергію Дячуку",
+    "3f3f1567d0bd4b0e": "Вранці 26 грудня дрони РФ атакували енергетику на Волині — Корецький. Два реактивні безпілотники РФ атакували енергетику на Волині вранці 26 грудня. У Луцьку після вибухів виникли перебої з електропостачанням",
+    "cbca100f8f987e50": "КАБи та FPV-дрон атакували Сумську громаду: згоріла приватна садиба, пошкоджена будівля. Увечері російські військові завдали ударів двома КАБами по Великочернеччинському старостату Сумської громади. У Сумах дрон пошкодив будівлі. Про це написав начальник Сумської міської військової адміністрації Сергій Кривошеєнко",
+    "c944a0718b93f735": "РФ атакувала Сумську громаду двома КАБами: згоріла приватна садиба. Увечері 26 грудня російські війська завдали ударів двома керованими авіабомбами по Великочернеччинському старостату Сумської громади. Унаслідок атаки повністю згоріла приватна садиба, також пошкоджено об’єкти інфраструктури. Запис РФ атакувала Сумську громаду двома КАБами: згоріла приватна садиба спершу з'явиться на Букви .",
+    "d118e2cf751c535f": "На Сумщині російські авіабомби знищили приватну садибу. Пошкоджений і об’єкт інфраструктури. У Сумах FPV-дрон поцілив у нежитлову будівлю.",
+    "83c15ad7ffdc42e5": "На Сумщині у 2026 році відновили 23 пошкоджені російськими обстрілами заклади освіти. Упродовж 2026 року на Сумщині відновили 23 заклади освіти, пошкоджені внаслідок російських обстрілів. Про це повідомили в обласній військовій адміністрації",
+    "702d7e3b5c32de89": "Пошкоджені будинки та автомобілі: наслідки російського обстрілу Хмельниччини 26 грудня. Житлові будинки пошкоджено у Хмельницькому районі унаслідок російського обстрілу. Там, зокрема, вибито вікна. Також пошкоджено легкові автомобілі",
+    "f78d00dcab9dce75": "Росія атакувала Хмельниччину: пошкоджені житлові будинки та автомобілі. Унаслідок російського обстрілу Хмельницької області 26 грудня пошкоджено житлові будинки та легкові автомобілі. За попередньою інформацією, загиблих і постраждалих немає.",
+    "5fa96f11d1cb4406": "Під час повітряної тривоги на Хмельниччині пошкоджено житлові будинки. На місцях працюють усі необхідні служби.",
+    "accd41dd7e3ab41c": "Росіяни неодноразово атакували критичну інфраструктуру Хмельниччини – ОВА. Упродовж доби російські безпілотники неодноразово атакували Хмельниччину, повідомив начальник Хмельницької ОВА Сергій Тюрін.",
+    "760cd5af417095ce": "На Хмельниччині ворог неодноразово атакував об’єкти критичної інфраструктури. Російські дрони пошкодили житлові будинки й автомобілі. Загиблих і травмованих немає.",
+    "51663fe0dd33d948": "Різдвяне перемир’я завершилося: росіяни відновили атаки на Україну. Після двох діб різдвяного перемир’я по всій Україні знову лунають повітряні тривоги. У ніч на 26 грудня російські…",
+    "1f9820b959da1759": "Росія відновила атаки після різдвяного перемир’я: над Полтавщиною летіли реактивні «Шахеди». У ніч на 26 грудня, після завершення дводенного різдвяного перемир’я, Росія відновила повітряні атаки на Україну. Вночі та вранці на Полтавщині неодноразово фіксували проліт реактивних ударних безпілотників. Різдвяне перемир’я, яке тривало з 23:00 23 грудня до 23:00 25 грудня за київським часом, завершилося. Уже вночі росіяни атакували Україну ракетами та ударними безпілотниками. Що відомо про [...] Запис Росія відновила атаки після різдвяного перемир’я: над Полтавщиною летіли реактивні «Шахеди» спершу з'явиться на У Полтаві .",
+    "290ac975906b3554": "Військові льотчики з Полтавщини завдали удару по логістиці окупантів. Льотчики 831-ї Миргородської бригади тактичної авіації завдали удару по логістичному маршруту окупантів на території Росії. Ним росіяни перекидали військову техніку... Запис Військові льотчики з Полтавщини завдали удару по логістиці окупантів спершу з'явиться на Усі новини Полтави. Видання «Полтавська думка» .",
+    "69353819fe33c6ea": "Загинув Захисник із Ратнівської громади В’ячеслав Лещук. 24 грудня загинув Захисник України — солдат В’ячеслав Миколайович Лещук, житель села Броди. Про це у «Фейсбук» повідомляє Ратнівський селищний голова Віталій Бірук. «Ще одне життя обірвала війна. Ще одна родина переживає непоправну втрату, а наша громада втратила свого Захисника. Ратнівська громада висловлює щирі співчуття рідним, близьким, друзям та всім, хто знав В’ячеслава. Розділяємо ваш […] The post Загинув Захисник із Ратнівської громади В’ячеслав Лещук appeared first on Волинь Online .",
+    "26ca12ef8100b491": "Помер Захисник із Володимирської громади Віталій Савінков. Життя солдата обірвалося 20 грудня внаслідок отриманих травм на Краматорському напрямку під час виконання бойового завдання із захисту Батьківщини. Про це у «Фейсбук» повідомляє Володимирський міський голова Ігор Пальонка. Віталій Савінков переїхав до Володимира з українських територій, куди дісталася війна. Залишивши сім‘ю у безпечнішому місті, пішов захищати рідну державу від ворога, виявивши мужність та стійкість. […] The post Помер Захисник із Володимирської громади Віталій Савінков appeared first on Волинь Online .",
+    "6534cff6dd37be23": "Втрати Волині: внаслідок поранень помер боєць Віталій Савінков. Внаслідок отриманих травм на Краматорському напрямку помер військовослужбовець Віталій Савінков. Полеглому солдату з Володимира було 39 років",
+    "efb7dbcb9746f9e8": "Воїна із Локачинської громади посмертно нагородили орденом «За мужність». Указом Президента України В. Зеленського від 13 жовтня 2026 року № 1043/2026 волинянина, який віддав своє життя за Незалежність та Суверенітет нашої Держави – Соболя Олександра Миколайовича нагородили орденом «За мужність» ІІІ ступеня посмертно. Про це повідомляють на сторінці Локачинської селищної ради у «Фейсбук». «Сьогодні селищний голова Богдан Іус та представник відділення цивільно-військового співробітництва Першого […] The post Воїна із Локачинської громади посмертно нагородили орденом «За мужність» appeared first on Волинь Online .",
+    "1663e8871f3d8115": "На Волині горіли господарська будівля та літня кухня. У місті Любомлі та селі Баїв Луцького на Волині вночі 26 грудня горіли господарська будівля та літня кухня. Рятувальники ліквідували займання, травмованих і загиблих немає.",
+    "f78ff1d9a009dc78": "Скільки чоловіків віком 25+ навчаються у вишах Хмельниччини. В Україні тривають перевірки у закладах вищої освіти через ризик використання студентського статусу для отримання відстрочки від призову на військову службу.",
+    "0520c0b238ec4048": "Майже 40 тисяч гривень — зарплата водія тролейбуса: на Хмельниччині роботодавці пропонують понад 2,5 тисячі вакансій. На Хмельниччині станом на грудень 2026 року роботодавці пропонують 2 тисячі 718 вакансій для фахівців різних напрямів. Зокрема, необхідні працівники у сфері послуг і торгівлі, транспортної галузі, а також переробної промисловості",
+    "9484df515d1c69ca": "На Закарпатті попрощаються з полеглим прикордонником Олегом Федьо. Олега Федьо з Великолучківської громади поховають 28 грудня в Мукачеві. 37-річний прикордонник загинув 19 січня 2025 року в Курській області.",
+    "33d7e80dc4de840f": "У ДТП на Закарпатті постраждали семеро людей, серед них двоє дітей. Семеро людей, серед них двоє дітей, потрапили до лікарні після ДТП у селищі Середнє на Закарпатті. Аварія сталася ввечері 25 грудня. Відкрито кримінальне провадження.",
+    "b47ccfda9998be86": "Медики розповіли, у якому стані госпіталізували постраждалих в аварії між Ужгородом і Мукачевом. Аварія сталась на трасі у районі Середнянської громади.",
+    "37145a63b3cfa73d": "«Закарпаттяобленерго» оголосило тендер на придбання авто вартістю більш як 4 мільйони гривень. Підприємство оголосило тендер на купівлю нової TOYOTA LC300 3.5 Twin Turbo HEV або еквівалента кольору чорний металік."
+  },
+  "budget_characters": 5000,
+  "below_target": false,
+  "characters": 4067,
+  "stories": 10,
+  "retold": 8,
+  "log": {
+    "llm": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 60328,
+      "output_tokens": 5250,
+      "request_id": "req_011CiRivoy8X2q8FuW3CfTrg"
+    },
+    "rejected": [
+      {
+        "story_ids": [
+          "national-c-38c9a479ccbcf8e2"
+        ],
+        "text": "Росіяни застосували 11 балістичних ракет, серед них північнокорейські, і десятки реактивних дронів, заявив президент Володимир Зеленський за підсумками селектора. За його словами, уражено електростанції, систему передачі електроенергії та насосну станцію, що забезпечує Київ водою.",
+        "problems": [
+          "не знайдено в джерелах: name «Київ»"
+        ]
+      },
+      {
+        "story_ids": [
+          "national-c-68a51e51e4f1bc4e"
+        ],
+        "text": "З 1 січня в Євросоюзі набуває чинності заборона на морський імпорт російського скрапленого газу. За даними Bloomberg, російські танкери поспішають дістатися до ЄС до кінця року. Два судна з заводу «Ямал СПГ» можуть стати останніми.",
+        "problems": [
+          "не знайдено в джерелах: name «Євросоюзі»"
+        ]
+      }
+    ],
+    "fallback": [
+      "national-c-38c9a479ccbcf8e2",
+      "national-c-68a51e51e4f1bc4e"
+    ],
+    "left_out": [
+      "national-c-0fa13871c66d6363",
+      "national-c-2e3a24e99dbcdd66",
+      "national-c-0672709255cb7a34",
+      "national-c-026c1fd79feb05d9",
+      "national-c-3cfd257d2921c0a9",
+      "national-c-067a76d2a2b8663a",
+      "national-c-024b14574612f27f",
+      "national-c-1908f7f058871413",
+      "national-c-8b7e865e7eb850d7",
+      "national-c-0764e7946c3516c5",
+      "national-c-3c8b2fc4a726c583",
+      "national-c-552dc98c9cd4dfc4",
+      "national-c-40729ae005ecd35a",
+      "national-c-de3c8ae5879a506b",
+      "national-c-209c54850e7bd099",
+      "national-c-1f279a9334629da5",
+      "national-c-1b7a16d428dd144a",
+      "national-c-dbe0e5d0e786b81f",
+      "regional-c-2211fd96e093927f",
+      "regional-c-078d002988522772",
+      "regional-c-17913fa0bc7d74d7",
+      "regional-c-63cd3ead2c5cf95a",
+      "regional-c-071f55b56d0a180b",
+      "regional-c-12706d5724d9585c",
+      "regional-c-2cf8a77e06c40255",
+      "regional-c-0113cec997303c90",
+      "regional-c-005d5c4ef8dd4440",
+      "regional-c-2f74a00d768130f6",
+      "regional-c-078d002988522772",
+      "regional-c-195124c5402f9189",
+      "regional-c-7adfff959097556c",
+      "regional-c-9a60d5697233a7b3",
+      "regional-c-3f3f1567d0bd4b0e",
+      "regional-c-c944a0718b93f735",
+      "regional-c-702d7e3b5c32de89",
+      "regional-c-1f9820b959da1759"
+    ],
+    "freshened": [],
+    "strikes_digest": {
+      "merged": true,
+      "stories": 3,
+      "killed": 4,
+      "injured": 10,
+      "apart": [
+        "national-c-047a9502185868f0",
+        "national-c-25248d62397d1a50"
+      ]
+    },
+    "glosses": [],
+    "proofread": {
+      "fixed": [],
+      "refused": []
+    },
+    "morning": {
+      "weather": {
+        "temperature_c": -1.3,
+        "weather_code": 3,
+        "hour": "2026-12-27T08:00"
+      },
+      "rates": {
+        "USD": 44.9557,
+        "EUR": 48.0318
+      }
+    },
+    "cut_for_budget": [
+      [
+        "national-c-300ae1dc2596a13c"
+      ]
+    ],
+    "block_characters": {
+      "ukraine": 1631,
+      "world": 1239
+    }
+  },
+  "script_sha256": "2309cf21594a00138175ad850f4bd96d069aa8f3877e944ee79b6f5f526f2a77",
+  "script_text": "Це BRIEF. Головне за добу станом на ранок неділі двадцять сьомого грудня: удар по Києву після різдвяного перемир'я, знеструмлення Дніпра та російський дрон у Польщі.\nНовини України.\nРосія вдарила балістичними ракетами по Києву в ніч на 26 грудня, одразу після завершення різдвяного перемир'я.\nУ Дніпровському районі загинула людина, кількість постраждалих зросла до 14, семеро з них у тяжкому стані.\nНа лівому березі та в частині правого зникло водопостачання.\nЗа даними ДТЕК, енергетики зранку повернули світло в 265 тисяч осель, але частина лівого берега залишалася знеструмленою.\nДніпро, Дніпровський, Самарівський і Кам'янський райони, а також частково Кривий Ріг залишилися без світла через атаку на енергооб'єкт у суботу ввечері, повідомили в ДТЕК.\nЕнергетики насамперед заживлюють критичну інфраструктуру.\nЗа словами голови ОВА Олександра Ганжі, станом на 18:30 в області поранені 6 людей.\nЗа словами Зеленського, очільник Кремля Путін свідомо вчиняє дії, які направлені на дискредитацію дипломатичних зусиль американської сторони та ускладнення життя людей в українських містах навіть у час погодженої тиші.\nКрім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 4 людини, ще щонайменше 10 людей поранено.\nНайбільше постраждалих на Донеччині та Запоріжжі.\nУ Запоріжжі російський удар влучив у 9-поверхівку в Хортицькому районі, загинув чоловік.\nУ Слов'янську внаслідок російських авіаударів 26 грудня загинули 2 людини, є поранені, повідомив начальник МВА Вадим Лях.\nУ Київському районі Харкова російський дрон влучив в автомобіль поблизу АЗС, водій загинув.\nПісля завершення перемир'я росіяни вдарили по трьох підстанціях, мостах та іншій інфраструктурі Укрзалізниці, повідомив голова правління компанії Олександр Перцовський.\nЗалізничники й пасажири не постраждали, поїзди продовжують рух.\nНовини світу.\nПольща привела в готовність сили протиповітряної оборони через російські удари по Україні, повідомило Оперативне командування польської армії.\nУвечері 26 грудня російський реактивний дрон «Шахед» залетів у Польщу з Волинської області.\nУ Люблінському воєводстві оголошували повітряну тривогу.\nФінляндія розслідує ймовірне порушення свого повітряного простору російським літаком Ан-124.\nЗа даними прикордонної служби, воно тривало близько 2 хвилин, у повітря піднімали винищувачі.\nРаніше над Фінляндією збили об'єкт, який був російською крилатою ракетою Х-101.\nПольща і Німеччина висловили солідарність із Фінляндією та закликали посилити східний фланг НАТО.\nРосійські танкери зі скрапленим газом поспішають прибути до ЄС до кінця року.\nЗ 1 січня набуває чинності заборона на морський імпорт російського СПГ.\nБританія планує запустити нову програму відбудови України у 2027 році.\nСторони обговорили відбудову інфраструктури, постачання автобусів, модульні мости й модернізацію морських об'єктів.\nКомандування сил спеціальних операцій НАТО відзначило професіоналізм і стійкість українських Сил спеціальних операцій.\nТам назвали їх прикладом для спецпідрозділів усього Альянсу.\nУ Генштабі ЗСУ заявили, що це результат багаторічної співпраці України з НАТО.\nО восьмій ранку в Києві — мінус 1 градус, хмарно.\nОфіційний курс Нацбанку: долар — 44 гривні 96 копійок, євро — 48 гривень 3 копійки.\nЦе був BRIEF станом на ранок неділі двадцять сьомого грудня. Посилання на першоджерела — на сайті BRIEF."
+}
