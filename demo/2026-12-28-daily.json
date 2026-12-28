@@ -1,0 +1,929 @@
+{
+  "date": "2026-12-28",
+  "variant": "daily",
+  "audio": "demo/2026-12-28-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 204.49,
+  "asr_mean_cer": 0.02,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 7. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "8ef3d3b97815bf9318727fb242d53fb3eb1e4f3941c15b940416dff2fee37cfb",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-28-daily/intro.mp3",
+      "duration_sec": 14.45,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок понеділка двадцять восьмого грудня: наслідки російських ударів по енергетиці, перший удар української балістики по Росії та заморожені російські активи для України."
+      ],
+      "sources": []
+    },
+    {
+      "id": "section-ukraine",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-28-daily/section-ukraine.mp3",
+      "duration_sec": 1.98,
+      "text": [
+        "Новини України."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "У Кривому Розі блекаут, на Прикарпатті загинув чоловік, на Буковині дрон влучив у паркінг: наслідки атаки рф",
+      "audio": "demo/2026-12-28-daily/story-1.mp3",
+      "duration_sec": 22.02,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "chernivtsi",
+        "donetsk",
+        "ivano-frankivsk",
+        "lviv",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "У ніч і вранці 27 грудня російські війська атакували Дніпропетровську, Івано-Франківську та Чернівецьку області.",
+        "У Кривому Розі значна частина міста залишилася без електроенергії через удар по енергетичному об'єкту.",
+        "На Івано-Франківщині внаслідок атаки загинув чоловік, а на Буковині російський безпілотник пошкодив автомобілі на стоянці."
+      ],
+      "sources": [
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-26-na-27-grudnya-2026-roku-vsi-podrobici-onlayn-50671124.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258325.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/27/u-kryvomu-rozi-blekaut-na-prykarpatti-zagynuv-cholovik-na-bukovyni-dron-vluchyv-u-parking-naslidky-ataky-rf"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1470458-cerez-ataku-rf-znestrumleno-castinu-krivogo-rogu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1470521-nozovi-poranenna-dvom-perehozim-u-krivomu-rozi-zatrimali-pidozruvanogo-u-zavdanni-tazkih-tilesnih-uskodzen"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-kryvomu-rozi-nichnoyu-atakoyu-znyshheno-ta-poshkodzheno-majzhe-30-avtobusiv-ponivecheno-zhytlo-i577001"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/u-kryvomu-rozi-planuyut-vytratyty-1-6-mln-grn-na-elektronnyj-oblik-vidviduvannya-ta-harchuvannya-shkolyariv"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Атака на Київ",
+      "audio": "demo/2026-12-28-daily/story-2.mp3",
+      "duration_sec": 12.82,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [
+        "kyiv",
+        "dnipropetrovsk",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "У Києві внаслідок російської атаки 27 грудня загинула одна людина.",
+        "Кількість постраждалих зросла до 8, повідомила Київська міська військова адміністрація."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791312_rosiyski_ataki_sprichinili.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4199362-najskladnisa-situacia-z-vidnovlennam-pisla-udariv-rf-u-kievi-zaporizzi-j-na-dnipropetrovsini-zelenskij.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1470524-zelenskij-pisla-balisticnih-atak-rf-najskladnisa-situacia-zafiksovana-v-kievi-zaporizzi-ta-na-dnipropetrovsini"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126417-zelenskii-zaiaviv-pro-problemi-z-transportom-u-kijevi-ta-skladnu-situaciiu-z-elektrikoiu-vodoiu-i-teplom"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313983-zelenskij-nazvav-regioni-z-najskladnishoyu-situacieyu-v-energetici"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/zelenskij-obhovoriv-vidnovlennja-pislja-rosijskikh-obstriliv-najskladnisha-situatsija-v-kijevi-na-dniprovshchini-ta-v-zaporizhzhi.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/27/u-zaporizhzhi-vnaslidok-rosijskyh-obstriliv-poshkodzheni-50-bagatokvartyrnyh-budynkiv-i-blyzko-30-pryvatnyh-osel"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhia-ataka-zahybli/33929022.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/28/791434_zaporizhzhi_unaslidok_obstriliv.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199427-u-kievi-kilkist-postrazdalih-cerez-ataku-droniv-zrosla-do-vosmi-odna-ludina-zaginula.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258393.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258391.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/pislia-udariv-rf-bez-svitla-zalyshylysia-spozhyvachi-u-kyievi-ta-shesty-oblastiakh"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/27/ataky-rf-na-ukrainski-ob-iekty-enerhetychnoi-infrastruktury-ie-znestrumlennia-v-kyievi-ta-6-oblastiakh"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/27/novyna/suspilstvo/rosiya-znovu-atakuvala-enerhetyku-ye-znestrumlennya-kyyevi-ta-shesty-oblastyax"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-28-daily/story-3.mp3",
+      "duration_sec": 31.07,
+      "topics": [
+        "Війна та безпека",
+        "Політика",
+        "Суспільство",
+        "Міжнародне",
+        "Економіка"
+      ],
+      "regions": [
+        "cherkasy",
+        "khmelnytskyi",
+        "mykolaiv",
+        "odesa",
+        "rivne",
+        "vinnytsia",
+        "volyn",
+        "zaporizhzhia",
+        "poltava",
+        "kharkiv",
+        "kyiv",
+        "ivano-frankivsk"
+      ],
+      "text": [
+        "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 8 людей, ще щонайменше 32 людини поранено.",
+        "Найбільше постраждалих на Полтавщині та Запоріжжі.",
+        "Українські військові 27 грудня вперше вразили ціль у Росії лише власними балістичними засобами, повідомив Зеленський.",
+        "У Кременчуці вранці 27 грудня російський дрон влучив у п'ятиповерхівку.",
+        "Кількість загиблих унаслідок атаки РФ на Миколаїв зросла до двох, четверо людей постраждали – ОВА."
+      ],
+      "sources": [
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126388-rosiia-za-tizden-zapustila-po-ukrayini-ponad-1750-udarnix-droniv-i-87-raket"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791328_zelenskiy_rosiya_tizhden.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258335.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/27/novyna/bezpeka/zelenskyj-rozpoviv-skilky-raket-droniv-ta-aviabomb-rf-vypustyla-po-ukrayini-tyzhden"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/27/po-ukrayini-ponad-1750-bpla"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126392-sili-oboroni-za-tizden-zneskodili-6495-rosiiskix-udarnix-droniv"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791342_sili_oboroni_tizhden_zneshkodili.html"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-popri-peremirya-rf-za-tizhden-vipustila-1750-droniv-ta-87-raket-po-ukraini-zelenskiy"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/majzhe-1000-kabiv-i-87-raket-zelenskij-rozpoviv-pro-masshtabi-atak-rf-za-tizhden.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/rosiya-za-tyzhden-vypustyla-po-ukrayini-ponad-1750-udarnyh-droniv-i-87-raket-majzhe-polovyna-z-nyh-i576967"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414330-rf-za-tyzhden-zapustyla-ponad-1750-droniv-majzhe-1000-kabiv-i-87-raket-zelenskyj"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/za-tizhden-rosiya-vipustila-ponad-1750-droniv-dlya-udariv-po-ukrayini"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/27/zelenskyy-rozpoviv-skilky-droniv-ta-raket-zastosuvala-rf-proty-ukrainy-za-tyzhden-3"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328538-rosiia-tyzhden-vypustyla-ukraini-ponad-1750-droniv-87-raket-zelenskyi"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/27/ponad-1750-droniv-tysyacha-aviabomb-ta-87-raket-zelenskyj-rozpoviv-pro-rosijski-ataky-za-tyzhden"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/27/ukrayina-vpershe-vrazyla-tsil-u-rosiyi-vlasnoyu-balistykoyu-zelenskyj"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414357-zelenskyj-pidtverdyv-urazhennya-zavodu-u-bryanskij-oblasti-ukrayinskoyu-balistykoyu"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelensky-ataky-rf-za-tyzhden/33928621.html"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/u-kremenchutsi-rosijskyj-bezpilotnyk-vluchyv-u-p-iatypoverkhivku"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/poltava/1470442-rosijskij-bpla-vluciv-u-patipoverhivku-v-kremencuci-so-vidomo"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258332.html"
+        },
+        {
+          "name": "Полтавська хвиля",
+          "url": "https://poltavawave.com.ua/u-kriemienchutsi-rosiiskii-dron-vluchiv-u-piatipovierkhivku-ie-travmovanii"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/27/ataka-na-kremenchuk-vluchannia-u-budynok"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kremenchuk-udar-rf-poraneni/33928611.html"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/27/kremenchuk-vluchannia-bpla-u-pryvatnyi-budynok"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258339.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/u-kremenchutsi-rosijski-drony-vluchyly-u-p-iatypoverkhivku-ta-pryvatnyj-budynok-ie-poraneni"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/na-poltavshchyni-vnaslidok-rosijskoho-udaru-zahynula-liudyna"
+        },
+        {
+          "name": "У Полтаві",
+          "url": "https://upoltavi.com.ua/2026/12/27/ataka-na-kremenchuk-zahyblyi-ta-poraneni"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126389-u-kremencuci-rosiiskii-dron-vluciv-u-piatipoverxivku-troje-liudei-gospitalizuvali"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199300-rosiani-znovu-atakuvali-kremencuk-e-poraneni.html"
+        },
+        {
+          "name": "Полтавська думка",
+          "url": "https://dumka.poltava.ua/kilkist-poranenykh-unaslidok-ataky-na-kremenchuk-zrosla-do-11"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/27/u-kremenchutsi-rosijski-drony-vluchyly-v-zhytlovi-budynky-ie-zahyblyj-ta-poraneni"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258348.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258354.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/27/rosiiski-drony-vluchyly-u-zhytlovi-budynky-v-kremenchutsi-zahynula"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-kremenchutsi-vid-rankovyh-udariv-voroga-odyn-zagyblyj-ta-26-postrazhdalyh-i576985"
+        },
+        {
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/kremenchug/shistoh-lyudej-vryatuvaly-pislya-rosijskoyi-ataky-na-kremenchuk-dyakivnych.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/u-kremenchuci-rosiya-vdarila-po-p-yatipoverhovomu-zhitlovomu-budinku-zruynovano-dva-poverhi-shcho-vidomo-50671183.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791322_kremenchutsi_rosiyskiy_dron.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791400_unaslidok_rosiyskoyi_ataki.html"
+        },
+        {
+          "name": "Кременчуцький Телеграф",
+          "url": "https://telegraf.in.ua/topnews/u-likarni-pomerla-shhe-odna-lyudyna-yaka-postrazhdala-vnaslidok-rosijskoyi-ataky-na-kremenchuk.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069596"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/incidents/328554-rosiiany-atakuvaly-dva-raiony-mykolaieva-zahynula-vahitna-zhinka"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/mykolaiv/1470546-zaginula-vagitna-zinka-e-poraneni-armia-rf-atakuvala-mikolaiv"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069616"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132811-rosiyani-vdarili-po-bagatopoverhivkah-u-kiyevi-ta-kremenchuci-a-v-mikolayevi-po-tramvayu-z-lyudmi-sered-zagiblih-vagitna-zhinka"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/dva-rajony-mykolayeva-opynylys-pid-vorozhoyu-atakoyu-zagynula-vagitna-zhinka-i576994"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/27/u-mykolaievi-rosiiski-drony-atakuvaly-tramvai-ta-zhytlovi-budynky"
+        },
+        {
+          "name": "Гривна",
+          "url": "https://grivna.ua/news/ataka-rosijskyh-droniv-na-mykolayiv-zagynula-vagitna-zhinka-ye-postrazhdali"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/27/u-mykolaievi-vnaslidok-rosijskoi-ataky-zahynula-vahitna-zhinka"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/27/rosiya-atakuvala-mykolayiv-dronamy-zagynula-vagitna-zhinka-ye-postrazhdali-poshkodzheni-bagatopoverhivka-i-tramvaj"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276629-rosiyskyy-obstril-vbyv-vahitnu-zinku-u-mykolayevi-a-na-kharkivshchyni-cherez-udar-zahynulo-podruzzia-zaliznychnykiv-iaki-naslidky-atak"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-mykolayiv-ataka-rosiya/33928713.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/mikolajiv-atakuvali-shahedi-zaginula-vagitna-zhinka-poshkodzheno-tramvay-i-budinki-foto-50671229.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199372-rosijski-vijska-atakuvali-u-mikolaevi-zitlovij-budinok-i-tramvaj-zaginula-zinka-e-postrazdali.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/27/rosiiany-atakuvaly-krytychnu-ta-tsyvilnu-infrastrukturu-mykolaieva-zahynula-vahitna-zhinka-ie-postrazhdali"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/27/rosiiany-vbyly-v-mykolaievi-vahitnu-divchynu"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/u-mikolajevi-rosijani-vdarili-po-bahatopoverkhivtsi-ta-tramvaju-z-pasazhirami-zahinula-vahitna-zhinka.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/mykolaiv/1470570-ulamki-buli-po-vsij-kvartiri-so-kazut-ocevidci-pro-rosijsku-ataku-na-mikolaiv"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/incidents/328560-kilkist-postrazhdalykh-vnaslidok-rosiiskoi-ataky-mykolaiv-zrosla"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258400.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791400_unaslidok_rosiyskoyi_ataki.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258397.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/incidents/328546-rosiiany-atakuvaly-mykolaiv-bezpilotnykamy-horyt-bahatopoverkhivka"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791310_chetvero_lyudey_zaznali_poranen.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126382-u-zaporizzi-vnaslidok-nicnoyi-ataki-rosiiskix-droniv-travmuvalisia-cetvero-liudei"
+        },
+        {
+          "name": "Inform.zp",
+          "url": "https://inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199354-u-zaporizzi-vnaslidok-vorozih-atak-poskodzeni-50-bagatokvartirnih-budinkiv-sekretar-miskradi.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791398_zaporizhzhi_cherez_rosiyski.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/27/u-zaporizhzhi-vnaslidok-rosijskyh-obstriliv-poshkodzheni-50-bagatokvartyrnyh-budynkiv-i-blyzko-30-pryvatnyh-osel"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/zelenskij-obhovoriv-vidnovlennja-pislja-rosijskikh-obstriliv-najskladnisha-situatsija-v-kijevi-na-dniprovshchini-ta-v-zaporizhzhi.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zaporizhzhia-ataka-zahybli/33929022.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/28/791434_zaporizhzhi_unaslidok_obstriliv.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069650"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina"
+        },
+        {
+          "name": "Сила правди",
+          "url": "https://sylapravdy.com/cherez-padinnya-rosijskogo-bezpilotnyka-na-kovelshhyni-zagynula-lyudyna"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199431-rosiani-dronami-atakuvali-vantazivki-u-koveli-e-zagiblij-i-poranenij.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791424_rosiyani_dronami_atakuvali.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kovel-ataka-rosiya-viyna-dsns/33928768.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/vnaslidok-rosijskoyi-ataky-u-koveli-zagynula-lyudyna"
+        },
+        {
+          "name": "Волинь Оnline",
+          "url": "https://volynonline.com/vorog-znovu-atakuvav-kovel-ye-zagyblyj"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/28/u-koveli-vnaslidok-rosijskoyi-ataky-zagynula-lyudyna-shhe-odna-postrazhdala"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-luck-poshkodzheno-pidpriyemstvo-2-poranenih-novini-volini-27-grudnya-50671200.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/lutsk/1470508-nasa-borotba-trivae-ponad-100-volinan-vijsli-na-akciu-ne-movci-polon-vbivae-u-koveli-na-volini"
+        },
+        {
+          "name": "Галка",
+          "url": "https://galka.if.ua/vnaslidok-vorozhoho-udaru-po-ivano-frankivshchyni-zahynuv-cholovik"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/na-prykarpatti-vnaslidok-rosijskoyi-ataky-zagynuv-cholovik"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/vnaslidok-vorozhoyi-ataky-na-prykarpatti-zagynuv-cholovik"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/ivano-frankivsk/1470424-pid-cas-rankovoi-ataki-rf-na-ivano-frankivsini-zaginuv-colovik"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258320.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126380-na-ivano-frankivshhini-vnaslidok-rosiiskoyi-ataki-zaginuv-colovik"
+        },
+        {
+          "name": "Інформатор Коломия",
+          "url": "https://kl.informator.ua/uk/vnaslidok-vorozhoji-ataki-na-prikarpatti-zaginula-lyudina"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069585"
+        },
+        {
+          "name": "А.С.С.",
+          "url": "https://acc.cv.ua/news/ukraine/rosiyani-vranci-atakuvali-prikarpattya-zaginuv-cholovik-123905"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/27/vnaslidok-rankovoi-ataky-rosiian-na-prykarpatti-zahynuv-cholovik"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/27/na-ivano-frankivshchyni-vnaslidok-rankovoi-ataky-rf-zahynuv-cholovik"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1470458-cerez-ataku-rf-znestrumleno-castinu-krivogo-rogu"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/zagyblyj-vnaslidok-rosijskoyi-ataky-na-prykarpattya-buv-ohoronczem-pidpryyemstva-u-nadvirnij"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelensky-ataky-rf-za-tyzhden/33928621.html"
+        }
+      ],
+      "digest": {
+        "killed": 8,
+        "injured": 32,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Полтавщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Полтавська думка",
+            "url": "https://dumka.poltava.ua/na-poltavshchyni-vnaslidok-rosijskoho-udaru-zahynula-liudyna"
+          },
+          {
+            "place": "на Полтавщині",
+            "kind": "поранені",
+            "n": 26,
+            "source": "Львівський портал",
+            "url": "https://portal.lviv.ua/news/2026/12/27/u-kremenchutsi-rosijski-drony-vluchyly-v-zhytlovi-budynky-ie-zahyblyj-ta-poraneni"
+          },
+          {
+            "place": "на Миколаївщині",
+            "kind": "загиблі",
+            "n": 2,
+            "source": "LB.ua",
+            "url": "https://lb.ua/society/2026/12/27/791400_unaslidok_rosiyskoyi_ataki.html"
+          },
+          {
+            "place": "на Миколаївщині",
+            "kind": "поранені",
+            "n": 4,
+            "source": "LB.ua",
+            "url": "https://lb.ua/society/2026/12/27/791400_unaslidok_rosiyskoyi_ataki.html"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 3,
+            "source": "Радіо Свобода",
+            "url": "https://radiosvoboda.org/a/news-zaporizhzhia-ataka-zahybli/33929022.html"
+          },
+          {
+            "place": "на Волині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Українська правда",
+            "url": "https://pravda.com.ua/news/2026/12/27/8069650"
+          },
+          {
+            "place": "на Волині",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Українська правда",
+            "url": "https://pravda.com.ua/news/2026/12/27/8069650"
+          },
+          {
+            "place": "на Прикарпатті",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Галка",
+            "url": "https://galka.if.ua/vnaslidok-vorozhoho-udaru-po-ivano-frankivshchyni-zahynuv-cholovik"
+          },
+          {
+            "place": "на Прикарпатті",
+            "kind": "поранені",
+            "n": 1,
+            "source": "Курс",
+            "url": "https://kurs.if.ua/na-prykarpatti-vnaslidok-rosijskoyi-ataky-zagynuv-cholovik"
+          }
+        ]
+      }
+    },
+    {
+      "id": "section-world",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-28-daily/section-world.mp3",
+      "duration_sec": 2.63,
+      "text": [
+        "Новини світу."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Активи для України",
+      "audio": "demo/2026-12-28-daily/story-4.mp3",
+      "duration_sec": 22.22,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Прем'єр-міністр Великої Британії Енді Бернем пообіцяв активізувати переговори з європейськими лідерами, щоб надати Україні доступ до заморожених російських активів.",
+        "Ідеться про 223 млрд фунтів стерлінгів.",
+        "На думку Бернема, ці кошти можуть допомогти завершити війну до наступного Різдва."
+      ],
+      "sources": [
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/27/prem-ier-brytanii-zaklykaie-vykorystaty-zamorozheni-aktyvy-rf-na-finansuvannia-ukrainy"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4199398-premer-britanii-hoce-priskoriti-peredacu-ukraini-zamorozenih-aktiviv-rf.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/27/791412_guardian_premier_britaniyi.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20313985-prem-er-velikoyi-britaniyi-poobicyav-prishvidshiti-peredachu-zamorozhenih-rosijskih-aktiviv-ukrayini-the"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/prem-yer-brytaniyi-pragne-pryshvydshyty-peredachu-ukrayini-zamorozhenyh-aktyviv-rf"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/rosiya-vtrutilasya-v-robotu-gps-na-dvoh-tisyachah-britanskih-reysiv-shcho-vidomo-pro-incidenti-50671222.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/last-christmas-vtretye-ocholyla-rizdvyanyj-chart-velykoyi-brytaniyi-ta-vstanovyla-rekord"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4199252-hakeri-z-rosii-za-rikpidminili-gpsdani-bils-ak-na-23-tisaci-britanskih-aviarejsah-the-telegraph.html"
+        }
+      ]
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Ремонт F-16",
+      "audio": "demo/2026-12-28-daily/story-5.mp3",
+      "duration_sec": 22.9,
+      "topics": [
+        "Міжнародне",
+        "Політика"
+      ],
+      "regions": [],
+      "text": [
+        "Понад 20 українських винищувачів F-16 чекають на ремонт у бельгійській компанії Sabena Engineering.",
+        "Близько половини з них майже готові до польотів, але бракує двигунів.",
+        "Міністр оборони Бельгії Тео Франкен запропонував союзникам по НАТО спільно купити двигуни зі списаних американських літаків в Аризоні.",
+        "Для цього потрібне схвалення уряду США та Конгресу."
+      ],
+      "sources": [
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/27/ponad-20-ukrainskykh-f-16-ochikuiut-remontu-v-belhii-cherez-defitsyt"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/europa/276622-dvyhuny-iakykh-brakuye-dlia-remontu-ukrayinskykh-f-16-mozna-vziaty-zi-zvalyshcha-litakiv-u-pusteli-aryzony-ministr-oborony-belhiyi"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4199322-minoboroni-belgii-prisvidsiti-remont-ukrainskih-f16-mogli-b-zapcastini-z-cvintara-litakiv-v-arizoni.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/27/791390_belgiya_proponuie_priskoriti.html"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132812-belgiya-proponuye-kupiti-dviguni-z-kladovishcha-litakiv-u-ssha-shchob-priskoriti-remont-ukrajinskih-f-16"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/ministr-oboroni-belhiji-proponuje-brati-detali-dlja-ukrajinskikh-f-16-iz-kladovishcha-litakiv-v-arizoni.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-f-16-remont/33928730.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258410.html"
+        }
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Фіцо в Москві",
+      "audio": "demo/2026-12-28-daily/story-6.mp3",
+      "duration_sec": 19.69,
+      "topics": [
+        "Політика",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Урядовий літак Словаччини приземлився в московському аеропорту Внуково.",
+        "За даними ЗМІ, прем'єр Роберт Фіцо готується до заходів у Росії, запланованих на понеділок, 28 грудня, і може зустрітися з Путіним.",
+        "Офіційно не відомо, чи був прем'єр на борту."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/27/8069640"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/27/prem-ier-slovachchyny-fitso-hotuie-cherhovu-poizdku-do-moskvy-zmi"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/polityka/276635-u-slovachchyni-kazut-shcho-fitso-znovu-letyt-do-moskvy-tsiluvaty-persten-putina-yoho-litak-obmynuv-krayiny-iaki-ranishe-ne-propuskaly-yoho"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/27/novyna/svit/premyer-ministr-slovachchyny-ficzo-pryletiv-vizytom-rosiyi"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/robert-fico-znovu-poletiv-do-rosiji-pidgotovka-do-zustrichi-z-putinim-50671248.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4199414-fico-planue-zustritisa-z-putinim-u-moskvi-v-ponedilok-zmi.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/POLITICS/chi-zustrinetsja-fitso-z-putinim-shcho-vidomo-pro-polit-do-moskvi.html"
+        }
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Українці в Сирії",
+      "audio": "demo/2026-12-28-daily/story-7.mp3",
+      "duration_sec": 20.65,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Два українські військові підрозділи брали участь у поваленні режиму Башара Асада в Сирії у грудні 2024 року, пише The New York Times.",
+        "Вони діяли разом із сирійськими повстанцями, брали участь у захопленні Алеппо та атаках на російські військові бази.",
+        "Видання називає це сприянням витісненню Росії із Сирії."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276633-ukrayinski-viyskovi-dopomohly-povalyty-rezym-asada-u-syriyi-vony-braly-uchast-u-zakhoplenni-aleppo-nyt"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132815-nyt-ukrajinski-viyskovi-dopomogli-povaliti-rezhim-asada-u-siriji-brali-uchast-u-zahoplenni-aleppo-y-atakuvali-bazi-rf"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/ukrainski-vijskovi-dopomohly-skynuty-rezhym-asada-doluchylys-do-zakhoplennia-aleppo-ta-atak-na-rosijski-bazy-nyt"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/countries/operaciya-u-siriji-ukrajinski-viyskovi-dopomogli-povaliti-rezhim-bashara-asada-ta-zahopiti-aleppo-50671252.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1258408.html"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-28-daily/morning.mp3",
+      "duration_sec": 10.99,
+      "text": [
+        "О восьмій ранку в Києві — 0 градусів, туман.",
+        "Офіційний курс Нацбанку: долар — 44 гривні 82 копійки, євро — 47 гривень 94 копійки."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-28-daily/outro.mp3",
+      "duration_sec": 7.49,
+      "text": [
+        "Це був BRIEF станом на ранок понеділка двадцять восьмого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
