@@ -1,0 +1,867 @@
+{
+  "date": "2026-12-30",
+  "variant": "daily",
+  "audio": "demo/2026-12-30-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 290.88,
+  "asr_mean_cer": 0.024,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 12. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "6aa22c0cc9c81855ec4d7e1907fd4179330614f597e3f63a03694c55fb2429c1",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-30-daily/intro.mp3",
+      "duration_sec": 13.27,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок середи тридцятого грудня: масована російська атака й блекаут у Харкові, шахтарі під землею в Кривому Розі та додаткові ракети для Patriot."
+      ],
+      "sources": []
+    },
+    {
+      "id": "section-ukraine",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-30-daily/section-ukraine.mp3",
+      "duration_sec": 2.09,
+      "text": [
+        "Новини України."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Масована атака",
+      "audio": "demo/2026-12-30-daily/story-1.mp3",
+      "duration_sec": 23.87,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "kharkiv",
+        "odesa",
+        "kyiv"
+      ],
+      "text": [
+        "Російські війська в ніч проти 30 грудня атакували Україну дронами та балістичними ракетами, у Борисполі загинула людина.",
+        "Через удари по критичній інфраструктурі в суміжних регіонах повністю знеструмлені Харків і Харківська область.",
+        "У Харкові зупинився електротранспорт, запрацювали 109 пунктів незламності.",
+        "Блекаути також сталися в Кривому Розі, Кропивницькому та частині Одеси."
+      ],
+      "sources": [
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/harkiv-povnistyu-znestrumlenij-misto-ta-oblast-zalishilisya-bez-elektriki"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/30/harkivshhyna-ta-harkiv-zalyshylysya-bez-elektropostachannya-cherez-obstrily-krytychnoyi-infrastruktury"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200160-harkiv-povnistu-znestrumleno-elektrotransport-ne-kursue.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070011"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/30/harkiv-ta-oblast-povnistyu-znestrumleni-shho-vidbuvayetsya-pislya-udariv-rf"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/harkiv-cherez-rosijski-udary-zalyshyvsya-bez-svitla-elektrotransport-v-misti-ne-yizdyt-i577214"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/xarkiv-ta-oblast-povnistyu-znestrumleni-cherez-ataky-rf-misti-zupynyvsya-elektrotransport"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1471504-u-harkovi-ta-oblasti-povnij-blkaut-cerez-vidklucenna-svitla-ak-pracue-transport"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/30/u-harkovi-cherez-vidsutnist-elektryky-ne-kursuye-elektrotransport-zapustyly-tymchasovi-avtobusy-perelik"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/u-harkovi-cherez-znestrumlennya-ne-pracyuye-elektrotransport-zapustili-timchasovi-avtobusi"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/odesa/1471246-castina-odesi-ta-odeskogo-rajonu-zalisilasa-bez-svitla"
+        },
+        {
+          "name": "Odesa.Online",
+          "url": "https://odessa.online/v-odesi-ta-chastini-odeskogo-rajonu-fiksuyut-vidklyuchennya-svitla"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126931-naslidki-vorozix-atak-avariini-vidkliucennia-svitla-u-kijevi-na-odeshhini-ta-shhe-tryox-oblastiax"
+        },
+        {
+          "name": "Odesa.Online",
+          "url": "https://odessa.online/v-odesi-29-ta-30-grudnya-vidklyuchatimut-svitlo-v-chastini-troh-rajoniv"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/vidklyuchennya-elektroenergiji-v-odesi-ta-oblasti-masovi-zboji-pid-chas-trivogi-50671862.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259554.html"
+        },
+        {
+          "name": "Odesa.Online",
+          "url": "https://odessa.online/v-odesi-ta-oblasti-pid-chas-povitryanoyi-trivogi-stalisya-masovi-vidklyuchennya-svitla"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200117-pid-cas-povitranoi-trivogi-v-odesi-ta-v-oblasti-stalisa-masovi-vidklucenna-svitla.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/odesa/1471480-v-odesi-ta-oblasti-stalisa-masovi-vidklucenna-elektroenergii-so-vidomo"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-odeshchyna-svitlo-vidklyuchennya/33930260.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/29/8069991"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/29/novyna/suspilstvo/odesi-ta-oblasti-povitryanoyi-tryvohy-stalysya-masovi-znestrumlennya"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/791928_odesi_oblasti_stalis_masovi.html"
+        },
+        {
+          "name": "Informer.od.ua",
+          "url": "https://informer.od.ua/news/masovi-vidklyuchennya-svitla-v-odeskij-oblasti"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259586.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/nichna-ataka-rf-u-nizci-oblastey-ogolosili-povitryanu-trivogu-cherez-zagrozu-bpla-ta-balistiki-50671868.html"
+        },
+        {
+          "name": "Odesa.Online",
+          "url": "https://odessa.online/meshkantsyam-nizki-budinkiv-v-odesi-29-grudnya-vidklyuchili-vodu-perelik-adres"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/na-odeshchyni-rosiiany-vdaryly-po-enerhoob-iektu-ta-skladakh-bez-svitla-ponad-15-tysiach-rodyn"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199853-na-odesini-cerez-ataku-rf-poskodzeni-skladi-ta-energoobekt.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328645-unaslidok-ataky-rf-odeshchyni-poshkodzhena-enerhetychna-infrastruktura"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/odesa/1471072-udar-rf-po-energoobektu-na-odesini-bez-svitla-zalisautsa-11-naselenih-punktiv"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Шахтарі під землею",
+      "audio": "demo/2026-12-30-daily/story-2.mp3",
+      "duration_sec": 18.89,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [
+        "dnipropetrovsk"
+      ],
+      "text": [
+        "У Кривому Розі через знеструмлення шахт під землею опинилися заблокованими 223 гірники.",
+        "Про це повідомив Олександр Вілкул.",
+        "Гірничорятувальники розпочали операцію з підйому шахтарів на поверхню.",
+        "Електропостачання міста почали поетапно відновлювати."
+      ],
+      "sources": [
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/energetics/masshtabna-avarija-v-enerhosistemi-ukrajini-pislja-udariv-rosiji-pid-zemleju-zastrjahli-223-shakhtari.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/30/vnaslidok-ataky-znestrumlene-misto-kryvyj-rig-pid-zemleyu-u-shahtah-zalyshylysya-223-girnyky"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/kryvyj-rig-perezhyv-povnyj-blekaut-pid-zemleyu-opynylysya-223-shahtari"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259599.html"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-30-daily/story-3.mp3",
+      "duration_sec": 33.97,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне",
+        "Економіка",
+        "Політика"
+      ],
+      "regions": [
+        "kyiv",
+        "zaporizhzhia",
+        "dnipropetrovsk",
+        "crimea"
+      ],
+      "text": [
+        "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 3 людини, ще щонайменше 12 людей поранено.",
+        "Найбільше постраждалих на Запоріжжі та Дніпропетровщині.",
+        "Росія вдарила балістичними ракетами по Києву, влучання зафіксовані в Дніпровському та Дарницькому районах.",
+        "Унаслідок російських ударів по Шевченківському та Дніпровському районах Запоріжжя 29 грудня загинули троє людей, є поранені.",
+        "У селищі Шахтарське на Дніпропетровщині внаслідок російського удару по багатоповерхівці загинула 72-річна жінка, повідомив Олександр Ганжа."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8069999"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1471491-rosia-vdarila-balisticnimi-raketami-po-kievu-e-vlucanna"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/vibukhi-v-kijevi-rosija-atakuje-stolitsju-balistikoju.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-rf-vdarila-po-mistu-balistikoyu-vluchannya-zafiksovani-u-dvoh-rayonah-50671874.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyiv-ataka/33930506.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ukrajinski-balistichni-raketi-sergiy-grabskiy-poyasniv-vpliv-na-viynu-50671771.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4199837-u-zaporizzi-rosiani-atakuvali-pidpriemstvo-e-poraneni.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/29/rosiiany-vdaryly-po-dvokh-raionakh-zaporizhzhia-ie-zahybla-ta-poraneni"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/svitlo-u-zaporizhzhi-yak-diyut-grafiky-vidklyuchen-u-vivtorok-29-grudnya"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-atakuvala-dva-rajony-zaporizhzhya-ye-zagybla-ta-poraneni"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/29/novyna/bezpeka/armiya-rf-vdaryla-po-zaporizhzhyu-ye-zahybla-ta-poraneni"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/29/okupanty-vdaryly-po-zaporizhzhyu-2"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/29/791730_rosiya_vdarila_dvoh_rayonah.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/rosiyskiy-obstril-zaporizhzhya-zaginuli-zhinka-i-dvoye-cholovikiv-kilka-poranenih-50671648.html"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414762-rosiya-atakuye-zaporizhzhya-ye-zagybli-goryat-budivli"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/29/791730_rosiya_vid_ranku_atakuie.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/29/rosiyany-zrujnuvaly-gurtozhytok-u-zaporizhzhi-ye-zagybla-ta-poraneni"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vorog-28-grudnya-obstrilyav-50-naselenyh-punktiv-oblasti-u-zaporizhzhi-poranena-zhinka-foto"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/29/791780_rosiyani_atakuvali.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-rosiiska-armiia-obiekt-infrastruktury-dnipropetrovshchyna/33929963.html"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/29/u-dniprovskomu-rajoni-vnaslidok-rosijskoi-ataky-poraneno-trokh-cholovikiv"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1471210-bpla-j-aviabomba-cerez-ataki-rf-po-gromadah-dnipropetrovsini-poraneni-11-ludej"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-udar-rf-zahybli-dnipropetrovshchyna/33930246.html"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/vorog-28-grudnya-obstrilyav-50-naselenyh-punktiv-oblasti-u-zaporizhzhi-poranena-zhinka-foto"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/29/okupanty-protiahom-dnia-atakuvaly-3-rayony-dnipropetrovshchyny-11-liudey-distaly-poranennia"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/29/791894_ievrokomisiya_prigrozila_rosiyi.html"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/414897-nastupni-nich-i-den-mozhut-buty-duzhe-neprostymy-rosiya-gotuye-novyj-udar-po-ukrayini-zelenskyj"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15844-nastupni-nich-i-den-mozhut-buty-neprostymy-zelenskyy-zayavyv-pro-pidhotovku-rosiyi-do-ataky"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/ataka-hurtozhytok-zaporizhzhi-poshukovi-roboty-zaversheno-kilkist-zhertv-zrosla"
+        }
+      ],
+      "digest": {
+        "killed": 3,
+        "injured": 12,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Запоріжжі",
+            "kind": "загиблі",
+            "n": 2,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/ataka-hurtozhytok-zaporizhzhi-poshukovi-roboty-zaversheno-kilkist-zhertv-zrosla"
+          },
+          {
+            "place": "на Запоріжжі",
+            "kind": "поранені",
+            "n": 9,
+            "source": "Слово і Діло",
+            "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/ataka-hurtozhytok-zaporizhzhi-poshukovi-roboty-zaversheno-kilkist-zhertv-zrosla"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "Суспільне Новини",
+            "url": "https://suspilne.media/dnipro/1471210-bpla-j-aviabomba-cerez-ataki-rf-po-gromadah-dnipropetrovsini-poraneni-11-ludej"
+          },
+          {
+            "place": "на Дніпропетровщині",
+            "kind": "поранені",
+            "n": 3,
+            "source": "Радіо Свобода",
+            "url": "https://radiosvoboda.org/a/news-rosiiska-armiia-obiekt-infrastruktury-dnipropetrovshchyna/33929963.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Справа Жеваго",
+      "audio": "demo/2026-12-30-daily/story-4.mp3",
+      "duration_sec": 28.77,
+      "topics": [
+        "Політика",
+        "Бізнес"
+      ],
+      "regions": [],
+      "text": [
+        "Прокурори Офісу Генпрокурора скерували до суду справу колишнього нардепа, бенефіціара банку «Фінанси та Кредит».",
+        "Його обвинувачують в організації розтрати 113 млн доларів коштів банку та легалізації доходів.",
+        "Імені правоохоронці не називають, але за обставинами йдеться про Костянтина Жеваго.",
+        "Бізнесмен перебуває за кордоном, тому розслідування проводили за спеціальною процедурою."
+      ],
+      "sources": [
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/spravu-kolyshnogo-nardepa-zhevago-peredaly-do-sudu-jdetsya-pro-vyvedennya-113-mln-dolariv-z-banku-i577175"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/29/791814_spravu_eksnardepa_zhevago_pro.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/poltava/1471281-spravu-kostantina-zevago-pro-vivedenna-113-miljoniv-dolariv-iz-banku-peredali-do-sudu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/29/8069916"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-dbr-obvynuvachennia-eksaktsioner-finansy-i-kredyt-peredacha-do-sudu/33930075.html"
+        },
+        {
+          "name": "Медіа Доказ",
+          "url": "https://mediadokaz.pl.ua/2026/12/29/spravu-kostyantyna-zhevago-pro-roztratu-113-mln-dolariv-banku-finansy-ta-kredyt-peredaly-do-sudu"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/29/vyvedennia-113-mln-dolariv-iz-banku-spravu-eksnardepa-zhevaho-peredaly-do-sudu"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314082-spravu-zhevago-pro-vivedennya-113-mln-iz-banku-finansi-ta-kredit-peredali-do-sudu"
+        }
+      ]
+    },
+    {
+      "id": "section-world",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-30-daily/section-world.mp3",
+      "duration_sec": 2.11,
+      "text": [
+        "Новини світу."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Ракети для Patriot",
+      "audio": "demo/2026-12-30-daily/story-5.mp3",
+      "duration_sec": 18.16,
+      "topics": [
+        "Війна та безпека",
+        "Політика"
+      ],
+      "regions": [],
+      "text": [
+        "Україна домовилася з кількома країнами про додаткове постачання ракет-перехоплювачів, зокрема для систем Patriot.",
+        "Про це повідомив міністр закордонних справ Андрій Сибіга.",
+        "За його словами, домовленостей досяг президент Володимир Зеленський.",
+        "Країни й кількість ракет міністр не назвав."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276724-kuba-zabyraye-uvahu-vid-ukrayiny-ale-vladi-vdalosia-domovytys-pro-novi-postachannia-raket-dlia-patriot-sybiha"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471401-sibiga-anonsuvav-postacanna-ukraini-dodatkovih-raket-dla-sistem-ppo-patriot"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4199997-sibiga-ukraina-otrimae-dodatkovi-raketiperehopluvaci-zokrema-j-dla-patriot.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/29/ukrayina-otrymaye-dodatkovi-rakety-dlya-system-ppo-patriot-sybiga-rozpoviv-pro-dosyagnuti-domovlenosti"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/29/sybiha-anonsuvav-postachannia-ukraini-dodatkovykh-raket-dlia-system"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/29/791872_sibiga_ukrayina_domovilasya_pro.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/patriot-ukrajina-domovilasya-z-inozemnimi-partnerami-pro-postachannya-dodatkovih-raket-50671832.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259475.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314071-ukrayina-domovilasya-pro-postachannya-dodatkovih-raket-dlya-sistem-ppo-patriot-sibiga"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/u-mzs-anonsuvaly-postachannya-ukrayini-dodatkovyh-raket-dlya-patriot"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/29/8069969"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/29/novyna/bezpeka/ukrayina-domovylasya-pro-dodatkove-postachannya-perexoplyuvachiv-ppo-sybiha"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-sybiha-ppo-perekhoplyuvachi/33930218.html"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/29/ukraina-domovylasia-pro-dodatkovi-rakety-do-patriot-sybiha"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471502-obmin-1400-polonenimi-vidbudetsa-30-ta-31-grudna-zagroza-novih-udariv-rf-do-pocatku-peremira-novini-ranku-30-grudna"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314081-rumuniya-vidilyae-56-mln-evro-na-amerikanski-raketi-dlya-ukrayini-ta-gotue-vlasni-protibalistichni-boepr"
+        }
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Обмін полоненими",
+      "audio": "demo/2026-12-30-daily/story-6.mp3",
+      "duration_sec": 27.88,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Україна і Росія 30 та 31 грудня мають провести обмін полоненими у форматі 700 на 700.",
+        "Президент США Дональд Трамп повідомив, що обмін пройде на території Білорусі.",
+        "Домовленостей про великий обмін досягли на переговорах в Абу-Дабі.",
+        "Під час попередніх етапів 15 і 16 грудня сторони обміняли по 1002 людини."
+      ],
+      "sources": [
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/nastupnyy-etap-obminu-polonenymy-mizh-ukrainoiu-ta-rosiieiu-maie-vidbutysia-30-hrudnia"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/29/novyna/bezpeka/novyj-obmin-vijskovopolonenymy-rf-projde-dva-etapy-koordshtab"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/29/8069917"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/obmin-polonenimi-miz-ukrayinoiu-ta-rf-provedut-u-dva-etapi"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328682-obmin-polonenymy-novyi-rik-provedut-dva-etapy"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1126953-ukrayina-ta-rf-gotuiut-dvoetapnii-obmin-polonenimi-pered-novim-rokom-detali"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276718-tramp-zaiavyv-pro-obmin-1400-viyskovopolonenymy-miz-ukrayinoiu-ta-rosiyeiu-30-31-hrudnia"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/novii-raund-obminu-polonienimi-mizh-ukrayinoiu-ta-rf-budie-rozdilienii-na-dva-ietapi-zmi"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15825-obmin-polonenymy-ta-prypynennya-vohnyu-pro-shcho-zayavyv-tramp-naperedodni-novoho-roku"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/29/perednovorichnyj-obmin-polonenymy-projde-u-dva-etapy"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-obmin-viyskovopolonenymy/33930500.html"
+        }
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Внесок Румунії",
+      "audio": "demo/2026-12-30-daily/story-7.mp3",
+      "duration_sec": 16.77,
+      "topics": [
+        "Політика",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Румунія виділяє 56 млн євро на американські ракети для України в межах механізму PURL.",
+        "Це вже другий внесок країни, минулого року Бухарест виділив 50 млн євро.",
+        "Зеленський подякував Румунії й заявив, що очікує на постачання антибалістичних ракет."
+      ],
+      "sources": [
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-zelensky-rumuniia-vnesok-u-purl/33930128.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314081-rumuniya-vidilyae-56-mln-evro-na-amerikanski-raketi-dlya-ukrayini-ta-gotue-vlasni-protibalistichni-boepr"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "«Відвертає увагу від України»: Сибіга прокоментував удар США по Кубі",
+      "audio": "demo/2026-12-30-daily/story-8.mp3",
+      "duration_sec": 15.02,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "За словами голови українського МЗС Андрія Сибіги, Київ поділяє підходи Європейського Союзу щодо необхідності деескалації довкола острова та застосування інструментів дипломатії й міжнародного права."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471418-vidvertae-uvagu-vid-ukraini-sibiga-prokomentuvav-udar-ssa-po-kubi"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Польща стурбована, що через події на Кубі США можуть втратити інтерес до Європи та України – Туск",
+      "audio": "demo/2026-12-30-daily/story-9.mp3",
+      "duration_sec": 8.86,
+      "topics": [
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Польський прем’єр також запевнив, що Варшава цілковито готова до створення нової постійної американської військової бази на своїй території."
+      ],
+      "sources": [
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-tusk-podii-na-kubi/33930150.html"
+        }
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Локомотиви з Естонії",
+      "audio": "demo/2026-12-30-daily/story-10.mp3",
+      "duration_sec": 18.04,
+      "topics": [
+        "Політика",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Естонія передала Україні перші локомотиви, повідомив прем'єр-міністр Крістен Міхал.",
+        "За його словами, Росія знищила в Україні близько 600 локомотивів, а завдяки естонським компаніям вдалося замінити понад 10% із них."
+      ],
+      "sources": [
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-premier-estonii-peredacha-ukraini-lokomotyvy/33929985.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471278-estonia-vidpravila-ukraini-persi-lokomotivi"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276714-pershi-lokomotyvy-z-estoniyi-vze-peredaly-ukrayini"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/29/791838_estoniya_peredala_ukrayini.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/29/estoniia-peredala-ukraini-pershi-lokomotyvy"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314066-ukrayina-otrimala-pershi-lokomotivi-z-estoniyi"
+        }
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Затримання в Литві",
+      "audio": "demo/2026-12-30-daily/story-11.mp3",
+      "duration_sec": 14.8,
+      "topics": [
+        "Міжнародне",
+        "Бізнес"
+      ],
+      "regions": [],
+      "text": [
+        "У Литві затримали трьох громадян Росії та двох громадян Литви, яких підозрюють у допомозі російському ВПК обходити санкції.",
+        "За даними слідства, вони через мережу фіктивних компаній організували постачання обладнання для ВПК Росії."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276702-u-lytvi-zatrymaly-piatyokh-liudey-za-pidozroiu-v-dopomozi-rosiyi-obkhodyty-sanktsiyi"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132857-u-litvi-zatrimali-p-yatoh-lyudey-pidozryuyut-shcho-voni-dopomagali-rosiyskomu-vpk-obhoditi-sankciji"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/29/791788_litvi_zatrimali_pyatoh.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471243-u-litvi-zatrimali-patoh-ludej-akih-pidozruut-u-postacanni-obladnanna-dla-vpk-rosii-v-obhid-sankcij"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/countries/litva-pravoohoronci-zatrimali-grupu-osib-za-pidozroyu-v-postachanni-obladnannya-armiji-rf-50671840.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4199999-u-litvi-zatrimali-patoh-osib-za-pidozrou-u-pidrivi-bezpeki-kraini-ta-dopomogu-rf-obhoditi-sankcii.html"
+        }
+      ]
+    },
+    {
+      "id": "story-12",
+      "kind": "story",
+      "block": "national",
+      "title": "Ракета у Фінляндії",
+      "audio": "demo/2026-12-30-daily/story-12.mp3",
+      "duration_sec": 15.63,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Путін визнав, що російська крилата ракета порушила повітряний простір Фінляндії 23 грудня, і пояснив це технічною несправністю.",
+        "Фінські та російські прикордонники провели зустріч через цей інцидент."
+      ],
+      "sources": [
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/putin-poyasnyv-zalit-rosijskoyi-rakety-do-finlyandiyi-tehnichnoyu-nespravnistyu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/29/791900_finlyandiyi_proyshla_zustrich.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471490-putin-zaaviv-so-rosijski-vijskovi-prosto-ne-vstigli-zupiniti-raketu-na-teritorii-finlandii"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/tusk-vidpoviv-na-zayavu-putina-pro-neprichetnist-rosiji-do-padinnya-bpla-v-polshchi-50671877.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/finski-ta-rosijski-prykordonnyky-obgovoryly-porushennya-povitryanogo-prostoru-raketoyu-h-101"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/29/pogljad/svit/rosijski-rakety-nad-nato-chy-navazhatsya-polshha-ta-finlyandiya-zbyvaty-czili-nad-ukrayinoyu"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-30-daily/morning.mp3",
+      "duration_sec": 10.15,
+      "text": [
+        "О восьмій ранку в Києві — плюс 1 градус, хмарно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 10 копійок, євро — 48 гривень 15 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-30-daily/outro.mp3",
+      "duration_sec": 7.03,
+      "text": [
+        "Це був BRIEF станом на ранок середи тридцятого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
