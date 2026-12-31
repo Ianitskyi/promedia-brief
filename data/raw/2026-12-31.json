@@ -1,9 +1,1678 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T02:41:58+00:00",
-  "source_count": 22,
-  "item_count": 100,
+  "generated_at": "2026-12-31T05:59:42+00:00",
+  "source_count": 39,
+  "item_count": 185,
   "items": [
+    {
+      "id": "6b290e59ba8ca172",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/public/328780-synoptyky-prodovzhyly-poperedzhennia-tuman-mykolaivshchyni",
+      "title": "Синоптики продовжили попередження про туман на Миколаївщині",
+      "published_at": "2026-12-31T05:58:04+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:58:04 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У гідрометцентрі попереджають: вночі та вранці 31 грудня у Миколаєві та області зберігається туман, видимість 100–500 м.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "faffcb6bd4dce86a",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200515-minoboroni-u-2027-roci-rozsirit-zakupivli-za-taktikotehnicnimi-harakteristikami.html",
+      "title": "Міноборони у 2027 році розширить закупівлі за тактико-технічними характеристиками",
+      "published_at": "2026-12-31T05:57:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:57:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Міністерство оборони України у 2027 році розширить закупівлі за тактико-технічними характеристиками.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "75bb9e9c632789e6",
+      "source_id": "map-1147",
+      "source": "ПІК",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://pik.net.ua/2026/12/31/novorichne-peremyr-ya-rozpochalosya-do-yakogo-chasu-tryvatyme-rezhym-prypynennya-vognyu-v-ukrayini",
+      "title": "Новорічне перемир’я розпочалося: до якого часу триватиме режим припинення вогню в Україні",
+      "published_at": "2026-12-31T05:55:34+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:55:34 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У Генеральному штабі ЗСУ нагадали, що навіть під час святкового перемир’я не можна ігнорувати сигнали повітряної тривоги.",
+      "categories": [
+        "Війна",
+        "Генштаб",
+        "перемир'я",
+        "припинення вогню"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2807433cc31531ce",
+      "source_id": "map-103",
+      "source": "Inform.zp",
+      "geography": "regional",
+      "source_region": "zaporizhzhia",
+      "url": "https://inform.zp.ua/uk/2026/12/31/413410_mist-preobrazhenskogo-v-zaporizhzhi-perekryly-do-1-sichnya",
+      "title": "Міст Преображенського в Запоріжжі повністю перекрили: коли відновлять рух",
+      "published_at": "2026-12-31T05:53:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:53:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Міст Преображенського в Запоріжжі повністю перекрили в обох напрямках до 23:00 1 січня. Що відомо про причину та рух автобусів. Сообщение Міст Преображенського в Запоріжжі повністю перекрили: коли відновлять рух появились сначала на inform.zp.ua .",
+      "categories": [
+        "Транспорт",
+        "Запоріжжя",
+        "запорізькі мости",
+        "міст Преображенського"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b660c0001b7ea233",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/telecom/1260254.html",
+      "title": "NASA планує в рамках тестового безпілотного польоту запустити до МКС корабель Starliner 19 січня",
+      "published_at": "2026-12-31T05:52:09+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:52:09 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "NASA повідомило про плани провести новий випробувальний безпілотний політ космічного корабля CST-100 Starliner, що розробляється корпорацією Boeing, до Міжнародної космічної станції (МКС) 19 січня.",
+      "categories": [
+        "Телеком"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "43c61c4d494201db",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/ilon-mask-ocholyv-rejtynh-milyarderiv-pryrostom-statkiv-2026-roczi-bloomberg",
+      "title": "Ілон Маск очолив рейтинг мільярдерів за приростом статків у 2026 році – Bloomberg",
+      "published_at": "2026-12-31T05:46:29+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:46:29 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Ілон Маск за 2026 рік розбагатів на 333 млрд доларів, випередивши інших мільярдерів за приростом статків. Найбільше за рік втратили Ларрі Еллісон, Бернар Арно та Дженсен Хуанг.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "de937ec05b94f2c9",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/v-germanii-stalo-menshe-ukrainczev-na-soczialnoj-pomoschi-chto-stalo-prichinoj",
+      "title": "В Германии стало меньше украинцев на социальной помощи: что стало причиной",
+      "published_at": "2026-12-31T05:46:28+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:46:28 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В Германии количество украинцев и других беженцев, получающих базовую социальную помощь, сократилось до менее чем миллиона человек. В Федеральном агентстве по труду объяснили, что помогло изменить ситуацию и почему всё больше иностранцев находят работу. Сообщение В Германии стало меньше украинцев на социальной помощи: что стало причиной появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "беженцы",
+        "ЕС",
+        "Одесситы за границей"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cff81498e4a32f7d",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200529-rosiani-vveceri-atakuvali-dnipropetrovsinu-fpvdronami-odin-zagiblij.html",
+      "title": "Росіяни ввечері атакували Дніпропетровщину FPV-дронами, один загиблий",
+      "published_at": "2026-12-31T05:46:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:46:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Увечері 30 грудня росіяни атакували Дніпропетровську область 15 FPV-дронами, одна людина загинула та ще одна постраждала.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b8719e87b4381997",
+      "source_id": "map-660",
+      "source": "Кременчуцький Телеграф",
+      "geography": "regional",
+      "source_region": "poltava",
+      "url": "https://telegraf.in.ua/dds/fotokonkurs-svyatkovi-hvostyky-2026-tryvaye-uchasnyk%e2%84%9615-yuta.html",
+      "title": "Фотоконкурс «Святкові хвостики – 2026» триває: учасник№15 Юта",
+      "published_at": "2026-12-31T05:45:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:45:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Конкурс продовжено до 3 січня Сообщение Фотоконкурс «Святкові хвостики – 2026» триває: учасник№15 Юта появились сначала на Кременчуцький Телеграф .",
+      "categories": [
+        "Для дому і сім'ї",
+        "конкурс",
+        "Новий рік",
+        "тварини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "91f96926edeff991",
+      "source_id": "map-302",
+      "source": "18000",
+      "geography": "regional",
+      "source_region": "cherkasy",
+      "url": "https://18000.com.ua/strichka-novin/shkarpetki-z-ribalkami-na-dnipri-yaki-nagaduyut-pro-ditinstvo-stvorili-v-cherkasax",
+      "title": "Шкарпетки з рибалками на Дніпрі, які нагадують про дитинство створили в Черкасах",
+      "published_at": "2026-12-31T05:41:40+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:41:40 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Шукаєте подарунок із Черкас? Розповідаємо, як команда «18000» створила утеплені шкарпетки «Рибалки на Дніпрі»",
+      "categories": [
+        "Стрічка новин"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2f290a42cd0bd3a5",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/31/novini-harkova-31-grudnya-2026-roku-golovne-za-den",
+      "title": "Новини Харкова 31 грудня 2026 року – головне за день",
+      "published_at": "2026-12-31T05:41:29+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:41:29 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Основні новини доби – у хроніці МГ «Об’єктив»: почалося новорічне перемир’я, але вночі у Харкові...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d7ead9658f8bdbe3",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/municipal/328779-miskrada-novoi-odesy-pohodyla-peredachu-158-ha-derzhavnu-vlasnist",
+      "title": "Міськрада Нової Одеси погодила передачу 158 га у державну власність для лісництва",
+      "published_at": "2026-12-31T05:41:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:41:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Новоодеська міська рада передала у державну власність 13 земельних ділянок для ведення лісового господарства. Вони охоплюють площу 158 гектарів та перебуватимуть у постійному користуванні державного підприємства «Ліси України».",
+      "categories": [
+        "Самоврядування"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "cd749ecdba99534d",
+      "source_id": "map-940",
+      "source": "Букви",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://bukvy.org/31-grudnya-yake-sogodni-svyato-imenyny-tradytsiyi-prykmety-2",
+      "title": "31 грудня: яке сьогодні свято, іменини, традиції, прикмети",
+      "published_at": "2026-12-31T05:40:55+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:40:55 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "31 грудня відзначають Переддень Нового року, День прийняття рішення та Медитацію заради миру в усьому світі. Християни сьогодні вшановують преподобну Меланію. Запис 31 грудня: яке сьогодні свято, іменини, традиції, прикмети спершу з'явиться на Букви .",
+      "categories": [
+        "Новини",
+        "31 грудня",
+        "іменини",
+        "прикмети",
+        "свята"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "32b8f37e1ea429c6",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/31/smertelna-pozhezha-pid-harkovom-u-privatnomu-budinku-znajshli-tilo-zhinki",
+      "title": "Смертельна пожежа під Харковом: у приватному будинку знайшли тіло жінки",
+      "published_at": "2026-12-31T05:39:17+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:39:17 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Протягом доби рятувальники на Харківщині здійснили 33 оперативні виїзди, повідомили у ГУ ДСНС в Харківській...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c94670cd0409ab77",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/popscience/spriynyattya-chasu-z-vikom-neyrobiologi-poyasnili-chomu-roki-minayut-shvidshe-50671975.html",
+      "title": "Чому з віком час летить швидше. Нейробіологи пояснили феномен і дали простий спосіб його пригальмувати",
+      "published_at": "2026-12-31T05:36:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:36:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У дитинстві літні канікули здавалися вічністю, а в дорослому віці тижні й місяці пролітають миттєво.",
+      "categories": [
+        "Техно/Наукпоп"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e2f8501434c52120",
+      "source_id": "map-1030",
+      "source": "Dnipro.media",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://dnipro.media/novyny-dnipro/odna-lyudyna-zagynula-i-odna-poranena-cherez-ataku-dronamy-na-dnipropetrovshhynu",
+      "title": "Одна людина загинула і одна поранена через атаку дронами на Дніпропетровщину",
+      "published_at": "2026-12-31T05:35:52+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:35:52 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Внаслідок атаки російських дронів у Нікопольському районі одна людина загинула, ще одна отримала травми і госпіталізована. The post Одна людина загинула і одна поранена через атаку дронами на Дніпропетровщину appeared first on Dnipro.media .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f8599c84f476efe2",
+      "source_id": "map-1147",
+      "source": "ПІК",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://pik.net.ua/2026/12/31/75-zahysnykiv-z-chysla-vpo-u-kolomyyi-otrymaly-vauchery-na-nove-zhytlo",
+      "title": "75 захисників з числа ВПО у Коломиї отримали ваучери на нове житло",
+      "published_at": "2026-12-31T05:35:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:35:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "На придбання власного помешкання кожен із них отримає два мільйони гривень у межах державної програми.",
+      "categories": [
+        "Коломийський район",
+        "Соціум",
+        "Богдан Станіславський",
+        "ветеранам вручили сертифікати на житло",
+        "ВПО"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2715565bf4210e6f",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2026/12/31/8070177",
+      "title": "У Білорусі приземлилися два Іл-76 з українськими полоненими – ЗМІ",
+      "published_at": "2026-12-31T05:34:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:34:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Два військово-транспортних літаки Іл-76 з українськими військовополоненими приземлилися в аеропорту Гомеля, в рамках другого передноворічного етапу обміну.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f2f9c741505f0f2e",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/UKRAINE/drapatij-dav-bilshe-povnovazhen-komandiram-korpusiv-ta-brihad-komanduvach-dshv.html",
+      "title": "Драпатий дав більше повноважень командирам корпусів та бригад — командувач ДШВ",
+      "published_at": "2026-12-31T05:32:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:32:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Апостол нагадав про важливість правдивих доповідей з фронту, зокрема про втрату позицій та відхід підрозділів.",
+      "categories": [
+        "Україна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4f779817367055cc",
+      "source_id": "map-833",
+      "source": "Mind.ua",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://mind.ua/publications/20314088-milyardi-vid-partneriv-i-nova-podatkova-realnist-golovne-v-derzhfinansah-ukrayini-za-2026-rik-u-pro",
+      "title": "Мільярди від партнерів і нова податкова реальність: головне в держфінансах України за 2026 рік у проєкті Mind Reality Check",
+      "published_at": "2026-12-31T05:30:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:30:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Події, які визначали фіскальну політику України протягом року",
+      "categories": [
+        "Публікації"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bbcd715f9a484925",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-ato/4200526-armia-rf-vtratila-na-vijni-proti-ukraini-se-1933-vijskovih-i-litak.html",
+      "title": "Армія РФ втратила на війні проти України ще 1933 військових і літак",
+      "published_at": "2026-12-31T05:29:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:29:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Загальні бойові втрати російських військ від початку повномасштабного вторгнення в Україну, з 24 лютого 2022 року по 31 грудня 2026 року, становлять близько 1 715 077 осіб, зокрема 1 933 осіб – за минулу добу.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6f72082f40175464",
+      "source_id": "hromadske",
+      "source": "hromadske",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://hromadske.ua/svit/276796-tsru-vvazaye-shcho-kubynski-drony-ne-zdatni-doletity-do-kontynentalnoyi-chastyny-ssha-cnn",
+      "title": "ЦРУ вважає, що кубинські дрони не здатні долетіти до континентальної частини США — CNN",
+      "published_at": "2026-12-31T05:27:00+00:00",
+      "published_raw": "2026-12-31T07:27:00+02:00",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "75b97310fea5ad7a",
+      "source_id": "map-940",
+      "source": "Букви",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://bukvy.org/do-10-tepla-ta-doshhi-na-zahodi-yakoyu-bude-pogoda-v-ukrayini-31-grudnya",
+      "title": "До +10° тепла та дощі на заході: якою буде погода в Україні 31 грудня",
+      "published_at": "2026-12-31T05:24:46+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:24:46 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У переддень Нового року, 31 грудня, в Україні утримається тепла погода. У більшості областей опадів не прогнозують, однак на заході очікуються дощі, а в Карпатах – дощ із мокрим снігом. Запис До +10° тепла та дощі на заході: якою буде погода в Україні 31 грудня спершу з'явиться на Букви .",
+      "categories": [
+        "Новини",
+        "31 грудня",
+        "погода",
+        "погода 31 грудня",
+        "погода в Україні"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ed53a9e8a6ee8a7d",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260224.html",
+      "title": "Окупанти за добу втратили 1933 особи, літак, 40 крилатих ракет і 458 од. автотехніки – Генштаб",
+      "published_at": "2026-12-31T05:23:12+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:23:12 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Сили оборони України за минулу добу ліквідували 1 933 окупантів, 14 бронемашин, 24 артсистеми, 5 РСЗВ, літак, 1 276 БпЛА, 40 крилатих ракет, а також 458 од.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dc6a07a8cca2217c",
+      "source_id": "map-577",
+      "source": "Odesa.Online",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa.online/tsej-den-v-odesi-u-2011-mu-v-parku-shevchenka-oselivsya-drakon-a-u-2021-mu-na-dumskij-vistupiv-haddaway",
+      "title": "Цей день в Одесі: у 2011-му в парку Шевченка оселився дракон, а у 2021-му на Думській виступив Haddaway",
+      "published_at": "2026-12-31T05:22:46+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:22:46 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "2011 рік. Вогнедишний дракон у парку Шевченка Напередодні 2012 року, символом якого за східним календарем був дракон, одеські ковалі створили незвичайну металеву скульптуру. Біля новорічної ялинки в парку Шевченка оселилася міфічна істота завдовжки близько чотирьох метрів. Дракон світився, випускав дим і гарчав так, що його було чути навіть пасажирам громадського транспорту, який проїжджав повз парк. Фото: Думська 2019 рік.",
+      "categories": [
+        "Новини",
+        "Суспільство",
+        "31 грудня",
+        "Haddaway",
+        "вогнедишний дракон"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f17553fcb25080cd",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/countries/drugiy-etap-obminu-z-rf-do-gomelya-pribuli-dva-litaki-z-ukrajinskimi-viyskovopolonenimi-derzhzmi-bilorusi-50672219.html",
+      "title": "Другий етап обміну з РФ. До Гомеля прибули два літаки з українськими військовополоненими — держЗМІ Білорусі",
+      "published_at": "2026-12-31T05:18:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:18:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Українських військовополонених доставили до гомельського аеропорту у Білорусі на двох літаках Іл-76 для подальшого обміну з РФ. Про це у четвер, 31 грудня, повідомляє білоруське державне агентство Белта.",
+      "categories": [
+        "Світ/Країни"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "22202912ab8aa7ee",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/economy/145339-atb-i-silpo-31-hrudnia-ta-1-sichnia-pratsiuvatymut-za-spetsialnym-hrafikom-do-iakoyi-hodyny",
+      "title": "АТБ і Сільпо 31 грудня та 1 січня працюватимуть за спеціальним графіком: до якої години",
+      "published_at": "2026-12-31T05:16:48+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:16:48 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Для українців опублікували графік роботи супермаркетів на Новий рік.",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "36a4c44fbbc3c2d7",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260228.html",
+      "title": "31 грудня: Яке сьогодні свято, все про цей день",
+      "published_at": "2026-12-31T05:16:16+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:16:16 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "31 грудня в Україні та світі відзначають Переддень Нового року, День шампанського, День ухвалення рішень, Всесвітню годину (медитацію) миру.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0771e1d725cf7f50",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/vracham-minimum-40-tysyach-uchitelyam-plyus-10-v-ukraine-utverdili-novye-zarplaty-na-2027-god",
+      "title": "Врачам – минимум 40 тысяч, учителям – плюс 10%: в Украине утвердили новые зарплаты на 2027 год",
+      "published_at": "2026-12-31T05:14:08+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:14:08 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В Украине утвердили сразу несколько решений о повышении доходов бюджетников в новом 2027 году. Медиков ждет двухэтапный рост минимальных зарплат с февраля и апреля, а учителям и воспитателям повысят оклады уже с 1 января. Сообщение Врачам – минимум 40 тысяч, учителям – плюс 10%: в Украине утвердили новые зарплаты на 2027 год появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "выплаты",
+        "зарплаты",
+        "Кабмин",
+        "медики"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7ea5e6c40cb3fb11",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/politics/privitannya-volodimira-zelenskogo-na-noviy-rik-2027-koli-ta-de-divitisya-promovu-50672030.html",
+      "title": "Де і коли дивитися новорічне звернення Зеленського — п’яте за час повномасштабної війни",
+      "published_at": "2026-12-31T05:12:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:12:00 +0200",
+      "fetched_at": "2026-12-31T02:41:58+00:00",
+      "description": "Увечері в четвер, 31 грудня - в останній день 2026 року - президент України Володимир Зеленський звернеться до українців із традиційною новорічною промовою.",
+      "categories": [
+        "Україна/Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f3ae1b0005384648",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-world/4200518-v-ispanii-narodna-partia-vox-ne-garantue-vhodzenna-do-novogo-uradu.html",
+      "title": "В Іспанії Народна партія не гарантує Vox входження до нового уряду",
+      "published_at": "2026-12-31T05:12:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:12:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В Іспанії засідання Конгресу з приводу інавгурації голови Народної партії Альберто Нуньєса Фейхоо відбудеться 12 та 13 січня, незалежно від того, чи буде досягнуто домовленості щодо входження партії Vox до складу нового уряду.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "879d315f7a49bc18",
+      "source_id": "map-332",
+      "source": "Слобідський край",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://slk.kh.ua/news/suspilstvo/svato-31-grudna-prikmeti-tradicii-ta-zaboroni.html",
+      "title": "Свято 31 грудня: прикмети, традиції та заборони",
+      "published_at": "2026-12-31T05:12:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:12:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Розповідаємо, яке церковне свято відзначається в Україні у четвер, 31 грудня, за новим стилем, що не можна робити, які народні прикмети, а також у кого іменини.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "20beb45c2753d643",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260222.html",
+      "title": "За підтримки фонду \"Півник\" цьогоріч проведено 245 безкоштовних операцій із відновлення слуху військовим – МЗС",
+      "published_at": "2026-12-31T05:07:30+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:07:30 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Міністр закордонних справ України Андрій Сибіга провів зустріч із командою благодійного фонду \"Півник\" на чолі з його засновником Іваном Гриньком, під час якої обговорив результати проєкту з відновлення слуху українських військовослужбовців та перспективи залучення подальшої міжнародної підтримки, повідомило МЗС України.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d9f651598ff65050",
+      "source_id": "map-103",
+      "source": "Inform.zp",
+      "geography": "regional",
+      "source_region": "zaporizhzhia",
+      "url": "https://inform.zp.ua/uk/2026/12/31/413402_svitlo-v-zaporizhzhi-31-grudnya-grafik-vidklyuchen-po-chergah",
+      "title": "Світло в Запоріжжі 31 грудня: графік відключень по чергах на останній день року",
+      "published_at": "2026-12-31T05:07:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:07:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Світло в Запоріжжі 31 грудня вимикатимуть у всіх 12 підчергах. Графік по годинах і в кого за графіком буде світло в новорічну ніч. Сообщение Світло в Запоріжжі 31 грудня: графік відключень по чергах на останній день року появились сначала на inform.zp.ua .",
+      "categories": [
+        "ЖКГ",
+        "відключення світла",
+        "Війна Росії з Україною",
+        "Запоріжжя",
+        "запоріжжяобленерго"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c94372752705ee6b",
+      "source_id": "map-1114",
+      "source": "Інформатор Коломия",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://kl.informator.ua/uk/yake-sogodni-svyato-shcho-vidznachayut-31-grudnya-imenini-prikmeti-zaboroni",
+      "title": "Яке сьогодні свято: що відзначають 31 грудня, іменини, прикмети, заборони",
+      "published_at": "2026-12-31T05:03:16+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:03:16 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Новини ☝️ Яке сьогодні свято: що відзначають 31 грудня, іменини, прикмети, заборони. ✅ Інформатор Коломия.",
+      "categories": [
+        "НОВИНИ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9b8d1c999c2bcec5",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/31/yak-sogodni-31-grudnya-vimikatimut-svitlo-na-harkivshhini-grafiki",
+      "title": "Як сьогодні, 31 грудня, вимикатимуть світло на Харківщині: графіки",
+      "published_at": "2026-12-31T05:02:58+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:02:58 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У зв’язку зі складною ситуацією в енергосистемі, що склалася внаслідок ворожих обстрілів, сьогодні, 31 грудня,...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0256c6c26141a75a",
+      "source_id": "map-1030",
+      "source": "Dnipro.media",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-31-sogodni",
+      "title": "Погода в Дніпрі на четвер, 31 грудня: мінлива хмарність, до +5°",
+      "published_at": "2026-12-31T05:01:12+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:01:12 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У Дніпрі 31 грудня очікується хмарна погода з проясненнями, без опадів. Удень температура коливатиметься в межах +3..+5°. The post Погода в Дніпрі на четвер, 31 грудня: мінлива хмарність, до +5° appeared first on Dnipro.media .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f174a6b1c6ebdc4d",
+      "source_id": "map-660",
+      "source": "Кременчуцький Телеграф",
+      "geography": "regional",
+      "source_region": "poltava",
+      "url": "https://telegraf.in.ua/topnews/goroskop-na-2027-rik-dlya-vsih-znakiv-zodiaku-shho-prynese-rik-vognyanoyi-kozy.html",
+      "title": "Гороскоп на 2027 рік для всіх знаків зодіаку: що принесе рік Вогняної Кози",
+      "published_at": "2026-12-31T05:01:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:01:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "2027 рік обіцяє бути часом переосмислення, нових можливостей і сміливих рішень Сообщение Гороскоп на 2027 рік для всіх знаків зодіаку: що принесе рік Вогняної Кози появились сначала на Кременчуцький Телеграф .",
+      "categories": [
+        "Топ новина",
+        "гороскоп",
+        "Новий рік"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "2afeefa0b38e65b9",
+      "source_id": "map-696",
+      "source": "Молодий буковинець",
+      "geography": "regional",
+      "source_region": "chernivtsi",
+      "url": "https://molbuk.ua/chernivtsi_news/368891-pogoda-na-bukovyni-31-grudnia.html",
+      "title": "Погода на Буковині 31 грудня",
+      "published_at": "2026-12-31T05:00:54+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:00:54 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Хмарно з проясненням. Без істотних опадів.",
+      "categories": [
+        "Новини Чернівців / погода чернівці"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "19fffccbb077a402",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/vtrati-armiji-rf-u-tehnici-ta-osobovomu-skladi-onovleni-dani-vid-genshtabu-zsu-50672216.html",
+      "title": "Мінус 1933 солдати, 24 артсистеми й інша техніка. Генштаб ЗСУ оновив дані про втрати російської армії за добу",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:00:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "За минулу добу країна-агресор Росія втратила на війні проти України близько 1933 солдатів. Загальні втрати армії РФ станом на четвер, 31 грудня, становлять орієнтовно 1 715 077 військових вбитими та пораненими.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "65c1f70ffe2a99e0",
+      "source_id": "map-1147",
+      "source": "ПІК",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://pik.net.ua/2026/12/31/vtraty-voroga-zsu-za-dobu-likviduvaly-shhe-ponad-1900-okupantiv",
+      "title": "Втрати ворога: ЗСУ за добу ліквідували ще понад 1900 окупантів",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "За минулу добу Сили оборони України знешкодили 1 933 російських військових, повідомили в Генштабі ЗСУ, пише ПІК. Загальні бойові втрати […]",
+      "categories": [
+        "Війна",
+        "втрати ворога"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7a6ec3c44d3e35d3",
+      "source_id": "map-365",
+      "source": "Твоє місто",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://tvoemisto.tv/uk/news/15905-shcho-bude-z-rozbudovoyu-sokilnykiv-na-skilky-u-lvovi-zroste-taryf-na-vodu-ta-kudy-vdaryly-kyndzhaly-na-lvivshchyni-klyuchove-za-30-hrudnya",
+      "title": "Що буде з розбудовою Сокільників, на скільки у Львові зросте тариф на воду та куди вдарили «Кинджали» на Львівщині. Ключове за 30 грудня",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:00:00 GMT",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Нині 1 772 доба героїчного спротиву агресії рф.",
+      "categories": [
+        "CityLife"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "deb42acfb6a810d8",
+      "source_id": "map-1253",
+      "source": "Полісся News",
+      "geography": "regional",
+      "source_region": "rivne",
+      "url": "https://polissia.news/skorpionam-vidsikty-zajve-telczyam-dovirytysya-komfortu-goroskop-na-31-grudnya",
+      "title": "Скорпіонам — відсікти зайве, Тельцям — довіритися комфорту: гороскоп на 31 грудня",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Останній день 2026 року — час підбити тихі підсумки, завершити дрібні справи й без зайвої метушні перейти у святковий настрій. Зорі радять не прагнути до ідеалу за будь-яку ціну, а натомість приділити увагу близьким, зберегти внутрішній спокій та щиро відпустити все зайве, що не варто брати із собою у 2027 рік.",
+      "categories": [
+        "Гороскоп",
+        "Корисне"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d56843deec2b6c50",
+      "source_id": "map-960",
+      "source": "SPEKA",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://speka.ua/news/novorichni-obitsianky-doslidzhennia-pkkxw5",
+      "title": "Новорічні обіцянки працюють краще, ніж вважали: що показало річне дослідження",
+      "published_at": "2026-12-31T04:58:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:58:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Майже 60% людей, які відповіли вченим через рік після старту дослідження, здебільшого дотримували своїх новорічних обіцянок. Такі результати роботи Стокгольмського університету наводить ScienceDaily. Популярні поради, як досягати цілей, чіткої переваги не дали.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "addcfe1160b41cf3",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/31/yak-pratsyuye-metro-v-harkovi-dani-na-ranok-31-grudnya",
+      "title": "Як працює метро в Харкові: дані на ранок 31 грудня",
+      "published_at": "2026-12-31T04:57:22+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:57:22 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "З 5:30 рух поїздів усіма лініями метрополітену в Харкові відновлено. “Рух поїздів виконується за графіком...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "464b36cb7c54e60e",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/politics/sbu-zlivaye-dani-detektiviv-nabu-a-konverti-v-radi-ydut-cherez-arahamiyu-rozmova-nv-z-kalenyuk-50672038.html",
+      "title": "«Безпековий ризик для України». Державна таємниця продається за BMW або лижі в Буковелі — розмова NV з Каленюк",
+      "published_at": "2026-12-31T04:57:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:57:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Виконавча директорка Центру протидії корупції Дарія Каленюк в інтерв’ю Radio NV - про найважливіші антикорупційні кейси 2026 року.",
+      "categories": [
+        "Україна/Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "76c349f4803fc2ce",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200519-deputatu-harkivskoi-oblradi-povidomili-pro-pidozru-u-vnesenni-do-deklaracii-nedostovirnih-vidomostej-sap.html",
+      "title": "Депутату Харківської облради повідомили про підозру у внесенні до декларації недостовірних відомостей - САП",
+      "published_at": "2026-12-31T04:56:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:56:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Депутату Харківської облради повідомили про підозру у внесенні до декларації недостовірних відомостей – позики на понад 3 млн грн.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5b79e668f7071f70",
+      "source_id": "map-367",
+      "source": "Інтент",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://intent.press/publications/istoriya/2026/ernestina-paper-odesitka-iaka-persha-zdobula-universitetsku-osvitu-v-italii",
+      "title": "Ернестина Папер: одеситка, яка перша здобула університетську освіту в Італії",
+      "published_at": "2026-12-31T04:48:03+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:48:03 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Ім'я цієї одеситки у 2025 році 225 тисяч разів було надруковано на італійській поштовій марці. На її честь названо вулицю у Флоренції. І саме вона була першою жінкою, яка отримала вищу медичну освіту в сучасній Італії. Інтент продовжує серію матеріалів про людей, життя яких пов'язане з Одесою.",
+      "categories": [
+        "Італія",
+        "Одеса",
+        "медицина",
+        "університет",
+        "юрист"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8c8bc962272724d2",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/POLITICS/rosijani-nablizhajutsja-do-dobropillja-z-boku-bilitskoho-osinteri.html",
+      "title": "Росіяни наближаються до Добропілля з боку Білицького — осінтери",
+      "published_at": "2026-12-31T04:46:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:46:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Вони окупували там ще понад 3 кв. км.",
+      "categories": [
+        "Політика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1991f9a5bfd9a336",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200513-v-ukraini-za-9-misaciv-zafiksovano-624-tisaci-zvernen-pro-domasne-nasilstvo-lubinec.html",
+      "title": "В Україні за 9 місяців зафіксовано 62,4 тисячі звернень про домашнє насильство - Лубінець",
+      "published_at": "2026-12-31T04:44:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:44:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В Україні за 9 місяців 2026 року зафіксовано 62,4 тисячі звернень щодо домашнього насильства.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "395e263a2ec30077",
+      "source_id": "map-569",
+      "source": "Цукр",
+      "geography": "regional",
+      "source_region": "sumy",
+      "url": "https://cukr.city/news/universitety-sum-otrymayut-do-31-miliona-hryven-na-dolslidzhennya",
+      "title": "Сумські університети отримали від держави до 31,7 мільйона гривень на наукові дослідження",
+      "published_at": "2026-12-31T04:43:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:43:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Сумський державний університет і Сумський національний аграрний університет отримають державне фінансування на 24 наукові проєкти. Дослідження стосуватимуться медицини, фізики, відновлення земель і громад, економіки та протидії інформаційним впливам. Фінансування стартує у 2027 році. На перший етап досліджень держава виділить близько 31,7 мільйона гривень. Про це йдеться в наказах Міністерства освіти і науки від 23 грудня 2026 року №2215 і №2216.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e86fbc87cb099f6e",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/countries/udari-ssha-po-kubi-biliy-dim-oficiyno-povidomiv-kongres-pro-viyskovu-operaciyu-50672214.html",
+      "title": "Трамп офіційно повідомив Конгрес про удари США по Кубі",
+      "published_at": "2026-12-31T04:42:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:42:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Білий дім офіційно повідомив Конгрес про удари по Кубі, яких США завдали 28 грудня за наказом президента Дональда Трампа.",
+      "categories": [
+        "Світ/Країни"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8f492305ef62accb",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/vmesto-morozov-vesennie-16s-tepla-v-nachale-yanvarya-yug-ukrainy-nakroet-anomalnoe-teplo",
+      "title": "Вместо морозов – весенние 16°С тепла: в начале января юг Украины накроет аномальное тепло",
+      "published_at": "2026-12-31T04:38:19+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:38:19 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Новый 2027 год начнется в Украине с погодной аномалии. После мягкого финала декабря уже в первые выходные января на юг страны придет тропический воздух с юга Европы, а столбики термометров поднимутся до весенних 14–16°С тепла. Сообщение Вместо морозов – весенние 16°С тепла: в начале января юг Украины накроет аномальное тепло появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "зима",
+        "погода",
+        "погодные условия",
+        "прогноз"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a1d2c276e1c91164",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200517-za-tizden-na-grvi-zahvorili-ponad-113-tisac-osib-moz.html",
+      "title": "За тиждень на ГРВІ захворіли понад 113 тисяч осіб - МОЗ",
+      "published_at": "2026-12-31T04:35:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:35:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "За минулий тиждень в Україні на ГРВІ захворіли понад 113 тис. людей, що на 13,3% менше, ніж тижнем раніше.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b6d6b45525555131",
+      "source_id": "map-258",
+      "source": "Радіо Свобода Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://radiosvoboda.org/a/zhyttya-rodyn-iz-ditmy-u-kramatorsku-pid-obstrilamy/33930794.html",
+      "title": "«А куди нам їхати?»: життя родин із дітьми у Краматорську під обстрілами",
+      "published_at": "2026-12-31T04:30:52+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:30:52 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "«Дорогою машини обстрілюють. Я боюсь за маму, за тата і за мене»",
+      "categories": [
+        "Війна",
+        "Україна",
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7f968d85122e2bf8",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200394-v-ukraini-v-ostannij-den-roku-bude-do-10-na-zahodi-dositime.html",
+      "title": "В Україні в останній день року буде до +10°, на заході дощитиме",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:30:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В останній день 2026 року в Україні утримається тепла погода, у більшості областей опадів не передбачається, лише у західних областях пройде дощ.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "81fdf409142bffd9",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/UKRAINE/714313-den-vasilja-zaboroni-ta-prikmeti.html",
+      "title": "День Василя: заборони та прикмети",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:30:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В цей день визначали яким буде врожай.",
+      "categories": [
+        "Україна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c4803426f8c5918b",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/UKRAINE/obrizannja-hospodnje-traditsiji.html",
+      "title": "Обрізання Господнє: традиції",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:30:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Віряни на свято відвідували богослужіння у церквах.",
+      "categories": [
+        "Україна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "996654b146f8b0fc",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200508-rosijski-okupanti-zdatni-zabezpeciti-zitlom-lise-koznu-sotu-ditinusirotu-v-lnr-ova.html",
+      "title": "Російські окупанти здатні забезпечити житлом лише кожну соту дитину-сироту в «ЛНР» - ОВА",
+      "published_at": "2026-12-31T04:18:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:18:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Програма забезпечення житлом дітей-сиріт на тимчасово окупованій Луганщині безнадійно провалена.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a34599ffb6981d12",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/food/eat/tistechka-ta-strunkist-yak-obirati-naymensh-kaloriynu-vipichku-dlya-zdorov-ya-50671997.html",
+      "title": "Якщо любите булочки. Дієтологи назвали три найменш калорійні вироби, які варто обрати в пекарні",
+      "published_at": "2026-12-31T04:15:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:15:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Тістечка здаються справжнім ворогом стрункого та підтягнутого тіла. Але обмеження себе у бажаній випічці часто матимуть зворотний ефект для здоров’я. Тож оберіть менше зло, а отже, вироби, які найменш калорійні.",
+      "categories": [
+        "Food/Їжа"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7adbbbb102ad1018",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/odesskij-yumor-pochemu-monyu-i-grishu-vygnali-iz-doma-nakanune-novogo-goda",
+      "title": "Одесский юмор: почему Моню и Гришу выгнали из дома накануне Нового года",
+      "published_at": "2026-12-31T04:12:36+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:12:36 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Всем привет! Четверг, 31 декабря – последний день уходящего года, та самая финишная прямая, когда всё уже куплено, но главный вопрос всё равно один: доживёт ли праздничный стол до боя курантов. В Одессе в такие часы царит особое равновесие: женщины колдуют над меню и присматривают за обновками от боцмана, а мужчин на всякий случай выпроваживают на свежий воздух – подальше от соблазнов. Сообщение Одесский юмор: почему Моню и Гришу выгнали из дома накануне Нового года появились сначала на Одеське життя .",
+      "categories": [
+        "Positive News",
+        "Новости Одессы",
+        "одесский юмор"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5ac1365fef983349",
+      "source_id": "map-873",
+      "source": "Менщина",
+      "geography": "regional",
+      "source_region": "chernihiv",
+      "url": "https://mena.org.ua/pohoda-v-meni-na-31-12-2026",
+      "title": "Погода в Мені на 31.12.2026",
+      "published_at": "2026-12-31T04:12:10+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:12:10 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Запис Погода в Мені на 31.12.2026 спершу з'явиться на Менщина .",
+      "categories": [
+        "Погода"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0390cbc5e9eab00a",
+      "source_id": "map-569",
+      "source": "Цукр",
+      "geography": "regional",
+      "source_region": "sumy",
+      "url": "https://cukr.city/news/film-rizdvo-na-fronti-znyaly-na-sumshchyny",
+      "title": "В Україні зняли документальний фільм про те, як військові на Сумському напрямку святкують Різдво",
+      "published_at": "2026-12-31T04:12:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:12:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "1 січня на платформі «Київстар ТБ» відбудеться онлайн-прем'єра документального фільму «Різдво на фронті». Стрічку зняла платформа «Культурні сили». Зйомки тривали з 2024 до 2026 року на Покровському, Сумському, Запорізькому та Харківському напрямках. Героями фільму стали військові, зокрема музиканти Павло Гоц, Антон Лубій, Роман Кадибур і Валерій Дзех. Про це Цукру повідомили в «Культурних силах».",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "84631f320502d70e",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200433-ak-ubezpeciti-pitnu-vodu-pid-cas-avarijnih-vidklucen.html",
+      "title": "Як убезпечити питну воду під час аварійних відключень",
+      "published_at": "2026-12-31T04:07:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:07:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У разі аварійних відключень або пошкодження водопровідної мережі важливо правильно обрати джерело питної води, подбати про її безпечне зберігання та мати необхідний запас щонайменше на 72 години. Неправильне використання води може спричинити інфекційні захворювання та отруєння.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b0847ec9f960f8fe",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/medicine/virus-yakiy-ye-mayzhe-v-usih-naukovci-z-yelya-poyasnili-yak-infekciya-zapuskaye-rozsiyaniy-skleroz-50671928.html",
+      "title": "Пів століття пошуків дали надію. Вчені з Єля знайшли можливу першопричину розсіяного склерозу",
+      "published_at": "2026-12-31T04:06:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:06:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Науковці з Єльської школи медицини, імовірно, розкрили фундаментальну причину розвитку розсіяного склерозу.",
+      "categories": [
+        "Техно/Медицина"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "20523a84485aa3a3",
+      "source_id": "map-289",
+      "source": "МикВісті",
+      "geography": "regional",
+      "source_region": "mykolaiv",
+      "url": "https://nikvesti.com/news/public/328778-planovi-vidkliuchennia-svitla-mykolaievi-31-hrudnia-adresy",
+      "title": "Планові відключення світла в Миколаєві на 31 грудня: адреси",
+      "published_at": "2026-12-31T04:01:01+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:01:01 +0200",
+      "fetched_at": "2026-12-31T02:41:58+00:00",
+      "description": "У четвер, 31 грудня, «Миколаївобленерго» вимикатиме світло в Миколаєві через планові ремонтні роботи. Адреси й години відключень.",
+      "categories": [
+        "Суспільство"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "f8d1702a4fee4ecb",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2026/12/31/sogodni-31-grudnya-2026-yake-svyato-ta-den-v-istoriyi",
+      "title": "Сьогодні 31 грудня 2026: яке свято та день в історії",
+      "published_at": "2026-12-31T04:00:44+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:00:44 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "31 грудня – переддень Нового року, в Україні – Щедрий вечір (Маланка). Цього дня в...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "467cd065922feb4f",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200265-u-krimu-nastupnogo-roku-ne-prijmatimut-ditej-u-sanatorii-j-tabori.html",
+      "title": "У Криму наступного року не прийматимуть дітей у санаторії й табори",
+      "published_at": "2026-12-31T03:54:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:54:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У тимчасово окупованому Криму призупинили на наступний рік прийом дітей у санаторіях і оздоровчих таборах. Російські окупанти пояснюють це «заходами безпеки».",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c14a615ef5d571a8",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260220.html",
+      "title": "Сибіга обговорив із главою МЗС Ірландії продовження перемир'я після свят, підтримку ЄС та вступні переговори – МЗС",
+      "published_at": "2026-12-31T03:51:13+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:51:13 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Міністр закордонних справ України Андрій Сибіга провів телефонні переговори з міністеркою закордонних справ Ірландії Гелен Макенті, під час яких подякував за лідерство країни під час головування в Раді ЄС, обговорив нагальні потреби України й подальшу фінансову підтримку з боку Євросоюзу, а також наголосив, що перемир'я можна продовжити й після завершення свят, повідомило Міністерство закордонних справ України.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d6a366e7632a2b17",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/novorichne-peremir-ya-ssha-stezhat-za-dotrimannyam-rezhimu-pripinennya-vognyu-mizh-ukrajinoyu-ta-rf-50672212.html",
+      "title": "США продовжать моніторинг режиму припинення вогню між Україною та Росією — EUCOM",
+      "published_at": "2026-12-31T03:49:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:49:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Сполучені Штати продовжать стежити за дотриманням новорічного режиму припинення вогню між Україною та Росією, який розпочався о 23:01 30 грудня.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4c4d3ed8e4f866a7",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/magnitnye-buri-kakoj-budet-geomagnitnaya-obstanovka-v-odesse-v-kanun-novogo-goda",
+      "title": "Магнитные бури: какой будет геомагнитная обстановка в Одессе в канун Нового года",
+      "published_at": "2026-12-31T03:43:46+00:00",
+      "published_raw": "Thu, 31 Dec 2026 03:43:46 +0000",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "В четверг, 31 декабря, серьезных магнитных бурь не ожидается — геомагнитное поле будет преимущественно спокойным. Лишь в ночные и предутренние часы возможны небольшие возмущения, которые к утру полностью сойдут на нет. Сообщение Магнитные бури: какой будет геомагнитная обстановка в Одессе в канун Нового года появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "магнитные бури",
+        "прогноз"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9ac7b4ae463a8287",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-vidbudova/4200512-agentstvo-vidnovlenna-gotue-do-rekonstrukcii-pat-punktiv-propusku.html",
+      "title": "Агентство відновлення готує до реконструкції п’ять пунктів пропуску",
+      "published_at": "2026-12-31T03:42:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:42:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Агентство відновлення до кінця 2027 року планує завершити реконструкцію п’яти пунктів пропуску на державному кордоні.",
+      "categories": [
+        "Відбудова"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c4c7683e6ab620a2",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/putin-ne-dosyag-strategichnih-ciley-2027-rosiya-vvazhaye-perelomnim-rokom-gricak-novini-ukrajini-50672011.html",
+      "title": "«Путін має стати Акелою, що промахнувся». Стратегічна перемога над Росією цілком можлива — розмова з істориком Грицаком про підсумки 2026-го",
+      "published_at": "2026-12-31T03:33:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:33:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Історик та професор Українського католицького університету Ярослав Грицак підсумував в інтерв'ю Radio NV, чим був важливим 2026 рік, чому удари по тилу не переломили хід війни, як того хотіла Росія. А також розповів, що буде означати цілком можлива стратегічна перемога над Росією, на якому етапі війни ми перебуваємо і чому українці довіряють ексголовкому Валерію Залужному.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "93b9a48004d591f3",
+      "source_id": "map-569",
+      "source": "Цукр",
+      "geography": "regional",
+      "source_region": "sumy",
+      "url": "https://cukr.city/news/u-sumskiy-hromadi-vstanovyly-30-pamiatnykh-tablychok-z-istoriiamy-polehlykh-viyskovykh",
+      "title": "У Сумській громаді за 39 тисяч гривень встановили 30 табличок з історіями полеглих воїнів",
+      "published_at": "2026-12-31T03:32:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:32:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У Сумській громаді встановили 30 табличок загиблих захисників і захисниць. На кожній із них — портрети й QR-коди з історіями полеглих. На виготовлення меморіальних дощок виділили 39 тисяч гривень з бюджету громади. Про це повідомили в Сумській міській раді.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "64459c0e97940c51",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/opinion/raketna-ataka-30-grudnya-yak-zminilas-taktika-chim-bili-po-ukrajini-i-chomu-nastupna-mozhliva-5-sichnya-50672179.html",
+      "title": "Куди поділись Іскандери. І звідки знов взялись Кинджали",
+      "published_at": "2026-12-31T03:24:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:24:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Наступне вікно для великої комбінованої атаки — 5 січня",
+      "categories": [
+        "Погляди"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dbc0cac6f35ac2bf",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/rosiyi-benzyn-dyzel-rik-podorozhchaly-16-18-cherez-ukrayinski-udary-po-npz-reuters",
+      "title": "У росії бензин і дизель за рік подорожчали на 16-18% через українські удари по НПЗ – Reuters",
+      "published_at": "2026-12-31T03:22:57+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:22:57 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "У росії бензин АІ-92 та АІ-95 за 2026 рік подорожчав більш ніж на 17 відсотків, дизель – на 16,3 відсотків. Серед причин зростання цін – удари по нафтопереробних заводах.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c97bb9528a960163",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200516-za-pidsumkami-marafonu-geneticnij-kod-smaku-vipustili-zbirnik-32-tradicijnih-strav-sumsini.html",
+      "title": "За підсумками марафону «Генетичний код смаку» випустили збірник 32 традиційних страв Сумщини",
+      "published_at": "2026-12-31T03:19:24+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:19:24 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "На Сумщині підбили підсумки обласного фестивального марафону здорового харчування «Генетичний код смаку», головним результатом якого став випуск збірника традиційних кулінарних рецептів Сумщини.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5c58fe80e65d52f6",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/food/eat/yaki-zalishki-svyatkovogo-zastillya-ne-mozhna-davati-kuryam-shcho-bezpechno-dlya-ptici-50671922.html",
+      "title": "Після новорічного застілля. Залишки яких святкових страв можна давати курям, а які — ні",
+      "published_at": "2026-12-31T03:15:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:15:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Після застіль часто залишаються страви, якими можна пригостити домашню птицю. Втім, не всі продукти зі святкового столу безпечні для курей. Розповідаємо, які залишки можна додавати до їхнього раціону, а від яких краще відмовитися.",
+      "categories": [
+        "Food/Їжа"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c10898793af6ee5f",
+      "source_id": "map-340",
+      "source": "Гвара Медіа",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://gwaramedia.com/z-polonu-povernuvsya-31-vijskovij-z-harkivshhini",
+      "title": "З полону повернувся 31 військовий з Харківщини",
+      "published_at": "2026-12-31T03:11:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:11:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "30 грудня під час третього етапу 78-го обміну військовополоненими до України вдалося повернути 31 жителя Харківської області. Про це повідомив начальник Харківської обласної військової адміністрації Олег Синєгубов. За його словами, з полону повернулися 15 харків’ян, по одному мешканцю Берестина і Богодухова, а також жителі Куп’янського, Чугуївського, Ізюмського, Лозівського, Харківського, Берестинського та Богодухівського районів. Зазначається, що наймолодшому звільненому військовому — 30 років, а найстаршому — 60.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d14cd91d46b6cc43",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200514-nezracogo-krimskogo-politvazna-oleksandra-sizikova-etapuut-u-rosii-v-nevidomomu-napramku.html",
+      "title": "Незрячого кримського політв'язня Олександра Сізікова етапують у Росії в невідомому напрямку",
+      "published_at": "2026-12-31T03:09:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:09:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Кримського політв'язня Олександра Сізікова доправили до СІЗО №1 у Красноярську. Це проміжний пункт етапування: найближчим часом його везтимуть далі, але кінцевий маршрут і терміни перебування в ізоляторі залишаються невідомими.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "717a29a3c878f139",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/life/145337-dlia-vodiyiv-u-diyi-zaprovadyly-novovvedennia-za-5-dniv-pryyde-spovishchennia-pro-avtotsyvilku",
+      "title": "Для водіїв у Дії запровадили нововведення: за 5 днів прийде сповіщення про автоцивілку",
+      "published_at": "2026-12-31T03:05:30+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:05:30 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Мобільний застосунок Дія сповіщатиме про завершення терміну чинності автоцивілки. Для водіїв пояснили, як працюватиме нова система.",
+      "categories": [
+        "Життя"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "84a130c1335f80db",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/world/2026/12/31/792228_merts_novorichnomu_privitanni.html",
+      "title": "Мерц у новорічному привітанні пообіцяв завершити \"нічне жахіття\" війни Росії проти України",
+      "published_at": "2026-12-31T02:56:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:56:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Канцлер багато говорив про силу демократії і протистояння радикальним поглядам.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "18af4feedb63bbb6",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/usa/do-100-tisjach-u-truth-social-suddja-u-ssha-nazvav-nekonstitutsijnim-platnij-dostup-do-dopisiv-trampa.html",
+      "title": "До $100 тисяч: суддя у США назвав неконституційним платний ранній доступ до дописів Трампа у Truth Social",
+      "published_at": "2026-12-31T02:56:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:56:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Суд окремо розгляне, чи може Білий дім публікувати офіційні повідомлення лише в Truth Social.",
+      "categories": [
+        "США"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "6bbd1f1bbbb5dc63",
+      "source_id": "slovoidilo",
+      "source": "Слово і Діло",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://slovoidilo.ua/2026/12/31/novyna/suspilstvo/kyyevi-ta-shhe-dvox-oblasnyx-centrax-skasuvaly-avarijni-vidklyuchennya-svitla-yaka-sytuacziya-rehionax",
+      "title": "У Києві та ще двох обласних центрах скасували аварійні відключення світла: яка ситуація в регіонах",
+      "published_at": "2026-12-31T02:51:41+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:51:41 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Київ і область повернулися до графіків відключень світла. У Харкові скасували аварійні знеструмлення, а в Дніпрі діють стабілізаційні графіки.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bc86bb914204ab32",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/opinion/nam-treba-vizhiti-zoya-kazanzhi-pro-pidsumki-ta-nehoroshi-peredchuttya-naperedodni-2027-50671911.html",
+      "title": "Ми перебуваємо десь у 1939-му, а світ летить у тартарари",
+      "published_at": "2026-12-31T02:51:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:51:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "З тяжким серцем пишу цей текст, підбиваючи так звані підсумки 2026-го року",
+      "categories": [
+        "Погляди"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "736ad0148791536a",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200438-na-dorogah-ukraini-z-31-grudna-pocinaut-pracuvati-se-70-kompleksiv-avtofiksacii-porusen-pdr.html",
+      "title": "На дорогах України з 31 грудня починають працювати ще 70 комплексів автофіксації порушень ПДР",
+      "published_at": "2026-12-31T02:48:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:48:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "На автомобільних дорогах України з 31 грудня запускають ще 70 камер автоматичної фіксації порушень правил дорожнього руху.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
     {
       "id": "e5695525eb0c0c13",
       "source_id": "map-875",
@@ -56,6 +1725,25 @@
       "description": "",
       "categories": [
         "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "be3e0da95bf0c8b5",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/politics/ukrajinska-balistika-nestacha-finansuvannya-galmuye-ataki-na-moskvu-poyasnennya-eksperta-50672109.html",
+      "title": "Балістики на Москву немає, бо наша система фінансування недосконала — Криволап",
+      "published_at": "2026-12-31T02:41:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 04:41:00 +0200",
+      "fetched_at": "2026-12-31T05:59:42+00:00",
+      "description": "Авіаційний експерт Костянтин Криволап в інтерв’ю Radio NV заявив, що Україна досі не атакує Москву балістикою, бо українська система фінансування її виробників недосконала.",
+      "categories": [
+        "Україна/Політика"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -638,25 +2326,6 @@
       "fetched_at": "2026-12-31T02:41:58+00:00",
       "description": "за командою диспетчерського центру НЕК \"Укренерго\". Про це повідомили у ЦЕК. ЦЕК повідомляє про повернення до графіків погодинних відключень електроенергії. Екстрені аварійні відключення більше не застосовуються згідно з рішенням диспетчерського центру НЕК \"Укренерго\".",
       "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
-      "id": "7ea5e6c40cb3fb11",
-      "source_id": "nv",
-      "source": "NV",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://nv.ua/ukr/ukraine/politics/privitannya-volodimira-zelenskogo-na-noviy-rik-2027-koli-ta-de-divitisya-promovu-50672030.html",
-      "title": "Де і коли дивитися новорічне звернення Зеленського — п’яте за час повномасштабної війни",
-      "published_at": "2026-12-31T00:40:00+00:00",
-      "published_raw": "Thu, 31 Dec 2026 02:40:00 +0200",
-      "fetched_at": "2026-12-31T02:41:58+00:00",
-      "description": "Увечері в четвер, 31 грудня - в останній день 2026 року - президент України Володимир Зеленський звернеться до українців із традиційною новорічною промовою.",
-      "categories": [
-        "Україна/Політика"
-      ],
       "date_issues": [],
       "content_signals": {},
       "status": "new"
@@ -1294,7 +2963,7 @@
       "published_at": "2026-12-30T22:48:29+00:00",
       "published_raw": "Thu, 31 Dec 2026 00:48:29 +0200",
       "fetched_at": "2026-12-31T02:41:58+00:00",
-      "description": "Із 1 січня 2027 року в Україні планують підвищити зарплати педагогам на 10%, а допомогу дітям з інвалідністю – до 8 та 16 тисяч гривень.",
+      "description": "Із 1 січня 2027 року в Україні планують підвищити зарплати педагогам на 10 відсотків, а допомогу дітям з інвалідністю – до 8 та 16 тисяч гривень.",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -1585,28 +3254,6 @@
       "status": "new"
     },
     {
-      "id": "20523a84485aa3a3",
-      "source_id": "map-289",
-      "source": "МикВісті",
-      "geography": "regional",
-      "source_region": "mykolaiv",
-      "url": "https://nikvesti.com/news/public/328778-planovi-vidkliuchennia-svitla-mykolaievi-31-hrudnia-adresy",
-      "title": "Планові відключення світла в Миколаєві на 31 грудня: адреси",
-      "published_at": "2026-12-30T22:16:07+00:00",
-      "published_raw": "Thu, 31 Dec 2026 00:16:07 +0200",
-      "fetched_at": "2026-12-31T02:41:58+00:00",
-      "description": "У четвер, 31 грудня, «Миколаївобленерго» вимикатиме світло в Миколаєві через планові ремонтні роботи. Адреси й години відключень.",
-      "categories": [
-        "Суспільство"
-      ],
-      "date_issues": [],
-      "content_signals": {
-        "search": "yes",
-        "ai-train": "no"
-      },
-      "status": "new"
-    },
-    {
       "id": "baf347b2ccf65e69",
       "source_id": "nv",
       "source": "NV",
@@ -1891,14 +3538,19 @@
   ],
   "errors": [
     {
+      "source": "Суспільне Новини",
+      "feed": "https://suspilne.media/rss/all.rss",
+      "error": "https://suspilne.media/rss/all.rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE "
+    },
+    {
       "source": "Еспресо",
       "feed": "https://espreso.tv/rss",
       "error": "https://espreso.tv/rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <ht"
     },
     {
-      "source": "Молодий буковинець",
-      "feed": "https://molbuk.ua/rss.xml",
-      "error": "https://molbuk.ua/rss.xml: The read operation timed out"
+      "source": "УР. Чернігів",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g",
+      "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g: HTTP 503 <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *{margin:0;pad"
     },
     {
       "source": "Militarnyi",
@@ -1917,6 +3569,12 @@
       "fetched": 100,
       "added": 100,
       "errors": 4
+    },
+    {
+      "at": "2026-12-31T05:59:42+00:00",
+      "fetched": 173,
+      "added": 85,
+      "errors": 5
     }
   ]
 }

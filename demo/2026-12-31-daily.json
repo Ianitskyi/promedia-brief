@@ -1,0 +1,1386 @@
+{
+  "date": "2026-12-31",
+  "variant": "daily",
+  "audio": "demo/2026-12-31-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 311.15,
+  "asr_mean_cer": 0.022,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 14. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "e9f41441a586a7749e9c75d52097cf37b2c72a3618a3f7de274644192216f3d6",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2026-12-31-daily/intro.mp3",
+      "duration_sec": 13.41,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок четверга тридцять першого грудня: масована російська атака на енергетику, обмін полоненими та заява Франції про перехоплення російських ракет над Україною."
+      ],
+      "sources": []
+    },
+    {
+      "id": "section-ukraine",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-31-daily/section-ukraine.mp3",
+      "duration_sec": 2.2,
+      "text": [
+        "Новини України."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по енергетиці",
+      "audio": "demo/2026-12-31-daily/story-1.mp3",
+      "duration_sec": 29.91,
+      "topics": [
+        "Війна та безпека",
+        "Економіка",
+        "Політика",
+        "Суспільство"
+      ],
+      "regions": [
+        "kyiv",
+        "chernihiv",
+        "dnipropetrovsk",
+        "donetsk",
+        "kharkiv",
+        "kirovohrad",
+        "mykolaiv",
+        "odesa",
+        "poltava",
+        "sumy",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "Через російські атаки на енергетику у восьми областях масштабні знеструмлення, повідомили в Укренерго.",
+        "Без світла значна кількість споживачів у Сумській, Харківській, Полтавській, Кіровоградській, Дніпропетровській, Запорізькій, Донецькій та Чернігівській областях.",
+        "У Києві, Харкові та Дніпрі зупинялося метро.",
+        "За словами Зеленського, понад 420 тисяч родин залишаються без світла.",
+        "Міністр енергетики Денис Шмигаль заявив, що ремонтні бригади готові працювати цілодобово під час новорічного перемир'я."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276783-cherez-ataky-rf-u-vosmy-oblastiakh-ukrayiny-masshtabni-znestrumlennia-shche-v-nyztsi-rehioniv-diiut-avariyni-vidkliuchennia"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471881-cerez-obstrili-rf-naavni-masstabni-znestrumlenna-u-vosmi-oblastah-ukraini-ukrenergo"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792130_situatsiya_energosistemi_vosmi.html"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/30/u-vosmy-oblastiakh-ukrainy-zafiksuvaly-masshtabni-znestrumlennia-ukrenerho"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ukrenerho-masshtabni-znestrumlennia-visim-oblastei/33930905.html"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-cherez-ataki-rf-u-vosmi-oblastyakh-masshtabni-znestrumlennya-u-kievi-ta-trokh-regionakh-diyut-avariyni-vidklyuchennya"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4200466-skladna-situacia-z-energetikou-v-kiivskomu-regioni-ta-na-livoberezzi-ukraini-smigal.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314090-energetiki-vidnovlyuyut-elektropostachannya-pislya-masovanoyi-ataki-rosiyi"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/masshtabni-znestrumlennia-v-ukraini-chernihivshchyna-povnistiu-bez-svitla"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kropyvnytskiy/1471891-masstabni-znestrumlenna-v-kirovogradskij-i-se-semi-oblastah-ukrenergo"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260207.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/politics/shmigal-pro-ataku-na-energetiku-30-grudnya-rosiya-bila-po-ges-i-pidstanciyah-50672186.html"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/30/ukrayina-vidnovlyuye-energosystemu-pislya-nichnyh-atak-shmygal-povidomyv-pro-sytuatsiyu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792008_zelenskiy_420_tisyach_rodin.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471644-pisla-masovanoi-ataki-rf-ponad-420-tisac-rodin-v-ukraini-zalisautsa-bez-svitla-zelenskij"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127130-masovana-ataka-rf-vorog-vipustiv-po-ukrayini-15-balisticnix-do-40-krilatix-raket-ta-blizko-350-droniv"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/masovana-ataka-rosii-na-ukrainu-ponad-420-tysiach-rodyn-bez-svitla"
+        },
+        {
+          "name": "РАІ",
+          "url": "https://rai.ua/novyny/v-odesi-shche-ponad-420-tysiach-rodyn-zalyshaiutsia-bez-svitla"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314125-v-ukrayini-pidvishchat-zarplati-medikam-komu-i-skilki-platitimut-iz-lyutogo-ta-kvitnya-2027-roku"
+        },
+        {
+          "name": "Громада. Груп",
+          "url": "https://gromada.group/news/all/u-harkovi-vdruge-za-den-zupinili-metro-cherez-problemi-z-elektropostachannyam"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/30/blekaut-u-harkovi-vdruge-za-den-zupynylysya-metro-ta-elektrotransport"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/u-kyievi-kharkovi-ta-dnipri-zupynyly-abo-obmezhyly-rukh-metro-cherez-problemy-z-elektropostachanniam"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/30/u-harkovi-do-15-sichnya-zaboronyly-ruh-na-dilyantsi-vul-pechenizkoyi"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/metro-zupinilosya-v-kiyevi-harkovi-ta-dnipri-znestrumlennya-pislya-atak-na-energetiku-30-grudnya-50672122.html"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/30/intervali-ruhu-poyizdiv-skorotili-yak-zaraz-hodit-metro-v-harkovi"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/news/suspilstvo/harkiv-bez-svitla-30-grudna-zupinilisa-metro-ta-elektrotransport.html"
+        },
+        {
+          "name": "Накипіло",
+          "url": "https://nakypilo.ua/novyny/u-vsomu-kharkovi-vdruhe-za-den-znyklo-svitlo"
+        },
+        {
+          "name": "MediaPort",
+          "url": "https://mediaport.ua/blekaut-u-kharkovi-vdruhe-za-dobu-zupynyvsia-elektrotransport"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/u-harkovi-pripineno-elektropostachannya-cherez-obstrili-miskrada"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/u-harkovi-cherez-problemi-zi-svitlom-zupinili-metro-ta-elektrotransport"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2026/12/30/harkivskyj-metropoliten-vidnovyv-robotu-na-vsih-troh-liniyah"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2026/12/30/do-seredini-sichnya-v-harkovi-zaboronyat-proyizd-na-odnij-iz-vulits"
+        },
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/na-vuliczi-pechenizkij-u-harkovi-obmezhili-ruh-do-15-sichnya"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1471862-u-harkovi-ta-gromadah-oblasti-druga-hvila-blekautu-30-grudna-cerez-obstrili-rf"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/news/nadzvichajni-podiyi/harkiv-i-oblast-zalisilisa-bez-svitla-cerez-rosijski-udari.html"
+        }
+      ]
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Шахтарі під землею",
+      "audio": "demo/2026-12-31-daily/story-2.mp3",
+      "duration_sec": 21.26,
+      "topics": [
+        "Війна та безпека",
+        "Технології та AI"
+      ],
+      "regions": [
+        "kirovohrad",
+        "dnipropetrovsk"
+      ],
+      "text": [
+        "Рятувальники ДСНС евакуювали 332 гірників зі знеструмлених шахт Криворіжжя та Кіровоградщини.",
+        "Через блекаут шахтарі опинилися під землею на глибині від 465 до 1135 метрів.",
+        "Усіх підняли на поверхню."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792068_krivorizhzhi_kirovogradschini.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259892.html"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/30/cherez-blekaut-na-kryvorizhzhi-ta-kirovohradshchyni-znestrumylo-shakhty-riatuvalnyky-evakuiuvaly-332-hirnykiv"
+        },
+        {
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/evakuatsiia-shakhtariv-kryvorizhzhia-2"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/na-shahtah-kryvorizhzhya-ta-kirovogradshhyny-vryatovano-332-girnyka-yaki-opynylysya-pid-zemleyu-pid-i577267"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/dsns-evakuiuvala-332-shakhtariv-zi-znestrumlenykh-shakht-na-kryvorizhzhi-ta-kirovohradshchyni"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/incidents/328756-ponad-300-shakhtariv-zastriahly-zemleiu-blekaut-usikh-evakuiuvaly"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/30/ryatuvalnyky-evakuyuvaly-332-girnykiv-yaki-zastryagly-pid-zemleyu-na-kirovogradshhyni-ta-kryvorizhzhi-foto"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.com.ua/news/ponad-300-hirnykiv-evakuiuvaly-iz-znestrumlenykh-shakht-kirovohradshchyny-ta-kryvorizhzhia-foto"
+        },
+        {
+          "name": "Без Купюр",
+          "url": "https://kypur.net/cherez-znestrumlennya-shaht-na-kirovogradshhyni-ta-kryvorizhzhi-evakuyuvaly-332-girnykiv"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kropyvnytskiy/1471891-masstabni-znestrumlenna-v-kirovogradskij-i-se-semi-oblastah-ukrenergo"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.com.ua/news/kirovohradshchyna-znestrumlena-cherez-avariiu-v-enerhosystemi-na-tli-rosiiskykh-atak"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132871-unochi-stalasya-masshtabna-avariya-v-energosistemi-dnipropetrovska-kirovogradska-ta-shche-kilka-oblastey-zalishilisya-bez-svitla"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Обмін полоненими",
+      "audio": "demo/2026-12-31-daily/story-3.mp3",
+      "duration_sec": 19.15,
+      "topics": [
+        "Війна та безпека",
+        "Політика",
+        "Міжнародне"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "donetsk",
+        "kharkiv",
+        "kherson",
+        "luhansk",
+        "sumy",
+        "vinnytsia",
+        "zaporizhzhia"
+      ],
+      "text": [
+        "Україна повернула з російського полону 350 військових у межах третього етапу великого обміну, повідомив Зеленський.",
+        "За даними Координаційного штабу, більшість із них потрапили в полон на Донецькому напрямку і були в неволі понад два роки.",
+        "Обмін відбувся за домовленостями, досягнутими в Абу-Дабі."
+      ],
+      "sources": [
+        {
+          "name": "Гвара Медіа",
+          "url": "https://gwaramedia.com/vidbuvsya-tretij-etap-obminu-polonenimi-do-ukrayini-povernulisya-350-vijskovih"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276746-do-ukrayiny-iz-rosiyskoho-polonu-povernuly-350-viyskovykh-vidbuvsia-tretiy-etap-velykoho-obminu"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/obmin-viyskovopolonenimi-ukrajina-rosiya-pershiy-etap-povernennya-lyudey-50672074.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471550-ukraina-ta-rosia-proveli-tretij-etap-velikogo-obminu"
+        },
+        {
+          "name": "18000",
+          "url": "https://18000.com.ua/strichka-novin/pid-chas-tretogo-etapu-obminu-polonenimi-dodomu-povertayutsya-350-ukrayinciv"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/ukrayina-ta-rf-provely-novyj-etap-masshtabnoho-obminu-polonenymy"
+        },
+        {
+          "name": "Дивись.info",
+          "url": "https://dyvys.info/2026/12/30/z-rosijskogo-polonu-do-ukrayiny-povernulysya-350-voyiniv-dopovnyuyetsya"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/ukrayini-vdalosya-povernuty-z-polonu-shhe-350-zahysnykiv"
+        },
+        {
+          "name": "Прихист",
+          "url": "https://prikhist.com/2026/12/30/ukraina-povernula-z-rosijskoho-polonu-shche-350-zakhysnykiv"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-vidbuvsya-tretij-etap-velykogo-obminu-polonenymy-dodomu-povertayutsya-350-ukrayintsiv-i577278"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15879-shche-350-ukrayintsiv-povernuly-z-polonu"
+        },
+        {
+          "name": "Zaholovok.com.ua (Закарпаття. Про головне)",
+          "url": "https://zaholovok.com.ua/z-rosiyskoho-polonu-zvilnyly-shche-350-ukrayinskykh-zakhysnykiv"
+        },
+        {
+          "name": "ПІК",
+          "url": "https://pik.net.ua/2026/12/30/z-rosijskogo-polonu-povernulysya-shhe-350-ukrayintsiv"
+        },
+        {
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/z-rosijskogo-polonu-zvilnili-shhe-350-ukrainskix-zaxisnikiv"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792110_noviy_etap_velikogo_obminu.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792110_tretiy_etap_velikogo_obminu.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/z-rosijskogo-polonu-povernulysya-shhe-350-ukrayintsiv"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/zahisniki-hersonschini-povertajutsja-dodomu-v-mezhah-velikogo-obminu-polonenimi"
+        },
+        {
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368911-vidbuvsia-tretii-etap-velykogo-obminu-v-ukrainu-povertautsia-shche-350-polonenykh.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4200366-tretij-etap-velikogo-obminu-dodomu-povertautsa-350-ukrainciv.html"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/350-zakhysnykiv-povertaiutsia-dodomu-ukraina-ta-rosiia-provely-tretii-etap-naibilshoho-obminu-polonenymy"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/30/tretii-etap-naibilshoho-obminu-dodomu-povernulysia-700-viiskovykh"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/30/vidbuvsia-shche-odyn-obmin-polonenymy-dodomu-povernulysia-350-viyskovykh"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127224-dodomu-povertaiutsia-350-ukrayinciv-vidbuvsia-cergovii-etap-obminu-polonenimi"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/naperedodni-novoho-roku-ukraina-povertaie-z-rosiyskoho-polonu-shche-350-viyskovykh"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/u-miezhakh-3-gho-ietapu-vielikogho-obminu-polonienimi-do-ukrayini-poviernulisia-shchie-350-zakhisnikiv"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/tretii-etap-velikogo-obminu-polonenimi-shhe-350-ukrayinskix-voyiniv-povertaiutsia-dodomu"
+        },
+        {
+          "name": "#ШОТАМ",
+          "url": "https://shotam.info/v-ukrainu-z-rosiyskoho-polonu-povernuly-350-viyskovykh"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/30/ukraina-povernula-z-rosijskoho-polonu-shche-350-vijskovykh"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/defence/328763-vidbuvsia-tretii-etap-velykoho-obminu-dodomu-yidut-350-ukraintsiv"
+        },
+        {
+          "name": "Репортер",
+          "url": "https://report.if.ua/viyna/ukrayina-povernula-z-polonu-shhe-350-zahysnykiv"
+        },
+        {
+          "name": "20 хвилин. Вінниця",
+          "url": "https://vn.20minut.ua/Podii/velikiy-obmin-trivae-sche-350-ukrayinskih-zahisnikiv-povertayutsya-dod-12016756.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/30/ukrayina-povernula-z-rosijskogo-polonu-shhe-350-vijskovyh-vidbuvsya-tretij-etap-velykogo-obminu"
+        },
+        {
+          "name": "Шпальта",
+          "url": "https://shpalta.media/2026/12/30/z-rosijskogo-polonu-zvilnili-shhe-350-ukra%d1%96nskix-zaxisnikiv"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/z-rosijskogo-polonu-povernuly-350-ukrayinskyh-vijskovyh"
+        },
+        {
+          "name": "20 хвилин. Тернопіль",
+          "url": "https://te.20minut.ua/Podii/nashi-vdoma-z-rosiyskoyi-nevoli-vizvolili-sche-350-zahisnikiv-12016757.html"
+        },
+        {
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/bea38cb6-e207-4483-afb0-0f08813caea3"
+        },
+        {
+          "name": "Полісся News",
+          "url": "https://polissia.news/ukrayina-povernula-z-polonu-shhe-350-zahysnykiv-u-mezhah-78-go-obminu"
+        },
+        {
+          "name": "Бахмут IN.UA",
+          "url": "https://bahmut.in.ua/sogodni-vidbuvsya-tretij-etap-velykogo-obminu-polonenymy-dodomu-povertayutsya-350-ukrayincziv"
+        },
+        {
+          "name": "А.С.С.",
+          "url": "https://acc.cv.ua/news/chernivtsi/z-rosiyskogo-polonu-zvilnili-sche-dvoh-bukovinciv-123959"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/z-rosijskogo-polonu-povernuly-350-ukrayinskyh-zahysnykiv-sered-yakyh-ye-oboronczi-donechchyny"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1471994-vosmero-voiniv-povernulisa-pid-cas-obminu-30-grudna-zvilnili-bijciv-doneckoi-ta-luganskoi-brigad-tro"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/ukrayina-ta-rf-obminyalysya-vijskovopolonenymy-za-formuloyu-350-na-350-i577270"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/415112-u-bilorusi-zavershyvsya-pershyj-den-obminu-vijskovopolonenymy"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070114"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132882-ukrajina-ta-rosiya-proveli-obmin-polonenimi-u-formati-350-na-350"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/z-polonu-povernuli-350-ukrayinciv-zokrema-viiskovix-iaki-voiuvali-na-xersonshhini"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1471994-vosmero-voiniv-povernulisa-pid-cas-obminu-30-grudna-zvilnili-bijciv-doneckoi-ta-luganskoi-brigad-tro"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/budanov-arakhamiia-ta-lubinets-prybuly-na-mistse-obminu-polonenymy-z-rosiieiu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/31/8070177"
+        }
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Вибух у Києві",
+      "audio": "demo/2026-12-31-daily/story-4.mp3",
+      "duration_sec": 20.5,
+      "topics": [
+        "Війна та безпека",
+        "Суспільство"
+      ],
+      "regions": [
+        "kyiv",
+        "lviv"
+      ],
+      "text": [
+        "У Святошинському районі Києва 30 грудня стався вибух в офісному центрі, шестиповерхова будівля частково зруйнована.",
+        "Рятувальники врятували 4 чоловіків, їх госпіталізували.",
+        "За попередніми даними поліції, у підвальному складському приміщенні загорілися акумулятори."
+      ],
+      "sources": [
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276773-bilia-tts-akadem-siti-v-kyyevi-prolunav-vybukh-na-toy-moment-tryvohy-ne-oholoshuvaly"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070102"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200351-u-svatosinskomu-rajoni-kieva-stavsa-vibuh-v-ofisnomu-centri.html"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/u-sviatoshynskomu-raioni-kyieva-stavsia-vybukh-v-ofisnii-budivli-vynykla-pozhezha-pid-zavalamy-mozhut-buty-liudy"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/chastina-budivli-obvalilasja-pid-zavalami-mozhut-buti-ljudi-u-kijevi-stavsja-vibukh-v-ofisnomu-tsentri.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/30/u-kyyevi-stavsya-vybuh-v-ofisnomu-tsentri-poperedno-pid-zavalamy-mozhut-buty-lyudy"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/30/u-kyievi-stavsia-vybukh-v-ofisnomu-tsentri"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132880-u-kiyevi-stavsya-vibuh-v-ofisi-budivlya-obvalilas-pid-zavalami-ye-lyudi"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15869-v-ofisnomu-tsentri-na-akademmistechku-stavsya-vybukh-pid-zavalamy-ye-lyudy"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyiv-vybuh-zavaly-klychko/33930800.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/v-kyyevi-progrymiv-vybuh-obvalylasya-budivlya-pid-zavalamy-mozhut-buty-lyudy"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/kyyevi-prolunav-vybux-ofisnomu-centri-zavalamy-lyudy"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/30/u-kyievi-stavsia-vybukh-v-ofisnomu-tsentri-pid-zavalamy-shukaiut-liudej"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/kyiv/akadem-siti-u-kiyevi-bilya-tc-stavsya-vibuh-trivogi-ne-bulo-50672075.html"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/vybukh-u-kyievi-stavsia-bilia-ofisu-derzhavnoho-naukovo-tekhnichnoho-tsentru-z-iadernoi-ta-radiatsiinoi-bezpeky"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259978.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200375-vibuh-u-kievi-stavsa-bila-ofisu-derzavnogo-centru-z-adernoi-ta-radiacijnoi-bezpeki.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/vybuh-u-kyyevi-stavsya-bilya-tsentru-yadernoyi-bezpeky-poshkodzheno-serverne-obladnannya"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/prolunav-vybuh-v-ofisnij-shestypoverhivtsi-v-kyyevi-ye-poraneni-pid-zavalamy-mozhut-buty-lyudy-i577284"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2026/12/30/792096_svyatoshinskomu_rayoni_kiieva.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/30/u-kyievi-stavsia-vybukh-bilia-ofisu-tsentru-iadernoi-bezpeky"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15887-vybukh-stavsya-bilya-tsentru-yadernoyi-bezpeky-v-kyyevi-shcho-vidomo"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/policziya-nazvala-poperednyu-prychynu-vybuxu-ofisnomu-centri-kyyevi"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/u-kyievi-vybukh-zrujnuvav-chastynu-ofisnoho-tsentru-chetvero-postrazhdalykh"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/suspilstvo-u-kievi-stavsya-vibukh-v-ofisnomu-tsentri-u-svyatoshinskomu-rayoni-poperedno-pid-zavalami-e-lyudi"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/vibukh-v-ofisnomu-tsentri-v-kijevi-u-politsiji-nazvali-poperednju-prichinu.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200439-u-kievi-zagasili-pozezi-vid-vibuhu-v-ofisnomu-centri-budivla-castkovo-zrujnovana-cetvero-postrazdalih.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127316-u-kijevi-vibux-castkovo-zruinuvav-sestipoverxovu-budivliu-postrazdali-cetvero-liudei"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/suspilstvo/kyyevi-zrosla-kilkist-postrazhdalyx-vnaslidok-masovanoyi-nichnoyi-ataky"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/metro-zupinilosya-v-kiyevi-harkovi-ta-dnipri-znestrumlennya-pislya-atak-na-energetiku-30-grudnya-50672122.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kyiv/1471738-vodijku-land-rover-prosat-vzati-pid-vartu-pisla-smerti-patrulnogo-ta-zagibeli-zinki-v-kievi"
+        }
+      ]
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по авіабазі",
+      "audio": "demo/2026-12-31-daily/story-5.mp3",
+      "duration_sec": 16.8,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "lviv"
+      ],
+      "text": [
+        "Сили оборони в ніч на 30 грудня уразили російські літаки Су-34 на авіабазі «Ханська» в Адигеї, повідомив Генштаб.",
+        "Там зафіксували потужні вибухи, пожежу та детонацію.",
+        "Ціль була приблизно за 450 кілометрів від лінії фронту."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070112"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276776-syly-oborony-urazyly-rosiyski-su-34-na-aviabazi-khanska-v-adyheyi"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/30/syly-oborony-urazyly-rosiiski"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4200363-u-genstabi-pidtverdili-urazenna-litakiv-su34-na-aviabazi-hanska-v-respublici-adigea.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/raketi-atakuvali-rosijskij-vijskovij-aerodrom-v-adiheji.html"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/syly-oborony-ukrainy-urazyly-rosiiski-su-34-na-aviabazi-v-adyhei"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/syly-oborony-urazyly-litaky-su-34-na-aviabazi-hanska-v-respublitsi-adygeya-rf"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792106_sili_oboroni_urazili_rosiyski.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471824-sili-oboroni-urazili-litaki-su-34-rosijskih-pks-v-adigei-genstab-zsu"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/aerodrom-hanska-sili-oboroni-urazili-su-34-v-adigeji-50672089.html"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/30/syly-oborony-urazyly-aviabazu-z-rosijskymy-bombarduvalnykamy"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/viyna-z-rosiyeyu-za-300-km-vid-derzhkordonu-sili-oboroni-urazili-rosiyski-vinishchuvachi-su-34-na-viyskovomu-aerodromi-v-adigei"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/syly-oborony-urazyly-litaky-na-rosijskij-aviabazi"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/bezpeka/syly-oborony-vdaryly-po-aviabazi-xanska-znyshheno-vorozhi-su-34"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/genshtab-pidtverdzhuye-syly-oborony-urazyly-litaky-su-34-na-aviabazi-hanska-i577287"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/sili-oboroni-urazili-vinishchuvachi-bombarduvalniki-su-34-na-aviabazi-khanska-v-adieghieyi"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/dietonatsiia-za-450-km-vid-frontu-sili-oboroni-urazili-su-34-na-aviabazi-khanska"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127279-sili-oboroni-urazili-vinishhuvaci-su-34-na-rosiiskii-aviabazi-xanska-v-adigeyi"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132885-sili-oboroni-atakuvali-rosiyski-litaki-su-34-na-aviabazi-hanska"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/30/u-henshtabi-zsu-pidtverdyly-urazhennia-rosiyskykh-litakiv-su-34-na-aviabazi-khanska-v-adyhei"
+        },
+        {
+          "name": "SPEKA",
+          "url": "https://speka.ua/news/udar-po-aerodromu-khanskaia-su-34-vz84e4"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/pidsumky/novyj-obmin-polonenymy-rf-ta-znyshhennya-vorozhyx-su-34.-holovne-den"
+        },
+        {
+          "name": "Перший Запорізький",
+          "url": "https://1news.zp.ua/syly-oborony-urazyly-litaky-su-34-yaki-systematychno-atakuvaly-zaporizhzhya"
+        }
+      ]
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Наслідки російських ударів",
+      "audio": "demo/2026-12-31-daily/story-6.mp3",
+      "duration_sec": 34.43,
+      "topics": [
+        "Війна та безпека",
+        "Політика",
+        "Міжнародне"
+      ],
+      "regions": [
+        "dnipropetrovsk",
+        "odesa",
+        "kherson",
+        "donetsk"
+      ],
+      "text": [
+        "Крім того, унаслідок інших російських ударів за добу в Україні загинула щонайменше 1 людина, ще щонайменше 8 людей поранено.",
+        "Найбільше постраждалих на Херсонщині та Донеччині.",
+        "СБУ заявила, що розкрила подвійний теракт у Дніпрі 29 грудня.",
+        "Удар РФ по Херсону: четверо людей постраждали, 12-денне немовля у вкрай тяжкому стані – МВА.",
+        "Росіяни вбили двох людей у Слов’янську та поранили сімох на Донеччині."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/pravo/2026/12/30/792076_dnipri_rozkrili_podviyniy_terakt.html"
+        },
+        {
+          "name": "Курс",
+          "url": "https://kurs.if.ua/pravoohoronczi-rozkryly-podvijnyj-terakt-u-dnipri"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276771-u-dnipri-vykryly-podviynyy-terakt-na-zamovlennia-rosiyi-vykonavets-zahynuv-yoho-spilnytsiu-zatrymaly-sbu"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1259922.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/30/sbu-rozkryla-podviinyi-terakt"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/dnipro/1471775-podvijnij-terakt-u-dnipri-zaginuv-jmovirno-pricetnij-do-vibuhiv-jogo-spilnicu-zatrimali"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/terakt-u-dnipri-29-grudnya-kuratori-z-rf-pidirvali-vlasnogo-agenta-spilnicyu-zatrimali-50672068.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200348-u-dnipri-rozkrili-podvijnij-terakt-zaginuv-rosijskij-agent-poraneni-12-ludej.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2026/12/30/u-dnipri-rozkryly-podvijnyj-terakt-na-zamovlennya-rosijskyh-spetssluzhb-odnogo-z-vykonavtsiv-likviduvaly-jogo-19-richnu-spilnytsyu-zatrymala-sbu"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/podvijnij-vibukh-u-dnipri-zahiblij-buv-vikonavtsem-teraktu.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-sbu-vybuhu-u-dnipri-terakt/33930867.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/po-garyachyh-slidah-rozkryto-podvijnyj-terakt-u-dnipri-vorog-likviduvav-vlasnogo-agenta-yak-i577289"
+        },
+        {
+          "name": "Dnipro.media",
+          "url": "https://dnipro.media/novyny-dnipro/podvijnyj-terakt-u-dnipri-rosijski-spetssluzhby-likviduvaly-vlasnogo-agenta-jogo-jmovirnu-spilnytsyu-zatrymaly"
+        },
+        {
+          "name": "Місто і річка",
+          "url": "https://mistorichka.media/novyny/vymahav-hroshi-u-viiskovoho-v-dnipri"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/u-tsentri-hersona-dron-atakuvav-kvartiru-tjazhko-poraneno-nemovlja"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792190_rosiyani_vdarili_dronom_kvartiri.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1471973-dron-rf-atakuvav-kvartiru-u-hersoni-u-akij-perebuvalo-nemovla-ditina-u-vkraj-tazkomu-stani"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-hersoni-vid-rosijskogo-udaru-otrymala-vidkrytu-cherepno-mozkovu-travmu-12-denna-divchynka-i577314"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260188.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-na-herson-30-grudnya-novonarodzhennaya-divchinka-otrimala-tyazhki-travmi-vnaslidok-udaru-rf-50672189.html"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/vnaslidok-ataki-drona-rosiiskix-viisk-u-xersoni-poranene-nemovlia"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/bezpeka/vijska-rf-vdaryly-po-kvartyri-centri-xersona-postrazhdalo-12-denne-nemovlya"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200477-vnaslidok-obstrilu-centru-hersona-postrazdali-troe-doroslih-ta-12denne-nemovla.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/rehiony/276791-u-tsentri-khersona-rosiyskyy-dron-atakuvav-kvartyru-z-nemovliam-12-denna-divchynka-u-vkray-tiazkomu-stani"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/cherez-obstril-hersona-postrazhdaly-troye-doroslyh-ta-12-denne-nemovlya"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-udar-rf-kherson-postrazhdali-nemovlia-u-vazhkomu-stani/33930987.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-hersonshchinu-u-seli-dudchani-vnaslidok-udaru-drona-zaginuv-cholovik-shche-odin-poraneniy-50672209.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260203.html"
+        },
+        {
+          "name": "МОСТ",
+          "url": "https://most.ks.ua/news/url/u-dudchanah-vnaslidok-ataki-fpv-drona-zaginuv-67-richnij-cholovik"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/na-xersonshhini-za-dobu-cerez-rosiiski-obstrili-poraneno-dvox-liudei"
+        },
+        {
+          "name": "IPC-Південь",
+          "url": "https://ipc.org.ua/uk/2026/12/za-dobu-cherez-obstrily-rosiyan-na-hersonshhyni-dvoye-lyudej-distaly-poranennya-7"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1471508-rosijski-vijska-obstrilali-27-naselenih-punktiv-hersonsini-dvoe-poranenih"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1471617-vijskovi-rf-dronom-atakuvali-bilozerku-na-hersonsini-poraneni-dvi-zinki"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1471608-u-peredmisti-hersona-komisanah-cerez-ataku-rosijskogo-drona-poranenij-colovik"
+        },
+        {
+          "name": "Bilozerka.info",
+          "url": "https://bilozerka.info/rosijski-vijska-atakuvaly-bilozerku-dronom-poraneni-dvoye-zhinok"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/u-xersoni-vnaslidok-ataki-drona-poranenii-komunalnik"
+        },
+        {
+          "name": "IPC-Південь",
+          "url": "https://ipc.org.ua/uk/2026/12/u-hersoni-vnaslidok-ataky-rosijskogo-drona-postrazhdav-komunalnyk"
+        },
+        {
+          "name": "Вгору",
+          "url": "https://vgoru.org/novini/na-xersonshhini-cerez-ataku-rosiiskogo-drona-postrazdav-komunalnik"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kherson/1471717-dron-rf-atakuvav-avtomobil-u-komisanah-na-hersonsini-poranenij-65-ricnij-colovik"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792160_slovyansku_rosiyskiy_fpv-dron.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1471941-patero-poranenih-vnaslidok-ataki-drona-po-mikroavtobus-u-slovansku-30-grudna"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/u-slovyansku-rosijski-vijska-fpv-dronom-atakuvaly-mikroavtobus-ye-poraneni"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/30/rosiiany-atakuvaly-mikroavtobus-u-slov-iansku-fpv-dronom-p-iatero-liudej-poraneni"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/bezpeka/rosiyany-vdaryly-po-mikroavtobusu-slovyansku-postrazhdaly-cyvilni"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200471-u-slovansku-rosiani-atakuvali-dronom-mikroavtobus-patero-poranenih.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2026/12/30/u-slov-iansku-rosiyskyy-fpv-dron-atakuvav-tsyvilnyy-mikroavtobus-5-poranenykh"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070144"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/415150-masovanyj-aviaudar-po-slovyansku-pid-zavalamy-14-poverhivky-mig-zagynuty-praczivnyk-doneczkoblgazu-z-rodynoyu"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/patrulni-kramatorska-ta-slovyanska-rozyasnili-yak-diyati-yaksho-viyavleno-pidozrilij-predmet-abo-pochuto-robotu-fpv-drona"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/rosiyany-vbyly-dvoh-lyudej-u-slovyansku-ta-poranyly-simoh-na-donechchyn"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/dvoie-tsyvilnykh-liudei-zahynuly-semero-poraneni-iak-mynulo-29-hrudnia-na-donechchyni-zvedennyu"
+        }
+      ],
+      "digest": {
+        "killed": 1,
+        "injured": 8,
+        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
+        "parts": [
+          {
+            "place": "на Херсонщині",
+            "kind": "загиблі",
+            "n": 1,
+            "source": "NV",
+            "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-hersonshchinu-u-seli-dudchani-vnaslidok-udaru-drona-zaginuv-cholovik-shche-odin-poraneniy-50672209.html"
+          },
+          {
+            "place": "на Херсонщині",
+            "kind": "поранені",
+            "n": 3,
+            "source": "Укрінформ",
+            "url": "https://ukrinform.ua/rubric-regions/4200477-vnaslidok-obstrilu-centru-hersona-postrazdali-troe-doroslih-ta-12denne-nemovla.html"
+          },
+          {
+            "place": "на Донеччині",
+            "kind": "поранені",
+            "n": 5,
+            "source": "LB.ua",
+            "url": "https://lb.ua/society/2026/12/30/792160_slovyansku_rosiyskiy_fpv-dron.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "section-world",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2026-12-31-daily/section-world.mp3",
+      "duration_sec": 1.71,
+      "text": [
+        "Новини світу."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Ракети над Україною",
+      "audio": "demo/2026-12-31-daily/story-7.mp3",
+      "duration_sec": 22.13,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Начальник штабу Повітряно-космічних сил Франції генерал Жером Белланже заявив, що Франція готова розглянути перехоплення російських ракет у повітряному просторі України.",
+        "Ідеться про ракети, які загрожують країнам НАТО.",
+        "Речник Кремля Дмитро Пєсков назвав такий крок «доволі ескалаційним».",
+        "Ідею підтримав кандидат у президенти Франції Рафаель Глюксманн."
+      ],
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/30/8070090"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/nato-obgovoryuye-perehoplennya-rosiyskih-raket-nad-ukrajinoyu-reakciya-kremlya-50672062.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/u-kremli-oburylysya-propozytsiyeyu-frantsiyi-zbyvaty-rosijski-rakety-nad-ukrayinoyu"
+        },
+        {
+          "name": "Український тиждень",
+          "url": "https://tyzhden.ua/chy-zbyvatymut-frantsuzy-rosijski-rakety"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kreml-francija-zbyttja-raket-nad-ukrajinoju/33930935.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4200445-kandidat-u-prezidenti-francii-pidtrimav-ideu-zbivati-rosijski-raketi-nad-ukrainou.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/31/792218_kandidat_prezidenti_frantsiyi.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/perehoplennya-raket-rf-nad-ukrajinoyu-glyuksmann-pidtrimav-ideyu-perehoplennya-raket-rf-nad-ukrajinoyu-50672194.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314115-franciya-dopuskae-perehoplennya-rosijskih-raket-nad-ukrayinoyu-u-nato-ranishe-vidmovilisya-vid-propozici"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/svit/francziya-dopuskaye-mozhlyvist-perexoplennya-rosijskyx-raket-nad-ukrayinoyu-le-figaro"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "Підпал у Німеччині",
+      "audio": "demo/2026-12-31-daily/story-8.mp3",
+      "duration_sec": 19.89,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Прокуратура Німеччини звинуватила Росію в організації спроби підпалу оборонного підприємства, якій вдалося запобігти.",
+        "Ідеться про завод дронів-перехоплювачів, які використовує Україна.",
+        "Затримано двох громадян Латвії, їм можуть висунути обвинувачення за статтями про тероризм."
+      ],
+      "sources": [
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4200356-nimeccina-zvinuvacue-rosiu-u-sprobi-pidpalu-obekta-klucovogo-postacalnika-oboronnoi-produkcii.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/30/792108_prokuratura_nimechchini_vvazhaie.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/nimechchina-rozsliduje-plan-rosiji-pidpaliti-zavod-droniv-perekhopljuvachiv-jaki-vikoristovuje-ukrajina.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-prokuratura-nimechyna-rosiia-sproba-pidpalu/33930977.html"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Звернення Мерца",
+      "audio": "demo/2026-12-31-daily/story-9.mp3",
+      "duration_sec": 12.49,
+      "topics": [
+        "Війна та безпека",
+        "Економіка"
+      ],
+      "regions": [],
+      "text": [
+        "Канцлер Німеччини Фрідріх Мерц у новорічному зверненні назвав підтримку України інтересом самої Німеччини.",
+        "Він підтвердив, що Німеччина й далі докладатиме зусиль для завершення війни в Україні."
+      ],
+      "sources": [
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/merts-u-novorichnomu-zvernenni-nazvav-pidtrimku-ukrajini-interesom-samoji-nimechchini-reuters.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/31/novyna/polityka/mercz-novorichnomu-zvernenni-nazvav-pidtrymku-ukrayiny-vlasnym-interesom-nimechchyny"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2026/12/31/8070172"
+        }
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Двигуни для F-16",
+      "audio": "demo/2026-12-31-daily/story-10.mp3",
+      "duration_sec": 18.63,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Бельгія обговорила зі США постачання двигунів для українських винищувачів F-16.",
+        "У Бельгії частково ремонтують і обслуговують F-16 для України.",
+        "За словами Франкена, мова йшла про критичні проблеми з постачанням двигунів."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/30/792146_belgiya_obgovorila_zi_ssha.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471959-belgia-obgovorila-zi-ssa-postacanna-dviguniv-dla-ukrainskih-f-16"
+        }
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Спроби Європи долучитися до мирних переговорів щодо України зайшли в глухий кут – FT",
+      "audio": "demo/2026-12-31-daily/story-11.mp3",
+      "duration_sec": 11.2,
+      "topics": [
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Спроби Європи долучитися до мирних переговорів щодо України зайшли в глухий кут через розбіжності з Росією щодо складу учасників, формату та місця проведення зустрічі."
+      ],
+      "sources": [
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132874-ft-peregovori-yevropi-z-rosiyeyu-pro-uchast-v-mirnomu-procesi-zayshli-v-gluhiy-kut-cherez-superechki-pro-format-zustrichey"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/30/novyna/polityka/sproby-yevropy-doluchytysya-myrnyx-perehovoriv-shhodo-ukrayiny-zajshly-hluxyj-kut-ft"
+        },
+        {
+          "name": "Еспресо",
+          "url": "https://espreso.tv/poglyad-fitso-khoche-peregovoriv-evropi-z-rosieyu-to-khay-zaproponue-slovakam-viyti-z-nato"
+        }
+      ]
+    },
+    {
+      "id": "story-12",
+      "kind": "story",
+      "block": "national",
+      "title": "До Молдови знову залетів реактивний дрон під час російських атак на Україну",
+      "audio": "demo/2026-12-31-daily/story-12.mp3",
+      "duration_sec": 9.18,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "odesa"
+      ],
+      "text": [
+        "30 грудня на тлі атаки Росії на Україну повітряний простір Молдови порушив безпілотник з реактивним двигуном."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/30/792030_nad_teritoriieyu_moldovi.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4200337-do-moldovi-znovu-zaletiv-reaktivnij-dron-pid-cas-rosijskih-atak-na-ukrainu.html"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2026/12/30/do-moldovy-znovu-zaletiv-reaktyvnyi-dron-pid-chas-rosiiskykh-atak-na"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471789-na-tli-atak-rf-po-ukraini-do-moldovi-zaletiv-reaktivnij-bpla"
+        }
+      ]
+    },
+    {
+      "id": "story-13",
+      "kind": "story",
+      "block": "national",
+      "title": "Через російську атаку на Україну Польща залучила сили протиповітряної оборони",
+      "audio": "demo/2026-12-31-daily/story-13.mp3",
+      "duration_sec": 9.17,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Польща 30 грудня задіяла сили та засоби протиповітряної оборони через активність російської авіації, яка вдень завдає ударів по Україні."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1471612-cerez-rosijsku-ataku-na-ukrainu-polsa-zadiala-sili-protipovitranoi-oboroni"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/30/791998_pid_chas_ataki_rosiyi_ukrayinu.html"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/polshcha-zadiiala-ppo-cherez-ataku-rosii-balistychnymy-raketamy-na-zakhid-ukrainy"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/viyna/276769-na-zakhodi-ukrayiny-fiksuvaly-ymovirno-dvi-povitriani-kuli-z-boku-polshchi"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132878-v-ukrajinu-z-polshchi-zaletili-ymovirno-dvi-povitryani-kuli-cherez-nih-na-zahodi-ogoloshuvali-trivogu"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/30/792052_povitryani_sili_zahodi_ukrayini.html"
+        }
+      ]
+    },
+    {
+      "id": "story-14",
+      "kind": "story",
+      "block": "national",
+      "title": "Пошуки в Ласкові",
+      "audio": "demo/2026-12-31-daily/story-14.mp3",
+      "duration_sec": 15.91,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Польща продовжила дозвіл українській експедиції на пошукові та ексгумаційні роботи в селі Ласків Люблінського воєводства.",
+        "Раніше українські дослідники виявили там понад 40 останків загиблих українців."
+      ],
+      "sources": [
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15893-polshcha-nadala-novyy-dozvil-ukrayini-na-poshukovi-roboty-v-laskovi"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-society/4200442-polsa-prodovzila-dozvil-ukrainskij-ekspedicii-na-provedenna-posukovih-robit-u-laskovi.html"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2026-12-31-daily/morning.mp3",
+      "duration_sec": 11.13,
+      "text": [
+        "О восьмій ранку в Києві — плюс 1 градус, ясно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 23 копійки, євро — 47 гривень 98 копійок."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2026-12-31-daily/outro.mp3",
+      "duration_sec": 6.48,
+      "text": [
+        "Це був BRIEF станом на ранок четверга тридцять першого грудня. Посилання на першоджерела — на сайті BRIEF."
+      ],
+      "sources": []
+    }
+  ]
+}
