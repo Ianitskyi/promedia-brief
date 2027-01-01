@@ -319,7 +319,7 @@ def build_digest(items, by_id, evidence, date, max_details=3, max_region_killed=
               and any(is_strike_story(by_id[i], evidence) for i in it["ids"] if i in by_id)]
     # A strike that disrupted life for very many people (bridges of Kyiv) is its own story, not a line of the
     # summary; reports from occupied Crimea are about something else (owner, 2026-11-17).
-    major = [it for it in strike if any(_major(by_id[i]) for i in it["ids"] if i in by_id)]
+    major = [it for it in strike if it.get("theme") or any(_major(by_id[i]) for i in it["ids"] if i in by_id)]
     strike = [it for it in strike if it not in major
               and not all((by_id[i].get("regions") or [None])[0] == "crimea" for i in it["ids"] if i in by_id)]
     if len(strike) < 2:

@@ -38,6 +38,7 @@ RELATIVE_TIME = re.compile(r"(?<![\w'’])(сьогодні|сьогоднішн
                            r"позавчора|минулої ночі|цієї ночі|цього ранку|нині)(?![\w'’])", re.I)
 TOTALS = re.compile(r"(?<![\w'’])(загалом|усього|всього|сумарно|у сумі|разом)(?![\w'’])", re.I)
 MAX_STORY_CHARS = 600
+MAX_THEME_CHARS = 1300
 
 SYSTEM = """Ти — редактор українського аудіовипуску новин BRIEF. Ти переказуєш новини для диктора: \
 простою розмовною українською, як у радіоефірі. Слухач чує текст один раз, тому речення короткі, \
@@ -92,16 +93,23 @@ SYSTEM = """Ти — редактор українського аудіовип�
 
 Драматургія (головний редактор, 1.01.2027: «однотонний перелік, ти губишся, немає сторітелінгу»). Випуск — \
 розповідь про добу, а не перелік:
+- Тема дня (головний редактор, 1.01.2027: «я й не зрозумів, яка тема дня, може, з того й починати»). Перший сюжет у \
+масиві — тема дня: одна головна історія доби, розказана докладно, 6–9 речень, до 1200 символів. Об'єднай у ньому всі \
+сюжети-кандидати про неї (подія, реакції, заяви, наслідки), щоб далі у випуску її не повторювати. Побудова: одна конкретна \
+сцена чи людина, якої це торкнулося; що сталося загалом; чому це важливо; що кажуть сторони; чим це може продовжитися — \
+усе лише з джерел. Речення короткі, кожне випливає з попереднього. У theme назви цю тему 3–8 словами з малої літери, без \
+чисел, так, щоб слухач зрозумів, про що історія: «новорічне перемир'я, яке не втрималося». В анонсі teaser теми дня не повторюй: \
+там лише інші теми випуску.
 - Пов'язані події став поруч або в один сюжет: що сталося, що з цього випливає, що далі. Якщо закордонна \
 подія прямо продовжує українську (заява союзників про те саме перемир'я), постав її в той самий блок одразу після неї.
 - Де між сусідніми сюжетами є справжній зв'язок, почни другий коротким містком із двох-чотирьох слів («Попри \
 перемир'я…», «Водночас на фронті…»). Місток не містить нових фактів і не вигадує причин. Немає зв'язку — немає містка.
-- Ритм: два-три головні сюжети — по 3–4 речення, решта — по 1–2. Чергуй важке й легше, де це не шкодить важливості.
+- Ритм: після теми дня — короткі новини по 1–3 речення. Чергуй важке й легше, де це не шкодить важливості.
 - closing_story — номер сюжету (0 — перший), яким добре завершити випуск: справді добра новина без загиблих і \
 поранених (повернення полонених, відбудова, допомога, культура, наука, спорт). Немає такої — став -1. Не вигадуй оптимізму.
 Без гумору, вигуків, риторичних запитань і розмов між дикторами.
 
-Стиль: 1–4 речення на сюжет. Сюжети в масиві stories — у порядку важливості, найважливіший перший.
+Стиль: 1–3 речення на сюжет, крім теми дня. Сюжети в масиві stories — у порядку важливості, найважливіший перший.
 
 Приклад гарного сюжету (стиль, не факти):
 «Чотирнадцять людей загинули в Дніпрі внаслідок російського удару дроном по залізничному вокзалу. \
@@ -118,6 +126,7 @@ SCHEMA = {
     "properties": {
         "teaser": {"type": "string"},
         "closing_story": {"type": "integer"},
+        "theme": {"type": "string"},
         "teaser_parts": {"type": "array", "items": {
             "type": "object",
             "properties": {"story": {"type": "integer"}, "text": {"type": "string"}},
@@ -136,7 +145,7 @@ SCHEMA = {
             "additionalProperties": False,
         }},
     },
-    "required": ["teaser", "teaser_parts", "closing_story", "stories"],
+    "required": ["teaser", "teaser_parts", "closing_story", "theme", "stories"],
     "additionalProperties": False,
 }
 
@@ -224,12 +233,14 @@ def add_glosses(items, glosses=None):
 def _with_terms(evidence):
     """Evidence texts plus the same texts in our wording, so either name passes the check."""
     evs = list(evidence.values())
+    # «Генштаб ЗСУ» for «Генштаб» or «Збройні сили України» is no new fact (01.01.2027: a good retelling was rejected)
+    evs = [v + " ЗСУ" if re.search(r"Генштаб|Збройн\w+ [Сс]ил\w* України|Сил\w* оборони", v) else v for v in evs]
     return evs + [t for t in (apply_terms(v) for v in evs) if t not in evs]
 
 
 # --- checks -------------------------------------------------------------------------------
 
-def check_text(text, evidence, merged=False):
+def check_text(text, evidence, merged=False, limit=MAX_STORY_CHARS):
     """Problems with a retold story; empty list = it may be read."""
     problems = []
     evs = _with_terms(evidence)
@@ -240,7 +251,7 @@ def check_text(text, evidence, merged=False):
         problems.append(f"відносне слово часу: «{RELATIVE_TIME.search(text).group(0)}»")
     if merged and TOTALS.search(text):
         problems.append("об'єднаний сюжет із підсумковим словом — можливе додавання чисел")
-    if len(text) > MAX_STORY_CHARS:
+    if len(text) > limit:
         problems.append(f"задовгий сюжет ({len(text)} символів)")
     return problems
 
@@ -288,7 +299,7 @@ def request_text(date, stories, evidence, budget):
     return "\n".join(lines)
 
 
-def ask_claude(date, stories, evidence, budget, model):
+def ask_claude(date, stories, evidence, budget, model, note=""):
     import anthropic
 
     client = anthropic.Anthropic()
@@ -299,7 +310,7 @@ def ask_claude(date, stories, evidence, budget, model):
         fallbacks="default",
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=system_prompt(),
-        messages=[{"role": "user", "content": request_text(date, stories, evidence, budget)}],
+        messages=[{"role": "user", "content": request_text(date, stories, evidence, budget) + note}],
     )
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Claude declined ({getattr(response.stop_details, 'category', None)})")
@@ -443,13 +454,13 @@ SECTIONS = ("ukraine", "world")
 
 
 def _length(r):
-    return sum(len(t) for t in r["lines"])
+    return 0 if r.get("theme") else sum(len(t) for t in r["lines"])
 
 
 def shorten_block(items, section, keep=1):
     """items without the least important story of the block; the strike summary and the first `keep` stories
     stay. None when nothing may go."""
-    own = [r for r in items if r["section"] == section]
+    own = [r for r in items if r["section"] == section and not r.get("theme")]
     for r in reversed(own[keep:]):
         if not r.get("digest") and not r.get("closing"):
             return [x for x in items if x is not r]
@@ -478,6 +489,16 @@ def balance(items, ratio, floor=0):
         items = new
 
 
+def theme_problems(answer, by_id, evidence):
+    if not (answer.get("theme") or "").strip() or not answer["stories"]:
+        return []
+    st = answer["stories"][0]
+    if any(i not in by_id for i in st["story_ids"]):
+        return ["невідомий сюжет"]
+    ev = {k: v for i in st["story_ids"] for k, v in story_evidence(by_id[i], evidence).items()}
+    return check_text(st["text"], ev, merged=len(st["story_ids"]) > 1, limit=MAX_THEME_CHARS)
+
+
 # --- build --------------------------------------------------------------------------------
 
 def _segment(seg_id, kind, block, lines, title=None, sources=None):
@@ -501,6 +522,13 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         try:
             answer, log["llm"] = ask_claude(date, stories, evidence, max(300, budget - 150),
                                             cfg.get("llm_model", "claude-opus-5-5"))
+            problems = theme_problems(answer, by_id, evidence)
+            if problems:  # the day's theme carries the edition: one more try before it is given up
+                log["theme_retry"] = problems
+                answer, log["llm"] = ask_claude(
+                    date, stories, evidence, max(300, budget - 150), cfg.get("llm_model", "claude-opus-5-5"),
+                    "\n\nПопередня спроба не пройшла перевірку. Помилки в темі дня: " + "; ".join(problems)
+                    + ". Склади випуск ще раз, спираючись лише на джерела об'єднаних сюжетів.")
         except Exception as e:  # the edition still goes out, read from the approved sentences
             log["llm_error"] = f"{type(e).__name__}: {e}"
             answer = None
@@ -509,7 +537,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         log["llm_error"] = "no ANTHROPIC_API_KEY" if use_llm else "disabled"
 
     used, editor_place, editor_section = set(), {}, {}
-    teaser, teaser_parts, closing_ids = None, [], set()
+    teaser, teaser_parts, closing_ids, theme = None, [], set(), None
     if answer:
         for k, part in enumerate(answer.get("teaser_parts") or []):
             sts = answer["stories"]
@@ -526,7 +554,8 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             ev = {}
             for i in ids:
                 ev.update(story_evidence(by_id[i], evidence))
-            problems = check_text(st["text"], ev, merged=len(ids) > 1)
+            is_theme = st is answer["stories"][0] and bool((answer.get("theme") or "").strip())
+            problems = check_text(st["text"], ev, merged=len(ids) > 1, limit=MAX_THEME_CHARS if is_theme else MAX_STORY_CHARS)
             if problems:
                 log["rejected"].append({"story_ids": ids, "text": st["text"], "problems": problems})
                 editor_section.update((i, st.get("section")) for i in ids)
@@ -538,6 +567,11 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             # the editor's order (news values), not the program's score (owner, 2026-11-17)
             retold.append({"ids": ids, "section": st.get("section"), "title": st["title"].strip(" ."), "lines": sentences_of(st["text"]),
                            "sources": sources, "rank": len(retold), "retold": True})
+            if is_theme:
+                retold[-1].update(theme=True, section="ukraine")
+                theme = answer["theme"].strip(" .")
+                if not check_teaser(theme, ev):
+                    log["theme_rejected"], theme = theme, None
         teaser = answer["teaser"].strip(" .") or None
     # Stories whose retelling failed the check (or all of them, without Claude): read from their
     # approved, verbatim sentences. Stories Claude left out to keep the edition short stay out.
@@ -579,7 +613,7 @@ def build(date, use_llm=True, budget=None, provider_name=None):
             r["section"] = "ukraine"
         elif r.get("section") not in SECTIONS:
             r["section"] = "world" if all(by_id[i].get("scope") == "world" for i in r["ids"]) else "ukraine"
-    retold.sort(key=lambda r: SECTIONS.index(r["section"]))
+    retold.sort(key=lambda r: (not r.get("theme"), SECTIONS.index(r["section"])))
     labels = cfg.get("sections") or {}
 
     words = date_words(date)
@@ -609,23 +643,31 @@ def build(date, use_llm=True, budget=None, provider_name=None):
     def assemble(items, teaser):
         items, last = ordered(items)
         intro_line = cfg.get("intro", "Це BRIEF. Головне за {date_words}").format(
-            date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date)) + (f": {teaser}." if teaser else ".")
+            date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date))
+        lead = items[0] if items and items[0].get("theme") else None
+        if lead and theme:  # the edition says at once what it is about (owner, 2027-01-01)
+            intro_line += f". Тема дня — {apply_terms(theme)}." + (f" А ще у випуску: {teaser}." if teaser else "")
+        else:
+            intro_line += f": {teaser}." if teaser else "."
         intro = [intro_line]
         if greeting and intro_line.startswith("Це BRIEF. "):
             intro = ["Це BRIEF. " + greeting, intro_line[len("Це BRIEF. "):]]
         segs = [_segment("intro", "intro", "intro", intro)]
         named = {r["section"] for r in items if r is not last} == set(SECTIONS)  # one block alone needs no name
+        named = named or lead is not None
         previous = None
         for n, r in enumerate(items, 1):
-            if r is last:
+            if r is lead:
+                segs.append(_segment("section-theme", "section", "national", [cfg.get("theme_line", "Тема дня.")]))
+            elif r is last:
                 segs.append(_segment("closing", "closing", "national", [cfg.get("closing_line", "І насамкінець.")]))
             elif named and r["section"] != previous and labels.get(r["section"]):
-                if previous and not heavy and not deadly(items[n - 2]):
+                if previous == "ukraine" and not heavy and not deadly(items[n - 2]):
                     ad = calendar_days.promo(date, cfg.get("promo") or {})
                     if ad:  # between the blocks, never next to casualties (owner, 2027-01-01)
                         segs.append(_segment("promo", "promo", "national", [ad]))
                 segs.append(_segment(f"section-{r['section']}", "section", "national", [labels[r["section"]]]))
-            previous = r["section"]
+            previous = None if r is lead else r["section"]
             segs.append(_segment(f"story-{n}", "story", "national", r["lines"], title=r["title"], sources=r["sources"]))
             segs[-1]["retold"] = r["retold"]
             segs[-1]["section"] = r["section"]

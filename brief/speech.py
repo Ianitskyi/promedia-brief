@@ -483,8 +483,34 @@ def spell_usa(text, cases=None):
     return _USA.sub(repl, text)
 
 
+# --- clock times (owner, 01.01.2027: «о 23:01 30 грудня» was read as one run of numbers) -------------------
+_TIME = re.compile(r"(?:(?<![\w'’])(об?|близько|до|після|від|з|із|на|за)\s+)?(?<![\d:])([01]?\d|2[0-3]):([0-5]\d)(?![\d:])"
+                   r"(?=(\s+\d{1,2}\s+(?:" + _MONTHS + r"))?)", re.I)
+_HOUR_END = {"nom": "а", "gen": "ої", "loc": "ій", "acc": "у"}
+_HOUR_THIRD = {"nom": "третя", "gen": "третьої", "loc": "третій", "acc": "третю"}
+
+
+def spell_times(text):
+    """«о 23:01 30 грудня» -> «о двадцять третій нуль одна, 30 грудня»; «близько 13:40» -> «близько тринадцятої сорок»."""
+    def repl(m):
+        prep, h, mins = m[1] or "", int(m[2]), int(m[3])
+        low = prep.lower()
+        case = "loc" if low in ("о", "об") else "acc" if low in ("на", "за") else "gen" if low else "nom"
+        if h == 0:
+            hour = "нуль годин"
+        else:
+            last = h if h <= 20 else h % 10
+            hour = ("двадцять " if h > 20 else "") + (_HOUR_THIRD[case] if last == 3 else ORD_STEMS[last] + _HOUR_END[case])
+        if low in ("о", "об"):
+            prep = prep[0] + ("б" if hour.startswith("о") else "")
+        tail = "" if not mins else (" нуль " if mins < 10 else " ") + cardinal(mins, feminine=True)
+        return (prep + " " if prep else "") + hour + tail + ("," if m[4] else "")
+
+    return _TIME.sub(repl, text)
+
+
 def speech_text(text, entries=None, spell_digits=False, lowercase=False, transliterate=False, stress=None, cases=None):
-    out = missile_names(spell_usa(text, cases), spell_digits)  # before the lexicon, which knows only the Latin «X»
+    out = missile_names(spell_times(spell_usa(text, cases)), spell_digits)  # before the lexicon, which knows only the Latin «X»
     out = apply_lexicon(out, entries if entries is not None else load_lexicon())
     if stress:
         out = apply_stress(out, stress)

@@ -599,7 +599,7 @@
     "_cutoff_comment": "Owner, 2026-11-17: the edition is the news as of the morning — only items published before this Kyiv time on the edition day, whenever GitHub actually runs the job.",
     "cutoff": "08:00",
     "strikes_max_region_killed": 20,
-    "outro": "Це був BRIEF станом на ранок {weekday_gen} {date_words_gen}. Посилання на першоджерела — на сайті BRIEF. Випуск готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact.",
+    "outro": "Це був BRIEF станом на ранок {weekday_gen} {date_words_gen}. Посилання на першоджерела — на сайті BRIEF. Випуск підготовлено й озвучено за допомогою штучного інтелекту. Його готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact.",
     "_human_comment": "Owner, 2027-01-01: greetings on holidays (config/calendar.json), a good story at the end, a short promo between the blocks on some days. greeting_max_killed: from this many dead in one story or the summary there is no congratulation and no promo. ElevenLabs is named only as the programme we take part in (Impact Program terms, section 5).",
     "greeting_max_killed": 5,
     "closing_line": "І насамкінець.",
@@ -617,5 +617,15 @@
         "replacement": "Керченськ\\1 \\2"
       }
     ]
+  },
+  "podcast": {
+    "_comment": "brief/podcast.py → podcast/feed.xml (власник, 1.01.2027). keep: скільки останніх випусків лишається на сайті.",
+    "title": "BRIEF — новини за 5 хвилин",
+    "author": "ГО «ПроМедіа»",
+    "email": "info@promedia.report",
+    "site": "https://brief.promedia.report",
+    "description": "Щоденний короткий випуск новин України та світу з перевірених українських медіа. Посилання на першоджерела — в описі кожного випуску.",
+    "ai_note": "Випуск підготовлено й озвучено за допомогою штучного інтелекту.",
+    "keep": 30
   }
 }
