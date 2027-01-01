@@ -629,11 +629,12 @@ def build(date, use_llm=True, budget=None, provider_name=None):
     def deadly(r):
         return bool(r.get("digest")) or strikes.tells_strike(r)
 
-    dead = max([r["digest"]["killed"] if r.get("digest") else
-                max([strikes._figures(t).get("killed", 0) for t in r["lines"]] + [0]) for r in retold] + [0])
-    heavy = dead >= cfg.get("greeting_max_killed", 5)  # no congratulations after a deadly night
-    greeting, log["calendar"] = calendar_days.greeting(date, heavy)
-    log["heavy_day"] = heavy
+    def is_heavy(items):
+        """No congratulations or promo after a deadly day, judged by what is on air (01.01.2027: a story that was
+        cut for length, about an earlier attack, took the New Year greeting away)."""
+        dead = [r["digest"]["killed"] if r.get("digest") else
+                max([strikes._figures(t).get("killed", 0) for t in r["lines"]] + [0]) for r in items]
+        return max(dead + [0]) >= cfg.get("greeting_max_killed", 5)
 
     def ordered(items):
         """A good story, if there is one, ends the news (owner, 2027-01-01); the lead never moves."""
@@ -642,6 +643,9 @@ def build(date, use_llm=True, budget=None, provider_name=None):
 
     def assemble(items, teaser):
         items, last = ordered(items)
+        heavy = is_heavy(items)
+        greeting, log["calendar"] = calendar_days.greeting(date, heavy)
+        log["heavy_day"] = heavy
         intro_line = cfg.get("intro", "Це BRIEF. Головне за {date_words}").format(
             date_words=words, date_words_gen=date_words_gen(date), weekday_gen=weekday_gen(date))
         lead = items[0] if items and items[0].get("theme") else None

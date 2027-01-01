@@ -151,3 +151,17 @@ def test_theme_of_the_day_opens_the_edition(root, monkeypatch):  # noqa: F811
     assert ids == ["intro", "section-theme", "story-1", "section-ukraine", "story-2", "section-world", "story-3", "outro"]
     assert s["segments"][0]["sentences"][0]["text"].endswith("двадцятого жовтня. Тема дня — компенсації за житло.")
     assert s["segments"][2]["from_stories"] == [st[0]["id"]]
+
+
+def test_only_stories_on_air_make_a_heavy_day(root, monkeypatch):  # noqa: F811
+    from brief import calendar_days as cd
+    monkeypatch.setattr(cd, "greeting", lambda date, heavy=False: (None if heavy else "Вітаємо вас.", ["x"]))
+    st = _stories(root)[:3]
+    for dead, said in ((0, True), (20, False)):
+        monkeypatch.setattr(strikes, "_figures", lambda t, n=dead: {"killed": n} if t == st[2]["sentences"][0]["text"] else {})
+        monkeypatch.setattr(spoken, "ask_claude", _claude({"teaser": "", "stories": [
+            {"story_ids": [s["id"]], "section": "ukraine", "title": "Т", "text": s["sentences"][0]["text"]} for s in st]}))
+        s = spoken.build(DATE, budget=5000)
+        assert ("Вітаємо" in s["segments"][0]["sentences"][0]["text"]) is said
+        short = spoken.build(DATE, budget=1)  # only the first two stories are left
+        assert "Вітаємо" in short["segments"][0]["sentences"][0]["text"]
