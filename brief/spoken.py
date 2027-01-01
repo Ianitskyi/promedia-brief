@@ -451,7 +451,7 @@ def shorten_block(items, section, keep=1):
     stay. None when nothing may go."""
     own = [r for r in items if r["section"] == section]
     for r in reversed(own[keep:]):
-        if not r.get("digest"):
+        if not r.get("digest") and not r.get("closing"):
             return [x for x in items if x is not r]
     return None
 
@@ -647,6 +647,12 @@ def build(date, use_llm=True, budget=None, provider_name=None):
         return sum(len(c) for seg in plan({"segments": segs}, provider, lexicon)
                    for s in seg["sentences"] for c in s["chunks"])
 
+    # The good story that ends the news is not cut for length (01.01.2027: 350 freed prisoners fell out while
+    # a phone call stayed in).
+    for r in retold[1:]:
+        if closing_ids & set(r["ids"]) and not deadly(r):
+            r["closing"] = True
+    log["closing_story"] = sorted(closing_ids)
     allowed = budget
     if budget > 1000:
         budget -= 60  # room for the case endings of «США», named after the text is final
@@ -655,7 +661,8 @@ def build(date, use_llm=True, budget=None, provider_name=None):
     while len(items) > cfg.get("min_stories", 2) and characters(segs) > budget:
         big, _ = longer_block(items)  # the longer block gives way first, so both keep their share
         shorter = shorten_block(items, big) or shorten_block(items, SECTIONS[1 - SECTIONS.index(big)])
-        items = shorter if shorter is not None else items[:-1]
+        items = shorter if shorter is not None else \
+            [x for x in items if x is not next((y for y in reversed(items) if not y.get("closing")), items[-1])]
         segs = assemble(items, teaser)
     items = balance(items, cfg.get("block_ratio", 1.35), cfg.get("target_min_characters", 0))
     segs = assemble(items, teaser)
