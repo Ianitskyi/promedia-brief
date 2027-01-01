@@ -1,9 +1,1414 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T00:34:33+00:00",
-  "source_count": 14,
-  "item_count": 50,
+  "generated_at": "2027-01-01T06:00:24+00:00",
+  "source_count": 29,
+  "item_count": 123,
   "items": [
+    {
+      "id": "035d1e34d19a7077",
+      "source_id": "map-1253",
+      "source": "Полісся News",
+      "geography": "regional",
+      "source_region": "rivne",
+      "url": "https://polissia.news/den-svyatogo-vasyliya-ta-obrizannya-gospodnye-shho-vidznachayut-1-sichnya-ta-yakyh-tradyczij-dotrymuyutsya",
+      "title": "День святого Василія та Обрізання Господнє: що відзначають 1 січня та яких традицій дотримуються",
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У п’ятницю, 1 січня 2027 року, в Україні відзначають Новий рік, а за церковним календарем – Обрізання Господнє та день пам’яті святителя Василія Великого. Із цією датою також пов’язані давні українські традиції посівання та народні прикмети. Розповідаємо, які свята припадають на перший день року, що не рекомендують робити та як за погодою визначали майбутній урожай. […]",
+      "categories": [
+        "Свята",
+        "Амфілохій Почаївський",
+        "В ячеслав",
+        "Василь Великий"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "01ddec1feb9f113b",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2027/01/01/novini-harkova-1-sichnya-2027-roku-golovne-za-den",
+      "title": "Новини Харкова 1 січня 2027 року – головне за день",
+      "published_at": "2027-01-01T05:50:56+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:50:56 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Основні новини доби – у хроніці МГ «Об’єктив»: як минула ніч. 07:50 Безпілотники кружляли на...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ff00fb557a8ef9fc",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/zsu-povernuli-1200-km-kv-ta-zirvali-kampaniyu-rf-u-2026-isw-pro-perebig-viyni-50672444.html",
+      "title": "Підсумки 2026 року. ЗСУ докорінно змінили динаміку війни, Росії знадобиться 60 років, аби захопити Донбас — звіт ISW",
+      "published_at": "2027-01-01T05:48:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:48:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У 2026 році українські війська докорінно змінили динаміку війни, зірвавши заплановану російську кампанію із захоплення Донецької області та поставивши під сумнів позиційний характер бойових дій, який переважав на фронті з 2023 року.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "956cc40205a521bb",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/s-1-yanvarya-v-odesse-vyrastet-stoimost-registraczii-i-oformleniya-pasportov-novye-tarify",
+      "title": "Паспорта и прописка в Одессе станут дороже: новые цены с 1 января",
+      "published_at": "2027-01-01T05:47:10+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:47:10 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "С 1 января 2027 года в Центрах предоставления административных услуг Одессы изменятся тарифы. Подорожают регистрация места жительства, оформление ID-карты и загранпаспорта. Сообщение Паспорта и прописка в Одессе станут дороже: новые цены с 1 января появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "админуслуги",
+        "документы",
+        "паспорт",
+        "подорожание"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4ac156b53e6554d4",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-ato/4200846-armia-rf-vtratila-na-vijni-proti-ukraini-se-759-vijskovih.html",
+      "title": "Армія РФ втратила на війні проти України ще 759 військових",
+      "published_at": "2027-01-01T05:47:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:47:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Загальні бойові втрати російських військ із 24 лютого 2022 року по 1 січня 2027 сягнули близько 1 715 836 (+) осіб, зокрема 759 осіб ворог втратив за останню добу.",
+      "categories": [
+        "Війна"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b4b63406980ca18d",
+      "source_id": "map-103",
+      "source": "Inform.zp",
+      "geography": "regional",
+      "source_region": "zaporizhzhia",
+      "url": "https://inform.zp.ua/uk/2027/01/01/413547_transport-u-zaporizhzhi-1-sichnya-2027",
+      "title": "Транспорт у Запоріжжі 1 січня: як курсують автобуси, тролейбуси та трамваї",
+      "published_at": "2027-01-01T05:43:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:43:00 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Транспорт у Запоріжжі 1 січня працює зі змінами: міст Преображенського перекритий до 23:00, частину автобусів і тролейбусів скоротили. Сообщение Транспорт у Запоріжжі 1 січня: як курсують автобуси, тролейбуси та трамваї появились сначала на inform.zp.ua .",
+      "categories": [
+        "Транспорт",
+        "Запоріжжя",
+        "перекриття мостів"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "27f141adcaf36406",
+      "source_id": "map-940",
+      "source": "Букви",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://bukvy.org/1-sichnya-yake-sogodni-svyato-imenyny-tradytsiyi-prykmety-2",
+      "title": "1 січня: яке сьогодні свято, іменини, традиції, прикмети",
+      "published_at": "2027-01-01T05:40:58+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:40:58 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "1 січня відзначають Новий рік, Всесвітній день сім’ї, День суспільного надбання та День останньої літери. Християни сьогодні вшановують святого Василія Великого. Запис 1 січня: яке сьогодні свято, іменини, традиції, прикмети спершу з'явиться на Букви .",
+      "categories": [
+        "Новини",
+        "1 січня",
+        "іменини",
+        "Новий рік",
+        "прикмети"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f7a06959437e93c7",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/countries/interv-yu-z-lourensom-fridmanom-ukrajina-na-fronti-ta-v-diplomatiji-u-2027-roci-50671795.html",
+      "title": "«Путін упустив шанс». Провідний британський дослідник війн — про велику загрозу Україні та її головну надію у 2027-му, і топ-зброю Кремля",
+      "published_at": "2027-01-01T05:40:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:40:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Сер Лоуренс Фрідман у розмові з NV детально аналізує військовий та дипломатичний фронти, на яких доводиться боротись Україні, а також називає найбільш реальний сценарій розвитку подій на фронті.",
+      "categories": [
+        "Світ/Країни"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ea8fdd1b006ffb62",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1472390-novoricne-peremira-miz-ukrainou-ta-rf-zalisaetsa-cinnim-udariv-velikoi-dalnosti-nemae-useucom",
+      "title": "Новорічне перемир'я між Україною та РФ залишається чинним, ударів великої дальності немає — USEUCOM",
+      "published_at": "2027-01-01T05:38:32+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:38:32 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "30 грудня о 23:01 за київським часом розпочався другий період режиму припинення вогню. Він діятиме до з 23:01 1 січня 2027 року та поширюється на всі типи озброєння й охоплює всю українську територію й акваторію Чорного моря",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5ec9f9f1c89e7b33",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260709.html",
+      "title": "Четверо людей поранені внаслідок російських ударів по Херсонській громаді за добу",
+      "published_at": "2027-01-01T05:37:29+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:37:29 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Російські війська минулої доби поранили чотирьох людей у Херсонській громаді, повідомив начальник Херсонської МВА Ярослав Шанько.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7575c8195b64abb8",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260708.html",
+      "title": "Сили оборони знешкодили за добу 759 окупантів",
+      "published_at": "2027-01-01T05:35:27+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:35:27 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Сили оборони знешкодили за минулу добу 759 російських окупантів, повідомив генеральний штаб Збройних сил України.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e17390fecf1a8f69",
+      "source_id": "map-890",
+      "source": "Місто і річка",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://mistorichka.media/novyny/kudy-pity-z-ditmy-v-dnipri-kanikuly",
+      "title": "Куди піти з дітьми в Дніпрі на зимових канікулах: квести, вистави й майстер-класи",
+      "published_at": "2027-01-01T05:30:15+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:30:15 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "The post Куди піти з дітьми в Дніпрі на зимових канікулах: квести, вистави й майстер-класи appeared first on Місто і річка .",
+      "categories": [
+        "Новини",
+        "афіша",
+        "діти",
+        "свято"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "6147355959f15772",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/ivano-frankivsk/1472153-pora-vze-jogo-tilo-perevezti-so-pamataut-pro-banderu-v-jogo-ridnomu-seli-na-frankivsini",
+      "title": "«Пора вже його тіло перевезти». Що пам'ятають про Бандеру в його рідному селі на Франківщині",
+      "published_at": "2027-01-01T05:30:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:30:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Степан Бандера зростав у Старому Угринові на Івано-Франківщині. За що жителі села люблять Бандеру й чи очікують на перепоховання в Україні — читайте на Суспільному",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0670c490db858d38",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/vinnytsia/1472354-pogoda-na-novij-rik-u-vinnici-cogo-cekati-1-sicna",
+      "title": "Погода на Новий рік у Вінниці: чого чекати 1 січня",
+      "published_at": "2027-01-01T05:30:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:30:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Якою буде погода у Вінниці та області 1 січня 2027 року: прогнозують невеликий дощ, температуру до +9° та пориви південного вітру до 20 м/с. Оголосили жовтий рівень небезпечності через сильний вітер. Подбайте про безпеку надворі",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9b4c37dca6257d6e",
+      "source_id": "map-940",
+      "source": "Букви",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://bukvy.org/doshhi-mokryj-snig-i-do-11-c-yakoyu-bude-pogoda-v-ukrayini-1-sichnya",
+      "title": "Дощі, мокрий сніг і до +11°C: якою буде погода в Україні 1 січня",
+      "published_at": "2027-01-01T05:25:39+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:25:39 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У перший день 2027 року в Україні очікується переважно тепла як для січня погода. Запис Дощі, мокрий сніг і до +11°C: якою буде погода в Україні 1 січня спершу з'явиться на Букви .",
+      "categories": [
+        "Новини",
+        "1 січня",
+        "погода",
+        "погода 1 січня",
+        "прогноз погоди"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c7f79e32647c6964",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2027/01/01/yak-vimikatimut-svitlo-na-harkivshhini-1-sichnya-grafiki",
+      "title": "Як вимикатимуть світло на Харківщині 1 січня – графіки",
+      "published_at": "2027-01-01T05:25:25+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:25:25 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У зв’язку зі складною ситуацією в енергосистемі сьогодні, 1 січня, з 00:00 до 24:00 на...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a4fcc0fb3ee2c362",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200717-v-ukraini-1-sicna-ocikuut-do-12-u-deakih-regionah-projdut-dosi.html",
+      "title": "В Україні 1 січня очікують до +12°, у деяких регіонах пройдуть дощі",
+      "published_at": "2027-01-01T05:19:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:19:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "В Україні в перший день 2027 року прогнозують дощі у західних, північних, Вінницькій та Черкаській областях, на Закарпатті та в Карпатах місцями значний дощ із мокрим снігом.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d3b15fbed0573dc5",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku",
+      "title": "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року",
+      "published_at": "2027-01-01T05:16:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:16:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Автоматичне продовження пов'язане з тим, що влада США не встигла своєчасно оцінити ситуацію в Україні та своєчасно ухвалити рішення стосовно подальшої дії TPS для України",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "da942010e0db25b3",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/economy/145362-na-zakarpatti-zrosly-nadkhodzhennia-do-mistsevoho-biudzhetu-pidsumky-2026-roku",
+      "title": "На Закарпатті зросли надходження до місцевого бюджету: підсумки 2026 року",
+      "published_at": "2027-01-01T05:16:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:16:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "На Закарпатті підбили економічні підсумки 2026 року.",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3817cc2acf8afc19",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/food/drink/p-yat-receptiv-kokteyliv-vid-pohmillya-50477958.html",
+      "title": "Як швидко відновитися після святкового застілля: поради та рецепти",
+      "published_at": "2027-01-01T05:15:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:15:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Святкове застілля може обернутися не тільки переїданням, а й надмірним вживанням алкоголю.",
+      "categories": [
+        "Food/Вино"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "5bb650a00336c1dc",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260706.html",
+      "title": "1 січня: яке сьогодні свято, все про цей день",
+      "published_at": "2027-01-01T05:13:07+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:13:07 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "1 січня в Україні та світі відзначають Новий рік, День авторського права, День зобов'язань, Всесвітній день сім'ї, День суспільного надбання та Всесвітній день миру.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "347d8a4376e3984a",
+      "source_id": "map-332",
+      "source": "Слобідський край",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://slk.kh.ua/news/suspilstvo/1-sicna-svata-tradicii-ta-prikmeti.html",
+      "title": "Яке свято 1 січня: народні традиції, прикмети та що не можна робити",
+      "published_at": "2027-01-01T05:13:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:13:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У п’ятницю, 1 січня, за новим церковним календарем віряни відзначають Обрізання Господнє та вшановують пам’ять святителя Василія Великого. Розповідаємо про традиції цього дня, народні прикмети та заборони, а також про те, кого вітати з іменинами.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "4dd1d0337b544a11",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/WORLD/ukrajinski-vijskovi-nibito-dopomahali-povstantsjam-proti-sojuznoho-rosiji-urjadu-sudanu-wsj.html",
+      "title": "Українські військові нібито допомагали повстанцям проти союзного Росії уряду Судану — WSJ",
+      "published_at": "2027-01-01T05:12:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:12:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Метою місії була протидія російському впливу в регіоні.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bcfb4a4c957cd76e",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/ukraine/events/minimalna-zarplata-ta-prozhitkoviy-minimum-2027-zrosli-v-ukrajini-yakiy-pokaznik-zaraz-50672276.html",
+      "title": "З 1 січня в Україні збільшено мінімальну зарплату та прожитковий мінімум",
+      "published_at": "2027-01-01T05:10:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:10:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "З 1 січня 2027 року в Україні зросла мінімальна зарплата та прожитковий мінімум — ключові показники, до яких зазвичай прив’язані зарплати бюджетників та інші соціальні виплати. Їхнє збільшення передбачено запланованими параметрами нового бюджету-2027.",
+      "categories": [
+        "Україна/Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "8ff9e8476dde1e81",
+      "source_id": "map-103",
+      "source": "Inform.zp",
+      "geography": "regional",
+      "source_region": "zaporizhzhia",
+      "url": "https://inform.zp.ua/uk/2027/01/01/413543_svitlo-v-zaporizhzhi-1-sichnya-2027-grafik-vidklyuchen",
+      "title": "Світло в Запоріжжі 1 січня: оновлений графік відключень по чергах",
+      "published_at": "2027-01-01T05:07:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:07:00 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Світло в Запоріжжі 1 січня вимикатимуть у всіх 12 підчергах. Оновлений графік відключень по годинах і як дізнатися свою чергу за адресою. Сообщение Світло в Запоріжжі 1 січня: оновлений графік відключень по чергах появились сначала на inform.zp.ua .",
+      "categories": [
+        "ЖКГ",
+        "відключення світла",
+        "Запоріжжя",
+        "запоріжжяобленерго",
+        "світло"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "72748f845fa4e4fa",
+      "source_id": "map-1030",
+      "source": "Dnipro.media",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://dnipro.media/novyny-dnipro/pohoda-dnipro-2027-01-01-sogodni",
+      "title": "Погода в Дніпрі на п’ятницю, 1 січня: хмарно, до +6°",
+      "published_at": "2027-01-01T05:01:12+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:01:12 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У Дніпрі 1 січня очікується мінлива хмарність, без опадів. Удень температура коливатиметься в межах +4..+6°. The post Погода в Дніпрі на п’ятницю, 1 січня: хмарно, до +6° appeared first on Dnipro.media .",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "df2f0d35eb9a452f",
+      "source_id": "map-1114",
+      "source": "Інформатор Коломия",
+      "geography": "regional",
+      "source_region": "ivano-frankivsk",
+      "url": "https://kl.informator.ua/uk/yake-sogodni-svyato-shcho-vidznachayut-1-sichnya-imenini-prikmeti-zaboroni",
+      "title": "Яке сьогодні свято: що відзначають 1 січня: іменини, прикмети, заборони",
+      "published_at": "2027-01-01T05:00:44+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:00:44 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Новини ☝️ Яке сьогодні свято: що відзначають 1 січня: іменини, прикмети, заборони. ✅ Інформатор Коломия.",
+      "categories": [
+        "НОВИНИ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7b6ab471c2947c8c",
+      "source_id": "map-696",
+      "source": "Молодий буковинець",
+      "geography": "regional",
+      "source_region": "chernivtsi",
+      "url": "https://molbuk.ua/chernivtsi_news/368970-pogoda-na-bukovyni-1-sichnia.html",
+      "title": "Погода на Буковині 1 січня",
+      "published_at": "2027-01-01T05:00:24+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:00:24 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Хмарно з проясненням.",
+      "categories": [
+        "Новини Чернівців / погода чернівці"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0dcd9c18bcf4d353",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/mykolaiv/1472315-akou-bude-pogoda-u-persij-den-2027-roku-na-mikolaivsini",
+      "title": "Якою буде погода у перший день 2027 року на Миколаївщині",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:00:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "1 січня 2027 року на Миколаївщині очікується мінлива хмарність без істотних опадів. Вдень температура повітря становитиме +7...+12°C, вітер південно-східний 15–20 м/с.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "bf3f577d942bc518",
+      "source_id": "map-258",
+      "source": "Радіо Свобода Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://radiosvoboda.org/a/novyy-rik-zamist-rizdva-yak-nyshchyly-tradytsiyi-ukrayintsiv/28955117.html",
+      "title": "Новий рік замість Різдва. Як більшовики і Сталін нищили традиції українців",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:00:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Після Жовтневого перевороту більшовики «репресували» святого Миколая. Його оголосили «союзником попа й куркуля» і заборонили",
+      "categories": [
+        "Суспільство",
+        "Україна",
+        "Політика",
+        "Культура"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "74547eb1f0f210f6",
+      "source_id": "map-365",
+      "source": "Твоє місто",
+      "geography": "regional",
+      "source_region": "lviv",
+      "url": "https://tvoemisto.tv/uk/news/15940-shcho-proilyustruvaly-khodoyu-zvizdariv-u-lvovi-u-financial-times-chy-budut-vidklyuchennya-svitla-1-sichnya-ta-yak-zminytsya-rukh-transportu-na-ryasne-klyuchove-za-31-hrudnya",
+      "title": "Що проілюстрували ходою звіздарів у Львові у Financial Times, чи будуть відключення світла 1 січня та як зміниться рух транспорту на Рясне. Ключове за 31 грудня",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:00:00 GMT",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Нині 1 773 доба героїчного спротиву агресії рф.",
+      "categories": [
+        "CityLife"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "920b6e058d4863d3",
+      "source_id": "map-1253",
+      "source": "Полісся News",
+      "geography": "regional",
+      "source_region": "rivne",
+      "url": "https://polissia.news/ovnam-chas-dlya-novyh-pochynan-terezam-garmoniya-u-stosunkah-goroskop-na-1-sichnya",
+      "title": "Овнам – час для нових починань, Терезам – гармонія у стосунках: гороскоп на 1 січня",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "П’ятниця, 1 січня, відкриває новий календарний рік і принесе нагоду визначитися з планами на майбутнє. День сприятливий для спілкування з близькими, відпочинку та роздумів про зміни, які хочеться втілити у життя. Зірки радять не поспішати з важливими рішеннями й почати рік із позитивних думок. ♈ Овен (21 березня – 19 квітня) Перший день року подарує […]",
+      "categories": [
+        "Гороскоп"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "b87b5c16f4be4541",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200837-z-kramatorska-na-lvivsinu-evakuuvali-160-nutrij.html",
+      "title": "З Краматорська на Львівщину евакуювали 160 нутрій",
+      "published_at": "2027-01-01T04:55:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:55:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "До Львівської області з Краматорська евакуювали 160 нутрій.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "02080c9fe5b57e7f",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/games/p-yat-hvilin-murah-po-shkiri-shcho-shovala-gsc-game-world-u-novomu-tizeri-s-t-a-l-k-e-r-2-50672296.html",
+      "title": "Час загадувати бажання в Зоні. Українські розробники натякнули на друге доповнення до S.T.A.L.K.E.R. 2",
+      "published_at": "2027-01-01T04:49:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:49:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Українська студія GSC Game World заінтригувала гравців новим п’ятихвилинним тизером під назвою Make a Wish («Загадай бажання»).",
+      "categories": [
+        "Техно/Ігри"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0e040bf7cd8a9856",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/utro-1-yanvarya-v-odesse-a-skolko-sejchas-dnej",
+      "title": "Утро 1 января в Одессе: «А сколько сейчас… дней?»",
+      "published_at": "2027-01-01T04:43:34+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:43:34 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Доброе утро, друзья! Тишина на улицах, заваленный салатами холодильник и полное непонимание, какой сегодня день недели. Ловите подборку юморак первому утреннему кофе (или рассолу) нового года. Сообщение Утро 1 января в Одессе: «А сколько сейчас… дней?» появились сначала на Одеське життя .",
+      "categories": [
+        "Positive News",
+        "Новости Одессы",
+        "одесский юмор",
+        "юмор"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ac06efe80d078fba",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200838-kreml-pragne-asimiluvati-ditej-z-tot-ukraini-za-dopomogou-ideologicnih-taboriv-gur.html",
+      "title": "Кремль прагне асимілювати дітей з ТОТ України за допомогою ідеологічних таборів - ГУР",
+      "published_at": "2027-01-01T04:37:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:37:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Російська влада намагається за допомогою ідеологічних таборів асимілювати дітей та молодь з тимчасово захоплених територій України.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "72c8729534bfedf3",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260704.html",
+      "title": "Канада пообіцяла захистити свій автопром у разі запровадження США 35% мита – Карні",
+      "published_at": "2027-01-01T04:24:51+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:24:51 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Сполучені Штати оголосили про намір запровадити 35% мито на канадські автомобілі та ключові комплектуючі, повідомив прем'єр-міністр Канади Марк Карні.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f6ce23de778f3897",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/usa/tramp-priznachiv-li-zeldina-timchasovim-poslom-ssha-pri-oon-zamist-voltsa.html",
+      "title": "Трамп призначив Лі Зелдіна тимчасовим послом США при ООН замість Волца",
+      "published_at": "2027-01-01T04:19:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:19:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Постійні члени Ради Безпеки вже кілька місяців не можуть погодити нового генсека організації.",
+      "categories": [
+        "США"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7a7158d0fd8ba410",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200841-u-kolomii-otrimali-vauceri-na-zitlo-75-vijskovih-aki-viihali-z-tot.html",
+      "title": "У Коломиї отримали ваучери на житло 75 військових, які виїхали з ТОТ",
+      "published_at": "2027-01-01T04:14:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:14:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У Коломиї Івано-Франківської області 75 військових, які переселилися з тимчасово окупованих територій, отримали ваучери на житло.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d6d187ca29314d18",
+      "source_id": "map-873",
+      "source": "Менщина",
+      "geography": "regional",
+      "source_region": "chernihiv",
+      "url": "https://mena.org.ua/pohoda-v-meni-na-01-01-2027",
+      "title": "Погода в Мені на 01.01.2027",
+      "published_at": "2027-01-01T04:12:10+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:12:10 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Запис Погода в Мені на 01.01.2027 спершу з'явиться на Менщина .",
+      "categories": [
+        "Погода"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "333bfcf52d517ee4",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2027/01/01/8070311",
+      "title": "\"Іран поводиться погано\": Трамп відповів, чи визначився він щодо відновлення війни",
+      "published_at": "2027-01-01T04:11:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:11:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Дональд Трамп заявив, що Сполучені Штати наразі не планують нових військових дій проти Ірану, але вважає дії Тегерана неприйнятними.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cf4d1d935e826808",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/life/145361-shcho-zrobyty-1-sichnia-shchob-ves-2027-rik-bula-udacha-narodni-prykmety",
+      "title": "Що зробити 1 січня, щоб весь 2027 рік була удача: народні прикмети",
+      "published_at": "2027-01-01T04:05:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:05:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Перший день нового року українці здавна намагалися провести так, щоб залучити до оселі щастя, гроші та добробут.",
+      "categories": [
+        "Життя"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "c90785de96c6c985",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/donald-tramp-priznachiv-li-zeldina-v-o-postpreda-ssha-pri-oon-detali-rishennya-50672441.html",
+      "title": "Трамп призначив нового представника США при ООН і пообіцяв «мир через силу»",
+      "published_at": "2027-01-01T04:03:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:03:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Президент США Дональд Трамп призначив главу Агентства з охорони довкілля (EPA) Лі Зелдіна виконувачем обов’язків постійного представника Сполучених Штатів при ООН. Він тимчасово замінить Майка Волца, який із 1 січня 2027 року має перейти на посаду прессекретаря Білого дому.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "0ef0fb2b4a9cbd74",
+      "source_id": "map-685",
+      "source": "Об'єктив Новини",
+      "geography": "regional",
+      "source_region": "kharkiv",
+      "url": "https://objectiv.tv/uk/objectively/2027/01/01/sogodni-1-sichnya-2027-yake-svyato-ta-den-v-istoriyi",
+      "title": "Сьогодні 1 січня 2027: яке свято та день в історії",
+      "published_at": "2027-01-01T04:00:08+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:00:08 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "1 січня – Новий рік і день народження Степана Бандери. У 1818 році вперше опублікували...",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "fd3541c6fe9a30bd",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://sport.nv.ua/ukr/boxing/billi-miske-pomer-pislya-ostannogo-boyu-u-1923-roci-istoriya-boksera-z-ssha-50672164.html",
+      "title": "«Приїдь і забери мене. Я помираю». Боксер зі смертельною хворобою вийшов на бій заради родини",
+      "published_at": "2027-01-01T04:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:00:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Американський боксер Біллі Міске знав, що хворий, але вирішив провести бій, щоб подарувати родині щасливе Різдво. Він помер після новорічної ночі.",
+      "categories": [
+        "Спорт/Бокс"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "9592884975cb49e8",
+      "source_id": "map-902",
+      "source": "Одеське життя",
+      "geography": "regional",
+      "source_region": "odesa",
+      "url": "https://odessa-life.od.ua/news/magnitnaya-burya-na-novyj-god-chto-izvestno",
+      "title": "Магнитная буря на Новый год: что известно",
+      "published_at": "2027-01-01T03:59:24+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:59:24 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Новый год может начаться с неспокойной космической погоды. После неожиданного выброса на Солнце ученые предупредили о возможной магнитной буре 31 декабря и 1 января. Сообщение Магнитная буря на Новый год: что известно появились сначала на Одеське життя .",
+      "categories": [
+        "Новости Одессы",
+        "магнитные бури"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "db5b1ad6eb782481",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-sports/4200815-pomilka-suddi-zavadila-11ricnij-sahistci-vstanoviti-istoricnij-rekord.html",
+      "title": "Помилка судді завадила 11-річній шахістці встановити історичний рекорд",
+      "published_at": "2027-01-01T03:58:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:58:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У фіналі жіночого чемпіонату світу з бліцу 11-річна британська шахістка Бодхана Сіванандан поступилася китаянці Чжу Цзінер з рахунком 1:3, здобувши срібну нагороду.",
+      "categories": [
+        "Спорт"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "599622a363aa5b96",
+      "source_id": "zn",
+      "source": "ZN.UA",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://zn.ua/ukr/WORLD/na-pivdni-iranu-prolunali-vibukhi-v-rajonakh-jaki-ssha-vzhe-neodnorazovo-atakuvali.html",
+      "title": "На півдні Ірану пролунали вибухи в районах, які США вже неодноразово атакували",
+      "published_at": "2027-01-01T03:54:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:54:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Ізраїльські медіа пишуть, що вночі цілями стали об’єкти, які США вже неодноразово атакували.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e8c14d820d8d0a1c",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/putin-dva-roki-vestime-viynu-yaki-v-nogo-cili-ta-shcho-yogo-zupinit-samus-novini-ukrajini-50672342.html",
+      "title": "«Базовий сценарій росіян». Чому Путін розраховує воювати ще два роки і чи можна зірвати його плани — інтерв'ю з Самусем",
+      "published_at": "2027-01-01T03:49:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:49:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Директор New Geopolitics Research Network Михайло Самусь в інтерв'ю Radio NV розповів, чого очікувати від політики президента США Дональда Трампа в 2027 році, як операція на Кубі може зіграти на руку РФ і Китаю та на що розраховує російський диктатор Володимир Путін, плануючи воювати ще два роки.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3ad2b22a28f33e4b",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200835-u-moz-nazvali-prioriteti-programi-medgarantij-na-2027-rik.html",
+      "title": "У МОЗ назвали пріоритети Програми медгарантій на 2027 рік",
+      "published_at": "2027-01-01T03:34:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:34:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Ключовими напрямками Програми медичних гарантій на 2027 рік є, зокрема, профілактика й лікування онкозахворювань, розширення доступу до діагностичних досліджень, удосконалення системи фінансування екстреної медичної допомоги, підтримка закладів і фахівців на прифронтових територіях.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3de029b00d6b1b76",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/dnipro/1472359-na-dnipropetrovsini-1-sicna-diatimut-pogodinni-grafiki-vidklucen-svitla",
+      "title": "На Дніпропетровщині 1 січня діятимуть погодинні графіки відключень світла",
+      "published_at": "2027-01-01T03:29:44+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:29:44 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "На Дніпропетровщині та у частині регіонів України 1 січня діятимуть обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовуються протягом доби. Ситуація може змінюватися, повідомили в «Укренерго»",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "846e8c537a87de8b",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260702.html",
+      "title": "США продовжили тимчасовий захист для українців до 19 квітня 2027 року",
+      "published_at": "2027-01-01T03:21:47+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:21:47 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Статус тимчасового захисту (TPS) для українців у США автоматично продовжено на шість місяців, йдеться в повідомленні Міністерства внутрішньої безпеки США (DHS).",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "f014dcf66f2f7109",
+      "source_id": "map-943",
+      "source": "PMG.ua",
+      "geography": "regional",
+      "source_region": "zakarpattia",
+      "url": "https://pmg.ua/economy/145356-zhinkam-iz-sichnia-zbilshyly-doplatu-do-pensiyi-khto-otrymuvatyme-na-1150-hrn-bilshe",
+      "title": "Жінкам із січня збільшили доплату до пенсії: хто отримає на 1150 гривень більше",
+      "published_at": "2027-01-01T03:12:20+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:12:20 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Багатодітні матері із січня 2027 року почнуть отримувати більшу доплату. Надбавка до пенсії залежить від кількості дітей.",
+      "categories": [
+        "Економіка"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7cae67eecf1ce019",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/novorichne-pripinennya-vognyu-ukrajina-rosiya-eucom-ne-fiksuye-dalekobiynih-udariv-50672440.html",
+      "title": "Новорічне перемир’я між Україною та Росією залишається чинним — Європейське командування США",
+      "published_at": "2027-01-01T03:04:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:04:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Європейське командування Збройних сил США не отримувало повідомлень про далекобійні удари під час новорічного припинення вогню між Україною та Росією. Водночас уздовж лінії зіткнення фіксують періоди військової активності.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "11a1e9d0db952e5b",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-world/4200643-komanduvaci-vms-ukraini-tureccini-bolgarii-ta-rumunii-7-sicna-obgovorat-bezpeku-cornogo-mora.html",
+      "title": "Командувачі ВМС України, Туреччини, Болгарії та Румунії 7 січня обговорять безпеку Чорного моря",
+      "published_at": "2027-01-01T03:03:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:03:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У Стамбулі 7 січня відбудеться зустріч з питань безпеки Чорного моря за участю командувачів військово-морських сил України, Туреччини, Болгарії та Румунії.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "83b2a4742ded8ea4",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/polsko-ukrajinski-vidnosini-demarshi-ta-skandali-2026-roku-i-prognoz-na-2027-y-50672205.html",
+      "title": "«Є важливіші справи, ніж сперечатися про історію». Підсумки 2026-го та виклики 2027-го для України і Польщі — інтерв'ю з Едвіном Бендиком",
+      "published_at": "2027-01-01T02:43:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:43:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Голова фонду імені Стефана Баторія Едвін Бендик в інтерв’ю Radio NV — про головні події 2026 року у польсько-українських відносинах і очікування від 2027-го.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "cb908db847e947fc",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://techno.nv.ua/ukr/innovations/revolyuciya-u-girnichiy-spravi-kompaniya-sandvik-pokazala-mashinu-yaka-pracyuye-bez-yedinoji-lyudini-50672246.html",
+      "title": "Без кабіни та без людей. Sandvik показала робота-бурильника, який сам міняє деталі й слухається ШІ",
+      "published_at": "2027-01-01T02:42:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:42:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Компанія Sandvik представила концепт автономної електричної бурової установки майбутнього під назвою Sami.",
+      "categories": [
+        "Техно/Інновації"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "269e36079c4e28fb",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200833-dva-posmertni-donori-vratuvali-zitta-simom-ukraincam-sered-nih-8ricnij-hlopcik.html",
+      "title": "Два посмертні донори врятували життя сімом українцям, серед них - 8-річний хлопчик",
+      "published_at": "2027-01-01T02:39:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:39:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Завдяки згоді родин двох посмертних донорів українські медики провели трансплантацію сімом пацієнтам, серед яких восьмирічний хлопчик та вчитель української мови з окупованих Олешків.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "428ea67471a5d7ea",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/vibuhi-na-pivdni-iranu-vlada-zaperechuye-ataki-ssha-chutki-u-zmi-50672439.html",
+      "title": "На півдні Ірану повідомили про вибухи: США заперечують нові удари",
+      "published_at": "2027-01-01T02:19:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:19:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "У новорічну ніч у кількох районах на півдні Ірану повідомляли про вибухи. Водночас іранська влада заперечила інформацію про атаки, а представник Центрального командування США заявив, що американські військові не завдавали ударів по території країни.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e9ad34df8a17342e",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-regions/4200587-rosia-vikoristovue-miznarodni-sportivni-zmaganna-dla-legitimizacii-okupacii-krimu.html",
+      "title": "Росія використовує міжнародні спортивні змагання для легітимізації окупації Криму",
+      "published_at": "2027-01-01T02:17:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 04:17:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "За 2026 рік спортсмени з окупованого Криму та Севастополя взяли участь щонайменше у 29 міжнародних спортивних заходах у 16 країнах.",
+      "categories": [
+        "Регіони"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dddf1a4619477dd9",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/iran-pogrozhuye-rozshiriti-viynu-na-blizkomu-shodi-ssha-obmirkovuyut-udari-50672438.html",
+      "title": "Іран погрожує США «болісною» війною на Близькому Сході, Трамп розглядає нові удари — CNN",
+      "published_at": "2027-01-01T01:59:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:59:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Іран пригрозив розширити війну на Близькому Сході, якщо США завдадуть нового удару по країні. Водночас президент Дональд Трамп обговорює з командою національної безпеки можливість відновлення військової операції проти Тегерана.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "ba42fa32129c3726",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/world/2027/01/01/792426_tramp_stverdzhuie_scho_kubinski.html",
+      "title": "Трамп стверджує, що кубинські дрони могли загрожувати його маєтку у Флориді",
+      "published_at": "2027-01-01T01:58:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:58:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "А у спецслужбах нібито сумніваються, що вони взагалі долетіли б до берега США.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "369fe4bf70528352",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-world/4200794-pentagon-nakazav-vijskovim-doopracuvati-plani-na-vipadok-udaru-z-boku-kubi.html",
+      "title": "Пентагон наказав військовим доопрацювати плани на випадок удару з боку Куби",
+      "published_at": "2027-01-01T01:45:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:45:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Пентагон доручив Південному командуванню США (Southcom) оновити короткострокові плани дій на випадок, якщо Куба атакує військову базу в Гуантанамо або інші об’єкти США у відповідь на американський удар по Гавані.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "e4549a9ee18cfabc",
+      "source_id": "pravda",
+      "source": "Українська правда",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://pravda.com.ua/news/2027/01/01/8070310",
+      "title": "Під час \"новорічного\" перемир'я США зафіксували активність на лінії зіткнення, але не далекобійні удари",
+      "published_at": "2027-01-01T01:43:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:43:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Під час новорічного перемир'я між Росією та Україною Європейське командування ЗС США повідомило про відсутність далекобійних ударів, але зафіксовано активність на лінії зіткнення.",
+      "categories": [
+        "Новини"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "96efc0e4974c0f5a",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260700.html",
+      "title": "Новорічне перемир'я залишається чинним, ударів великої дальності немає – Європейське командування США",
+      "published_at": "2027-01-01T01:36:07+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:36:07 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Американські військові не отримували повідомлень про удари великої дальності під час новорічного припинення вогню між Росією та Україною, повідомляє Європейське командування Збройних сил США.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "dab921a0c20f5f34",
+      "source_id": "map-894",
+      "source": "Інтерфакс-Україна",
+      "geography": "regional",
+      "source_region": "kyiv",
+      "url": "https://interfax.com.ua/news/general/1260698.html",
+      "title": "Середня зарплата на підприємствах для бронювання працівників має бути вища 28,6 тис. грн",
+      "published_at": "2027-01-01T01:34:45+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:34:45 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Підприємствам потрібно мати середню зарплату від 28,6 тис.",
+      "categories": [
+        "Події"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3890d6a369628d6e",
+      "source_id": "map-890",
+      "source": "Місто і річка",
+      "geography": "regional",
+      "source_region": "dnipropetrovsk",
+      "url": "https://mistorichka.media/novyny/zarplaty-medykam-na-dniprovshchyni",
+      "title": "Від 50 тисяч для лікарів: на Дніпровщині з лютого підвищать зарплати медикам",
+      "published_at": "2027-01-01T01:30:49+00:00",
+      "published_raw": "Fri, 01 Jan 2027 01:30:49 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "The post Від 50 тисяч для лікарів: на Дніпровщині з лютого підвищать зарплати медикам appeared first on Місто і річка .",
+      "categories": [
+        "Новини",
+        "Дніпровщина",
+        "медицина"
+      ],
+      "date_issues": [],
+      "content_signals": {
+        "search": "yes",
+        "ai-train": "no"
+      },
+      "status": "new"
+    },
+    {
+      "id": "c56cff35e627322a",
+      "source_id": "nv",
+      "source": "NV",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://nv.ua/ukr/world/geopolitics/drone-deal-ukrajina-ta-irlandiya-peregovori-pro-ugodu-ciyeji-zimi-50672437.html",
+      "title": "Україна може підписати Drone Deal з Ірландією вже цієї зими — Зеленський",
+      "published_at": "2027-01-01T01:29:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:29:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Україна та Ірландія обговорюють укладення угоди про співпрацю у сфері безпілотників (Drone Deal). Президент Володимир Зеленський заявив, що хотів би підписати документ уже цієї зими.",
+      "categories": [
+        "Світ/Геополітика"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "1e2a591d93c21ef8",
+      "source_id": "map-573",
+      "source": "А.С.С.",
+      "geography": "regional",
+      "source_region": "chernivtsi",
+      "url": "https://acc.cv.ua/news/ukraine/vid-malanki-do-vasilya-zvidki-pohodyat-ukrayinski-novorichni-tradiciyi-123969",
+      "title": "Від Маланки до Василя: звідки походять українські новорічні традиції",
+      "published_at": "2027-01-01T01:21:41+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:21:41 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Маскаради, щедрівки та обрядові обходи мають давнє коріння.",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "d0ab4bedb29ff4a8",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200834-v-ukraini-zapocatkuvali-specproekt-pro-geroicni-vcinki-pracivnikiv-mvs.html",
+      "title": "В Україні започаткували спецпроєкт про героїчні вчинки працівників МВС",
+      "published_at": "2027-01-01T01:17:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 03:17:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Міністерство внутрішніх справ започаткувало спеціальний проєкт, який розповідає про виняткові й героїчні вчинки прикордонників, нацгвардійців, поліцейських, рятувальників та інших працівників системи МВС.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "3dd4eb1debea6622",
+      "source_id": "ukrinform",
+      "source": "Укрінформ",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://ukrinform.ua/rubric-society/4200611-do-italii-namagalisa-vivezti-dorogocinni-metali-zamaskovani-pid-cement-i-klej-dla-plitki.html",
+      "title": "До Італії намагалися вивезти дорогоцінні метали, замасковані під цемент і клей для плитки",
+      "published_at": "2027-01-01T00:53:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 02:53:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Бюро економічної безпеки повідомило про підозру жителю Тернопільщини, який, за версією слідства, намагався вивезти до Італії близько 1,7 тонни відходів із вмістом дорогоцінних металів. Їх замаскували під будівельні суміші.",
+      "categories": [
+        "Суcпільcтво"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "a43230e883fefd9c",
+      "source_id": "lb",
+      "source": "LB.ua",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://lb.ua/world/2027/01/01/792424_britaniyi_rozpochav_diyati_zakon.html",
+      "title": "У Британії розпочав діяти закон про \"покоління без куріння\"",
+      "published_at": "2027-01-01T00:47:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 02:47:00 +0200",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Якщо на Новий рік людина ще неповнолітня, то продаж цигарок їй буде заборонено назавжди.",
+      "categories": [
+        "Світ"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "aa6de5c0545212ff",
+      "source_id": "novynarnia",
+      "source": "Новинарня",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://novynarnia.com/2027/01/01/rosiiany-zhadaiut-banderivtsiv-z-nostalhiieiu-novorichne-pryvitannia",
+      "title": "“Росіяни згадають бандерівців з ностальгією”: новорічне привітання президента Зеленського з 2027 роком",
+      "published_at": "2027-01-01T00:39:28+00:00",
+      "published_raw": "Fri, 01 Jan 2027 00:39:28 +0000",
+      "fetched_at": "2027-01-01T06:00:24+00:00",
+      "description": "Новорічне привітання Президента України Володимира Зеленського Україна-2026. Наші міста, люди, наше життя. Наші новорічні ялинки. Наш Дніпро і ялинка під землею. Там, де люди знаходять захист від ударів, є частинка новорічного тепла. Наша Одеса і ялинка в Міському саду. Коли потрібно, працює від генератора. І віра в мир та Україну не згасає. Наш Львів, і […] The post “Росіяни згадають бандерівців з ностальгією”: новорічне привітання президента Зеленського з 2027 роком first appeared on Новинарня .",
+      "categories": [
+        "Україна",
+        "Політика",
+        "Зеленський",
+        "свято"
+      ],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
     {
       "id": "e624e71ae49ea565",
       "source_id": "map-875",
@@ -604,9 +2009,11 @@
       "fetched_at": "2027-01-01T00:34:33+00:00",
       "description": "Президент Володимир Зеленський у новорічному привітанні наголосив, що Україна прагне завершення війни та встановлення миру. Запис Україна хоче миру, але для цього треба бути ще сильнішим – Зеленський спершу з'явиться на Букви .",
       "categories": [
+        "Головне",
         "Новини",
         "Володимир Зеленський",
-        "мир"
+        "мир",
+        "Новий рік"
       ],
       "date_issues": [],
       "content_signals": {},
@@ -699,7 +2106,7 @@
       "published_at": "2026-12-31T22:17:00+00:00",
       "published_raw": "Fri, 01 Jan 2027 00:17:00 +0200",
       "fetched_at": "2027-01-01T00:34:33+00:00",
-      "description": "У ніч проти 1 січня президент України Володимир Зеленський звернувся до українців із новорічною промовою. У зверненні глава держави підбив підсумки 2026 року, згадав про війну, повернення українців із російського полону, міжнародну підтримку та перспективи України",
+      "description": "У ніч проти 1 січня президент України Володимир Зеленський звернувся до українців із новорічною промовою. У зверненні глава держави підбив підсумки 2026 року, згадав про війну, повернення українців із російського полону, міжнародну підтримку та перспективи України.",
       "categories": [
         "Україна/Події"
       ],
@@ -970,9 +2377,19 @@
       "error": "https://espreso.tv/rss: HTTP 403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <ht"
     },
     {
+      "source": "УР. Чернігів",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g",
+      "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiufRfF1egTZsV96Dc1-o6g: HTTP 503 <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *{margin:0;pad"
+    },
+    {
       "source": "С4",
       "feed": "https://c4.com.ua/feed",
       "error": "https://c4.com.ua/feed: HTTP 500 <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\">\n<channel>\n    <title>Медіа гарячих новин</title>\n    <link>https://c4.com.ua</link>\n    <description>Медіа гарячих новин</description>\n    <language>uk-UA</language>\n    <item>\n        <title>На Буков"
+    },
+    {
+      "source": "Антикризовий медіа-центр",
+      "feed": "https://acmc.ua/feed/",
+      "error": "https://acmc.ua/feed/: HTTP 520 error code: 520"
     },
     {
       "source": "Militarnyi",
@@ -996,6 +2413,12 @@
       "fetched": 51,
       "added": 50,
       "errors": 5
+    },
+    {
+      "at": "2027-01-01T06:00:24+00:00",
+      "fetched": 120,
+      "added": 73,
+      "errors": 7
     }
   ]
 }

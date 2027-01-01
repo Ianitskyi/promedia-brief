@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T00:34:33+00:00",
+  "generated_at": "2027-01-01T06:00:24+00:00",
   "source_count": 111,
   "item_count": 2296,
   "items": [
@@ -8300,23 +8300,6 @@
       "status": "new"
     },
     {
-      "id": "7e751e1f0a0d323c",
-      "source_id": "suspilne",
-      "source": "Суспільне Новини",
-      "geography": "national",
-      "source_region": null,
-      "url": "https://suspilne.media/1472344-urad-vidiliv-dodatkovi-4-mlrd-griven-na-programu-dostupni-krediti-5-7-9",
-      "title": "Уряд виділив додаткові 4 млрд гривень на програму \"Доступні кредити 5–7–9%\"",
-      "published_at": "2026-12-31T16:48:03+00:00",
-      "published_raw": "Thu, 31 Dec 2026 18:48:03 +0200",
-      "fetched_at": "2026-12-31T18:45:07+00:00",
-      "description": "Уряд збільшив фінансування програми Доступні кредити 5–7–9% на 4 мільярди гривень через зростання попиту серед українських підприємців",
-      "categories": [],
-      "date_issues": [],
-      "content_signals": {},
-      "status": "new"
-    },
-    {
       "id": "310ff736e020f0fd",
       "source_id": "hromadske-radio",
       "source": "Громадське радіо",
@@ -11634,8 +11617,8 @@
       "categories": [
         "Новини",
         "Франківські новини",
-        "Війна з Росією",
         "Кримінал",
+        "Війна з Росією",
         "Життя"
       ],
       "date_issues": [],
@@ -14131,6 +14114,23 @@
       "published_raw": "Thu, 31 Dec 2026 16:48:11 +0200",
       "fetched_at": "2026-12-31T18:45:07+00:00",
       "description": "За її словами, полон її чоловіка Костянтина Шишкіна підтверджений з 2024 року. Він у складі 101-ї окремої бригади Генштабу брав участь у боях в Торецьку та потрапив у полон разом з ще сімома бійцями, з яких кількох вже повернули",
+      "categories": [],
+      "date_issues": [],
+      "content_signals": {},
+      "status": "new"
+    },
+    {
+      "id": "7e751e1f0a0d323c",
+      "source_id": "suspilne",
+      "source": "Суспільне Новини",
+      "geography": "national",
+      "source_region": null,
+      "url": "https://suspilne.media/1472344-urad-vidiliv-dodatkovi-4-mlrd-griven-na-programu-dostupni-krediti-5-7-9",
+      "title": "Уряд виділив додаткові 4 млрд гривень на програму \"Доступні кредити 5–7–9%\"",
+      "published_at": "2026-12-31T14:48:03+00:00",
+      "published_raw": "Thu, 31 Dec 2026 16:48:03 +0200",
+      "fetched_at": "2026-12-31T18:45:07+00:00",
+      "description": "Уряд збільшив фінансування програми Доступні кредити 5–7–9% на 4 мільярди гривень через зростання попиту серед українських підприємців",
       "categories": [],
       "date_issues": [],
       "content_signals": {},
@@ -44229,6 +44229,12 @@
       "fetched": 1508,
       "added": 167,
       "errors": 5
+    },
+    {
+      "at": "2027-01-01T06:00:24+00:00",
+      "fetched": 1436,
+      "added": 0,
+      "errors": 7
     }
   ]
 }
