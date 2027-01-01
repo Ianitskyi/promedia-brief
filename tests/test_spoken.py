@@ -19,6 +19,8 @@ def root(approved, monkeypatch):  # noqa: F811
     monkeypatch.setattr(spoken, "USAGE", approved / "data" / "tts-usage.json")
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
     monkeypatch.setattr(spoken, "ask_proofreader", lambda *a, **k: [])
+    monkeypatch.setattr(spoken.factcheck_llm, "ask_factcheck", lambda *a: [])
+    monkeypatch.setattr(spoken, "ask_cases", lambda *a: [])
     return approved
 
 
@@ -254,7 +256,7 @@ def test_two_named_blocks_with_jingles(root, cli, monkeypatch):
         {"story_ids": [first["id"]], "section": "world", "title": "А", "text": first["sentences"][0]["text"]},
         {"story_ids": [second["id"]], "section": "ukraine", "title": "Б", "text": second["sentences"][0]["text"]}]}))
     s = spoken.build(DATE, budget=5000)
-    assert [x["id"] for x in s["segments"]] == ["intro", "section-ukraine", "story-1", "section-world", "story-2", "outro"]
+    assert [x["id"] for x in s["segments"]] == ["intro", "section-ukraine", "story-1", "promo", "section-world", "story-2", "outro"]  # a Tuesday: promo
     assert s["segments"][1]["sentences"][0]["text"] == "Новини України."
     assert s["segments"][2]["from_stories"] == [second["id"]]
     cli(root, "render", "--date", DATE, "--provider", "mock", "--script", "spoken", "--variant", "daily")

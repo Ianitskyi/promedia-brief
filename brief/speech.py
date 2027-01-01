@@ -419,8 +419,72 @@ def missile_names(text, spell_digits=False):
     return _MISSILE.sub(repl, text)
 
 
-def speech_text(text, entries=None, spell_digits=False, lowercase=False, transliterate=False, stress=None):
-    out = missile_names(text, spell_digits)  # before the lexicon, which knows only the Latin «X»
+# --- «США» in the right case (owner, 01.01.2027: it was always read «сполучені штати») ------------------
+USA_FORMS = {"nom": "Сполучені Штати", "gen": "Сполучених Штатів", "dat": "Сполученим Штатам",
+             "acc": "Сполучені Штати", "ins": "Сполученими Штатами", "loc": "Сполучених Штатах"}
+_USA = re.compile(r"(?<![\w'’])США(?![\w'’])")
+_USA_PREP = {**dict.fromkeys(("до", "від", "для", "без", "проти", "щодо", "після", "біля", "крім", "окрім", "замість",
+                              "всередині", "поза", "серед", "навколо", "стосовно"), ("gen",)),
+             **dict.fromkeys(("між", "над", "перед", "під"), ("ins",)),
+             **dict.fromkeys(("про", "через", "на"), ("acc",)),
+             **dict.fromkeys(("в", "у"), ("loc", "acc")), **dict.fromkeys(("з", "із", "зі"), ("gen", "ins")),
+             "за": ("ins", "acc"), "завдяки": ("dat",), "всупереч": ("dat",), "по": ("loc", "dat")}
+_TOGETHER = re.compile(r"^(переговор|перемов|угод|відносин|співпрац|домовл|торгівл|консультац|спільно|разом|зустріч|"
+                       r"кордон|контакт|діалог|конфлікт|союз|партнерств|меморандум|війн|співпрацю|узгод|погод)", re.I)
+_MOTION = re.compile(r"^(прибу|приїха|приїзд|поїха|поїзд|виїха|вируш|полет|політ|відлет|візит|відправ|депорт|екстрад|"
+                     r"переїха|експорт|імпорт)", re.I)
+_GIVES = re.compile(r"^(подяк|дяку|допом|запропон|переда|відпов|пообіця|поступ|погрож)", re.I)
+_VERB = re.compile(r"(?<!і)(?<!ї)(?:[иаяуі]в|[иаяу]л[аио]|[юяу]ть|ться|лися|лась|вся|[ае]но)$", re.I)
+
+
+def usa_allowed(before):
+    """Cases the preposition right before «США» allows; None when there is no preposition."""
+    words = re.findall(r"[\w'’]+", before)
+    return _USA_PREP.get(words[-1].lower()) if words and re.search(r"[\w'’]\s*$", before) else None
+
+
+def usa_case(before):
+    """Best guess from the words before, used when Claude did not name the case."""
+    words = re.findall(r"[\w'’]+", re.split(r"[.!?;:]", before)[-1])
+    if not words or re.search(r"[^\w'’\s]\s*$", before):
+        return "nom"
+    last, prior = words[-1].lower(), words[-2] if len(words) > 1 else ""
+    allowed = _USA_PREP.get(last)
+    if allowed:
+        if last in ("в", "у"):
+            return "acc" if _MOTION.search(prior) else "loc"
+        if last in ("з", "із", "зі"):
+            return "ins" if _TOGETHER.search(prior) else "gen"
+        return allowed[0]
+    if last in ("та", "і", "й"):
+        near = [w.lower() for w in words[-6:-1]]
+        prep = next((w for w in reversed(near) if w in _USA_PREP), None)
+        return _USA_PREP[prep][0] if prep and prep not in ("з", "із", "зі") else "nom"
+    if last in ("а", "але", "що", "які", "яку", "як", "якщо", "бо", "коли", "також", "водночас", "не"):
+        return "nom"
+    if _GIVES.search(last):
+        return "dat"
+    return "nom" if _VERB.search(last) else "gen"  # «заявили США» / «президент США»
+
+
+def spell_usa(text, cases=None):
+    found = list(_USA.finditer(text))
+    if not cases or len(cases) != len(found):
+        cases = [None] * len(found)
+    given = iter(cases)
+
+    def repl(m):
+        before, case = text[:m.start()], next(given)
+        allowed = usa_allowed(before)
+        if case not in USA_FORMS or (allowed and case not in allowed):
+            case = usa_case(before)
+        return USA_FORMS[case]
+
+    return _USA.sub(repl, text)
+
+
+def speech_text(text, entries=None, spell_digits=False, lowercase=False, transliterate=False, stress=None, cases=None):
+    out = missile_names(spell_usa(text, cases), spell_digits)  # before the lexicon, which knows only the Latin «X»
     out = apply_lexicon(out, entries if entries is not None else load_lexicon())
     if stress:
         out = apply_stress(out, stress)

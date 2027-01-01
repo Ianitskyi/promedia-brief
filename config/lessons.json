@@ -252,6 +252,24 @@
       "complaint": "Випуски потрібні й у вихідні: тариф ElevenLabs тепер дозволяє. «ОДА» — одним словом, ода́.",
       "editor": "",
       "enforced_by": "daily.edition_weekdays [пн–нд] і розклад daily-edition.yml (скасовує рішення 03.12.2026); config/lexicon.json, config/stress.json. Тест test_editions_every_day"
+    },
+    {
+      "date": "2027-01-01",
+      "complaint": "Хлопця, загиблого в Харкові, пораховано двічі: окремим сюжетом і серед загиблих від «інших ударів». До зведення потрапило й затримання офіцера.",
+      "editor": "Одну подію і її жертв називай у випуску лише раз. Не з'єднуй в одному сюжеті події, не пов'язані між собою.",
+      "enforced_by": "strikes.tells_strike (у зведення йдуть лише сюжети, текст яких сам про удар чи його жертв), strikes.tally told_regions (область, жертв якої вже названо окремо, не додається); brief/factcheck_llm.py — фактчек готового випуску перед озвученням. Тести test_victims_told_apart_are_not_counted_again, test_factcheck_*"
+    },
+    {
+      "date": "2027-01-01",
+      "complaint": "«США» завжди читалося «Сполучені Штати», без відмінка.",
+      "editor": "",
+      "enforced_by": "speech.spell_usa і spoken.name_cases; тест test_usa_is_declined"
+    },
+    {
+      "date": "2027-01-01",
+      "complaint": "Випуск однотонний, немає людяності й сторітелінгу: вітання зі святами, зв'язки між сюжетами, добра новина наприкінці, згадка про ПроМедіа та ElevenLabs Impact.",
+      "editor": "",
+      "enforced_by": "spoken.SYSTEM (драматургія, closing_story), config/calendar.json і brief/calendar_days.py, daily.promo, daily.outro. Тести tests/test_human_touch.py"
     }
   ]
 }
