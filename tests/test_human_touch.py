@@ -131,3 +131,23 @@ def test_greetings_do_not_name_a_newsroom():
     cal = config("calendar.json")
     said = [cal["greeting"]] + [d.get(k, "") for d in cal["days"] for k in ("fact", "greeting")]
     assert not any("редакці" in t.lower() for t in said)
+
+
+def test_theme_of_the_day_opens_the_edition(root, monkeypatch):  # noqa: F811
+    st = _stories(root)[:3]
+    say = [dict(story_ids=[s["id"]], section=sec, title="Т", text=s["sentences"][0]["text"])
+           for s, sec in zip(st, ("world", "ukraine", "world"))]
+    calls = []
+
+    def claude(*a):
+        calls.append(a)
+        bad = [dict(say[0], text="Уряд Франції виділив 999 млн.")] + say[1:]
+        return {"teaser": "", "teaser_parts": [], "closing_story": -1, "theme": "компенсації за житло",
+                "stories": bad if len(calls) == 1 else say}, {}
+    monkeypatch.setattr(spoken, "ask_claude", claude)
+    s = spoken.build(DATE, budget=5000)
+    assert len(calls) == 2 and "Франції" in calls[1][-1] and s["log"]["theme_retry"]
+    ids = [x["id"] for x in s["segments"] if x["id"] != "promo"]
+    assert ids == ["intro", "section-theme", "story-1", "section-ukraine", "story-2", "section-world", "story-3", "outro"]
+    assert s["segments"][0]["sentences"][0]["text"].endswith("двадцятого жовтня. Тема дня — компенсації за житло.")
+    assert s["segments"][2]["from_stories"] == [st[0]["id"]]

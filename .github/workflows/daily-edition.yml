@@ -159,14 +159,17 @@ jobs:
         run: python -m brief verify-audio --date "${{ steps.cfg.outputs.date }}" --variant daily
       - name: Put into the home page player
         if: steps.cfg.outputs.skip != '1'
-        run: python -m brief feature --date "${{ steps.cfg.outputs.date }}"
+        run: |
+          python -m brief feature --date "${{ steps.cfg.outputs.date }}"
+          python -c "import sys; from brief import podcast; print('Podcast feed:', podcast.add(sys.argv[1]))" "${{ steps.cfg.outputs.date }}"
       - name: Commit
         if: steps.cfg.outputs.skip != '1'
         run: |
           python -m brief prune --keep-days 0
           git config user.name "BRIEF Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data editions demo
+          mkdir -p podcast
+          git add -A data editions demo podcast
           git diff --cached --quiet && exit 0
           git commit -m "Daily BRIEF edition ${{ steps.cfg.outputs.date }}"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep $((i*5)); done
