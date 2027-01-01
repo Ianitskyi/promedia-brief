@@ -270,6 +270,12 @@
       "complaint": "Випуск однотонний, немає людяності й сторітелінгу: вітання зі святами, зв'язки між сюжетами, добра новина наприкінці, згадка про ПроМедіа та ElevenLabs Impact.",
       "editor": "",
       "enforced_by": "spoken.SYSTEM (драматургія, closing_story), config/calendar.json і brief/calendar_days.py, daily.promo, daily.outro. Тести tests/test_human_touch.py"
+    },
+    {
+      "date": "2027-01-01",
+      "complaint": "«Редакція вітає слухачів із Новим роком» звучить так собі: випуск згенерований, редакції немає. Краще звертатися прямо: «Вітаємо вас… Дякуємо, що слухаєте випуски новин від «ПроМедіа»».",
+      "editor": "",
+      "enforced_by": "config/calendar.json; тест test_greetings_do_not_name_a_newsroom"
     }
   ]
 }
