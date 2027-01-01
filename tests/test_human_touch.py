@@ -89,11 +89,11 @@ def test_factcheck_down_means_no_computed_sum(monkeypatch):
 
 def test_greetings():
     g = calendar_days.greeting
-    assert g("2027-01-01")[0] == "Редакція вітає слухачів із Новим роком."
+    assert g("2027-01-01")[0] == "Вітаємо вас із Новим роком. Дякуємо, що слухаєте випуски новин від «ПроМедіа»."
     assert g("2027-01-01", heavy=True)[0] is None
-    assert g("2027-05-02")[0] == "Християни східного обряду святкують Великдень. Редакція вітає всіх, хто святкує."
-    assert "вітає" not in g("2027-05-02", heavy=True)[0]
-    assert "вітає" not in g("2027-11-27")[0]  # a day of mourning
+    assert g("2027-05-02")[0] == "Християни східного обряду святкують Великдень. Вітаємо всіх, хто святкує."
+    assert "ітаємо" not in g("2027-05-02", heavy=True)[0]
+    assert "ітаємо" not in g("2027-11-27")[0]  # a day of mourning
     assert g("2027-03-09")[0] is None  # the moon decides: not without news of it
     assert g("2027-01-02") == (None, [])
 
@@ -123,3 +123,11 @@ def test_closing_story_is_not_cut_for_length():
     items = [{"ids": [str(n)], "section": "world", "lines": ["а"]} for n in range(3)]
     items[2]["closing"] = True
     assert [r["ids"] for r in spoken.shorten_block(items, "world")] == [["0"], ["2"]]
+
+
+def test_greetings_do_not_name_a_newsroom():
+    # owner, 01.01.2027: the edition is generated, there is no newsroom behind it
+    from brief.util import config
+    cal = config("calendar.json")
+    said = [cal["greeting"]] + [d.get(k, "") for d in cal["days"] for k in ("fact", "greeting")]
+    assert not any("редакці" in t.lower() for t in said)
