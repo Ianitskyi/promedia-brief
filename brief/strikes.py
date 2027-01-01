@@ -36,6 +36,7 @@ from .util import config
 KYIV = ZoneInfo("Europe/Kyiv")
 
 ATTACK = re.compile(r"(удар|вдар|атак|обстріл|обстрілю|дрон|безпілот|ракет|шахед|каб\b|бомб|вибух|приліт|артилер)", re.I)
+STRIKE_WORD = re.compile(r"(?<![\w'])(удар|вдар|атак|обстріл|влуч|приліт|прильот)", re.I)
 RUSSIA = re.compile(r"(рф|росі|російськ|ворог|ворож|окупант|агресор)", re.I)
 KILLED = re.compile(r"(загину|загиб|загибл|вбит|вбив|убит|убив|смертельн|помер|забра\w* житт)", re.I)
 INJURED = re.compile(r"(поранен|поранил|постражда|травмова|травмувал|травм|дістал\w* поранен|госпіталіз)", re.I)
@@ -200,9 +201,26 @@ def pick(figures):
     return next(f for f in figures if f["n"] == n), sorted(sources)
 
 
-def tally(stories, evidence, date, max_killed=None):
+def tells_casualties(item):
+    """The story as it will be read names killed or injured people."""
+    return bool(KILLED.search(_told(item)) or INJURED.search(_told(item)))
+
+
+def tells_strike(item):
+    """The story as it will be read is itself about a strike or its casualties. Headlines of another event can
+    stick to a cluster (01.01.2027: an arrested officer's story carried headlines about a strike on Kharkiv)."""
+    return tells_casualties(item) or bool(STRIKE_WORD.search(_told(item)))
+
+
+def _told(item):
+    return _norm(" ".join([item.get("title") or ""] + list(item["lines"])))
+
+
+def tally(stories, evidence, date, max_killed=None, told_regions=()):
     """One verified figure per region and kind, summed over regions. Returns (result, log).
-    A report of more than max_killed dead is left out of the sum; its item ids are in result["big"]."""
+    A report of more than max_killed dead is left out of the sum; its item ids are in result["big"].
+    told_regions: regions whose casualties another story of the edition already tells; they are never
+    summed again (01.01.2027: one boy killed in Kharkiv was told and then counted among «other» strikes)."""
     gaz = gazetteer()
     found, log, seen, big = {}, [], set(), set()
     for seg in stories:
@@ -214,6 +232,9 @@ def tally(stories, evidence, date, max_killed=None):
             figs, why = item_figures(text, src.get("published_at"), date, gaz)
             if not figs:
                 log.append({"item_id": src["item_id"], "skipped": why})
+                continue
+            if figs["region"] in told_regions:
+                log.append({"item_id": src["item_id"], "skipped": "жертв у цій області вже названо в окремому сюжеті"})
                 continue
             if max_killed is not None and figs.get("killed", (0,))[0] > max_killed:
                 big.add(src["item_id"])
@@ -294,7 +315,8 @@ def _major(seg):
 def build_digest(items, by_id, evidence, date, max_details=3, max_region_killed=None):
     """items: the edition's stories (dicts with ids, title, lines, sources, rank, retold), in order.
     Returns (items with the strike stories replaced by one digest, digest log or None)."""
-    strike = [it for it in items if any(is_strike_story(by_id[i], evidence) for i in it["ids"] if i in by_id)]
+    strike = [it for it in items if tells_strike(it)
+              and any(is_strike_story(by_id[i], evidence) for i in it["ids"] if i in by_id)]
     # A strike that disrupted life for very many people (bridges of Kyiv) is its own story, not a line of the
     # summary; reports from occupied Crimea are about something else (owner, 2026-11-17).
     major = [it for it in strike if any(_major(by_id[i]) for i in it["ids"] if i in by_id)]
@@ -315,7 +337,9 @@ def build_digest(items, by_id, evidence, date, max_details=3, max_region_killed=
     if len(strike) < 2:
         return items, {"merged": False, "why": "менше двох сюжетів про удари без великої цифри", "skipped": skipped}
     segs = [by_id[i] for it in strike for i in it["ids"] if i in by_id]
-    result, skipped2 = tally(segs, evidence, date, max_killed=limit)
+    gaz = gazetteer()
+    told = {r for it in apart for r in detect_places(_told(it), gaz)}
+    result, skipped2 = tally(segs, evidence, date, max_killed=limit, told_regions=told)
     skipped = skipped + [x for x in skipped2 if x not in skipped]
     lead = lead_sentences(result, besides=bool(apart))
     if not lead:

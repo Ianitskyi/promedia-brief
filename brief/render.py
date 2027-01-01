@@ -30,8 +30,8 @@ SONIC = {"intro": ROOT / "audio" / "intro.mp3", "bumper": ROOT / "audio" / "bump
          "outro": ROOT / "audio" / "outro.mp3"}
 
 
-def tts_text(sentence_text, provider, lexicon):
-    text = speech_text(sentence_text, lexicon, spell_digits=provider.spell_digits, lowercase=provider.lowercase,
+def tts_text(sentence_text, provider, lexicon, cases=None):
+    text = speech_text(sentence_text, lexicon, cases=cases, spell_digits=provider.spell_digits, lowercase=provider.lowercase,
                        transliterate=provider.transliterate_latin,
                        stress=load_stress() if provider.stress_marks or provider.auto_stress else None)
     if provider.auto_stress:
@@ -67,7 +67,7 @@ def plan(approved, provider, lexicon, moods=None):
                                                            else None)
         sents = []
         for i, s in enumerate(seg["sentences"]):
-            text = tts_text(s["text"], provider, lexicon)
+            text = tts_text(s["text"], provider, lexicon, s.get("usa_cases"))
             chunks = tts.chunk_text(text, provider.max_chars, measure)
             if tag:  # each sentence is a separate request, so each needs the tone; the tag is not spoken
                 chunks = [f"{tag} {c}" for c in chunks]

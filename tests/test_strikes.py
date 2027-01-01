@@ -108,7 +108,7 @@ def test_a_very_large_figure_is_told_apart_and_the_rest_is_summed():
     the other strikes are still one summary, which then starts with «Крім того»."""
     evidence = {"a": "Удар РФ по Запоріжжю: 72 загинули.", "b": "Росіяни атакували Миколаїв, двоє загиблих.",
                 "c": "Росіяни атакували Харків, троє поранені."}
-    stories = [seg("s1", "x", ["a"]), seg("s2", "y", ["b"]), seg("s3", "z", ["c"])]
+    stories = [seg("s1", "Удар x", ["a"]), seg("s2", "Удар y", ["b"]), seg("s3", "Удар z", ["c"])]
     items = _items(stories)
     out, log = strikes.build_digest(items, {s["id"]: s for s in stories}, evidence, DATE, max_region_killed=20)
     assert log["merged"] and log["killed"] == 2 and log["injured"] == 3 and log["apart"] == ["s1"]
