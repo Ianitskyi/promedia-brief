@@ -6,11 +6,11 @@
   "model": "eleven_v3",
   "voice": "TEyBWD5tAHAWqAGEv6yI",
   "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
-  "duration_sec": 303.37,
-  "asr_mean_cer": 0.032,
+  "duration_sec": 305.95,
+  "asr_mean_cer": 0.037,
   "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
-  "description": "Щоденний випуск BRIEF. Новин у випуску: 11. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
-  "script_sha256": "a30704ee5df3cee75604332d9beb2ff345816433b31580fe8baf72c0e99cd472",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 12. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "538e6925f53b1a968bd72f6b05443cfa34cef2e9931725e85d6d5ae373b5576c",
   "sonic": {
     "intro": "audio/intro.mp3",
     "outro": "audio/outro.mp3"
@@ -22,9 +22,10 @@
       "block": "intro",
       "title": null,
       "audio": "demo/2027-01-01-daily/intro.mp3",
-      "duration_sec": 14.52,
+      "duration_sec": 18.24,
       "text": [
-        "Це BRIEF. Головне за добу станом на ранок п'ятниці першого січня: удар російського дрона по Харкову під час перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США."
+        "Це BRIEF. Редакція вітає слухачів із Новим роком.",
+        "Головне за добу станом на ранок п'ятниці першого січня: порушення новорічного перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США."
       ],
       "sources": []
     },
@@ -46,7 +47,7 @@
       "block": "national",
       "title": "Удар по Харкову",
       "audio": "demo/2027-01-01-daily/story-1.mp3",
-      "duration_sec": 23.73,
+      "duration_sec": 33.18,
       "topics": [
         "Війна та безпека",
         "Медіа"
@@ -56,10 +57,11 @@
         "kyiv"
       ],
       "text": [
-        "Під час новорічного перемир'я російський дрон убив 16-річного хлопця в Харкові.",
+        "У Харкові під час новорічного перемир'я російський дрон убив 16-річного хлопця.",
         "За даними обласної прокуратури, 31 грудня близько 13:40 безпілотник типу «Молнія» вдарив по цивільному автомобілю в Немишлянському районі.",
         "Поранені 24-річний чоловік і 17-річний хлопець.",
-        "Як повідомив мер Ігор Терехов, росіяни повторно вдарили дроном у те саме місце."
+        "Згодом, як повідомив мер Ігор Терехов, російські війська повторно вдарили дроном у те саме місце.",
+        "Перемир'я набрало чинності о 23:01 30 грудня за київським часом і має тривати до 23:01 1 січня."
       ],
       "sources": [
         {
@@ -156,9 +158,49 @@
       "id": "story-2",
       "kind": "story",
       "block": "national",
-      "title": "Аварійні відключення",
+      "title": "Порушення перемир'я",
       "audio": "demo/2027-01-01-daily/story-2.mp3",
-      "duration_sec": 35.28,
+      "duration_sec": 31.09,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [],
+      "text": [
+        "Попри перемир'я, Генштаб зафіксував за 31 грудня майже 4000 порушень з боку Росії.",
+        "З них 3142 — дронові удари, також було 750 обстрілів і 48 штурмових дій.",
+        "Європейське командування Збройних сил США повідомило, що не отримувало даних про далекобійні удари, але вздовж лінії зіткнення фіксують періоди військової активності."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/31/792262_ssha_zabezpechuyut_monitoring.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260700.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/01/8070310"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/novorichne-pripinennya-vognyu-ukrajina-rosiya-eucom-ne-fiksuye-dalekobiynih-udariv-50672440.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472372-za-31-grudna-genstab-zafiksuvav-majze-4000-porusen-rosieu-novoricnogo-peremira"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Світло і вода",
+      "audio": "demo/2027-01-01-daily/story-3.mp3",
+      "duration_sec": 28.62,
       "topics": [
         "Економіка",
         "Суспільство",
@@ -169,9 +211,9 @@
         "kyiv"
       ],
       "text": [
-        "Київ і 4 області повернулися до аварійних відключень світла.",
-        "За даними «Укренерго», увечері 31 грудня їх запровадили в столиці, Київській, Полтавській, Сумській і Харківській областях після російського масованого обстрілу.",
-        "1 січня в частині регіонів діятимуть графіки погодинних відключень обсягом від 1,5 до 4 черг.",
+        "Київ і чотири області — Київська, Полтавська, Сумська та Харківська — ввечері 31 грудня повернулися до аварійних відключень світла, повідомило «Укренерго».",
+        "Енергетики відновлюють енергосистему після російських атак.",
+        "1 січня в частині регіонів діють графіки погодинних відключень обсягом від 1,5 до 4 черг.",
         "У Києві, за даними КМДА, станом на 12:00 31 грудня повністю відновили водопостачання."
       ],
       "sources": [
@@ -234,247 +276,47 @@
       ]
     },
     {
-      "id": "story-3",
-      "kind": "story",
-      "block": "national",
-      "title": "Слов'янськ",
-      "audio": "demo/2027-01-01-daily/story-3.mp3",
-      "duration_sec": 18.68,
-      "topics": [
-        "Війна та безпека",
-        "Міжнародне"
-      ],
-      "regions": [
-        "donetsk"
-      ],
-      "text": [
-        "У Слов'янську на Донеччині з-під завалів дістали ще одного загиблого після російського авіаудару 27 грудня.",
-        "Про це 31 грудня повідомив начальник міської військової адміністрації Вадим Лях.",
-        "Пошукові роботи тривають на 3 ділянках, де авіабомби зруйнували багатоповерхові житлові будинки."
-      ],
-      "sources": [
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/donbas/1472273-z-pid-zavaliv-bagatokvartirnogo-budinku-zrunovanogo-obstrilom-u-slovansku-distali-zagiblogo"
-        },
-        {
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/u-slov-yansku-pid-zavalamy-bagatopoverhivok-zrujnovanyh-aviabombamy-znajshly-tilo-shhe-odnogo-i577354"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260611.html"
-        },
-        {
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/u-sloviansku-znaishly-shche-odne-tilo-zahybloho-pid-zavalamy-pislia"
-        },
-        {
-          "name": "Радіо Свобода",
-          "url": "https://radiosvoboda.org/a/news-slovyansk-shche-odnyn-zahyblyi-rosiiska-ataka/33931379.html"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/ukraine/events/rosiyski-udari-po-donechchini-v-slov-yansku-znayshli-tilo-zagiblogo-vnaslidok-bombarduvannya-50672400.html"
-        },
-        {
-          "name": "Вільне радіо",
-          "url": "https://freeradio.com.ua/u-sloviansku-pid-zavalamy-bahatopoverkhivky-znaishly-tilo-mistsevoho-zhytelia"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/donbas/1472044-sim-poranenih-za-dobu-u-gromadi-rosiani-atakuvali-u-slovansku-bus-akij-voziv-na-robotu-medikiv-ta-komunalnikiv"
-        },
-        {
-          "name": "Точка Сходу",
-          "url": "https://cxid.media/news/okupanty-atakuvaly-mikroavtobus-iz-medykamy-ta-komunalnykamy-u-slov-ianskiy-hromadi-poranenykh-hospitalizuvaly"
-        }
-      ]
-    },
-    {
       "id": "story-4",
       "kind": "story",
       "block": "national",
-      "title": "Наслідки російських ударів",
+      "title": "Звільнення Сухачова",
       "audio": "demo/2027-01-01-daily/story-4.mp3",
-      "duration_sec": 34.34,
+      "duration_sec": 20.83,
       "topics": [
-        "Війна та безпека",
-        "Суспільство",
         "Політика"
       ],
-      "regions": [
-        "kherson",
-        "kirovohrad",
-        "kharkiv"
-      ],
+      "regions": [],
       "text": [
-        "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 2 людини, ще щонайменше 17 людей поранено.",
-        "Найбільше постраждалих на Херсонщині та Харківщині.",
-        "На Херсонщині внаслідок російських обстрілів 30 грудня загинув 67-річний чоловік, ще 16 людей поранені.",
-        "СБУ затримала в Харкові офіцера 429-ї бригади безпілотних систем «Ахіллес», якого підозрюють у роботі на російські спецслужби."
+        "Президент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань.",
+        "Указ оприлюднили 31 грудня.",
+        "Того ж дня сплив п'ятирічний строк його повноважень, директором ДБР його призначили 2021 року за результатами конкурсу."
       ],
       "sources": [
         {
-          "name": "МОСТ",
-          "url": "https://most.ks.ua/news/url/na-hersonschini-za-dobu-cherez-rosijski-obstrili-zaginula-ljudina-sche-16-poraneni"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini"
-        },
-        {
-          "name": "Гривна",
-          "url": "https://grivna.ua/news/obstrily-hersonshhyny-vorog-atakuvav-35-mist-i-sil-zagynula-lyudyna-sered-poranenyh-nemovlya"
-        },
-        {
-          "name": "IPC-Південь",
-          "url": "https://ipc.org.ua/uk/2026/12/odyn-zagyblyj-16-poranenyh-sered-nyh-odna-dytyna-naslidky-obstriliv-rosiyan-na-hersonshhyni-za-dobu"
-        },
-        {
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/na-xersonshhini-cerez-rosiiski-obstrili-zaginula-liudina-shhe-16-poraneni"
-        },
-        {
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/poranena-v-xersoni-novonarodzena-divcinka-perebuvaje-u-vkrai-vazkomu-stani"
-        },
-        {
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/z-rosiiskogo-polonu-povernuli-14-biiciv-iz-xersonshhini"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260709.html"
-        },
-        {
-          "name": "Гвара Медіа",
-          "url": "https://gwaramedia.com/sbu-zatrimala-jmovirnogo-informatora-rf-iz-harkivshhini-u-brigadi-ahilles"
-        },
-        {
-          "name": "Накипіло",
-          "url": "https://nakypilo.ua/novyny/u-kharkovi-zatrymaly-ofitsera-akhillesa-za-pidozroiu-v-roboti-na-rosiian"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1472124-u-harkovi-zatrimali-oficera-brigadi-ahilles-akogo-pidozruut-u-peredaci-danih-pro-zsu-specsluzbam-rf"
-        },
-        {
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/sbu-zvituie-shcho-vykryla-rosiiskoho-krota-u-bryhadi-bezpilotnykh"
-        },
-        {
-          "name": "KHARKIV Today",
-          "url": "https://2day.kh.ua/ua/kharkow/bilya-stadionu-u-kharkovi-zatrymaly-ofitsera-z-akhillesu"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260377.html"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-regions/4200609-u-harkovi-zatrimali-vijskovogo-z-brigadi-ahilles-akogo-pidozruut-u-spiguvanni-dla-rf.html"
-        },
-        {
-          "name": "Харків Times",
-          "url": "https://times.kharkiv.ua/2026/12/31/sbu-zatrymala-u-harkovi-vijskovogo-brygady-ahilles-za-pidozroyu-u-peredachi-danyh-rf"
-        },
-        {
-          "name": "Курс",
-          "url": "https://kurs.if.ua/sbu-vykryla-rosijskogo-krota-u-brygadi-ahilles"
-        },
-        {
-          "name": "Еспресо",
-          "url": "https://espreso.tv/kryminal-ofitser-peredavav-vorogu-dani-pro-sviy-pidrozdil-u-brigadi-bezpilotnikh-sistem-akhilles-vikrili-krota"
-        },
-        {
           "name": "LB.ua",
-          "url": "https://lb.ua/society/2026/12/31/792300_sbu_vikrila_rosiyskogo.html"
+          "url": "https://lb.ua/society/2026/12/31/792386_prezident_zvilniv_direktora_dbr.html"
         },
         {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/rosijskogo-krota-z-harkivskoyi-oblasti-viyavili-u-brigadi-ahilles-sbu"
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-zvilnyv-dyrektora-dbr-oleksiya-suhachova-i577365"
         },
         {
-          "name": "Фарватер.Схід",
-          "url": "https://farvatermedia.com/news/sbu-zatrymala-pidozriuvanoho-u-peredachi-rosiianam-danykh-pro-bryhadu-akhilles"
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368982-zelenskyi-zvilnyv-dyrektora-dbr.html"
         },
         {
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/bezpeka/xarkovi-zatrymaly-vijskovoho-bryhady-axilles-yakoho-pidozryuyut-shpyhunstvi"
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127552-prezident-zvilniv-oleksiia-suxacova-z-posadi-direktora-dbr"
         },
         {
-          "name": "Тексти",
-          "url": "https://texty.org.ua/fragments/118990/u-bryhadi-axilles-vykryto-rosijskoho-krota-sbu-foto"
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/31/zelenskyj-zvilnyv-dyrektora-dbr"
         },
         {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/zatrimannya-bijtsya-ahillesa-u-brigadi-zrobili-ofitsijnu-zayavu"
-        },
-        {
-          "name": "hromadske",
-          "url": "https://hromadske.ua/kryminal/276808-u-kharkovi-zatrymaly-viyskovoho-iz-bryhady-akhilles-iakoho-pidozriuiut-u-peredachi-danykh-pro-zsu-rosiyskym-spetssluzbam"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1472254-vse-vidbuvaetsa-cerez-tupist-fedorenko-z-ahillesa-pro-verbuvanna-ihnogo-oficera-rosianami"
-        },
-        {
-          "name": "Бабель",
-          "url": "https://babel.ua/news/132900-sbu-vikrila-rosiyskogo-informatora-v-brigadi-ahilles-yogo-zaverbuvali-cherez-telegram-kanal-dlya-znayomstv"
-        },
-        {
-          "name": "Громадське радіо",
-          "url": "https://hromadske.radio/news/2026/12/31/sbu-vykryla-rosiyskoho-shpyhuna-u-bryhadi-akhilles"
-        },
-        {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/molniya-vdarila-po-harkovu-pid-chas-peremir-ya-u-misti-trivoga"
-        },
-        {
-          "name": "МикВісті",
-          "url": "https://nikvesti.com/news/incidents/328799-rosiiany-porushyly-novorichne-peremyria-vdaryly-avtivtsi-kharkovi"
-        },
-        {
-          "name": "Харків Times",
-          "url": "https://times.kharkiv.ua/2026/12/31/utochneni-dani-shhodo-rosijskogo-peremyr-ya-v-harkovi-zagynula-dytyna-shhe-odna-poranena"
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15937-zelenskyy-zvilnyv-dyrektora-dbr-oleksiya-sukhachova"
         }
-      ],
-      "digest": {
-        "killed": 2,
-        "injured": 17,
-        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
-        "parts": [
-          {
-            "place": "на Херсонщині",
-            "kind": "загиблі",
-            "n": 1,
-            "source": "Суспільне Новини",
-            "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini"
-          },
-          {
-            "place": "на Херсонщині",
-            "kind": "поранені",
-            "n": 16,
-            "source": "Суспільне Новини",
-            "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini"
-          },
-          {
-            "place": "на Харківщині",
-            "kind": "загиблі",
-            "n": 1,
-            "source": "МикВісті",
-            "url": "https://nikvesti.com/news/incidents/328799-rosiiany-porushyly-novorichne-peremyria-vdaryly-avtivtsi-kharkovi"
-          },
-          {
-            "place": "на Харківщині",
-            "kind": "поранені",
-            "n": 1,
-            "source": "Харків Times",
-            "url": "https://times.kharkiv.ua/2026/12/31/utochneni-dani-shhodo-rosijskogo-peremyr-ya-v-harkovi-zagynula-dytyna-shhe-odna-poranena"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "story-5",
@@ -482,7 +324,7 @@
       "block": "national",
       "title": "Підсумки року",
       "audio": "demo/2027-01-01-daily/story-5.mp3",
-      "duration_sec": 21.67,
+      "duration_sec": 22.41,
       "topics": [
         "Війна та безпека",
         "Міжнародне"
@@ -491,9 +333,9 @@
         "crimea"
       ],
       "text": [
-        "Головнокомандувач ЗСУ Михайло Драпатий заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за 3 попередні роки.",
-        "За даними Генштабу, за рік звільнено понад 1200 квадратних кілометрів.",
-        "Російська армія, за даними Генштабу, втратила понад 506 тисяч військових убитими та пораненими."
+        "Головнокомандувач ЗСУ Михайло Драпатий у новорічному зверненні заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за три попередні роки.",
+        "За даними Генштабу, це понад 1200 квадратних кілометрів.",
+        "Російська армія, за даними Генштабу, втратила за рік понад 506 тисяч військових убитими й пораненими."
       ],
       "sources": [
         {
@@ -614,38 +456,47 @@
       "id": "story-6",
       "kind": "story",
       "block": "national",
-      "title": "Новорічне перемир’я між Україною та Росією залишається чинним — Європейське командування США",
+      "title": "Аеродроми біля Естонії",
       "audio": "demo/2027-01-01-daily/story-6.mp3",
-      "duration_sec": 16.82,
+      "duration_sec": 21.74,
       "topics": [
-        "Міжнародне",
-        "Війна та безпека"
+        "Війна та безпека",
+        "Політика"
       ],
       "regions": [],
       "text": [
-        "Європейське командування Збройних сил США не отримувало повідомлень про далекобійні удари під час новорічного припинення вогню між Україною та Росією.",
-        "Водночас уздовж лінії зіткнення фіксують періоди військової активності."
+        "Росія відновлює занедбані аеродроми часів Другої світової війни менш ніж за 200 кілометрів від кордону з Естонією.",
+        "Про це заявив міністр оборони Естонії Мартін Херем.",
+        "За його словами, Росія хоче переобладнати ці об'єкти для запуску безпілотників, і на це їй може знадобитися менш ніж місяць."
       ],
       "sources": [
         {
-          "name": "LB.ua",
-          "url": "https://lb.ua/society/2026/12/31/792262_ssha_zabezpechuyut_monitoring.html"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260700.html"
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-vidnovlyuye-aerodromy-chasiv-drugoyi-svitovoyi-vijny-bilya-kordonu-z-estoniyeyu"
         },
         {
           "name": "Українська правда",
-          "url": "https://pravda.com.ua/news/2027/01/01/8070310"
+          "url": "https://pravda.com.ua/news/2026/12/31/8070207"
         },
         {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/geopolitics/novorichne-pripinennya-vognyu-ukrajina-rosiya-eucom-ne-fiksuye-dalekobiynih-udariv-50672440.html"
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/rosiya-vidnovlyuye-stari-vijskovi-aerodromy-kordonu-estoniyeyu"
         },
         {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472372-za-31-grudna-genstab-zafiksuvav-majze-4000-porusen-rosieu-novoricnogo-peremira"
+          "name": "Еспресо",
+          "url": "https://espreso.tv/svit-rf-vidnovlyue-aerodromi-chasiv-drugoi-svitovoi-bilya-kordonu-z-estonieyu-ministr-oboroni-kherem"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132903-rosiya-vidnovlyuye-stari-aerodromi-poblizu-kordonu-z-estoniyeyu-z-nih-mozhut-zapuskati-udarni-droni"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-estonia-pidtrymka-ukrainy-michal/33931376.html"
         }
       ]
     },
@@ -653,99 +504,17 @@
       "id": "story-7",
       "kind": "story",
       "block": "national",
-      "title": "Обмін полоненими",
-      "audio": "demo/2027-01-01-daily/story-7.mp3",
-      "duration_sec": 22.39,
-      "topics": [
-        "Медіа",
-        "Війна та безпека",
-        "Економіка",
-        "Суспільство"
-      ],
-      "regions": [
-        "kherson",
-        "kharkiv"
-      ],
-      "text": [
-        "У Білорусі приземлилися 2 літаки з українськими військовополоненими для обміну з Росією.",
-        "Як повідомило білоруське державне агентство БЕЛТА, це учасники останнього у 2026 році обміну.",
-        "За словами Володимира Зеленського, 31 грудня з полону повернулися ще 350 українських військових, це четвертий етап великого обміну."
-      ],
-      "sources": [
-        {
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/bezpeka/bilorusi-pryzemlylysya-shhe-dva-litaky-ukrayinskymy-vijskovopolonenymy"
-        },
-        {
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/do-bilorusi-dvoma-litakamy-dopravyly-chergovu-partiyu-ukrayinskyh-vijskovopolonenyh-dlya-obminu-i577320"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/countries/drugiy-etap-obminu-z-rf-do-gomelya-pribuli-dva-litaki-z-ukrajinskimi-viyskovopolonenimi-derzhzmi-bilorusi-50672219.html"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260394.html"
-        },
-        {
-          "name": "Східний Варіант",
-          "url": "https://v-variant.com.ua/do-novoyi-guti-vzhie-pribuli-koloni-z-ukrayinskimi-ta-rosiiskimi-viiskovopolonienimi-dlia-obminu-foto"
-        },
-        {
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/biloruske-media-rozpovilo-pro-viiskovogo-z-xersona-iakii-povertavsia-z-rosiiskogo-polonu"
-        },
-        {
-          "name": "Еспресо",
-          "url": "https://espreso.tv/svit-merts-u-novorichnomu-zvernenni-zapevniv-shcho-nimechchina-prodovzhit-pidtrimku-ukraini-v-2027-mu"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472087-merc-zaaviv-so-nimeccina-prodovzit-pidtrimuvati-ukrainu-ta-pracuvati-nad-zaversennam-vijni"
-        },
-        {
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/vazhlyve-za-nich-i577318"
-        },
-        {
-          "name": "KHARKIV Today",
-          "url": "https://2day.kh.ua/ua/kharkow/na-novyy-rik-svitlo-na-kharkivshchyni-mozhut-vymykaty-na-17-hodyn"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1450645-ak-na-harkivsini-15-grudna-vimikatimut-svitlo-grafik"
-        },
-        {
-          "name": "Накипіло",
-          "url": "https://nakypilo.ua/novyny/31-zakhysnyka-iz-kharkivshchyny-zvilnyly-z-polonu"
-        },
-        {
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/stolytsia-kyivska-poltavska-sumska-ta-kharkivska-oblasti-povernulysia"
-        },
-        {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2027/01/01/yak-vimikatimut-svitlo-na-harkivshhini-1-sichnya-grafiki"
-        }
-      ]
-    },
-    {
-      "id": "story-8",
-      "kind": "story",
-      "block": "national",
       "title": "Захист у США",
-      "audio": "demo/2027-01-01-daily/story-8.mp3",
-      "duration_sec": 21.59,
+      "audio": "demo/2027-01-01-daily/story-7.mp3",
+      "duration_sec": 16.36,
       "topics": [
         "Політика",
         "Міжнародне"
       ],
       "regions": [],
       "text": [
-        "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року.",
-        "Рішення Міністерства внутрішньої безпеки продовжує на 6 місяців право законно залишатися і працювати в країні.",
-        "Продовження стосується тих, хто вже має цей статус."
+        "США автоматично продовжили на 6 місяців статус тимчасового захисту для українців — до 19 квітня 2027 року.",
+        "Разом зі статусом подовжили й дозволи на роботу, повідомило Міністерство внутрішньої безпеки США."
       ],
       "sources": [
         {
@@ -783,117 +552,60 @@
       ]
     },
     {
-      "id": "story-9",
+      "id": "story-8",
       "kind": "story",
       "block": "national",
-      "title": "Аеродроми біля Естонії",
-      "audio": "demo/2027-01-01-daily/story-9.mp3",
-      "duration_sec": 20.01,
+      "title": "Турецькі С-400",
+      "audio": "demo/2027-01-01-daily/story-8.mp3",
+      "duration_sec": 20.12,
       "topics": [
-        "Війна та безпека",
-        "Політика"
+        "Міжнародне",
+        "Війна та безпека"
       ],
       "regions": [],
       "text": [
-        "Міністр оборони Естонії Мартін Херем заявив, що Росія відновлює аеродроми часів Другої світової війни менш ніж за 200 кілометрів від естонського кордону.",
-        "За його словами, їх можуть використовувати для запуску ударних безпілотників.",
-        "Росії, на думку міністра, може знадобитися менш ніж місяць, щоб розгорнути там інфраструктуру."
+        "Туреччина вивезла з країни російські зенітні ракетні комплекси С-400 і чекає від США скасування санкцій.",
+        "Держдеп заявив, що це відкриє шлях до відновлення співпраці щодо винищувачів F-35.",
+        "Кому передали комплекси, Анкара не розкриває."
       ],
       "sources": [
         {
-          "name": "Букви",
-          "url": "https://bukvy.org/rf-vidnovlyuye-aerodromy-chasiv-drugoyi-svitovoyi-vijny-bilya-kordonu-z-estoniyeyu"
-        },
-        {
-          "name": "Українська правда",
-          "url": "https://pravda.com.ua/news/2026/12/31/8070207"
-        },
-        {
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/rosiya-vidnovlyuye-stari-vijskovi-aerodromy-kordonu-estoniyeyu"
-        },
-        {
-          "name": "Еспресо",
-          "url": "https://espreso.tv/svit-rf-vidnovlyue-aerodromi-chasiv-drugoi-svitovoi-bilya-kordonu-z-estonieyu-ministr-oboroni-kherem"
-        },
-        {
-          "name": "Бабель",
-          "url": "https://babel.ua/news/132903-rosiya-vidnovlyuye-stari-aerodromi-poblizu-kordonu-z-estoniyeyu-z-nih-mozhut-zapuskati-udarni-droni"
-        },
-        {
           "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html"
+          "url": "https://ukrinform.ua/rubric-world/4200582-vidmova-tureccini-vid-s400-vidkrivae-slah-do-spivpraci-zi-ssa-za-programou-f35-derzdep.html"
         },
         {
           "name": "Радіо Свобода",
-          "url": "https://radiosvoboda.org/a/news-estonia-pidtrymka-ukrainy-michal/33931376.html"
-        }
-      ]
-    },
-    {
-      "id": "story-10",
-      "kind": "story",
-      "block": "national",
-      "title": "Електровози",
-      "audio": "demo/2027-01-01-daily/story-10.mp3",
-      "duration_sec": 17.85,
-      "topics": [
-        "Війна та безпека",
-        "Міжнародне"
-      ],
-      "regions": [],
-      "text": [
-        "Чехія та Словаччина передали Укрзалізниці 9 електровозів.",
-        "6 локомотивів надала чеська сторона, ще 3 — словацька.",
-        "Постачання має підтримати сполучення в умовах регулярних російських атак на інфраструктуру."
-      ],
-      "sources": [
-        {
-          "name": "Фарватер.Схід",
-          "url": "https://farvatermedia.com/news/ukraina-otrymala-deviat-elektrovoziv-vid-chekhii-ta-slovachchyny-dlia-ukrzaliznytsi"
-        },
-        {
-          "name": "Mind.ua",
-          "url": "https://mind.ua/news/20314133-ukrzaliznicya-otrimala-dev-yat-lokomotiviv-iz-chehiyi-ta-slovachchini"
+          "url": "https://radiosvoboda.org/a/news-s-400-turechchyna-ssha/33931251.html"
         },
         {
           "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472318-ukrzaliznica-otrimala-devat-elektrovoziv-vid-cehii-ta-slovaccini"
+          "url": "https://suspilne.media/1472253-tureccina-vze-peredala-rosijski-zrk-s-400-insij-kraini-ta-ocikue-vid-ssa-skasuvanna-sankcii-dla-otrimanna-litakiv-f-35"
         },
         {
-          "name": "hromadske",
-          "url": "https://hromadske.ua/suspilstvo/276823-chekhiia-ta-slovachchyna-peredaly-ukrayini-deviat-elektrovoziv"
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/31/792360_turechchina_vidmovilasya.html"
         },
         {
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/suspilstvo/uz-otrymala-chexiyi-slovachchyny-partiyu-elektrovoziv-tli-udariv-rf"
-        },
-        {
-          "name": "Район.in.ua",
-          "url": "https://rayon.in.ua/news/1127549-v-ukrayinu-pribuli-deviat-elektrovoziv-iz-cexiyi-ta-slovaccini-dlia-ukrzaliznici"
-        },
-        {
-          "name": "МикВісті",
-          "url": "https://nikvesti.com/news/municipal/328809-chekhiia-slovachchyna-peredaly-ukraini-deviat-elektrovoziv"
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/s-400-vivezli-z-turechchini-u-ssha-vidreaguvali-ta-nazvali-nastupni-kroki-50672402.html"
         }
       ]
     },
     {
-      "id": "story-11",
+      "id": "story-9",
       "kind": "story",
       "block": "national",
       "title": "Заборона авто",
-      "audio": "demo/2027-01-01-daily/story-11.mp3",
-      "duration_sec": 19.95,
+      "audio": "demo/2027-01-01-daily/story-9.mp3",
+      "duration_sec": 15.26,
       "topics": [
         "Міжнародне",
         "Політика"
       ],
       "regions": [],
       "text": [
-        "Президент США Дональд Трамп підписав закон про заборону імпорту, виробництва та продажу в США автомобілів, пов'язаних із Китаєм.",
-        "Обмеження також стосуються Росії, Ірану та КНДР.",
-        "Вони набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років."
+        "Президент США Дональд Трамп підписав закон про заборону автомобілів, пов'язаних із Китаєм, Росією, КНДР та Іраном.",
+        "Обмеження набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років."
       ],
       "sources": [
         {
@@ -931,6 +643,109 @@
       ]
     },
     {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Електровози",
+      "audio": "demo/2027-01-01-daily/story-10.mp3",
+      "duration_sec": 13.2,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Чехія та Словаччина передали Україні 9 електровозів для «Укрзалізниці».",
+        "Шість локомотивів надала чеська сторона, ще три — словацька.",
+        "Вони прибули на станцію Чоп."
+      ],
+      "sources": [
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/ukraina-otrymala-deviat-elektrovoziv-vid-chekhii-ta-slovachchyny-dlia-ukrzaliznytsi"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314133-ukrzaliznicya-otrimala-dev-yat-lokomotiviv-iz-chehiyi-ta-slovachchini"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472318-ukrzaliznica-otrimala-devat-elektrovoziv-vid-cehii-ta-slovaccini"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276823-chekhiia-ta-slovachchyna-peredaly-ukrayini-deviat-elektrovoziv"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/31/novyna/suspilstvo/uz-otrymala-chexiyi-slovachchyny-partiyu-elektrovoziv-tli-udariv-rf"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127549-v-ukrayinu-pribuli-deviat-elektrovoziv-iz-cexiyi-ta-slovaccini-dlia-ukrzaliznici"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/municipal/328809-chekhiia-slovachchyna-peredaly-ukraini-deviat-elektrovoziv"
+        }
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога Данії",
+      "audio": "demo/2027-01-01-daily/story-11.mp3",
+      "duration_sec": 10.78,
+      "topics": [
+        "Суспільство"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Данія передала Україні нову партію генераторів та обігрівального обладнання, придбаного в межах кампанії Ukraine Fryser.",
+        "Допомогу відправлять на Київщину та в прифронтові громади."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/31/792374_daniya_peredala_ukrayini.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/daniya-dopravyla-ukrayini-novu-partiyu-generatoriv-ta-obigrivachiv"
+        }
+      ]
+    },
+    {
+      "id": "story-12",
+      "kind": "story",
+      "block": "national",
+      "title": "Розмова з Туском",
+      "audio": "demo/2027-01-01-daily/story-12.mp3",
+      "duration_sec": 12.34,
+      "topics": [
+        "Політика",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Володимир Зеленський поговорив із прем'єр-міністром Польщі Дональдом Туском.",
+        "Він подякував Польщі за підтримку оборони України та курсу на вступ до Євросоюзу."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/31/792346_zelenskiy_obgovoriv_premierom.html"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-i-tusk-obgovoryly-skoordynuvaly-pozytsiyi-shhodo-znachymyh-politychnyh-i-dyplomatychnyh-i577344"
+        }
+      ]
+    },
+    {
       "id": "morning",
       "kind": "morning",
       "block": "outro",
@@ -958,9 +773,9 @@
       "block": "outro",
       "title": null,
       "audio": "demo/2027-01-01-daily/outro.mp3",
-      "duration_sec": 6.66,
+      "duration_sec": 11.91,
       "text": [
-        "Це був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF."
+        "Це був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF. Випуск готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact."
       ],
       "sources": []
     }

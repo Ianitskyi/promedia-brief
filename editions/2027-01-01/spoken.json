@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "kind": "spoken",
-  "made_at": "2027-01-01T06:03:59+00:00",
-  "approved_sha256": "9f0a7f64e68aa9a9db38d54c7efcccfe2f1d619297b926b4b84a00e2e5598d0d",
+  "made_at": "2027-01-01T11:16:06+00:00",
+  "approved_sha256": "936cb1173976dbf2f33323f4403ceba4e1a0abdc0a93594ea477518cff20af18",
   "approved_by": "BRIEF auto (без редактора)",
   "segments": [
     {
@@ -15,7 +15,15 @@
         {
           "id": "intro-s1",
           "kind": "intro",
-          "text": "Це BRIEF. Головне за добу станом на ранок п'ятниці першого січня: удар російського дрона по Харкову під час перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США."
+          "text": "Це BRIEF. Редакція вітає слухачів із Новим роком."
+        },
+        {
+          "id": "intro-s2",
+          "kind": "intro",
+          "text": "Головне за добу станом на ранок п'ятниці першого січня: порушення новорічного перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США.",
+          "usa_cases": [
+            "loc"
+          ]
         }
       ],
       "sources": []
@@ -45,7 +53,7 @@
         {
           "id": "story-1-s1",
           "kind": "story",
-          "text": "Під час новорічного перемир'я російський дрон убив 16-річного хлопця в Харкові."
+          "text": "У Харкові під час новорічного перемир'я російський дрон убив 16-річного хлопця."
         },
         {
           "id": "story-1-s2",
@@ -60,7 +68,12 @@
         {
           "id": "story-1-s4",
           "kind": "story",
-          "text": "Як повідомив мер Ігор Терехов, росіяни повторно вдарили дроном у те саме місце."
+          "text": "Згодом, як повідомив мер Ігор Терехов, російські війська повторно вдарили дроном у те саме місце."
+        },
+        {
+          "id": "story-1-s5",
+          "kind": "story",
+          "text": "Перемир'я набрало чинності о 23:01 30 грудня за київським часом і має тривати до 23:01 1 січня."
         }
       ],
       "sources": [
@@ -231,26 +244,96 @@
       "id": "story-2",
       "kind": "story",
       "block": "national",
-      "title": "Аварійні відключення",
+      "title": "Порушення перемир'я",
       "include": true,
       "sentences": [
         {
           "id": "story-2-s1",
           "kind": "story",
-          "text": "Київ і 4 області повернулися до аварійних відключень світла."
+          "text": "Попри перемир'я, Генштаб зафіксував за 31 грудня майже 4000 порушень з боку Росії."
         },
         {
           "id": "story-2-s2",
           "kind": "story",
-          "text": "За даними «Укренерго», увечері 31 грудня їх запровадили в столиці, Київській, Полтавській, Сумській і Харківській областях після російського масованого обстрілу."
+          "text": "З них 3142 — дронові удари, також було 750 обстрілів і 48 штурмових дій."
         },
         {
           "id": "story-2-s3",
           "kind": "story",
-          "text": "1 січня в частині регіонів діятимуть графіки погодинних відключень обсягом від 1,5 до 4 черг."
+          "text": "Європейське командування Збройних сил США повідомило, що не отримувало даних про далекобійні удари, але вздовж лінії зіткнення фіксують періоди військової активності.",
+          "usa_cases": [
+            "gen"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "c93a8a88fc2f4e2f",
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/31/792262_ssha_zabezpechuyut_monitoring.html",
+          "title": "США забезпечують моніторинг другого 48-годинного перемир’я між Україною та Росією",
+          "published_at": "2026-12-31T08:22:00+00:00"
         },
         {
-          "id": "story-2-s4",
+          "item_id": "96efc0e4974c0f5a",
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260700.html",
+          "title": "Новорічне перемир'я залишається чинним, ударів великої дальності немає – Європейське командування США",
+          "published_at": "2027-01-01T01:36:07+00:00"
+        },
+        {
+          "item_id": "e4549a9ee18cfabc",
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/01/8070310",
+          "title": "Під час \"новорічного\" перемир'я США зафіксували активність на лінії зіткнення, але не далекобійні удари",
+          "published_at": "2027-01-01T01:43:00+00:00"
+        },
+        {
+          "item_id": "7cae67eecf1ce019",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/novorichne-pripinennya-vognyu-ukrajina-rosiya-eucom-ne-fiksuye-dalekobiynih-udariv-50672440.html",
+          "title": "Новорічне перемир’я між Україною та Росією залишається чинним — Європейське командування США",
+          "published_at": "2027-01-01T03:04:00+00:00"
+        },
+        {
+          "item_id": "081dd27fe7698dc0",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472372-za-31-grudna-genstab-zafiksuvav-majze-4000-porusen-rosieu-novoricnogo-peremira",
+          "title": "За 31 грудня Генштаб зафіксував майже 4000 порушень Росією новорічного перемирʼя",
+          "published_at": "2026-12-31T18:48:30+00:00",
+          "related": true
+        }
+      ],
+      "retold": true,
+      "section": "ukraine",
+      "from_stories": [
+        "national-c-7cae67eecf1ce019"
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Світло і вода",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-3-s1",
+          "kind": "story",
+          "text": "Київ і чотири області — Київська, Полтавська, Сумська та Харківська — ввечері 31 грудня повернулися до аварійних відключень світла, повідомило «Укренерго»."
+        },
+        {
+          "id": "story-3-s2",
+          "kind": "story",
+          "text": "Енергетики відновлюють енергосистему після російських атак."
+        },
+        {
+          "id": "story-3-s3",
+          "kind": "story",
+          "text": "1 січня в частині регіонів діють графіки погодинних відключень обсягом від 1,5 до 4 черг."
+        },
+        {
+          "id": "story-3-s4",
           "kind": "story",
           "text": "У Києві, за даними КМДА, станом на 12:00 31 грудня повністю відновили водопостачання."
         }
@@ -369,540 +452,78 @@
       ]
     },
     {
-      "id": "story-3",
-      "kind": "story",
-      "block": "national",
-      "title": "Слов'янськ",
-      "include": true,
-      "sentences": [
-        {
-          "id": "story-3-s1",
-          "kind": "story",
-          "text": "У Слов'янську на Донеччині з-під завалів дістали ще одного загиблого після російського авіаудару 27 грудня."
-        },
-        {
-          "id": "story-3-s2",
-          "kind": "story",
-          "text": "Про це 31 грудня повідомив начальник міської військової адміністрації Вадим Лях."
-        },
-        {
-          "id": "story-3-s3",
-          "kind": "story",
-          "text": "Пошукові роботи тривають на 3 ділянках, де авіабомби зруйнували багатоповерхові житлові будинки."
-        }
-      ],
-      "sources": [
-        {
-          "item_id": "d464893f444b5c1e",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/donbas/1472273-z-pid-zavaliv-bagatokvartirnogo-budinku-zrunovanogo-obstrilom-u-slovansku-distali-zagiblogo",
-          "title": "З-під завалів багатоквартирного будинку, зруйнованого обстрілом, у Слов'янську дістали загиблого",
-          "published_at": "2026-12-31T13:53:44+00:00"
-        },
-        {
-          "item_id": "423ad3beecf93f04",
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/u-slov-yansku-pid-zavalamy-bagatopoverhivok-zrujnovanyh-aviabombamy-znajshly-tilo-shhe-odnogo-i577354",
-          "title": "У Слов’янську під завалами багатоповерхівок, зруйнованих авіабомбами, знайшли тіло ще одного загиблого",
-          "published_at": "2026-12-31T15:39:00+00:00"
-        },
-        {
-          "item_id": "04c743709a985b63",
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260611.html",
-          "title": "У Слов'янську знайдено ще одне тіло загиблого мешканця громади через авіаудар 27 грудня – МВА",
-          "published_at": "2026-12-31T15:54:04+00:00"
-        },
-        {
-          "item_id": "8b94b7d9ceadcc06",
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/u-sloviansku-znaishly-shche-odne-tilo-zahybloho-pid-zavalamy-pislia",
-          "title": "У Слов’янську знайшли ще одне тіло загиблого під завалами після російського авіаудару",
-          "published_at": "2026-12-31T16:11:21+00:00"
-        },
-        {
-          "item_id": "aced3a544b478713",
-          "name": "Радіо Свобода",
-          "url": "https://radiosvoboda.org/a/news-slovyansk-shche-odnyn-zahyblyi-rosiiska-ataka/33931379.html",
-          "title": "У Слов’янську знайшли ще одного загиблого після російської атаки ФАБами",
-          "published_at": "2026-12-31T16:33:13+00:00"
-        },
-        {
-          "item_id": "ac3d20cc78d757e5",
-          "name": "NV",
-          "url": "https://nv.ua/ukr/ukraine/events/rosiyski-udari-po-donechchini-v-slov-yansku-znayshli-tilo-zagiblogo-vnaslidok-bombarduvannya-50672400.html",
-          "title": "У Слов’янську з-під завалів багатоповерхівки дістали тіло містянина, загиблого внаслідок ворожого авіаудару 27 грудня",
-          "published_at": "2026-12-31T16:40:00+00:00"
-        },
-        {
-          "item_id": "5c61712c7bd5bdb3",
-          "name": "Вільне радіо",
-          "url": "https://freeradio.com.ua/u-sloviansku-pid-zavalamy-bahatopoverkhivky-znaishly-tilo-mistsevoho-zhytelia",
-          "title": "У Слов’янську під завалами багатоповерхівки знайшли тіло місцевого жителя",
-          "published_at": "2026-12-31T14:52:32+00:00",
-          "related": true
-        },
-        {
-          "item_id": "4e4bfcaf52d7caaa",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/donbas/1472044-sim-poranenih-za-dobu-u-gromadi-rosiani-atakuvali-u-slovansku-bus-akij-voziv-na-robotu-medikiv-ta-komunalnikiv",
-          "title": "Сім поранених за добу у громаді. Росіяни атакували у Слов'янську бус, який возив на роботу медиків та комунальників",
-          "published_at": "2026-12-31T07:09:10+00:00",
-          "related": true
-        },
-        {
-          "item_id": "0cddf31b5ccddfe8",
-          "name": "Точка Сходу",
-          "url": "https://cxid.media/news/okupanty-atakuvaly-mikroavtobus-iz-medykamy-ta-komunalnykamy-u-slov-ianskiy-hromadi-poranenykh-hospitalizuvaly",
-          "title": "Окупанти атакували мікроавтобус із медиками та комунальниками у Слов’янській громаді: поранених госпіталізували",
-          "published_at": "2026-12-31T07:31:53+00:00",
-          "related": true
-        }
-      ],
-      "retold": true,
-      "section": "ukraine",
-      "from_stories": [
-        "national-c-04c743709a985b63"
-      ]
-    },
-    {
       "id": "story-4",
       "kind": "story",
       "block": "national",
-      "title": "Наслідки російських ударів",
+      "title": "Звільнення Сухачова",
       "include": true,
       "sentences": [
         {
           "id": "story-4-s1",
           "kind": "story",
-          "text": "Крім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 2 людини, ще щонайменше 17 людей поранено."
+          "text": "Президент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань."
         },
         {
           "id": "story-4-s2",
           "kind": "story",
-          "text": "Найбільше постраждалих на Херсонщині та Харківщині."
+          "text": "Указ оприлюднили 31 грудня."
         },
         {
           "id": "story-4-s3",
           "kind": "story",
-          "text": "На Херсонщині внаслідок російських обстрілів 30 грудня загинув 67-річний чоловік, ще 16 людей поранені."
-        },
-        {
-          "id": "story-4-s4",
-          "kind": "story",
-          "text": "СБУ затримала в Харкові офіцера 429-ї бригади безпілотних систем «Ахіллес», якого підозрюють у роботі на російські спецслужби."
+          "text": "Того ж дня сплив п'ятирічний строк його повноважень, директором ДБР його призначили 2021 року за результатами конкурсу."
         }
       ],
       "sources": [
         {
-          "item_id": "828ad4f4a925530b",
-          "name": "МОСТ",
-          "url": "https://most.ks.ua/news/url/na-hersonschini-za-dobu-cherez-rosijski-obstrili-zaginula-ljudina-sche-16-poraneni",
-          "title": "На Херсонщині за добу через російські обстріли загинула людина, ще 16 поранені",
-          "published_at": "2026-12-31T06:07:54+00:00"
-        },
-        {
-          "item_id": "cee058901d41dc86",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini",
-          "title": "Загинула людина, серед поранених — дитина. Війська РФ атакували 35 населених пунктів Херсонщини",
-          "published_at": "2026-12-31T06:26:08+00:00"
-        },
-        {
-          "item_id": "58e1f276a1d55f1a",
-          "name": "Гривна",
-          "url": "https://grivna.ua/news/obstrily-hersonshhyny-vorog-atakuvav-35-mist-i-sil-zagynula-lyudyna-sered-poranenyh-nemovlya",
-          "title": "Обстріли Херсонщини: ворог атакував 35 міст і сіл, загинула людина, серед поранених – немовля",
-          "published_at": "2026-12-31T07:00:00+00:00"
-        },
-        {
-          "item_id": "031cccfa0cbdb86b",
-          "name": "IPC-Південь",
-          "url": "https://ipc.org.ua/uk/2026/12/odyn-zagyblyj-16-poranenyh-sered-nyh-odna-dytyna-naslidky-obstriliv-rosiyan-na-hersonshhyni-za-dobu",
-          "title": "Один загиблий, 16 поранених, серед них – одна дитина: наслідки обстрілів росіян на Херсонщині за добу",
-          "published_at": "2026-12-31T07:00:27+00:00"
-        },
-        {
-          "item_id": "cfd727b21873d2b1",
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/na-xersonshhini-cerez-rosiiski-obstrili-zaginula-liudina-shhe-16-poraneni",
-          "title": "На Херсонщині через російські обстріли загинула людина, ще 16 поранені",
-          "published_at": "2026-12-31T08:31:44+00:00"
-        },
-        {
-          "item_id": "6db872675f97134c",
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/poranena-v-xersoni-novonarodzena-divcinka-perebuvaje-u-vkrai-vazkomu-stani",
-          "title": "Поранена в Херсоні новонароджена дівчинка перебуває у вкрай важкому стані",
-          "published_at": "2026-12-31T09:25:22+00:00",
-          "related": true
-        },
-        {
-          "item_id": "7d416a1d8ff59ae3",
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/z-rosiiskogo-polonu-povernuli-14-biiciv-iz-xersonshhini",
-          "title": "З російського полону повернули 14 бійців із Херсонщини",
-          "published_at": "2026-12-31T15:30:13+00:00",
-          "related": true
-        },
-        {
-          "item_id": "5ec9f9f1c89e7b33",
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260709.html",
-          "title": "Четверо людей поранені внаслідок російських ударів по Херсонській громаді за добу",
-          "published_at": "2027-01-01T05:37:29+00:00",
-          "related": true
-        },
-        {
-          "item_id": "3b60e9cbeb0018cd",
-          "name": "Гвара Медіа",
-          "url": "https://gwaramedia.com/sbu-zatrimala-jmovirnogo-informatora-rf-iz-harkivshhini-u-brigadi-ahilles",
-          "title": "СБУ затримала ймовірного інформатора РФ із Харківщини у бригаді «Ахіллес»",
-          "published_at": "2026-12-31T08:03:23+00:00"
-        },
-        {
-          "item_id": "7d9af6de2938dee7",
-          "name": "Накипіло",
-          "url": "https://nakypilo.ua/novyny/u-kharkovi-zatrymaly-ofitsera-akhillesa-za-pidozroiu-v-roboti-na-rosiian",
-          "title": "У Харкові затримали офіцера «Ахіллеса» за підозрою в роботі на росіян",
-          "published_at": "2026-12-31T09:03:52+00:00"
-        },
-        {
-          "item_id": "a28c7cd6f3e7b33b",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1472124-u-harkovi-zatrimali-oficera-brigadi-ahilles-akogo-pidozruut-u-peredaci-danih-pro-zsu-specsluzbam-rf",
-          "title": "У Харкові затримали офіцера бригади «Ахіллес», якого підозрюють у передачі даних про ЗСУ спецслужбам РФ",
-          "published_at": "2026-12-31T09:08:19+00:00"
-        },
-        {
-          "item_id": "6aa872ce0e248dbb",
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/sbu-zvituie-shcho-vykryla-rosiiskoho-krota-u-bryhadi-bezpilotnykh",
-          "title": "СБУ звітує, що викрила російського “крота” у бригаді безпілотних систем “Ахіллес”",
-          "published_at": "2026-12-31T09:17:39+00:00"
-        },
-        {
-          "item_id": "2b62f6bf07bc30ec",
-          "name": "KHARKIV Today",
-          "url": "https://2day.kh.ua/ua/kharkow/bilya-stadionu-u-kharkovi-zatrymaly-ofitsera-z-akhillesu",
-          "title": "Біля стадіону у Харкові затримали офіцера з \"Ахіллесу\", який передавав росіянам інформацію про deep-strike",
-          "published_at": "2026-12-31T09:18:00+00:00"
-        },
-        {
-          "item_id": "387b128e191a88af",
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260377.html",
-          "title": "СБУ викрила російського \"крота\" у бригаді \"Ахіллес\"",
-          "published_at": "2026-12-31T09:27:05+00:00"
-        },
-        {
-          "item_id": "f12cee705e4d7ffe",
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-regions/4200609-u-harkovi-zatrimali-vijskovogo-z-brigadi-ahilles-akogo-pidozruut-u-spiguvanni-dla-rf.html",
-          "title": "У Харкові затримали військового з бригади «Ахіллес», якого підозрюють у шпигуванні для РФ",
-          "published_at": "2026-12-31T09:41:23+00:00"
-        },
-        {
-          "item_id": "997933972094b0bf",
-          "name": "Харків Times",
-          "url": "https://times.kharkiv.ua/2026/12/31/sbu-zatrymala-u-harkovi-vijskovogo-brygady-ahilles-za-pidozroyu-u-peredachi-danyh-rf",
-          "title": "СБУ затримала у Харкові військового бригади «Ахіллес» за підозрою у передачі даних рф",
-          "published_at": "2026-12-31T09:48:47+00:00"
-        },
-        {
-          "item_id": "b6aaaccf9e4881f3",
-          "name": "Курс",
-          "url": "https://kurs.if.ua/sbu-vykryla-rosijskogo-krota-u-brygadi-ahilles",
-          "title": "СБУ викрила російського «крота» у бригаді «Ахіллес»",
-          "published_at": "2026-12-31T09:50:00+00:00"
-        },
-        {
-          "item_id": "8bda0377a0d1aad7",
-          "name": "Еспресо",
-          "url": "https://espreso.tv/kryminal-ofitser-peredavav-vorogu-dani-pro-sviy-pidrozdil-u-brigadi-bezpilotnikh-sistem-akhilles-vikrili-krota",
-          "title": "Офіцер передавав ворогу дані про свій підрозділ: у бригаді безпілотних систем \"Ахіллес\" викрили \"крота\"",
-          "published_at": "2026-12-31T09:53:00+00:00"
-        },
-        {
-          "item_id": "9b003e56ed88f2fe",
+          "item_id": "22735d97be8ab0a1",
           "name": "LB.ua",
-          "url": "https://lb.ua/society/2026/12/31/792300_sbu_vikrila_rosiyskogo.html",
-          "title": "СБУ викрила російського інформатора у бригаді безпілотних систем \"Ахіллес\"",
-          "published_at": "2026-12-31T10:02:00+00:00"
+          "url": "https://lb.ua/society/2026/12/31/792386_prezident_zvilniv_direktora_dbr.html",
+          "title": "Президент звільнив директора ДБР",
+          "published_at": "2026-12-31T17:41:00+00:00"
         },
         {
-          "item_id": "37d1bb2aac980fc1",
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/rosijskogo-krota-z-harkivskoyi-oblasti-viyavili-u-brigadi-ahilles-sbu",
-          "title": "Російського “крота” з Харківської області виявили у бригаді “Ахіллес” – СБУ",
-          "published_at": "2026-12-31T10:11:27+00:00"
+          "item_id": "b450d129cc9609ee",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-zvilnyv-dyrektora-dbr-oleksiya-suhachova-i577365",
+          "title": "Зеленський звільнив директора ДБР Олексія Сухачова",
+          "published_at": "2026-12-31T18:50:00+00:00"
         },
         {
-          "item_id": "db07e9d3d9190c76",
-          "name": "Фарватер.Схід",
-          "url": "https://farvatermedia.com/news/sbu-zatrymala-pidozriuvanoho-u-peredachi-rosiianam-danykh-pro-bryhadu-akhilles",
-          "title": "СБУ затримала підозрюваного у передачі росіянам даних про бригаду «Ахіллес»",
-          "published_at": "2026-12-31T10:14:43+00:00"
+          "item_id": "ba4b74d5b1c6f270",
+          "name": "Молодий буковинець",
+          "url": "https://molbuk.ua/ukraine/368982-zelenskyi-zvilnyv-dyrektora-dbr.html",
+          "title": "Зеленський звільнив директора ДБР",
+          "published_at": "2026-12-31T19:00:43+00:00"
         },
         {
-          "item_id": "7570bf759e157547",
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/bezpeka/xarkovi-zatrymaly-vijskovoho-bryhady-axilles-yakoho-pidozryuyut-shpyhunstvi",
-          "title": "У Харкові затримали військового з бригади «Ахіллес», якого підозрюють у шпигунстві",
-          "published_at": "2026-12-31T10:15:19+00:00"
+          "item_id": "e347bd02884485ea",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127552-prezident-zvilniv-oleksiia-suxacova-z-posadi-direktora-dbr",
+          "title": "Зеленський звільнив Олексія Сухачова з посади глави ДБР",
+          "published_at": "2026-12-31T19:28:00+00:00"
         },
         {
-          "item_id": "3a2bda4c8cbfb711",
-          "name": "Тексти",
-          "url": "https://texty.org.ua/fragments/118990/u-bryhadi-axilles-vykryto-rosijskoho-krota-sbu-foto",
-          "title": "У бригаді «Ахіллес» викрито російського «крота», — СБУ (ФОТО)",
-          "published_at": "2026-12-31T10:16:06+00:00"
+          "item_id": "f15683a2df35c32f",
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2026/12/31/zelenskyj-zvilnyv-dyrektora-dbr",
+          "title": "Зеленський звільнив директора ДБР",
+          "published_at": "2026-12-31T21:22:24+00:00"
         },
         {
-          "item_id": "88ec69df813fc35e",
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/zatrimannya-bijtsya-ahillesa-u-brigadi-zrobili-ofitsijnu-zayavu",
-          "title": "Затримання бійця “Ахіллеса” – у бригаді зробили офіційну заяву",
-          "published_at": "2026-12-31T11:03:03+00:00"
-        },
-        {
-          "item_id": "ba1df56f9802848a",
-          "name": "hromadske",
-          "url": "https://hromadske.ua/kryminal/276808-u-kharkovi-zatrymaly-viyskovoho-iz-bryhady-akhilles-iakoho-pidozriuiut-u-peredachi-danykh-pro-zsu-rosiyskym-spetssluzbam",
-          "title": "У Харкові затримали військового з бригади «Ахіллес», якого підозрюють у переданні даних про ЗСУ російським спецслужбам",
-          "published_at": "2026-12-31T11:49:00+00:00"
-        },
-        {
-          "item_id": "c5c17bfcc9d1f582",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1472254-vse-vidbuvaetsa-cerez-tupist-fedorenko-z-ahillesa-pro-verbuvanna-ihnogo-oficera-rosianami",
-          "title": "«Все відбувається через тупість»: Федоренко з «Ахіллеса» — про вербування їхнього офіцера росіянами",
-          "published_at": "2026-12-31T12:43:19+00:00"
-        },
-        {
-          "item_id": "fe3b6145f7fba58b",
-          "name": "Бабель",
-          "url": "https://babel.ua/news/132900-sbu-vikrila-rosiyskogo-informatora-v-brigadi-ahilles-yogo-zaverbuvali-cherez-telegram-kanal-dlya-znayomstv",
-          "title": "СБУ викрила російського інформатора в бригаді «Ахіллес». Його завербували через телеграм-канал для знайомств",
-          "published_at": "2026-12-31T13:51:14+00:00"
-        },
-        {
-          "item_id": "04f1021c7e670222",
-          "name": "Громадське радіо",
-          "url": "https://hromadske.radio/news/2026/12/31/sbu-vykryla-rosiyskoho-shpyhuna-u-bryhadi-akhilles",
-          "title": "СБУ викрила російського шпигуна у бригаді «Ахіллес»",
-          "published_at": "2026-12-31T15:35:54+00:00"
-        },
-        {
-          "item_id": "9830f386590a7dcd",
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2026/12/31/molniya-vdarila-po-harkovu-pid-chas-peremir-ya-u-misti-trivoga",
-          "title": "Росіяни вбили дитину “молнією” в Харкові під час перемир’я (оновлено)",
-          "published_at": "2026-12-31T14:48:17+00:00",
-          "related": true
-        },
-        {
-          "item_id": "f8253905feb29920",
-          "name": "МикВісті",
-          "url": "https://nikvesti.com/news/incidents/328799-rosiiany-porushyly-novorichne-peremyria-vdaryly-avtivtsi-kharkovi",
-          "title": "Росіяни порушили новорічне перемирʼя і вдарили по автівці в Харкові",
-          "published_at": "2026-12-31T13:00:00+00:00",
-          "related": true
-        },
-        {
-          "item_id": "f4192058058de0f3",
-          "name": "Харків Times",
-          "url": "https://times.kharkiv.ua/2026/12/31/utochneni-dani-shhodo-rosijskogo-peremyr-ya-v-harkovi-zagynula-dytyna-shhe-odna-poranena",
-          "title": "Уточнені дані щодо «російського перемир’я» в Харкові: загинула дитина, ще одна поранена (доповнено)",
-          "published_at": "2026-12-31T12:45:17+00:00",
+          "item_id": "206f77276c04860d",
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15937-zelenskyy-zvilnyv-dyrektora-dbr-oleksiya-sukhachova",
+          "title": "Зеленський звільнив директора ДБР Олексія Сухачова",
+          "published_at": "2026-12-31T18:34:20+00:00",
           "related": true
         }
       ],
       "retold": true,
       "section": "ukraine",
       "from_stories": [
-        "national-c-031cccfa0cbdb86b",
-        "national-c-04f1021c7e670222"
-      ],
-      "digest": {
-        "killed": 2,
-        "injured": 17,
-        "regions": {
-          "kherson": {
-            "killed": {
-              "n": 1,
-              "clause": "Загинула людина",
-              "item_id": "cee058901d41dc86",
-              "source": "Суспільне Новини",
-              "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini",
-              "reported": [
-                1
-              ]
-            },
-            "injured": {
-              "n": 16,
-              "clause": "16 поранені",
-              "item_id": "cee058901d41dc86",
-              "source": "Суспільне Новини",
-              "url": "https://suspilne.media/kherson/1472036-zaginula-ludina-sered-poranenih-ditina-vijska-rf-atakuvali-35-naselenih-punktiv-hersonsini",
-              "reported": [
-                1,
-                4,
-                16
-              ]
-            }
-          },
-          "kharkiv": {
-            "killed": {
-              "n": 1,
-              "clause": "унаслідок чого загинула дитина",
-              "item_id": "f8253905feb29920",
-              "source": "МикВісті",
-              "url": "https://nikvesti.com/news/incidents/328799-rosiiany-porushyly-novorichne-peremyria-vdaryly-avtivtsi-kharkovi",
-              "reported": [
-                1
-              ]
-            },
-            "injured": {
-              "n": 1,
-              "clause": "ще одна поранена (доповнено)",
-              "item_id": "f4192058058de0f3",
-              "source": "Харків Times",
-              "url": "https://times.kharkiv.ua/2026/12/31/utochneni-dani-shhodo-rosijskogo-peremyr-ya-v-harkovi-zagynula-dytyna-shhe-odna-poranena",
-              "reported": [
-                1
-              ]
-            }
-          }
-        },
-        "method": "у кожній області — найбільша цифра, підтверджена двома джерелами, а якщо такої немає і джерела розходяться — найменша; області додано; загиблі й поранені окремо; за добу",
-        "apart": [
-          "national-c-04c743709a985b63",
-          "national-c-05c35c1fe20029f3"
-        ],
-        "skipped": [
-          {
-            "item_id": "16e46616a8b739e6",
-            "skipped": "інша дата в тексті: 30 грудня"
-          },
-          {
-            "item_id": "c81f2fc56d2f7f0a",
-            "skipped": "понад 20 загиблих — окремий сюжет"
-          },
-          {
-            "item_id": "35de931122b35323",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "0ab17ca66c16aa1d",
-            "skipped": "інша дата в тексті: 30 грудня"
-          },
-          {
-            "item_id": "f5e44e184e64b5b2",
-            "skipped": "регіон не визначено однозначно"
-          },
-          {
-            "item_id": "9830f386590a7dcd",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "828ad4f4a925530b",
-            "skipped": "інша дата в тексті: 30 грудня"
-          },
-          {
-            "item_id": "58e1f276a1d55f1a",
-            "skipped": "інша дата в тексті: 30 грудня"
-          },
-          {
-            "item_id": "cfd727b21873d2b1",
-            "skipped": "інша дата в тексті: 30 грудня"
-          },
-          {
-            "item_id": "7d416a1d8ff59ae3",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "3b60e9cbeb0018cd",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "7d9af6de2938dee7",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "a28c7cd6f3e7b33b",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "6aa872ce0e248dbb",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "2b62f6bf07bc30ec",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "387b128e191a88af",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "f12cee705e4d7ffe",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "997933972094b0bf",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "b6aaaccf9e4881f3",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "8bda0377a0d1aad7",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "9b003e56ed88f2fe",
-            "skipped": "регіон не визначено однозначно"
-          },
-          {
-            "item_id": "37d1bb2aac980fc1",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "db07e9d3d9190c76",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "7570bf759e157547",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "3a2bda4c8cbfb711",
-            "skipped": "немає однозначної цифри"
-          },
-          {
-            "item_id": "88ec69df813fc35e",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "ba1df56f9802848a",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "c5c17bfcc9d1f582",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "fe3b6145f7fba58b",
-            "skipped": "не про російський удар"
-          },
-          {
-            "item_id": "04f1021c7e670222",
-            "skipped": "немає однозначної цифри"
-          }
-        ]
-      }
+        "national-c-22735d97be8ab0a1"
+      ]
     },
     {
       "id": "story-5",
@@ -914,17 +535,17 @@
         {
           "id": "story-5-s1",
           "kind": "story",
-          "text": "Головнокомандувач ЗСУ Михайло Драпатий заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за 3 попередні роки."
+          "text": "Головнокомандувач ЗСУ Михайло Драпатий у новорічному зверненні заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за три попередні роки."
         },
         {
           "id": "story-5-s2",
           "kind": "story",
-          "text": "За даними Генштабу, за рік звільнено понад 1200 квадратних кілометрів."
+          "text": "За даними Генштабу, це понад 1200 квадратних кілометрів."
         },
         {
           "id": "story-5-s3",
           "kind": "story",
-          "text": "Російська армія, за даними Генштабу, втратила понад 506 тисяч військових убитими та пораненими."
+          "text": "Російська армія, за даними Генштабу, втратила за рік понад 506 тисяч військових убитими й пораненими."
         }
       ],
       "sources": [
@@ -1132,221 +753,106 @@
       "id": "story-6",
       "kind": "story",
       "block": "national",
-      "title": "Новорічне перемир’я між Україною та Росією залишається чинним — Європейське командування США",
+      "title": "Аеродроми біля Естонії",
       "include": true,
       "sentences": [
         {
           "id": "story-6-s1",
           "kind": "story",
-          "text": "Європейське командування Збройних сил США не отримувало повідомлень про далекобійні удари під час новорічного припинення вогню між Україною та Росією."
+          "text": "Росія відновлює занедбані аеродроми часів Другої світової війни менш ніж за 200 кілометрів від кордону з Естонією."
         },
         {
           "id": "story-6-s2",
           "kind": "story",
-          "text": "Водночас уздовж лінії зіткнення фіксують періоди військової активності."
+          "text": "Про це заявив міністр оборони Естонії Мартін Херем."
+        },
+        {
+          "id": "story-6-s3",
+          "kind": "story",
+          "text": "За його словами, Росія хоче переобладнати ці об'єкти для запуску безпілотників, і на це їй може знадобитися менш ніж місяць."
         }
       ],
       "sources": [
         {
-          "item_id": "c93a8a88fc2f4e2f",
-          "name": "LB.ua",
-          "url": "https://lb.ua/society/2026/12/31/792262_ssha_zabezpechuyut_monitoring.html",
-          "title": "США забезпечують моніторинг другого 48-годинного перемир’я між Україною та Росією",
-          "published_at": "2026-12-31T08:22:00+00:00"
+          "item_id": "f3193999db21f2cb",
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-vidnovlyuye-aerodromy-chasiv-drugoyi-svitovoyi-vijny-bilya-kordonu-z-estoniyeyu",
+          "title": "РФ відновлює аеродроми часів Другої світової війни біля кордону з Естонією",
+          "published_at": "2026-12-31T08:23:35+00:00"
         },
         {
-          "item_id": "96efc0e4974c0f5a",
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260700.html",
-          "title": "Новорічне перемир'я залишається чинним, ударів великої дальності немає – Європейське командування США",
-          "published_at": "2027-01-01T01:36:07+00:00"
-        },
-        {
-          "item_id": "e4549a9ee18cfabc",
+          "item_id": "b0423a3912284d57",
           "name": "Українська правда",
-          "url": "https://pravda.com.ua/news/2027/01/01/8070310",
-          "title": "Під час \"новорічного\" перемир'я США зафіксували активність на лінії зіткнення, але не далекобійні удари",
-          "published_at": "2027-01-01T01:43:00+00:00"
+          "url": "https://pravda.com.ua/news/2026/12/31/8070207",
+          "title": "Глава Міноборони Естонії: РФ відновлює аеродроми часів Другої світової війни біля нашого кордону",
+          "published_at": "2026-12-31T08:27:00+00:00"
         },
         {
-          "item_id": "7cae67eecf1ce019",
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/geopolitics/novorichne-pripinennya-vognyu-ukrajina-rosiya-eucom-ne-fiksuye-dalekobiynih-udariv-50672440.html",
-          "title": "Новорічне перемир’я між Україною та Росією залишається чинним — Європейське командування США",
-          "published_at": "2027-01-01T03:04:00+00:00"
-        },
-        {
-          "item_id": "081dd27fe7698dc0",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472372-za-31-grudna-genstab-zafiksuvav-majze-4000-porusen-rosieu-novoricnogo-peremira",
-          "title": "За 31 грудня Генштаб зафіксував майже 4000 порушень Росією новорічного перемирʼя",
-          "published_at": "2026-12-31T18:48:30+00:00",
-          "related": true
-        }
-      ],
-      "retold": false,
-      "section": "world",
-      "from_stories": [
-        "national-c-7cae67eecf1ce019"
-      ]
-    },
-    {
-      "id": "story-7",
-      "kind": "story",
-      "block": "national",
-      "title": "Обмін полоненими",
-      "include": true,
-      "sentences": [
-        {
-          "id": "story-7-s1",
-          "kind": "story",
-          "text": "У Білорусі приземлилися 2 літаки з українськими військовополоненими для обміну з Росією."
-        },
-        {
-          "id": "story-7-s2",
-          "kind": "story",
-          "text": "Як повідомило білоруське державне агентство БЕЛТА, це учасники останнього у 2026 році обміну."
-        },
-        {
-          "id": "story-7-s3",
-          "kind": "story",
-          "text": "За словами Володимира Зеленського, 31 грудня з полону повернулися ще 350 українських військових, це четвертий етап великого обміну."
-        }
-      ],
-      "sources": [
-        {
-          "item_id": "6e7a08bfb852a70a",
+          "item_id": "d6730e726751469b",
           "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/bezpeka/bilorusi-pryzemlylysya-shhe-dva-litaky-ukrayinskymy-vijskovopolonenymy",
-          "title": "У Білорусі приземлилися ще два літаки з українськими військовополоненими",
-          "published_at": "2026-12-31T06:50:23+00:00"
+          "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/rosiya-vidnovlyuye-stari-vijskovi-aerodromy-kordonu-estoniyeyu",
+          "title": "Росія відновлює старі військові аеродроми поблизу кордону з Естонією",
+          "published_at": "2026-12-31T08:57:15+00:00"
         },
         {
-          "item_id": "08973203bb0fadfe",
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/do-bilorusi-dvoma-litakamy-dopravyly-chergovu-partiyu-ukrayinskyh-vijskovopolonenyh-dlya-obminu-i577320",
-          "title": "До Білорусі двома літаками доправили чергову партію українських військовополонених для обміну",
-          "published_at": "2026-12-31T07:05:00+00:00"
-        },
-        {
-          "item_id": "f17553fcb25080cd",
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/countries/drugiy-etap-obminu-z-rf-do-gomelya-pribuli-dva-litaki-z-ukrajinskimi-viyskovopolonenimi-derzhzmi-bilorusi-50672219.html",
-          "title": "Другий етап обміну з РФ. Колони з українськими полоненими прибули до Нової Гути, на кордон приїхав Лубінець — держЗМІ Білорусі",
-          "published_at": "2026-12-31T09:00:00+00:00"
-        },
-        {
-          "item_id": "cabe85613b664c39",
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260394.html",
-          "title": "ЗМІ повідомили про прибуття колон із російськими та українськими полоненими на місце обміну в Білорусі",
-          "published_at": "2026-12-31T09:36:44+00:00"
-        },
-        {
-          "item_id": "b37f58c221067ca3",
-          "name": "Східний Варіант",
-          "url": "https://v-variant.com.ua/do-novoyi-guti-vzhie-pribuli-koloni-z-ukrayinskimi-ta-rosiiskimi-viiskovopolonienimi-dlia-obminu-foto",
-          "title": "До \"Нової Гути\" вже прибули колони з українськими та російськими військовополоненими для обміну (фото)",
-          "published_at": "2026-12-31T10:15:56+00:00"
-        },
-        {
-          "item_id": "faf9a7d94fca3589",
-          "name": "Вгору",
-          "url": "https://vgoru.org/novini/biloruske-media-rozpovilo-pro-viiskovogo-z-xersona-iakii-povertavsia-z-rosiiskogo-polonu",
-          "title": "Білоруське медіа розповіло про військового з Херсона, який повертався з російського полону",
-          "published_at": "2026-12-31T17:40:01+00:00"
-        },
-        {
-          "item_id": "68ac0bad27d9156d",
+          "item_id": "7f8a15bc84f7b484",
           "name": "Еспресо",
-          "url": "https://espreso.tv/svit-merts-u-novorichnomu-zvernenni-zapevniv-shcho-nimechchina-prodovzhit-pidtrimku-ukraini-v-2027-mu",
-          "title": "Мерц у новорічному зверненні запевнив, що Німеччина продовжить підтримку України в 2027-му",
-          "published_at": "2026-12-31T10:01:00+00:00",
+          "url": "https://espreso.tv/svit-rf-vidnovlyue-aerodromi-chasiv-drugoi-svitovoi-bilya-kordonu-z-estonieyu-ministr-oboroni-kherem",
+          "title": "РФ відновлює аеродроми часів Другої світової біля кордону з Естонією, – міністр оборони Херем",
+          "published_at": "2026-12-31T09:13:00+00:00"
+        },
+        {
+          "item_id": "5bcca07fa003ed77",
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132903-rosiya-vidnovlyuye-stari-aerodromi-poblizu-kordonu-z-estoniyeyu-z-nih-mozhut-zapuskati-udarni-droni",
+          "title": "Росія відновлює старі аеродроми поблизу кордону з Естонією. З них можуть запускати ударні дрони",
+          "published_at": "2026-12-31T17:02:22+00:00"
+        },
+        {
+          "item_id": "7305b56a82145d4a",
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html",
+          "title": "Мінкульт та МЗС підтримують рішення не транслювати концерт Віденської філармонії за участю диригента з РФ",
+          "published_at": "2026-12-31T15:56:00+00:00",
           "related": true
         },
         {
-          "item_id": "8a68961114ee6602",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472087-merc-zaaviv-so-nimeccina-prodovzit-pidtrimuvati-ukrainu-ta-pracuvati-nad-zaversennam-vijni",
-          "title": "Мерц заявив, що Німеччина продовжить підтримувати Україну та працювати над завершенням війни",
-          "published_at": "2026-12-31T08:41:01+00:00",
-          "related": true
-        },
-        {
-          "item_id": "e3e525c2a9b7ba96",
-          "name": "ОстроВ",
-          "url": "https://ostro.org/news/vazhlyve-za-nich-i577318",
-          "title": "ВАЖЛИВЕ ЗА НІЧ",
-          "published_at": "2026-12-31T06:57:47+00:00",
-          "related": true
-        },
-        {
-          "item_id": "139f370190f4b71e",
-          "name": "KHARKIV Today",
-          "url": "https://2day.kh.ua/ua/kharkow/na-novyy-rik-svitlo-na-kharkivshchyni-mozhut-vymykaty-na-17-hodyn",
-          "title": "Як на Харківщині відключатимуть світло 31 грудня",
-          "published_at": "2026-12-31T07:30:00+00:00"
-        },
-        {
-          "item_id": "a352ec1edfe8ee06",
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1450645-ak-na-harkivsini-15-grudna-vimikatimut-svitlo-grafik",
-          "title": "Як на Харківщині 1 січня вимикатимуть світло: графік",
-          "published_at": "2026-12-31T19:58:47+00:00"
-        },
-        {
-          "item_id": "0f305b9513465a2c",
-          "name": "Накипіло",
-          "url": "https://nakypilo.ua/novyny/31-zakhysnyka-iz-kharkivshchyny-zvilnyly-z-polonu",
-          "title": "31 захисника із Харківщини звільнили з полону",
-          "published_at": "2026-12-31T14:21:14+00:00",
-          "related": true
-        },
-        {
-          "item_id": "17dcca0f4b9d1473",
-          "name": "Новинарня",
-          "url": "https://novynarnia.com/2026/12/31/stolytsia-kyivska-poltavska-sumska-ta-kharkivska-oblasti-povernulysia",
-          "title": "Столиця, Київська, Полтавська, Сумська та Харківська області повернулися до аварійних відключень",
-          "published_at": "2026-12-31T16:03:45+00:00",
-          "related": true
-        },
-        {
-          "item_id": "c7f79e32647c6964",
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2027/01/01/yak-vimikatimut-svitlo-na-harkivshhini-1-sichnya-grafiki",
-          "title": "Як вимикатимуть світло на Харківщині 1 січня – графіки",
-          "published_at": "2027-01-01T05:25:25+00:00",
+          "item_id": "4fca6f100fbb698b",
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-estonia-pidtrymka-ukrainy-michal/33931376.html",
+          "title": "Естонія виділяє 0,3% ВВП на військову підтримку України і «не втомиться» – прем’єр",
+          "published_at": "2026-12-31T16:11:32+00:00",
           "related": true
         }
       ],
       "retold": true,
       "section": "world",
       "from_stories": [
-        "national-c-08973203bb0fadfe",
-        "national-c-139f370190f4b71e"
+        "national-c-5bcca07fa003ed77"
       ]
     },
     {
-      "id": "story-8",
+      "id": "story-7",
       "kind": "story",
       "block": "national",
       "title": "Захист у США",
       "include": true,
       "sentences": [
         {
-          "id": "story-8-s1",
+          "id": "story-7-s1",
           "kind": "story",
-          "text": "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року."
+          "text": "США автоматично продовжили на 6 місяців статус тимчасового захисту для українців — до 19 квітня 2027 року.",
+          "usa_cases": [
+            "nom"
+          ]
         },
         {
-          "id": "story-8-s2",
+          "id": "story-7-s2",
           "kind": "story",
-          "text": "Рішення Міністерства внутрішньої безпеки продовжує на 6 місяців право законно залишатися і працювати в країні."
-        },
-        {
-          "id": "story-8-s3",
-          "kind": "story",
-          "text": "Продовження стосується тих, хто вже має цей статус."
+          "text": "Разом зі статусом подовжили й дозволи на роботу, повідомило Міністерство внутрішньої безпеки США.",
+          "usa_cases": [
+            "gen"
+          ]
         }
       ],
       "sources": [
@@ -1414,188 +920,93 @@
       ]
     },
     {
-      "id": "story-9",
+      "id": "story-8",
       "kind": "story",
       "block": "national",
-      "title": "Аеродроми біля Естонії",
+      "title": "Турецькі С-400",
       "include": true,
       "sentences": [
         {
-          "id": "story-9-s1",
+          "id": "story-8-s1",
           "kind": "story",
-          "text": "Міністр оборони Естонії Мартін Херем заявив, що Росія відновлює аеродроми часів Другої світової війни менш ніж за 200 кілометрів від естонського кордону."
+          "text": "Туреччина вивезла з країни російські зенітні ракетні комплекси С-400 і чекає від США скасування санкцій.",
+          "usa_cases": [
+            "gen"
+          ]
         },
         {
-          "id": "story-9-s2",
+          "id": "story-8-s2",
           "kind": "story",
-          "text": "За його словами, їх можуть використовувати для запуску ударних безпілотників."
+          "text": "Держдеп заявив, що це відкриє шлях до відновлення співпраці щодо винищувачів F-35."
         },
         {
-          "id": "story-9-s3",
+          "id": "story-8-s3",
           "kind": "story",
-          "text": "Росії, на думку міністра, може знадобитися менш ніж місяць, щоб розгорнути там інфраструктуру."
+          "text": "Кому передали комплекси, Анкара не розкриває."
         }
       ],
       "sources": [
         {
-          "item_id": "f3193999db21f2cb",
-          "name": "Букви",
-          "url": "https://bukvy.org/rf-vidnovlyuye-aerodromy-chasiv-drugoyi-svitovoyi-vijny-bilya-kordonu-z-estoniyeyu",
-          "title": "РФ відновлює аеродроми часів Другої світової війни біля кордону з Естонією",
-          "published_at": "2026-12-31T08:23:35+00:00"
-        },
-        {
-          "item_id": "b0423a3912284d57",
-          "name": "Українська правда",
-          "url": "https://pravda.com.ua/news/2026/12/31/8070207",
-          "title": "Глава Міноборони Естонії: РФ відновлює аеродроми часів Другої світової війни біля нашого кордону",
-          "published_at": "2026-12-31T08:27:00+00:00"
-        },
-        {
-          "item_id": "d6730e726751469b",
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/svit/rosiya-vidnovlyuye-stari-vijskovi-aerodromy-kordonu-estoniyeyu",
-          "title": "Росія відновлює старі військові аеродроми поблизу кордону з Естонією",
-          "published_at": "2026-12-31T08:57:15+00:00"
-        },
-        {
-          "item_id": "7f8a15bc84f7b484",
-          "name": "Еспресо",
-          "url": "https://espreso.tv/svit-rf-vidnovlyue-aerodromi-chasiv-drugoi-svitovoi-bilya-kordonu-z-estonieyu-ministr-oboroni-kherem",
-          "title": "РФ відновлює аеродроми часів Другої світової біля кордону з Естонією, – міністр оборони Херем",
-          "published_at": "2026-12-31T09:13:00+00:00"
-        },
-        {
-          "item_id": "5bcca07fa003ed77",
-          "name": "Бабель",
-          "url": "https://babel.ua/news/132903-rosiya-vidnovlyuye-stari-aerodromi-poblizu-kordonu-z-estoniyeyu-z-nih-mozhut-zapuskati-udarni-droni",
-          "title": "Росія відновлює старі аеродроми поблизу кордону з Естонією. З них можуть запускати ударні дрони",
-          "published_at": "2026-12-31T17:02:22+00:00"
-        },
-        {
-          "item_id": "7305b56a82145d4a",
+          "item_id": "48b781f3ebbc02bf",
           "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html",
-          "title": "Мінкульт та МЗС підтримують рішення не транслювати концерт Віденської філармонії за участю диригента з РФ",
-          "published_at": "2026-12-31T15:56:00+00:00",
-          "related": true
+          "url": "https://ukrinform.ua/rubric-world/4200582-vidmova-tureccini-vid-s400-vidkrivae-slah-do-spivpraci-zi-ssa-za-programou-f35-derzdep.html",
+          "title": "Відмова Туреччини від С-400 відкриває шлях до співпраці зі США за програмою F-35 - Держдеп",
+          "published_at": "2026-12-31T08:43:00+00:00"
         },
         {
-          "item_id": "4fca6f100fbb698b",
+          "item_id": "35e855e8a233dafa",
           "name": "Радіо Свобода",
-          "url": "https://radiosvoboda.org/a/news-estonia-pidtrymka-ukrainy-michal/33931376.html",
-          "title": "Естонія виділяє 0,3% ВВП на військову підтримку України і «не втомиться» – прем’єр",
-          "published_at": "2026-12-31T16:11:32+00:00",
-          "related": true
-        }
-      ],
-      "retold": true,
-      "section": "world",
-      "from_stories": [
-        "national-c-5bcca07fa003ed77"
-      ]
-    },
-    {
-      "id": "story-10",
-      "kind": "story",
-      "block": "national",
-      "title": "Електровози",
-      "include": true,
-      "sentences": [
-        {
-          "id": "story-10-s1",
-          "kind": "story",
-          "text": "Чехія та Словаччина передали Укрзалізниці 9 електровозів."
+          "url": "https://radiosvoboda.org/a/news-s-400-turechchyna-ssha/33931251.html",
+          "title": "Туреччина очікує на скасування обмежень з боку США: російські С-400 вивезли з країни",
+          "published_at": "2026-12-31T09:51:27+00:00"
         },
         {
-          "id": "story-10-s2",
-          "kind": "story",
-          "text": "6 локомотивів надала чеська сторона, ще 3 — словацька."
-        },
-        {
-          "id": "story-10-s3",
-          "kind": "story",
-          "text": "Постачання має підтримати сполучення в умовах регулярних російських атак на інфраструктуру."
-        }
-      ],
-      "sources": [
-        {
-          "item_id": "91a8e3a82c7ef245",
-          "name": "Фарватер.Схід",
-          "url": "https://farvatermedia.com/news/ukraina-otrymala-deviat-elektrovoziv-vid-chekhii-ta-slovachchyny-dlia-ukrzaliznytsi",
-          "title": "Україна отримала дев’ять електровозів від Чехії та Словаччини для Укрзалізниці",
-          "published_at": "2026-12-31T11:35:09+00:00"
-        },
-        {
-          "item_id": "47c8045ff5f0225c",
-          "name": "Mind.ua",
-          "url": "https://mind.ua/news/20314133-ukrzaliznicya-otrimala-dev-yat-lokomotiviv-iz-chehiyi-ta-slovachchini",
-          "title": "Укрзалізниця отримала дев’ять локомотивів із Чехії та Словаччини",
-          "published_at": "2026-12-31T12:17:00+00:00"
-        },
-        {
-          "item_id": "74069225b8a32225",
+          "item_id": "6a93d9aa360ba6c9",
           "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472318-ukrzaliznica-otrimala-devat-elektrovoziv-vid-cehii-ta-slovaccini",
-          "title": "Укрзалізниця отримала дев'ять електровозів від Чехії та Словаччини",
-          "published_at": "2026-12-31T15:31:08+00:00"
+          "url": "https://suspilne.media/1472253-tureccina-vze-peredala-rosijski-zrk-s-400-insij-kraini-ta-ocikue-vid-ssa-skasuvanna-sankcii-dla-otrimanna-litakiv-f-35",
+          "title": "Туреччина передала російські ЗРК С-400 іншій країні та очікує від США скасування санкцій для отримання літаків F-35",
+          "published_at": "2026-12-31T13:16:07+00:00"
         },
         {
-          "item_id": "31641b3024dd5d68",
-          "name": "hromadske",
-          "url": "https://hromadske.ua/suspilstvo/276823-chekhiia-ta-slovachchyna-peredaly-ukrayini-deviat-elektrovoziv",
-          "title": "Чехія та Словаччина передали Україні дев’ять електровозів",
-          "published_at": "2026-12-31T15:53:00+00:00"
+          "item_id": "5b20aa3bc87c29de",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/31/792360_turechchina_vidmovilasya.html",
+          "title": "Туреччина відмовилася розкривати, кому передала російські С-400",
+          "published_at": "2026-12-31T15:22:00+00:00"
         },
         {
-          "item_id": "4d82f3dddf4abd9a",
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2026/12/31/novyna/suspilstvo/uz-otrymala-chexiyi-slovachchyny-partiyu-elektrovoziv-tli-udariv-rf",
-          "title": "УЗ отримала від Чехії і Словаччини партію електровозів на тлі ударів рф",
-          "published_at": "2026-12-31T16:36:05+00:00"
-        },
-        {
-          "item_id": "aa0ab6269be79bca",
-          "name": "Район.in.ua",
-          "url": "https://rayon.in.ua/news/1127549-v-ukrayinu-pribuli-deviat-elektrovoziv-iz-cexiyi-ta-slovaccini-dlia-ukrzaliznici",
-          "title": "Україна отримала дев’ять електровозів для Укрзалізниці",
-          "published_at": "2026-12-31T17:52:00+00:00"
-        },
-        {
-          "item_id": "7b321a5ea2b5dc71",
-          "name": "МикВісті",
-          "url": "https://nikvesti.com/news/municipal/328809-chekhiia-slovachchyna-peredaly-ukraini-deviat-elektrovoziv",
-          "title": "Чехія та Словаччина передали Україні дев’ять електровозів для «Укрзалізниці»",
-          "published_at": "2026-12-31T21:07:00+00:00"
+          "item_id": "ada3b2cb3fed834f",
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/s-400-vivezli-z-turechchini-u-ssha-vidreaguvali-ta-nazvali-nastupni-kroki-50672402.html",
+          "title": "Посол США привітав вивезення російських С-400 із Туреччини",
+          "published_at": "2026-12-31T16:34:00+00:00"
         }
       ],
       "retold": true,
       "section": "world",
       "from_stories": [
-        "national-c-31641b3024dd5d68"
+        "national-c-35e855e8a233dafa"
       ]
     },
     {
-      "id": "story-11",
+      "id": "story-9",
       "kind": "story",
       "block": "national",
       "title": "Заборона авто",
       "include": true,
       "sentences": [
         {
-          "id": "story-11-s1",
+          "id": "story-9-s1",
           "kind": "story",
-          "text": "Президент США Дональд Трамп підписав закон про заборону імпорту, виробництва та продажу в США автомобілів, пов'язаних із Китаєм."
+          "text": "Президент США Дональд Трамп підписав закон про заборону автомобілів, пов'язаних із Китаєм, Росією, КНДР та Іраном.",
+          "usa_cases": [
+            "gen"
+          ]
         },
         {
-          "id": "story-11-s2",
+          "id": "story-9-s2",
           "kind": "story",
-          "text": "Обмеження також стосуються Росії, Ірану та КНДР."
-        },
-        {
-          "id": "story-11-s3",
-          "kind": "story",
-          "text": "Вони набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років."
+          "text": "Обмеження набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років."
         }
       ],
       "sources": [
@@ -1666,6 +1077,166 @@
       ]
     },
     {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Електровози",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-10-s1",
+          "kind": "story",
+          "text": "Чехія та Словаччина передали Україні 9 електровозів для «Укрзалізниці»."
+        },
+        {
+          "id": "story-10-s2",
+          "kind": "story",
+          "text": "Шість локомотивів надала чеська сторона, ще три — словацька."
+        },
+        {
+          "id": "story-10-s3",
+          "kind": "story",
+          "text": "Вони прибули на станцію Чоп."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "91a8e3a82c7ef245",
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/ukraina-otrymala-deviat-elektrovoziv-vid-chekhii-ta-slovachchyny-dlia-ukrzaliznytsi",
+          "title": "Україна отримала дев’ять електровозів від Чехії та Словаччини для Укрзалізниці",
+          "published_at": "2026-12-31T11:35:09+00:00"
+        },
+        {
+          "item_id": "47c8045ff5f0225c",
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314133-ukrzaliznicya-otrimala-dev-yat-lokomotiviv-iz-chehiyi-ta-slovachchini",
+          "title": "Укрзалізниця отримала дев’ять локомотивів із Чехії та Словаччини",
+          "published_at": "2026-12-31T12:17:00+00:00"
+        },
+        {
+          "item_id": "74069225b8a32225",
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472318-ukrzaliznica-otrimala-devat-elektrovoziv-vid-cehii-ta-slovaccini",
+          "title": "Укрзалізниця отримала дев'ять електровозів від Чехії та Словаччини",
+          "published_at": "2026-12-31T15:31:08+00:00"
+        },
+        {
+          "item_id": "31641b3024dd5d68",
+          "name": "hromadske",
+          "url": "https://hromadske.ua/suspilstvo/276823-chekhiia-ta-slovachchyna-peredaly-ukrayini-deviat-elektrovoziv",
+          "title": "Чехія та Словаччина передали Україні дев’ять електровозів",
+          "published_at": "2026-12-31T15:53:00+00:00"
+        },
+        {
+          "item_id": "4d82f3dddf4abd9a",
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2026/12/31/novyna/suspilstvo/uz-otrymala-chexiyi-slovachchyny-partiyu-elektrovoziv-tli-udariv-rf",
+          "title": "УЗ отримала від Чехії і Словаччини партію електровозів на тлі ударів рф",
+          "published_at": "2026-12-31T16:36:05+00:00"
+        },
+        {
+          "item_id": "aa0ab6269be79bca",
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127549-v-ukrayinu-pribuli-deviat-elektrovoziv-iz-cexiyi-ta-slovaccini-dlia-ukrzaliznici",
+          "title": "Україна отримала дев’ять електровозів для Укрзалізниці",
+          "published_at": "2026-12-31T17:52:00+00:00"
+        },
+        {
+          "item_id": "7b321a5ea2b5dc71",
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/municipal/328809-chekhiia-slovachchyna-peredaly-ukraini-deviat-elektrovoziv",
+          "title": "Чехія та Словаччина передали Україні дев’ять електровозів для «Укрзалізниці»",
+          "published_at": "2026-12-31T21:07:00+00:00"
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-31641b3024dd5d68"
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога Данії",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-11-s1",
+          "kind": "story",
+          "text": "Данія передала Україні нову партію генераторів та обігрівального обладнання, придбаного в межах кампанії Ukraine Fryser."
+        },
+        {
+          "id": "story-11-s2",
+          "kind": "story",
+          "text": "Допомогу відправлять на Київщину та в прифронтові громади."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "ebfedceb074c0939",
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2026/12/31/792374_daniya_peredala_ukrayini.html",
+          "title": "Данія передала Україні генератори і обладнання для обігріву",
+          "published_at": "2026-12-31T16:46:00+00:00"
+        },
+        {
+          "item_id": "0b702a622bb7100a",
+          "name": "Букви",
+          "url": "https://bukvy.org/daniya-dopravyla-ukrayini-novu-partiyu-generatoriv-ta-obigrivachiv",
+          "title": "Данія доправила Україні нову партію генераторів та обігрівачів",
+          "published_at": "2026-12-31T18:14:39+00:00"
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-0b702a622bb7100a"
+      ]
+    },
+    {
+      "id": "story-12",
+      "kind": "story",
+      "block": "national",
+      "title": "Розмова з Туском",
+      "include": true,
+      "sentences": [
+        {
+          "id": "story-12-s1",
+          "kind": "story",
+          "text": "Володимир Зеленський поговорив із прем'єр-міністром Польщі Дональдом Туском."
+        },
+        {
+          "id": "story-12-s2",
+          "kind": "story",
+          "text": "Він подякував Польщі за підтримку оборони України та курсу на вступ до Євросоюзу."
+        }
+      ],
+      "sources": [
+        {
+          "item_id": "4f994ef9c87da2f9",
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2026/12/31/792346_zelenskiy_obgovoriv_premierom.html",
+          "title": "Зеленський обговорив із прем'єром Польщі пріоритети роботи на наступний рік",
+          "published_at": "2026-12-31T13:18:00+00:00"
+        },
+        {
+          "item_id": "9be2ed8629907a7b",
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/zelenskyj-i-tusk-obgovoryly-skoordynuvaly-pozytsiyi-shhodo-znachymyh-politychnyh-i-dyplomatychnyh-i577344",
+          "title": "Зеленський і Туск скоординували позиції щодо значимих політичних і дипломатичних подій, які \"визначають завершення цього року в Європі та світі\"",
+          "published_at": "2026-12-31T13:19:00+00:00"
+        }
+      ],
+      "retold": true,
+      "section": "world",
+      "from_stories": [
+        "national-c-4f994ef9c87da2f9"
+      ]
+    },
+    {
       "id": "morning",
       "kind": "morning",
       "block": "outro",
@@ -1706,7 +1277,7 @@
         {
           "id": "outro-s1",
           "kind": "outro",
-          "text": "Це був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF."
+          "text": "Це був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF. Випуск готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact."
         }
       ],
       "sources": []
@@ -1779,7 +1350,7 @@
     "374e14d0073f9540": "На війні загинув учасник Революції Гідності Віталій Устименко. На війні загинув громадський діяч, учасник Революції Гідності, військовослужбовець Віталій Устименко.",
     "1392503e60e6fe3f": "На фронті загинув громадський діяч, співорганізатором Євромайдану в Одесі Віталій Устименко. На фронті загинув 33-річний одеський громадський діяч, політолог і колишній ведучий Віталій Устименко, який 29 грудня потрапив під удар FPV-дрона під Краматорськом, прощання з ним попередньо планують провести в Одесі.",
     "ce460fe16392a766": "Одеський активіст Віталій Устименко загинув на фронті. «Це надзвичайно болюча втрата для громадського сектору, Одеси та всієї країни», заявили в об’єднанні «Автомайдан»",
-    "5f79d48f9643a243": "На фронте погиб известный одесский активист Виталий Устименко. На фронте погиб одессит, который никогда не боялся идти против системы и до последнего боролся за правду — 33-летний активист и боец ВСУ Виталий Устименко. Предварительно, провести защитника в последний путь можно будет в его родной Одессе. Сообщение На фронте погиб известный одесский активист Виталий Устименко появились сначала на Одеське життя .",
+    "428d3ff335579e2b": "Пережив блокаду Маріуполя. У Києві попрощалися з Віталієм Дончевським, який загинув внаслідок атаки на столицю. У Києві попрощалися із 31-річним маріупольцем Віталієм Дончевським, який загинув внаслідок атаки дронів на столицю 27 грудня. У 2022 чоловік пережив блокаду Маріуполя та перебування в Оленівці.",
     "36cc1f821542c025": "Укренерго: 1 січня в частині регіонів України діятимуть графіки відключень електроенергії. Для населення діятимуть графіки погодинних відключень обсягом від 1,5 до 4 черг залежно від регіону.",
     "63ae8761bb839d2e": "У частині регіонів України у п'ятницю діятимуть графіки відключення світла. У частині регіонів України у п’ятницю, 1 січня 2027 року, буде обмежене споживання електроенергії.",
     "74490611ad124fc7": "1 січня в частині областей України вимикатимуть світло за графіками. Графіки погодинних відключень діятимуть для всіх категорій споживачів (обсягом від 1,5 до 4 черг залежно від регіону та часу доби), а також для промисловості",
@@ -1882,8 +1453,6 @@
     "6a93d9aa360ba6c9": "Туреччина передала російські ЗРК С-400 іншій країні та очікує від США скасування санкцій для отримання літаків F-35. Раніше турецький міністр оборони Яшар Гюлер надіслав очільнику Пентагона Піту Гегсету листа з інформацією про те, що ЗРК С-400 залишили країну",
     "5b20aa3bc87c29de": "Туреччина відмовилася розкривати, кому передала російські С-400. Країна чекає на скасування санкцій США.",
     "ada3b2cb3fed834f": "Посол США привітав вивезення російських С-400 із Туреччини. Посол США в Туреччині Том Баррак позитивно оцінив повідомлення Анкари про вивезення російських зенітних ракетних комплексів С-400 за межі країни.",
-    "ba3c64cb6965ded9": "Чи сяде Путін за стіл переговорів і чи оголосять Трампу імпічмент: FT опублікувала прогнози на 2027 рік. Що чекає на світ наступного року?",
-    "a069a26d6be45aa6": "Путін спробував переконати Трампа прийняти вигадану РФ версію щодо ситуації на фронті — ISW. Російський диктатор Володимир Путін спробував переконат",
     "91a8e3a82c7ef245": "Україна отримала дев’ять електровозів від Чехії та Словаччини для Укрзалізниці. The post Україна отримала дев’ять електровозів від Чехії та Словаччини для Укрзалізниці appeared first on Фарватер. Схід .",
     "47c8045ff5f0225c": "Укрзалізниця отримала дев’ять локомотивів із Чехії та Словаччини. Постачання покликане підтримати стабільне сполучення в умовах регулярних російських атак на інфраструктуру",
     "74069225b8a32225": "Укрзалізниця отримала дев'ять електровозів від Чехії та Словаччини. Чехія та Словаччина передали Україні дев'ять електровозів для поповнення локомотивного парку Укрзалізниці в умовах російських атак",
@@ -1950,6 +1519,10 @@
     "9f00fd379ebb15f7": "На Одещині привласнили ріпак на 50 мільйонів. На Одещині двох чоловіків підозрюють у привласненні понад 3 тисяч тонн ріпаку, який підприємство передало на зберігання до складського комплексу в Кілії.",
     "be7b98e03a720f7a": "Путін намагається переконати Трампа в неминучості поразки України у війні – ISW. Путін намагається переконати Трампа в неминучості перемоги росії у війні. В ISW наголошують, що реальні успіхи російських військ на фронті залишаються незначними, попри масштабні втрати.",
     "76da74d77aec141f": "«Частина кремлівської когнітивної війни» – ISW про заяви Путіна в розмові з Трампом. ISW: Путін намагався переконати Трампа прийняти свою вигадану реальність на полі бої",
+    "a069a26d6be45aa6": "Путін спробував переконати Трампа прийняти вигадану РФ версію щодо ситуації на фронті — ISW. Російський диктатор Володимир Путін спробував переконат",
+    "ba3c64cb6965ded9": "Чи сяде Путін за стіл переговорів і чи оголосять Трампу імпічмент: FT опублікувала прогнози на 2027 рік. Що чекає на світ наступного року?",
+    "ebfedceb074c0939": "Данія передала Україні генератори і обладнання для обігріву. Допомогу відправлять на Київщину і прифронтовим громадам.",
+    "0b702a622bb7100a": "Данія доправила Україні нову партію генераторів та обігрівачів. 31 грудня у МЗС України повідомили про отримання чергової партії генераторів та обігрівального обладнання від Данії, придбаного в межах загальнонаціональної кампанії Ukraine Fryser. Запис Данія доправила Україні нову партію генераторів та обігрівачів спершу з'явиться на Букви .",
     "e5daeda1b5a8fcab": "Путін намагається розсварити Польщу з Фінляндією та країнами Балтії: Сушко пояснив навіщо. Про це в проєкті \"Український фокус. Ранок\" на Slawa.TV та \"Еспресо\" сказав політолог, виконавчий директор Міжнародного фонду \"Відродження\" Олександр Сушко. \"Однією з цілей Путіна зараз є розкол Європи. Він розуміє, що однією з основ нашої стійкості є одностайність Європи в підтримці України. Тому для нього дуже важливо вбивати клин між різними європейськими країнами, ділити їх на сорти, створювати тертя та певні ревнощі\", – зазначив Сушко. За словами політолога, це частина дипломатичної тактики російського диктатора.",
     "72beea04bf7cb855": "Путін намагається розсварити Польщу з Фінляндією та країнами Балтії: Сушко пояснив навіщо. Однією з цілей диктатора Путіна є розхитування європейської єдності та солідарності з Україною. Для цього Кремль намагається створювати тертя між європейськими державами, протиставляючи країни, з якими готовий вести діалог, тим, із ким не хоче спілкуватися. Про це в проєкті «Український фокус. Ранок» на Slawa.TV та «Еспресо» сказав політолог, виконавчий директор Міжнародного фонду «Відродження» Олександр Сушко.... Запис Путін намагається розсварити Польщу з Фінляндією та країнами Балтії: Сушко пояснив навіщо спершу з'явиться на Громадське радіо .",
     "a381864626479a93": "Колишня союзниця Трампа закликала республіканців вигнати президента з партії. Колишня конгресвумен Марджорі Тейлор Ґрін звинуватила Дональда Трампа у відмові від обіцянок не починати нові війни. Раніше вона виступала проти допомоги Україні",
@@ -1967,7 +1540,6 @@
     "19d03c58511c7e5d": "Стало відомо про загибель у Курській області РФ військового Миколи Цикаляка з Івано-Франківщини. У Курській області РФ 27 листопада 2026 року поліг командир відділення Микола Цикаляк зі села Старі Кути, що на Франківщині. 2 січня 2027 року тіло військовослужбовця прибуде на Косівщину",
     "9c615b3b6a03c05e": "На війні загинув захисник із Косівщини Микола Цикаляк. Воїн загинув 27 листопада 2026 року під час штурмових дій на Курщині.",
     "9c0247b85aa59c04": "Звістка про загибель воїна Миколи Цикаляка надійшла на Косівщину. Косівщина втратила ще одного захисника - на війні поліг молодший сержант Микола Цикаляк з Кутської громади.",
-    "9c2d0d945dfff416": "У Житомирі попрощалися із 30-річним викладачем університету Миколою Слюсарем, який загинув від пострілу у кафе. 31 грудня в Житомирі попрощалися із викладачем Державного університету «Житомирська політехніка» Миколою Слюсарем. Чоловік загинув 29 грудня в кафе під час корпоративу внаслідок пострілу з пістолета. Йому було 30 років",
     "589231969f4ece43": "До 17 годин без світла: графіки відключень на Дніпровщині 31 грудня. The post До 17 годин без світла: графіки відключень на Дніпровщині 31 грудня appeared first on Місто і річка .",
     "4b7d9f34ad0555e9": "Графіки відключень світла в Києві та області на 1 січня. У перший день нового року мешканці Київщини можуть залишатися без світла від 12 до 17 годин.",
     "42c52725ba87eabe": "Графіки відключень світла у Дніпрі та області на 1 січня: години для груп ДТЕК. Для споживачів ДТЕК Дніпровських електромереж на Дніпропетровщині 1 січня застосовуватимуть графіки погодинних відключень електроенергії. Про це повідомили у ДТЕК. Відключення застосовуватимуть за таким графіком: Група 1.1: 16:30–22:00. Група 2.1: 06:00–10:00, 16:30–20:30. Група 3.1: 06:00–10:00, 20:00–00:00. Група 4.1: 06:00–10:00, 16:30–20:30. Група 5.1: 00:00–03:00, 15:00–17:00, 20:00–00:00. Група 6.1: 00:00–03:00, 09:30–13:00, 15:00–17:00, 20:00–00:00. Група 7.1: 00:00–03:00, 09:30–13:00, 20:00–00:00.",
@@ -2034,6 +1606,7 @@
     "cdba3ee2a2be873a": "Наслідки ворожої атаки, бюджет на 2027 рік: новини Надвірнянської громади за грудень. Зібрали головні новини Надвірнянської громади за грудень - від наслідків ворожої атаки, підтримки захисників до важливих рішень.",
     "1dbf162e521d8f51": "Втрачені життя та зруйновані домівки: яким був 2026 рік для Вінниччини під російськими обстрілами. Хронологія російських атак на Вінниччину у 2026 році, внаслідок яких загинули та зазнали поранень люди. Наслідки обстрілів Вінниці, Жмеринки, Козятина, Гайсина та інших громад",
     "663ac39298ac71e5": "Медик екстренки з Волині отримав звання «Заслужений лікар України». Лікар невідкладних станів Волинського центру екстреної меддопомоги і медицини катастроф Аркадій Шостак став «Заслуженим лікарем України»",
+    "609e8ffb3a13daba": "Зеленський відзначив почесним званням лікаря з Прикарпаття. Президент присвоїв Володимиру Воробію, медичному директорові Прикарпатського центру репродукції людини, звання \"Заслужений лікар України\" The post Зеленський відзначив почесним званням лікаря з Прикарпаття appeared first on \"Репортер\" .",
     "10b6253a7d9eb2fd": "У Луцьку визволили 8-річну дівчинку, яка застрягла між стовбурами дерев. У Луцьку рятувальники звільнили ногу дівчинки, яка застрягла між стовбурами дерев. Восьмирічна дитина не травмувалася, меддопомога їй не знадобилася",
     "0a4e6e8f684873e1": "У Луцьку рятувальники допомогли 8-річній дівчинці, нога якої застрягла між стовбурами дерев. Повідомлення про допомогу надійшло в обідню пору. На місце події прибули луцькі рятувальники. Про це йдеться у повідомленні на сторінці рятувальників у “Фейсбук”. “Дівчинка не могла самостійно вивільнити ногу, затиснуту між стовбурами дерев. Рятувальники за допомогою спеціального інструменту обережно звільнили її. На щастя, з дитиною все добре, її здоров’ю нічого не загрожує”, – йдеться у […] The post У Луцьку рятувальники допомогли 8-річній дівчинці, нога якої застрягла між стовбурами дерев appeared first on Волинь Online .",
     "3ae00fa3741370ac": "У Ковелі підсумували роботи з підтримки житлового фонду та визначили плани щодо облаштування укриттів. Результати реалізації Програми фінансової підтримки житлового фонду у 2026 році обговорили під час зустрічі першого заступника міського голови Тараса Яковлева та заступника міського голови, керуючого справами виконавчого комітету Івана Чуліпи з головами ОСББ, ЖБК та управителями будинків. Про це повідомляють на сайті Ковельської міської ради. У 2026 році на виконання Програми з бюджету громади спрямували […] The post У Ковелі підсумували роботи з підтримки житлового фонду та визначили плани щодо облаштування укриттів appeared first on Волинь Online .",
@@ -2061,55 +1634,32 @@
   },
   "budget_characters": 5000,
   "below_target": false,
-  "characters": 4895,
-  "stories": 11,
-  "retold": 10,
+  "characters": 4920,
+  "stories": 12,
+  "retold": 12,
   "log": {
     "llm": {
       "model": "claude-opus-5-5",
-      "input_tokens": 56769,
-      "output_tokens": 7326,
-      "request_id": "req_011CibByAthVS7tP4HLrZJC9"
+      "input_tokens": 57169,
+      "output_tokens": 8418,
+      "request_id": "req_011Cibbk6R191DnXrT5zExzE"
     },
-    "rejected": [
-      {
-        "story_ids": [
-          "national-c-7cae67eecf1ce019"
-        ],
-        "text": "Європейське командування Збройних сил США заявило, що новорічне перемир'я між Україною та Росією залишається чинним. Американські військові не отримували повідомлень про далекобійні удари, але фіксують періоди активності вздовж лінії зіткнення. Генштаб ЗСУ зафіксував за 31 грудня майже 4000 порушень перемир'я Росією, з них 3142 були дроновими ударами.",
-        "problems": [
-          "не знайдено в джерелах: name «ЗСУ»"
-        ]
-      },
-      {
-        "story_ids": [
-          "national-c-08973203bb0fadfe"
-        ],
-        "problems": [
-          "невідомий або повторний сюжет"
-        ]
-      }
-    ],
-    "fallback": [
-      "national-c-7cae67eecf1ce019"
-    ],
+    "rejected": [],
+    "fallback": [],
     "left_out": [
       "national-c-05502b774d3744e5",
       "national-c-0fff7606a3113ded",
+      "national-c-139f370190f4b71e",
       "national-c-57395c8c1244a985",
       "national-c-0c6a37e0976a34ee",
-      "national-c-35e855e8a233dafa",
-      "national-c-ba3c64cb6965ded9",
       "national-c-07236b36e3e8230e",
       "national-c-0b8f9e41aede940d",
-      "national-c-4f994ef9c87da2f9",
       "national-c-7b4336be8f8f86f0",
       "national-c-6703a4dc2446520e",
       "national-c-76da74d77aec141f",
       "national-c-72beea04bf7cb855",
       "national-c-a381864626479a93",
       "regional-c-0cc68a1d75f3f4b7",
-      "regional-c-8ec3db5a00712113",
       "regional-c-0edbee2267cf0ed7",
       "regional-c-4b7d9f34ad0555e9",
       "regional-c-503abe9d35c34bcd",
@@ -2129,13 +1679,49 @@
     ],
     "freshened": [],
     "strikes_digest": {
-      "merged": true,
-      "stories": 2,
-      "killed": 2,
-      "injured": 17,
-      "apart": [
-        "national-c-04c743709a985b63",
-        "national-c-05c35c1fe20029f3"
+      "merged": false,
+      "why": "менше двох сюжетів про удари без великої цифри",
+      "skipped": [
+        {
+          "item_id": "16e46616a8b739e6",
+          "skipped": "інша дата в тексті: 30 грудня"
+        },
+        {
+          "item_id": "c81f2fc56d2f7f0a",
+          "skipped": "понад 20 загиблих — окремий сюжет"
+        },
+        {
+          "item_id": "35de931122b35323",
+          "skipped": "немає однозначної цифри"
+        },
+        {
+          "item_id": "0ab17ca66c16aa1d",
+          "skipped": "інша дата в тексті: 30 грудня"
+        },
+        {
+          "item_id": "f5e44e184e64b5b2",
+          "skipped": "регіон не визначено однозначно"
+        },
+        {
+          "item_id": "9830f386590a7dcd",
+          "skipped": "немає однозначної цифри"
+        },
+        {
+          "item_id": "828ad4f4a925530b",
+          "skipped": "інша дата в тексті: 30 грудня"
+        },
+        {
+          "item_id": "58e1f276a1d55f1a",
+          "skipped": "інша дата в тексті: 30 грудня"
+        },
+        {
+          "item_id": "cfd727b21873d2b1",
+          "skipped": "інша дата в тексті: 30 грудня"
+        },
+        {
+          "item_id": "7d416a1d8ff59ae3",
+          "skipped": "не про російський удар"
+        }
       ]
     },
     "glosses": [],
@@ -2145,7 +1731,7 @@
     },
     "morning": {
       "weather": {
-        "temperature_c": 5.5,
+        "temperature_c": 5.7,
         "weather_code": 3,
         "hour": "2027-01-01T08:00"
       },
@@ -2154,19 +1740,39 @@
         "EUR": 48.0397
       }
     },
+    "calendar": [
+      "new-year"
+    ],
+    "heavy_day": false,
     "cut_for_budget": [
       [
-        "national-c-22735d97be8ab0a1"
+        "national-c-04f1021c7e670222"
       ],
       [
         "national-c-08d764812a1d8174"
+      ],
+      [
+        "national-c-04c743709a985b63"
+      ],
+      [
+        "national-c-031cccfa0cbdb86b"
+      ],
+      [
+        "national-c-08973203bb0fadfe",
+        "regional-c-8ec3db5a00712113"
       ]
     ],
     "block_characters": {
-      "ukraine": 1735,
-      "world": 1552
-    }
+      "ukraine": 1738,
+      "world": 1410
+    },
+    "factcheck": {
+      "rounds": 1,
+      "issues": [],
+      "clean": true
+    },
+    "usa_cases_error": null
   },
-  "script_sha256": "a30704ee5df3cee75604332d9beb2ff345816433b31580fe8baf72c0e99cd472",
-  "script_text": "Це BRIEF. Головне за добу станом на ранок п'ятниці першого січня: удар російського дрона по Харкову під час перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США.\nНовини України.\nПід час новорічного перемир'я російський дрон убив 16-річного хлопця в Харкові.\nЗа даними обласної прокуратури, 31 грудня близько 13:40 безпілотник типу «Молнія» вдарив по цивільному автомобілю в Немишлянському районі.\nПоранені 24-річний чоловік і 17-річний хлопець.\nЯк повідомив мер Ігор Терехов, росіяни повторно вдарили дроном у те саме місце.\nКиїв і 4 області повернулися до аварійних відключень світла.\nЗа даними «Укренерго», увечері 31 грудня їх запровадили в столиці, Київській, Полтавській, Сумській і Харківській областях після російського масованого обстрілу.\n1 січня в частині регіонів діятимуть графіки погодинних відключень обсягом від 1,5 до 4 черг.\nУ Києві, за даними КМДА, станом на 12:00 31 грудня повністю відновили водопостачання.\nУ Слов'янську на Донеччині з-під завалів дістали ще одного загиблого після російського авіаудару 27 грудня.\nПро це 31 грудня повідомив начальник міської військової адміністрації Вадим Лях.\nПошукові роботи тривають на 3 ділянках, де авіабомби зруйнували багатоповерхові житлові будинки.\nКрім того, унаслідок інших російських ударів за добу в Україні загинули щонайменше 2 людини, ще щонайменше 17 людей поранено.\nНайбільше постраждалих на Херсонщині та Харківщині.\nНа Херсонщині внаслідок російських обстрілів 30 грудня загинув 67-річний чоловік, ще 16 людей поранені.\nСБУ затримала в Харкові офіцера 429-ї бригади безпілотних систем «Ахіллес», якого підозрюють у роботі на російські спецслужби.\nГоловнокомандувач ЗСУ Михайло Драпатий заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за 3 попередні роки.\nЗа даними Генштабу, за рік звільнено понад 1200 квадратних кілометрів.\nРосійська армія, за даними Генштабу, втратила понад 506 тисяч військових убитими та пораненими.\nНовини світу.\nЄвропейське командування Збройних сил США не отримувало повідомлень про далекобійні удари під час новорічного припинення вогню між Україною та Росією.\nВодночас уздовж лінії зіткнення фіксують періоди військової активності.\nУ Білорусі приземлилися 2 літаки з українськими військовополоненими для обміну з Росією.\nЯк повідомило білоруське державне агентство БЕЛТА, це учасники останнього у 2026 році обміну.\nЗа словами Володимира Зеленського, 31 грудня з полону повернулися ще 350 українських військових, це четвертий етап великого обміну.\nСША автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року.\nРішення Міністерства внутрішньої безпеки продовжує на 6 місяців право законно залишатися і працювати в країні.\nПродовження стосується тих, хто вже має цей статус.\nМіністр оборони Естонії Мартін Херем заявив, що Росія відновлює аеродроми часів Другої світової війни менш ніж за 200 кілометрів від естонського кордону.\nЗа його словами, їх можуть використовувати для запуску ударних безпілотників.\nРосії, на думку міністра, може знадобитися менш ніж місяць, щоб розгорнути там інфраструктуру.\nЧехія та Словаччина передали Укрзалізниці 9 електровозів.\n6 локомотивів надала чеська сторона, ще 3 — словацька.\nПостачання має підтримати сполучення в умовах регулярних російських атак на інфраструктуру.\nПрезидент США Дональд Трамп підписав закон про заборону імпорту, виробництва та продажу в США автомобілів, пов'язаних із Китаєм.\nОбмеження також стосуються Росії, Ірану та КНДР.\nВони набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років.\nО восьмій ранку в Києві — плюс 6 градусів, хмарно.\nОфіційний курс Нацбанку: долар — 45 гривень 36 копійок, євро — 48 гривень 4 копійки.\nЦе був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF."
+  "script_sha256": "538e6925f53b1a968bd72f6b05443cfa34cef2e9931725e85d6d5ae373b5576c",
+  "script_text": "Це BRIEF. Редакція вітає слухачів із Новим роком.\nГоловне за добу станом на ранок п'ятниці першого січня: порушення новорічного перемир'я, аварійні відключення світла та продовження тимчасового захисту для українців у США.\nНовини України.\nУ Харкові під час новорічного перемир'я російський дрон убив 16-річного хлопця.\nЗа даними обласної прокуратури, 31 грудня близько 13:40 безпілотник типу «Молнія» вдарив по цивільному автомобілю в Немишлянському районі.\nПоранені 24-річний чоловік і 17-річний хлопець.\nЗгодом, як повідомив мер Ігор Терехов, російські війська повторно вдарили дроном у те саме місце.\nПеремир'я набрало чинності о 23:01 30 грудня за київським часом і має тривати до 23:01 1 січня.\nПопри перемир'я, Генштаб зафіксував за 31 грудня майже 4000 порушень з боку Росії.\nЗ них 3142 — дронові удари, також було 750 обстрілів і 48 штурмових дій.\nЄвропейське командування Збройних сил США повідомило, що не отримувало даних про далекобійні удари, але вздовж лінії зіткнення фіксують періоди військової активності.\nКиїв і чотири області — Київська, Полтавська, Сумська та Харківська — ввечері 31 грудня повернулися до аварійних відключень світла, повідомило «Укренерго».\nЕнергетики відновлюють енергосистему після російських атак.\n1 січня в частині регіонів діють графіки погодинних відключень обсягом від 1,5 до 4 черг.\nУ Києві, за даними КМДА, станом на 12:00 31 грудня повністю відновили водопостачання.\nПрезидент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань.\nУказ оприлюднили 31 грудня.\nТого ж дня сплив п'ятирічний строк його повноважень, директором ДБР його призначили 2021 року за результатами конкурсу.\nГоловнокомандувач ЗСУ Михайло Драпатий у новорічному зверненні заявив, що за 2026 рік Сили оборони повернули під контроль більше території, ніж за три попередні роки.\nЗа даними Генштабу, це понад 1200 квадратних кілометрів.\nРосійська армія, за даними Генштабу, втратила за рік понад 506 тисяч військових убитими й пораненими.\nНовини світу.\nРосія відновлює занедбані аеродроми часів Другої світової війни менш ніж за 200 кілометрів від кордону з Естонією.\nПро це заявив міністр оборони Естонії Мартін Херем.\nЗа його словами, Росія хоче переобладнати ці об'єкти для запуску безпілотників, і на це їй може знадобитися менш ніж місяць.\nСША автоматично продовжили на 6 місяців статус тимчасового захисту для українців — до 19 квітня 2027 року.\nРазом зі статусом подовжили й дозволи на роботу, повідомило Міністерство внутрішньої безпеки США.\nТуреччина вивезла з країни російські зенітні ракетні комплекси С-400 і чекає від США скасування санкцій.\nДерждеп заявив, що це відкриє шлях до відновлення співпраці щодо винищувачів F-35.\nКому передали комплекси, Анкара не розкриває.\nПрезидент США Дональд Трамп підписав закон про заборону автомобілів, пов'язаних із Китаєм, Росією, КНДР та Іраном.\nОбмеження набувають чинності 1 січня 2027 року і діятимуть щонайменше 15 років.\nЧехія та Словаччина передали Україні 9 електровозів для «Укрзалізниці».\nШість локомотивів надала чеська сторона, ще три — словацька.\nВони прибули на станцію Чоп.\nДанія передала Україні нову партію генераторів та обігрівального обладнання, придбаного в межах кампанії Ukraine Fryser.\nДопомогу відправлять на Київщину та в прифронтові громади.\nВолодимир Зеленський поговорив із прем'єр-міністром Польщі Дональдом Туском.\nВін подякував Польщі за підтримку оборони України та курсу на вступ до Євросоюзу.\nО восьмій ранку в Києві — плюс 6 градусів, хмарно.\nОфіційний курс Нацбанку: долар — 45 гривень 36 копійок, євро — 48 гривень 4 копійки.\nЦе був BRIEF станом на ранок п'ятниці першого січня. Посилання на першоджерела — на сайті BRIEF. Випуск готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact."
 }

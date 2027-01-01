@@ -1,6 +1,6 @@
 # BRIEF — чернетка випуску за 2027-01-01
 
-Статус: **draft** · згенеровано 2027-01-01T06:00:00+00:00 · sha256 `9f0a7f64e68a`
+Статус: **draft** · згенеровано 2027-01-01T06:00:00+00:00 · sha256 `936cb1173976`
 
 > Чернетка для редакційної перевірки. Не публікувати без затвердження.
 
@@ -123,7 +123,7 @@
   - [Укрінформ](https://ukrinform.ua/rubric-society/4200782-na-vijni-zaginuv-ucasnik-revolucii-gidnosti-vitalij-ustimenko.html) — На війні загинув учасник Революції Гідності Віталій Устименко
   - [Інтерфакс-Україна](https://interfax.com.ua/news/general/1260643.html) — На фронті загинув громадський діяч, співорганізатором Євромайдану в Одесі Віталій Устименко
   - [Радіо Свобода](https://radiosvoboda.org/a/news-aktyvisk-vitalii-ustymenko-zahyniv-na-fronti/33931396.html) — Одеський активіст Віталій Устименко загинув на фронті
-  - [Одеське життя](https://odessa-life.od.ua/news/na-fronte-pogib-izvestnyj-odesskij-aktivist-vitalij-ustimenko) — На фронте погиб известный одесский активист Виталий Устименко
+  - [NV](https://nv.ua/ukr/socium/vitaliy-donchevskiy-zaginuv-pid-chas-ataki-drona-v-kiyevi-proshchannya-i-detali-tragediji-50672261.html) — Пережив блокаду Маріуполя. У Києві попрощалися з Віталієм Дончевським, який загинув внаслідок атаки на столицю
 
 ### national #9 · score 0.65 · Економіка, Суспільство
 ✓ Графіки погодинних відключень діятимуть для всіх категорій споживачів (обсягом від 1,5 до 4 черг залежно від регіону та часу доби), а також для промисловості.
@@ -275,13 +275,7 @@
   - [LB.ua](https://lb.ua/world/2026/12/31/792360_turechchina_vidmovilasya.html) — Туреччина відмовилася розкривати, кому передала російські С-400
   - [NV](https://nv.ua/ukr/world/geopolitics/s-400-vivezli-z-turechchini-u-ssha-vidreaguvali-ta-nazvali-nastupni-kroki-50672402.html) — Посол США привітав вивезення російських С-400 із Туреччини
 
-### national #18 · score 0.4481 · Міжнародне, Війна та безпека
-✓ Чи сяде Путін за стіл переговорів і чи оголосять Трампу імпічмент: FT опублікувала прогнози на 2027 рік.
-
-  - [ZN.UA](https://zn.ua/ukr/WORLD/chi-sjade-putin-za-stil-perehovoriv-i-chi-oholosjat-trampu-impichment-ft-opublikuvala-prohnozi-na-2027-rik.html) — Чи сяде Путін за стіл переговорів і чи оголосять Трампу імпічмент: FT опублікувала прогнози на 2027 рік
-  - [Реальна газета](https://realgazeta.com.ua/putin-sprobuvav-pieriekonati-trampa-priiniati-vighadanu-rf-viersiiu-shchodo-situatsiyi-na-fronti-isw) — Путін спробував переконати Трампа прийняти вигадану РФ версію щодо ситуації на фронті — ISW
-
-### national #19 · score 0.4408 · Війна та безпека, Міжнародне
+### national #18 · score 0.4408 · Війна та безпека, Міжнародне
 ✓ УЗ отримала дев'ять електровозів від Чехії та Словаччини.
 ✓ Шість локомотивів передала чеська сторона, ще три – словацька.
 
@@ -293,7 +287,7 @@
   - [Район.in.ua](https://rayon.in.ua/news/1127549-v-ukrayinu-pribuli-deviat-elektrovoziv-iz-cexiyi-ta-slovaccini-dlia-ukrzaliznici) — Україна отримала дев’ять електровозів для Укрзалізниці
   - [МикВісті](https://nikvesti.com/news/municipal/328809-chekhiia-slovachchyna-peredaly-ukraini-deviat-elektrovoziv) — Чехія та Словаччина передали Україні дев’ять електровозів для «Укрзалізниці»
 
-### national #20 · score 0.4301 · Технології та AI, Війна та безпека
+### national #19 · score 0.4301 · Технології та AI, Війна та безпека
 ✓ У роботі застосунку Приват24 спостерігаються технічні проблеми: над їхнім усуненням вже працюють.
 
   - [Суспільне Новини](https://suspilne.media/1472241-u-roboti-zastosunku-privat24-stavsa-tehnicnij-zbij-privatbank) — У роботі застосунку «Приват24» стався технічний збій через одну з найбільших кібератак: наразі сервіс знову працює
@@ -307,7 +301,7 @@
   - [Львівський портал](https://portal.lviv.ua/news/2026/12/31/pryvatbank-zaznav-potuzhnoi-kiberataky) — Приват Банк зазнав потужної кібератаки
   - [Молодий буковинець](https://molbuk.ua/ukraine/368953-u-pryvatbanku-stavsia-zbii-kliienty-skarzhatsia-na-problemy-z-perekazamy-ta-oplatou.html) — У Приват Банку стався збій: клієнти скаржаться на проблеми з переказами та оплатою
 
-### national #21 · score 0.4242 · Суспільство
+### national #20 · score 0.4242 · Суспільство
 ✓ Маланка, яку святкують в Україні 31 грудня — час щедрих частувань, веселощів і надій на багатий врожай у прийдешньому році.
 ✓ Тому приготувати в цей день особливо смачні, цікаві та домашні страви надзвичайно важливо.
 
@@ -321,7 +315,7 @@
   - [Суспільне Новини](https://suspilne.media/kyiv/1472324-sedruvali-vodili-kozu-ta-spivali-davnih-pisen-ak-svatkuvali-sedrij-vecir-u-metro-kieva) — Щедрували, водили козу та співали давніх пісень: як святкували Щедрий вечір у метро Києва
   - [ПІК](https://pik.net.ua/2026/12/31/ukrayinski-shhedrivky-teksty-narodnyh-pisen-na-shhedryj-vechir) — Українські щедрівки: тексти народних пісень на Щедрий вечір
 
-### national #22 · score 0.4211 · Політика, Міжнародне
+### national #21 · score 0.4211 · Політика, Міжнародне
 ✓ Автоматичне продовження пов'язане з тим, що влада США не встигла своєчасно оцінити ситуацію в Україні та своєчасно ухвалити рішення стосовно подальшої дії TPS для України.
 
   - [Укрінформ](https://ukrinform.ua/rubric-society/4200812-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-kvitna-2027-roku.html) — США автоматично продовжили тимчасовий захист для українців до квітня 2027 року
@@ -333,7 +327,7 @@
   - [LB.ua](https://lb.ua/world/2027/01/01/792416_status_timchasovogo_zahistu_ssha.html) — Статус тимчасового захисту у США для українців офіційно продовжено до квітня 2027 року
   - [Суспільне Новини](https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku) — США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року
 
-### national #23 · score 0.3926 · Економіка, Бізнес
+### national #22 · score 0.3926 · Економіка, Бізнес
 ✓ Сьогодні, 31 грудня, на вулиці Львова виїде задекорований новорічний тролейбус.
 ✓ Він курсуватиме на маршруті № 22 до 7 січня включно.
 
@@ -344,13 +338,13 @@
   - [Львівський портал](https://portal.lviv.ua/news/2026/12/31/u-lvovi-zapustyly-novorichnyj-trolejbus) — У Львові запустили новорічний тролейбус
   - [Дивись.info](https://dyvys.info/2026/12/31/u-lvovi-vpershe-zapustyly-novorichnyj-trolejbus) — У Львові вперше запустили новорічний тролейбус
 
-### national #24 · score 0.357 · Політика, Міжнародне
+### national #23 · score 0.357 · Політика, Міжнародне
 ✓ "Україна і Польща – природні союзники, і чим сильніша незалежність України, тим надійніша захищеність Польщі від Росії".
 
   - [LB.ua](https://lb.ua/world/2026/12/31/792346_zelenskiy_obgovoriv_premierom.html) — Зеленський обговорив із прем'єром Польщі пріоритети роботи на наступний рік
   - [ОстроВ](https://ostro.org/news/zelenskyj-i-tusk-obgovoryly-skoordynuvaly-pozytsiyi-shhodo-znachymyh-politychnyh-i-dyplomatychnyh-i577344) — Зеленський і Туск скоординували позиції щодо значимих політичних і дипломатичних подій, які "визначають завершення цього року в Європі та світі"
 
-### national #25 · score 0.3517 · Міжнародне, Війна та безпека
+### national #24 · score 0.3517 · Міжнародне, Війна та безпека
 ✓ Президент Бразилії Лула да Сілва розкритикував аргументи американського лідера Дональда Трампа для ударів по Кубі, порівнявши з брехнею голови Кремля володимира путіна для вторгнення в Україну.
   - чутлива тема (удар); незалежних джерел: 2
 
@@ -359,7 +353,7 @@
   - [Українська правда](https://pravda.com.ua/news/2026/12/31/8070225) — ЗМІ: ЦРУ дійшло висновку, що дрони на Кубі не загрожували США
   - [LB.ua](https://lb.ua/world/2026/12/31/792306_migel_dias-kanel_kuba.html) — Мігель Діас-Канель: Куба не збирається ставати на коліна перед США після авіаудару по Гавані
 
-### national #26 · score 0.3221 · Війна та безпека, Міжнародне
+### national #25 · score 0.3223 · Війна та безпека, Міжнародне
 ✓ В українському Генштабі наголосили, що показник повернення українських територій став одним із найвищих за роки повномасштабної війни.
 
   - [Район.in.ua](https://rayon.in.ua/news/1127483-pidsumki-2026-roku-vid-sil-oboroni-ponad-506-tisiac-likvidovanix-ta-poranenix-okupantiv-i-1200-kvadratnix-kilometriv-zvilnenoyi-zemli) — Генштаб ЗСУ назвав головні результати 2026 року
@@ -369,7 +363,7 @@
   - [ZN.UA](https://zn.ua/ukr/WORLD/ukrajinski-vijskovi-nibito-dopomahali-povstantsjam-proti-sojuznoho-rosiji-urjadu-sudanu-wsj.html) — Українські військові нібито допомагали повстанцям проти союзного Росії уряду Судану — WSJ
   - [Радіо Свобода](https://radiosvoboda.org/a/news-putin-uriad-rosii-pratsevlashtuvannia-uchasnyky-viiny-proty-ukrainy/33931412.html) — Путін доручив уряду Росії затвердити програму працевлаштування учасників війни проти України
 
-### national #27 · score 0.3037 · Медіа, Війна та безпека
+### national #26 · score 0.3037 · Медіа, Війна та безпека
 ✓ Українських військовополонених доставили до гомельського аеропорту у Білорусі на двох літаках Іл-76 для подальшого обміну з РФ.
 
   - [Слово і Діло](https://slovoidilo.ua/2026/12/31/novyna/bezpeka/bilorusi-pryzemlylysya-shhe-dva-litaky-ukrayinskymy-vijskovopolonenymy) — У Білорусі приземлилися ще два літаки з українськими військовополоненими
@@ -382,14 +376,14 @@
   - [Суспільне Новини](https://suspilne.media/1472087-merc-zaaviv-so-nimeccina-prodovzit-pidtrimuvati-ukrainu-ta-pracuvati-nad-zaversennam-vijni) — Мерц заявив, що Німеччина продовжить підтримувати Україну та працювати над завершенням війни
   - [ОстроВ](https://ostro.org/news/vazhlyve-za-nich-i577318) — ВАЖЛИВЕ ЗА НІЧ
 
-### national #28 · score 0.2899 · Бізнес
+### national #27 · score 0.2899 · Бізнес
 ✓ На Одещині двох чоловіків підозрюють у заволодінні понад 3 тисячами тонн ріпаку вартістю більш як 50 млн грн. Одного взяли під варту, іншого оголосили в розшук.
 
   - [Суспільне Новини](https://suspilne.media/odesa/1472067-vivezli-ponad-3-tisaci-tonn-ripaku-na-50-mln-grn-na-odesini-dvom-colovikam-povidomili-pro-pidozru) — Вивезли понад 3 тисячі тонн ріпаку на 50 млн грн: на Одещині двом чоловікам повідомили про підозру
   - [Odesa.Online](https://odessa.online/shahrajstvo-na-ponad-50-miljoniv-na-odeshhini-vikrili-shemu-privlasnennya-ripaku) — Шахрайство на понад 50 мільйонів: на Одещині викрили схему привласнення ріпаку
   - [Інтент](https://intent.press/news/society/2026/na-odeshchini-privlasnili-ripak-na-50-milioniv) — На Одещині привласнили ріпак на 50 мільйонів
 
-### national #29 · score 0.2643 · Міжнародне, Війна та безпека
+### national #28 · score 0.2643 · Міжнародне, Війна та безпека
 ✓ Путін намагається переконати Трампа в неминучості перемоги росії у війні.
 ✓ В ISW наголошують, що реальні успіхи російських військ на фронті залишаються незначними, попри масштабні втрати.
 
@@ -397,6 +391,12 @@
   - [Радіо Свобода](https://radiosvoboda.org/a/news-isw-putin-tramp/33931222.html) — «Частина кремлівської когнітивної війни» – ISW про заяви Путіна в розмові з Трампом
   - [Реальна газета](https://realgazeta.com.ua/putin-sprobuvav-pieriekonati-trampa-priiniati-vighadanu-rf-viersiiu-shchodo-situatsiyi-na-fronti-isw) — Путін спробував переконати Трампа прийняти вигадану РФ версію щодо ситуації на фронті — ISW
   - [ZN.UA](https://zn.ua/ukr/WORLD/chi-sjade-putin-za-stil-perehovoriv-i-chi-oholosjat-trampu-impichment-ft-opublikuvala-prohnozi-na-2027-rik.html) — Чи сяде Путін за стіл переговорів і чи оголосять Трампу імпічмент: FT опублікувала прогнози на 2027 рік
+
+### national #29 · score 0.2634 · Суспільство
+✓ Допомогу відправлять на Київщину і прифронтовим громадам.
+
+  - [LB.ua](https://lb.ua/economics/2026/12/31/792374_daniya_peredala_ukrayini.html) — Данія передала Україні генератори і обладнання для обігріву
+  - [Букви](https://bukvy.org/daniya-dopravyla-ukrayini-novu-partiyu-generatoriv-ta-obigrivachiv) — Данія доправила Україні нову партію генераторів та обігрівачів
 
 ### national #30 · score 0.2552 · Міжнародне
 ✓ Він розуміє, що однією з основ нашої стійкості є одностайність Європи в підтримці України, повідомляє Еспресо.
@@ -443,7 +443,6 @@
   - [Суспільне Новини](https://suspilne.media/ivano-frankivsk/1472160-stalo-vidomo-pro-zagibel-u-kurskij-oblasti-rf-vijskovogo-mikoli-cikalaka-z-ivano-frankivsini) — Стало відомо про загибель у Курській області РФ військового Миколи Цикаляка з Івано-Франківщини
   - [ПІК](https://pik.net.ua/2026/12/31/na-vijni-zagynuv-zahysnyk-iz-kosivshhyny-mykola-tsykalyak) — На війні загинув захисник із Косівщини Микола Цикаляк
   - [Інформатор Коломия](https://kl.informator.ua/uk/zvistka-pro-zagibel-vojina-mikoli-cikalyaka-nadiyshla-na-kosivshchinu) — Звістка про загибель воїна Миколи Цикаляка надійшла на Косівщину
-  - [Суспільне Новини](https://suspilne.media/zhytomyr/1472262-u-zitomiri-poprosalisa-iz-30-ricnim-vikladacem-universitetu-mikolou-slusarem-akij-zaginuv-vid-postrilu-u-kafe) — У Житомирі попрощалися із 30-річним викладачем університету Миколою Слюсарем, який загинув від пострілу у кафе
 
 ### regional #4 · score 0.5917 · Економіка
 ✓ У перший день нового року мешканці Київщини можуть залишатися без світла від 12 до 17 годин.
@@ -600,6 +599,7 @@
 ✓ Лікар невідкладних станів Волинського центру екстреної меддопомоги і медицини катастроф Аркадій Шостак став «Заслуженим лікарем України».
 
   - [Суспільне Новини](https://suspilne.media/lutsk/1472132-medik-ekstrenki-z-volini-otrimav-zvanna-zasluzenij-likar-ukraini) — Медик екстренки з Волині отримав звання «Заслужений лікар України»
+  - [Репортер](https://report.if.ua/socium/zelenskyj-vidznachyv-pochesnym-zvannyam-likarya-z-prykarpattya) — Зеленський відзначив почесним званням лікаря з Прикарпаття
 
 ### local:volyn #2 · score 0.3276 · Суспільство
 ✓ У Луцьку рятувальники звільнили ногу дівчинки, яка застрягла між стовбурами дерев.
