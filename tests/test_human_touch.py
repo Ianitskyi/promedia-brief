@@ -117,3 +117,9 @@ def test_good_story_ends_the_news(root, monkeypatch):  # noqa: F811
     assert s["segments"][-2]["from_stories"] == [st[1]["id"]]
     assert s["log"]["factcheck"]["clean"]
     assert "ElevenLabs Impact" in s["segments"][-1]["sentences"][0]["text"]
+
+
+def test_closing_story_is_not_cut_for_length():
+    items = [{"ids": [str(n)], "section": "world", "lines": ["а"]} for n in range(3)]
+    items[2]["closing"] = True
+    assert [r["ids"] for r in spoken.shorten_block(items, "world")] == [["0"], ["2"]]
