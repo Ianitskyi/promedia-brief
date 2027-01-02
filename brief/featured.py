@@ -6,6 +6,7 @@ deleted. Hand-made demos (22 and 29 October) stay in demo/ as archive files.
 """
 import shutil
 
+from . import aired
 from .edition import EDITIONS
 from .review import load_script
 from .util import ROOT, load_json, write_json
@@ -94,4 +95,5 @@ def feature(date, variant=SUFFIX, require_asr=True):
             shutil.rmtree(old) if old.is_dir() else old.unlink()
     write_json(DEMO / "index.json", {"demos": [{"id": name, "date": date, "variant": SUFFIX,
                                                 "file": f"demo/{name}.json"}]})
+    aired.record(date, spoken["segments"])
     return DEMO / f"{name}.mp3"

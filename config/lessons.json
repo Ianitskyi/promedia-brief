@@ -300,6 +300,36 @@
       "complaint": "Незрозуміло, яка тема дня; може, з неї й починати. Орієнтир — The Daily: одна історія докладно.",
       "editor": "",
       "enforced_by": "spoken.SYSTEM (theme), MAX_THEME_CHARS, сегмент section-theme; тест test_theme_of_the_day_opens_the_edition"
+    },
+    {
+      "date": "2027-01-02",
+      "complaint": "«У Сумáх» замість «у Су́мах»: місто має наголос на першому складі в усіх відмінках.",
+      "editor": "",
+      "enforced_by": "config/stress.json (Су+мах, Су+мам, Су+мами); тест test_sumy_stress"
+    },
+    {
+      "date": "2027-01-02",
+      "complaint": "«Тема дня» прозвучала по-російськи, з м'яким «т».",
+      "editor": "",
+      "enforced_by": "brief/phonetics.py: вимірює твердість «т» і перезаписує репліку; тест test_theme_line_is_voiced_until_hard"
+    },
+    {
+      "date": "2027-01-02",
+      "complaint": "Тему дня відкрив загиблий хлопець у Харкові, про якого вже розповів випуск 1 січня.",
+      "editor": "Подію, про яку вже розповів попередній випуск, удруге не бери, зокрема як сцену в темі дня; лише справді нове про неї.",
+      "enforced_by": "data/aired.json + aired.note в запиті до Claude; тест test_previous_editions_are_named_to_the_editor"
+    },
+    {
+      "date": "2027-01-02",
+      "complaint": "Анонс обіцяв заборону російського скрапленого газу, а сюжету про неї у випуску не було (знайдено під час перезапису).",
+      "editor": "В анонсі — лише теми, про які справді сказано в тексті сюжетів, а не лише в їхніх джерелах.",
+      "enforced_by": "factcheck_llm.SYSTEM (анонс)"
+    },
+    {
+      "date": "2027-01-02",
+      "complaint": "ElevenLabs прозвучало як «Ілевен Лабс»; правильно — «Еле́вен Лабс», від англійського eleven.",
+      "editor": "",
+      "enforced_by": "config/lexicon.json; тест test_elevenlabs_name"
     }
   ]
 }

@@ -14,6 +14,10 @@ on:
       date:
         description: "Edition date (YYYY-MM-DD, Kyiv). Empty = today"
         required: false
+      revoice:
+        description: "Only voice and publish editions/<date>/spoken.json again (after an edit); no new text"
+        type: boolean
+        default: false
   schedule:
     # Every day, weekends included (owner, 26.12.2026)
     - cron: "41 5 * * *"  # ≈07:41 Kyiv in winter time, 08:41 in summer time
@@ -85,13 +89,13 @@ jobs:
             echo "Edition $D is already published; this scheduled run does nothing." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Collect, draft and approve (same checks as for an editor)
-        if: steps.cfg.outputs.skip != '1'
+        if: steps.cfg.outputs.skip != '1' && !inputs.revoice
         run: |
           python -m brief collect
           python -m brief draft --date "${{ steps.cfg.outputs.date }}" --until "${{ steps.cfg.outputs.cutoff }}"
           python -m brief approve --date "${{ steps.cfg.outputs.date }}" --auto
       - name: Retell for the ear and check every claim
-        if: steps.cfg.outputs.skip != '1'
+        if: steps.cfg.outputs.skip != '1' && !inputs.revoice
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           BRIEF_MORNING: "1"  # weather in Kyiv and the NBU rate at the end (owner, 2026-12-02)

@@ -139,6 +139,7 @@ def test_daily_edition_replaces_the_one_player(root, cli, monkeypatch):
     assert m["script"] == "spoken"
     monkeypatch.setattr(featured, "EDITIONS", root / "editions")
     monkeypatch.setattr(featured, "DEMO", root / "demo")
+    monkeypatch.setattr(featured.aired, "STORE", root / "aired.json")
     monkeypatch.setattr(featured, "ROOT", root)
     with pytest.raises(featured.FeatureError, match="mock"):
         featured.feature(DATE)
