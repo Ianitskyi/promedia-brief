@@ -194,10 +194,14 @@
     }
   },
   "2027-01": {
-    "characters": 4605,
+    "characters": 9189,
     "editions": {
       "2027-01-01": {
         "characters": 4605,
+        "provider": "elevenlabs"
+      },
+      "2027-01-02": {
+        "characters": 4584,
         "provider": "elevenlabs"
       }
     }

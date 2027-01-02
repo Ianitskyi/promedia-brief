@@ -1,0 +1,910 @@
+{
+  "date": "2027-01-02",
+  "variant": "daily",
+  "audio": "demo/2027-01-02-daily.mp3",
+  "provider": "elevenlabs",
+  "model": "eleven_v3",
+  "voice": "TEyBWD5tAHAWqAGEv6yI",
+  "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
+  "duration_sec": 292.5,
+  "asr_mean_cer": 0.032,
+  "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 11. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "5f06274c55b63347db689c4d90be92ce4170d8ccc83fa11997897299a02d5aea",
+  "sonic": {
+    "intro": "audio/intro.mp3",
+    "outro": "audio/outro.mp3"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "block": "intro",
+      "title": null,
+      "audio": "demo/2027-01-02-daily/intro.mp3",
+      "duration_sec": 20.65,
+      "text": [
+        "Це BRIEF. Головне за добу станом на ранок суботи другого січня. Тема дня — новорічне перемир'я, яке Росія порушувала. А ще у випуску: удар по багатоповерхівці в Сумах, допомога Норвегії на оборону України та заборона російського скрапленого газу в ЄС."
+      ],
+      "sources": []
+    },
+    {
+      "id": "section-theme",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2027-01-02-daily/section-theme.mp3",
+      "duration_sec": 1.65,
+      "text": [
+        "Тема дня."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-1",
+      "kind": "story",
+      "block": "national",
+      "title": "Порушене перемир'я",
+      "audio": "demo/2027-01-02-daily/story-1.mp3",
+      "duration_sec": 64.6,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне",
+        "Політика"
+      ],
+      "regions": [
+        "kharkiv",
+        "donetsk"
+      ],
+      "text": [
+        "16-річний Ігор Гадяцький загинув у Харкові 31 грудня, під час новорічного перемир'я.",
+        "Російська атака влучила в автомобіль, де він був.",
+        "Ще двоє хлопців у тій самій машині поранені, одному з них 17 років.",
+        "Батько Ігоря служить у Збройних силах України.",
+        "За даними Генштабу, від початку другого етапу припинення вогню і станом на ранок 1 січня Росія порушила його 5726 разів.",
+        "Серед порушень — 4681 удар безпілотниками, 990 обстрілів і 55 штурмових дій.",
+        "Унаслідок цього загинули 6 цивільних, ще 15 людей постраждали.",
+        "31 грудня внаслідок обстрілів Слов'янської громади загинули 3 і були поранені 4 цивільних.",
+        "Європейське командування Збройних сил США заявило, що перемир'я залишається чинним і ударів великої дальності немає, хоча на лінії зіткнення фіксують періоди активності.",
+        "У командуванні вважають, що це припинення вогню допомагає зміцнити довіру перед наступним перемир'ям 6–7 січня."
+      ],
+      "sources": [
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2027/01/01/novorichne-pripinennya-vognyu-ne-spratsyuvalo-vchora-v-harkovi-zaginuv-pidlitok"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260714.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200856-u-harkovi-za-dobu-vnaslidok-rosijskih-udariv-zaginuv-pidlitok-se-dvoe-ludej-postrazdali.html"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127562-u-xarkovi-vnaslidok-vorozogo-udaru-zaginuv-16-ricnii-xlopec-shhe-dvoje-liudei-postrazdali"
+        },
+        {
+          "name": "Слобідський край",
+          "url": "https://slk.kh.ua/oblast-online/harkiv/u-harkovi-31-grudna-zaginuv-pidlitok-vid-udaru-drona.html"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2027/01/01/za-dobu-v-kharkovi-odna-liudyna-zahynula-ta-2-poraneni"
+        },
+        {
+          "name": "Харків Times",
+          "url": "https://times.kharkiv.ua/2027/01/02/2-sichnya-u-harkivskij-oblasti-diyatymut-grafiky-pogodynnyh-vidklyuchen-elektroenergiyi"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2027/01/01/silnij-viter-mokrij-snig-prognoz-pogodi-na-2-sichnya-u-harkovi-j-oblasti"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2027/01/01/zagyblyj-u-harkovi-pidlitok-buv-synom-vijskovogo"
+        },
+        {
+          "name": "Об'єктив Новини",
+          "url": "https://objectiv.tv/uk/objectively/2027/01/01/yak-2-sichnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/kharkiv/1422909-na-harkivsini-30-diatimut-pogodinni-vidklucenna-svitla-grafik"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2027/01/01/792432_genshtab_chas_peremirya_rosiya.html"
+        },
+        {
+          "name": "ZAXID.NET",
+          "url": "https://zaxid.net/rosiya_pid_chas_novorichnogo_peremirya_vbila_shistoh_tsivilnih_ukrayintsiv_n1653403"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2027/01/01/792596_zavershilos_novorichne_peremirya.html"
+        },
+        {
+          "name": "Вчасні Новини",
+          "url": "https://vchasno.news/novorichne-peremyrya-rosiyany-vbyly-troh-lyudej-na-donechchyni-dvoh-iz-nyh-u-slovyanskij-gromadi"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/popri-riezhim-pripiniennia-voghniu-na-fronti-zafiksuvali-55-shturmovikh-dii-z-boku-armiyi-rf"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1472594-zranku-okupanti-vdarili-po-avto-u-slovansku-e-zagiblij-ta-poraneni-prokuratura"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/rosiiski-viiskovi-zranku-vdaryly-po-tsyvilnomu-avto-v-sloviansku-zahynula-liudyna-poraneni-shche-dvoie"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/u-slov-yansku-vnaslidok-udaru-fpv-drona-po-avtomobilyu-zaginuv-cholovik-50672541.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/01/8070379"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2027/01/01/rosiiany-atakuvaly-avto-u-sloviansku-vbyly-cholovika-dvi-zhinky"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-drugyj-den-peremyr-ya-rosijski-vijska-vdaryly-fpv-dronom-po-tsyvilnomu-avtomobilyu-u-slov-yansku-i577407"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/suspilstvo/rosiyany-novorichne-peremyrya-vdaryly-po-slovyansku-ye-zhertva-ta-poraneni"
+        },
+        {
+          "name": "Район.in.ua",
+          "url": "https://rayon.in.ua/news/1127627-rosiiani-porusili-peremiria-na-doneccini-u-sloviansku-zaginuv-colovik"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/rf-atakuvala-tsyvilne-avto-u-slov-yansku-na-drugyj-den-peremyr-ya-ye-zagyblyj-i-poraneni"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/uchora-vnaslidok-obstriliv-slovianskoyi-ghromadi-zaghinuli-3-i-buli-poranieni-4-tsivilnikh"
+        },
+        {
+          "name": "Східний Варіант",
+          "url": "https://v-variant.com.ua/popri-riezhim-pripiniennia-voghniu-na-fronti-zafiksuvali-55-shturmovikh-dii-z-boku-armiyi-rf"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2027/01/01/absoliutno-typovyi-den-boiu-tak-zvane-peremyria-31-hrudnia-u-tsyfrakh"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/genshtab-zafiksuvav-ponad-5726-porushen-rezhymu-prypynennya-vognyu-z-boku-rosiyi"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2027/01/01/792436_komanduvannya_zbroynih_sil_ssha.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-henshtab-peremyria-porushennia/33931641.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-ato/4200866-komanduvanna-ssa-v-evropi-ocinilo-ak-trimaetsa-druge-peremira-miz-ukrainou-ta-rf.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/bezpeka/peremyrya-mizh-ukrayinoyu-ta-rf-henshtab-komanduvannya-ssha-zayavyly-pro-porushennya"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260964.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/ECONOMICS/zamist-rosiji-ssha-jak-zminitsja-hazovij-rinok-jevropi-pislja-zaboroni-importu-rosijskoho-sph.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/vijskovi-ssha-ne-zafiksuvali-dalekobijnikh-udariv-pid-chas-novorichnoho-peremirja-reuters.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/pravo/2027/01/01/792512_vatazhka_dnr_pushilina_zaochno.html"
+        },
+        {
+          "name": "Вільне радіо",
+          "url": "https://freeradio.com.ua/vatazhka-t-zv-dnr-pushylina-znovu-zasudyly-na-15-rokiv-detali"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-ohp-pushylin-zaochnyi-vyrok/33931728.html"
+        },
+        {
+          "name": "Антикризовий медіа-центр",
+          "url": "https://acmc.ua/denysa-pushylina-zaochno-zasudyly-za-psevdovybory"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kryminal/276842-pushylina-zaochno-zasudyly-na-15-rokiv-za-orhanizatsiiu-nezakonnykh-vyboriv-na-okupovaniy-donechchyni"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/donbas/1472527-vatazka-dnr-pusilina-zaocno-zasudili-za-organizaciu-viboriv-prezidenta-rf-na-doneccini"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132914-vatazhka-dnr-pushilina-zaochno-zasudili-do-15-rokiv-uv-yaznennya-za-organizaciyu-nezakonnih-viboriv-na-okupovaniy-donechchini"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260875.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/denis-pushilin-zasudzheniy-do-15-rokiv-virok-za-organizaciyu-nezakonnih-viboriv-50672508.html"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/v-ukraini-dovely-prychetnist-denysa-pushylina-do-orhanizatsii-psevdovyboriv-na-donechchyni-ta-vdruhe-zasudyly"
+        },
+        {
+          "name": "Вчасно",
+          "url": "https://vchasnoua.com/news/vatazok-dnr-pusilin-zaocno-otrimav-15-rokiv-viaznici-za-organizaciiu-psevdoviboriv"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/polityka/ukrayini-vatazhka-dnr-pushylina-zaochno-zasudyly-15-rokiv-vyaznyczi"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/vatazhka-dnr-zaochno-zasudyly-do-15-rokiv-pozbavlennya-voli-za-organizatsiyu-psevdovyboriv-na-i577397"
+        },
+        {
+          "name": "Новини Донбасу",
+          "url": "https://novosti.dn.ua/news/415409-pushylinu-pryznachyly-15-rokiv-uvyaznennya-z-konfiskacziyeyu-majna"
+        },
+        {
+          "name": "Реальна газета",
+          "url": "https://realgazeta.com.ua/pushilina-vdrughie-zasudili-do-15-rokiv-uviazniennia-orghanizuvav-niezakonni-vibori-na-doniechchini"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/society/2027/01/01/792596_zavershilos_novorichne_peremirya.html"
+        },
+        {
+          "name": "Фарватер.Схід",
+          "url": "https://farvatermedia.com/news/rosiia-porushyla-rezhym-prypynennia-vohniu-ponad-57-tysiachi-raziv-zahynuly-shestero-tsyvilnykh-henshtab"
+        },
+        {
+          "name": "Точка Сходу",
+          "url": "https://cxid.media/news/rosiia-5-726-raziv-porushyla-novorichne-peremyr-ia-naybilshe-atak-zafiksuvaly-na-pokrovskomu-napriamku"
+        }
+      ]
+    },
+    {
+      "id": "section-ukraine",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2027-01-02-daily/section-ukraine.mp3",
+      "duration_sec": 2.17,
+      "text": [
+        "Новини України."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-2",
+      "kind": "story",
+      "block": "national",
+      "title": "Удар по Сумах",
+      "audio": "demo/2027-01-02-daily/story-2.mp3",
+      "duration_sec": 17.61,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [
+        "sumy"
+      ],
+      "text": [
+        "У ніч проти 2 січня російські війська влучили в багатоквартирний будинок у Зарічному районі Сум.",
+        "За даними ДСНС, постраждали 11 людей, серед них двоє дітей.",
+        "З будинку врятували 54 людини."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/sumy/1472671-vnoci-2-sicna-rf-atakuvala-sumi-so-vidomo"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4201061-rosiani-atakuvali-civilnu-infrastrukturu-sum-postrazdali-ludi.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-po-sumah-rosiya-vluchila-v-zhitlovi-budinki-i-dev-yatipoverhivku-ye-poraneni-50672565.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260988.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4201074-kilkist-postrazdalih-cerez-rosijskij-udar-po-bagatopoverhivci-u-sumah-zrosla-do-11.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/war/vijska-rf-vluchili-v-bahatokvartirnij-zhitlovij-budinok-u-sumakh-je-postrazhdali.html"
+        }
+      ]
+    },
+    {
+      "id": "story-3",
+      "kind": "story",
+      "block": "national",
+      "title": "Пожежа в Києві",
+      "audio": "demo/2027-01-02-daily/story-3.mp3",
+      "duration_sec": 20.46,
+      "topics": [
+        "Суспільство",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "У Дарницькому районі Києва під час пожежі в 28-поверховому будинку загинули 3 людини, серед них 2 дітей.",
+        "За даними ДСНС, уранці 1 січня загорілася квартира на 26-му поверсі.",
+        "Ще 4 людини травмовані, а 72 мешканці, серед них 22 дитини, врятували."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/kyiv/2027/01/01/792454_kiievi_pid_chas_pozhezhi.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/kyyiv/276833-u-kyyevi-spalakhnula-pozeza-u-bahatopoverkhivtsi-zahynuly-troye-liudey-z-nykh-dvoye-dity"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200884-u-kievi-pid-cas-pozezi-v-bagatopoverhivci-zaginuli-troe-ludej-iz-nih-dvoe-diti.html"
+        },
+        {
+          "name": "Рубрика",
+          "url": "https://rubryka.com/2027/01/01/v-bagatopoverhivtsi-zagynuly"
+        },
+        {
+          "name": "Новинарня",
+          "url": "https://novynarnia.com/2027/01/01/u-kyievi-na-novyi-rik-vnaslidok-pozhezhi-na-26-mu-poversi-budynku"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/u-kyyevi-pid-chas-pozhezhi-v-bagatopoverhivtsi-zagynuly-troye-lyudej-sered-nyh-dvoye-ditej"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/suspilstvo/kyyevi-spalaxnula-28-poverxivka-zahynuly-dity-70-lyudej-vryatuvaly"
+        },
+        {
+          "name": "Громадське радіо",
+          "url": "https://hromadske.radio/news/2027/01/01/u-kyievi-pid-chas-pozhezhi-v-28-poverkhivtsi-zahynuly-3-liudey-sered-nykh-2-ditey"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260834.html"
+        },
+        {
+          "name": "Твоє місто",
+          "url": "https://tvoemisto.tv/uk/news/15958-trahediya-u-novorichnu-nich-dvoye-ditey-ta-doroslyy-zahynuly-pid-chas-pozhezhi-u-kyyevi"
+        },
+        {
+          "name": "ОстроВ",
+          "url": "https://ostro.org/news/u-kyyevi-unaslidok-pozhezhi-u-28-bagatopoverhivtsi-zagynulo-dvoye-ditej-ta-doroslyj-i577375"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-kyiv-darnytsia-vybuh-hranaty-postrazhdali/33931770.html"
+        },
+        {
+          "name": "Букви",
+          "url": "https://bukvy.org/u-kyyevi-v-bagatopoverhivtsi-vybuhnuv-gazovyj-balon-postrazhdala-lyudyna"
+        },
+        {
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/markets/yes-zaboroniv-import-rosiyskogo-spg-truboprovidniy-gaz-pripinyat-do-veresnya-2027-50672563.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/pidsumky/kyyevi-stalasya-pozhezha-bahatopoverxivczi-a-yes-povnistyu-prypynyv-import-rosijskoho-sph.-holovne-den"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/business/328827-yevrosoiuz-1-sichnia-povnistiu-zaboronyv-import-rosiiskoho-skraplenoho"
+        }
+      ]
+    },
+    {
+      "id": "story-4",
+      "kind": "story",
+      "block": "national",
+      "title": "Кінець кешбеку",
+      "audio": "demo/2027-01-02-daily/story-4.mp3",
+      "duration_sec": 22.71,
+      "topics": [
+        "Економіка",
+        "Політика"
+      ],
+      "regions": [
+        "odesa"
+      ],
+      "text": [
+        "З 1 січня в Україні припинили нарахування за програмою «Національний кешбек».",
+        "За даними Міністерства економіки, вже накопичені кошти збережуться, їх виплатять упродовж 2027 року.",
+        "Для виплати треба мати на рахунку понад 2 гривні й обрати в «Дії» картку «Національний кешбек»."
+      ],
+      "sources": [
+        {
+          "name": "Тексти",
+          "url": "https://texty.org.ua/fragments/118996/nacionalnyj-keshbek-prypynyayut-z-1-sichnya-koly-vyplatyat-nakopycheni-hroshi"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-economy/4200388-narahuvanna-kostiv-za-programou-nacionalnij-kesbek-pripinaetsa-z-1-sicna.html"
+        },
+        {
+          "name": "С4",
+          "url": "https://c4.com.ua/novyny/z-1-sichnya-pripinyaetsya-naraxuvannya-za-programoyu-nacionalnij-keshbek"
+        },
+        {
+          "name": "Odesa.Online",
+          "url": "https://odessa.online/z-1-sichnya-pripinili-narahovuvati-natsionalnij-keshbek-shho-bude-z-viplatami"
+        },
+        {
+          "name": "А.С.С.",
+          "url": "https://acc.cv.ua/news/ukraine/nacionalniy-keshbek-pripinyae-narahuvannya-bonusiv-yak-otrimati-vzhe-nakopicheni-groshi-123974"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/ukraine/events/nacionalniy-keshbek-chi-pracyuye-z-1-sichnya-2027-roku-chi-budut-novi-viplati-50672345.html"
+        }
+      ]
+    },
+    {
+      "id": "story-5",
+      "kind": "story",
+      "block": "national",
+      "title": "Негода",
+      "audio": "demo/2027-01-02-daily/story-5.mp3",
+      "duration_sec": 10.17,
+      "topics": [
+        "Економіка",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv",
+        "sumy"
+      ],
+      "text": [
+        "За даними Міненерго, станом на ранок 1 січня через негоду без світла залишалися понад 230 населених пунктів у Сумській і Київській областях."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/economics/2027/01/01/792450_minenergo_sumskiy_kiyivskiy.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/energetics/nehoda-sprichinila-dodatkovi-vidkljuchennja-elektroenerhiji-v-ukrajini.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260767.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-regions/4200911-cerez-negodu-bez-svitla-zalisilisa-ponad-230-naselenih-punktiv-u-dvoh-oblastah.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-znestrumlennia-nehoda/33931720.html"
+        }
+      ]
+    },
+    {
+      "id": "section-world",
+      "kind": "section",
+      "block": "national",
+      "title": null,
+      "audio": "demo/2027-01-02-daily/section-world.mp3",
+      "duration_sec": 2.3,
+      "text": [
+        "Новини світу."
+      ],
+      "sources": []
+    },
+    {
+      "id": "story-6",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога Норвегії",
+      "audio": "demo/2027-01-02-daily/story-6.mp3",
+      "duration_sec": 6.92,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "За словами Зеленського, Норвегія виділить на оборону України 7 мільярдів євро."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/news/2027/01/01/792486_tramp_zayaviv_scho_ataka_ssha.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/02/novyna/svit/operacziya-ssha-ta-izrayilyu-proty-iranu-yaki-czili-atakuvaly-ta-zayavyv-tramp"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4201060-izrail-atakue-predstavnikiv-visogo-kerivnictva-iranu-cnn.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260974.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260976.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/izrajil-ta-ssha-zavdali-udariv-po-iranu-spilna-viyskova-operaciya-trivaye-50672564.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/02/8070405"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/operaciya-yavna-peremoga-iran-zavdav-raketnih-i-dronovih-udariv-po-ssha-ta-izrajilyu-50672567.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4201069-tramp-anonsuvav-preskonferenciu-sodo-vijskovoi-operacii-proti-iranu.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/02/8070410"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472687-iran-atakuvav-izrail-u-vidpovid-na-udari-ssa-ta-izrailu-so-vidomo"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276865-ssha-ta-izrayil-ponovyly-udary-proty-iranu"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472682-ssa-ta-izrail-vdarili-po-iranu-u-es-zapracuvala-povna-zaborona-na-rosijskij-skraplenij-gaz-novini-ranku-2-sicna"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4201049-britania-timcasovo-vidklikae-svoih-diplomativ-z-iranu.html"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/usa/tramp-pidtverdiv-masshtabni-udari-ssha-po-iranu-teheran-obitsjaje-nishchivnu-vidpovid.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4201062-tramp-poasniv-comu-stati-zavdali-udaru-po-iranu.html"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-world/4201058-ssa-ta-izrail-zavdali-masstabnih-udariv-po-iranu.html"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260966.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/vibuhi-v-tegerani-ta-mistah-iranu-ppo-aktivovana-pislya-seriji-incidentiv-50672561.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472666-iranski-media-povidomili-pro-tri-vibuhi-v-misti-meshedi"
+        }
+      ]
+    },
+    {
+      "id": "story-7",
+      "kind": "story",
+      "block": "national",
+      "title": "Винищувачі",
+      "audio": "demo/2027-01-02-daily/story-7.mp3",
+      "duration_sec": 14.36,
+      "topics": [
+        "Політика",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Зеленський заявив, що Україна домовляється зі США про 100 нових винищувачів F-16, а в лютому отримає літаки Gripen.",
+        "За його словами, в Україні 500 компаній виробляють сучасне озброєння і дрони."
+      ],
+      "sources": [
+        {
+          "name": "ZAXID.NET",
+          "url": "https://zaxid.net/ukrayina_domovlyayetsya_zi_ssha_pro_100_novih_f_16_i_v_lyutomu_otrimaye_gripen_n1653404"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276832-ukrayina-domovliayetsia-zi-ssha-pro-100-novykh-f-16-a-v-liutomu-otrymaye-gripen-zelenskyy"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314159-zelenskij-anonsuvav-poyavu-gripen-v-ukrayini-vzhe-v-lyutomu-ta-peregovori-zi-ssha-pro-100-novih-f-16"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "Головування Литви",
+      "audio": "demo/2027-01-02-daily/story-8.mp3",
+      "duration_sec": 18.27,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Литва з 1 січня до 30 червня головує в Раді ЄС і назвала підтримку України одним із пріоритетів.",
+        "Сибіга заявив, що Україна розраховує на просування переговорів про вступ до ЄС і посилення санкцій проти Росії."
+      ],
+      "sources": [
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/europe/litva-pochala-holovuvati-v-radi-jes-i-nazvala-pidtrimku-ukrajini-odnim-iz-prioritetiv.html"
+        },
+        {
+          "name": "Український тиждень",
+          "url": "https://tyzhden.ua/lytva-ocholiuie-radu-ies-chy-vdastsia-peretvoryty-pidtrymku-ukrainy-na-spilnu-ievropejsku-polityku"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4200978-sibiga-nazvav-ocikuvanna-ukraini-vid-golovuvanna-litvi-v-radi-es.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2027/01/01/792552_sibiga_ukrayina_rozrahovuie.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/politics/328842-lytva-pereishla-holovuvannia-radi-yes-zaiavyla-pidtrymku-ukrainy"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314157-norvegiya-viznachila-mir-v-ukrayini-odnim-iz-prioritetiv-golovuvannya-v-obse-u-2027-roci"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472627-zelenskij-obgovoriv-z-prezidentom-litvi-golovuvanna-u-es"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Підтримка Балтії",
+      "audio": "demo/2027-01-02-daily/story-9.mp3",
+      "duration_sec": 10.83,
+      "topics": [
+        "Міжнародне",
+        "Війна та безпека"
+      ],
+      "regions": [
+        "kyiv"
+      ],
+      "text": [
+        "Зеленський заявив, що Україна допоможе країнам Балтії чи будь-якій іншій європейській країні в разі нападу Росії.",
+        "За його словами, Путін не готовий припиняти війну."
+      ],
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/news/2027/01/01/792456_zelenskiy_ukrayina_pogodilas_b.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276834-ukrayina-dopomoze-krayinam-baltiyi-u-razi-napadu-rosiyi-zelenskyy"
+        },
+        {
+          "name": "Укрінформ",
+          "url": "https://ukrinform.ua/rubric-polytics/4200902-ukraina-dopomoze-krainam-baltii-v-razi-napadu-rosii-zelenskij.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314154-zelenskij-zayaviv-pro-gotovnist-ukrayini-dopomogti-krayinam-baltiyi-v-razi-rosijskogo-napadu"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/01/8070358"
+        },
+        {
+          "name": "Ірта-fax",
+          "url": "https://irtafax.com/ukraina-hotova-dopomohty-krainam-baltii-u-razi-napadu-rosii"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/UKRAINE/zelenskij-zajaviv-shcho-ukrajina-dopomozhe-krajinam-baltiji-ta-jevropi-v-razi-napadu-rf.html"
+        }
+      ]
+    },
+    {
+      "id": "story-10",
+      "kind": "story",
+      "block": "national",
+      "title": "Нота Польщі",
+      "audio": "demo/2027-01-02-daily/story-10.mp3",
+      "duration_sec": 17.14,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Польща передала Росії ноту протесту через російський ударний дрон, який порушив її повітряний простір 26 грудня.",
+        "До ноти додали фото, які, за словами речника польського МЗС, однозначно підтверджують походження безпілотника."
+      ],
+      "sources": [
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-polshcha-nota-rosia-dron/33931742.html"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472598-polsa-napravila-notu-protestu-rosii-cerez-padinna-drona-26-grudna"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://lb.ua/world/2027/01/01/792558_polscha_peredala_rosiyi_notu.html"
+        },
+        {
+          "name": "Українська правда",
+          "url": "https://pravda.com.ua/news/2027/01/01/8070371"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/padinnya-drona-rf-u-polshchi-polshcha-peredala-rosiji-notu-protestu-y-fotodokazi-shchodo-padinnya-drona-50672534.html"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/polityka/polshha-nadislala-rf-notu-protestu-dokazamy-padinnya-udarnoho-drona-26-hrudnya"
+        },
+        {
+          "name": "Бабель",
+          "url": "https://babel.ua/news/132918-polshcha-peredala-rosiji-notu-protestu-cherez-dron-yakiy-zaletiv-u-jiji-povitryaniy-prostir"
+        },
+        {
+          "name": "Львівський портал",
+          "url": "https://portal.lviv.ua/news/2027/01/01/polshcha-peredala-rosii-notu-protestu-z-fotodokazamy-padinnia-drona"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/europa/276853-do-noty-protestu-iaku-polshcha-peredala-rosiyi-cherez-padinnia-drona-dodaly-foto-vono-pidtverdzuye-pokhodzennia-drona"
+        },
+        {
+          "name": "ZN.UA",
+          "url": "https://zn.ua/ukr/ECONOMICS/polshcha-peredala-rosiji-notu-protestu-cherez-padinnja-udarnoho-drona-varshava-zalishaje-za-soboju-pravo-na-vidpovid.html"
+        },
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/kuba-terminovo-hotila-otrimati-droni-dopomogli-kitay-i-ymovirno-rosiya-50672552.html"
+        }
+      ]
+    },
+    {
+      "id": "story-11",
+      "kind": "story",
+      "block": "national",
+      "title": "Чорне море",
+      "audio": "demo/2027-01-02-daily/story-11.mp3",
+      "duration_sec": 15.92,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "Командувачі військово-морських сил України, Туреччини, Болгарії та Румунії зустрінуться в Стамбулі 7 січня, щоб обговорити безпеку в Чорному морі.",
+        "Про це повідомили в Міністерстві національної оборони Туреччини.",
+        "Попередня зустріч у грудні була тристоронньою, без України."
+      ],
+      "sources": [
+        {
+          "name": "NV",
+          "url": "https://nv.ua/ukr/world/geopolitics/bezpeka-v-chornomu-mori-zustrich-komanduvachiv-vms-chotiroh-krajin-u-zaplanovana-stambuli-50672446.html"
+        },
+        {
+          "name": "hromadske",
+          "url": "https://hromadske.ua/svit/276830-u-turechchyni-7-sichnia-vidbudutsia-perehovory-shchodo-bezpeky-v-chornomu-mori"
+        },
+        {
+          "name": "Інтерфакс-Україна",
+          "url": "https://interfax.com.ua/news/general/1260729.html"
+        },
+        {
+          "name": "Радіо Свобода",
+          "url": "https://radiosvoboda.org/a/news-bezpeka-chorne-more/33931658.html"
+        },
+        {
+          "name": "Mind.ua",
+          "url": "https://mind.ua/news/20314150-turechchina-provede-peregovori-z-ukrayinoyu-rumunieyu-ta-bolgarieyu-pro-bezpeku-v-chornomu-mori"
+        },
+        {
+          "name": "Інтент",
+          "url": "https://intent.press/news/war/2027/turechchina-povidomila-pro-peregovori-shchodo-bezpeki-u-chornomu-mori"
+        },
+        {
+          "name": "Слово і Діло",
+          "url": "https://slovoidilo.ua/2027/01/01/novyna/svit/bezpeka-chornomu-mori-turechchyna-anonsuvala-perehovory-troma-krayinamy"
+        },
+        {
+          "name": "Голос Криму",
+          "url": "https://voicecrimea.com.ua/uk/news/post/547f2d9c-7917-46e4-be61-2228f080b0ec"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "kind": "morning",
+      "block": "outro",
+      "title": "Погода і курс",
+      "audio": "demo/2027-01-02-daily/morning.mp3",
+      "duration_sec": 10.48,
+      "text": [
+        "О восьмій ранку в Києві — плюс 4 градуси, хмарно.",
+        "Офіційний курс Нацбанку: долар — 45 гривень 36 копійок, євро — 48 гривень 4 копійки."
+      ],
+      "sources": [
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/"
+        },
+        {
+          "name": "Національний банк України",
+          "url": "https://bank.gov.ua/ua/markets/exchangerates"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "block": "outro",
+      "title": null,
+      "audio": "demo/2027-01-02-daily/outro.mp3",
+      "duration_sec": 17.56,
+      "text": [
+        "Це був BRIEF станом на ранок суботи другого січня. Посилання на першоджерела — на сайті BRIEF. Випуск підготовлено й озвучено за допомогою штучного інтелекту. Його готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact."
+      ],
+      "sources": []
+    }
+  ]
+}
