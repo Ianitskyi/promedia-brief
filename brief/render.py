@@ -13,7 +13,7 @@ import shutil
 import tempfile
 import time
 
-from . import audio, tts
+from . import audio, phonetics, tts
 from .edition import EDITIONS
 from .review import load_script
 from .speech import load_lexicon, load_stress, speech_text
@@ -77,6 +77,8 @@ def plan(approved, provider, lexicon, moods=None):
 
 
 def _cache_key(provider, text):
+    if provider.name == "elevenlabs" and phonetics.is_line(text):
+        text += "|hard-t"  # not the soft takes cached before 02.01.2027
     return hashlib.sha256(f"{provider.name}|{provider.voice}|{text}".encode("utf-8")).hexdigest()[:24]
 
 
@@ -113,7 +115,7 @@ def render(date, provider_name="mock", voice=None, out_dir=None, cache_dir=None,
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_dir.mkdir(parents=True, exist_ok=True)
     work = pathlib.Path(tempfile.mkdtemp(prefix="brief-render-"))
-    calls, cached = 0, 0
+    calls, cached, line_takes = 0, 0, None
     rendered = []
     try:
         story_no = 0
@@ -130,7 +132,10 @@ def render(date, provider_name="mock", voice=None, out_dir=None, cache_dir=None,
                         cached += 1
                     else:
                         tmp = path.with_suffix(".part." + voice_of.output_ext)
-                        voice_of.synthesize(chunk, tmp)
+                        if provider_name == "elevenlabs" and phonetics.is_line(chunk):
+                            line_takes = phonetics.synthesize(voice_of, chunk, tmp)
+                        else:
+                            voice_of.synthesize(chunk, tmp)
                         tmp.replace(path)  # only complete files enter the cache
                         calls += 1
                     parts.append(("speech", path, service_af if voice_of is service and service is not provider else news_af))
@@ -191,6 +196,9 @@ def render(date, provider_name="mock", voice=None, out_dir=None, cache_dir=None,
                  "duration_sec": round(full_dur, 2)},
         "duration_sec": round(full_dur, 2),
     }
+    if line_takes:
+        manifest["theme_line"] = line_takes
+        print("«Тема дня»:", line_takes)
     if variant:
         manifest["variant"] = variant
     if script != "approved":

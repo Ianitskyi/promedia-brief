@@ -26,7 +26,7 @@ import json
 import os
 import re
 
-from . import calendar_days, factcheck_llm, morning, strikes, tts
+from . import aired, calendar_days, factcheck_llm, morning, strikes, tts
 from .edition import EDITIONS, script_hash, script_text
 from .factcheck import extract_claims, _found
 from .review import load_approved
@@ -310,7 +310,7 @@ def ask_claude(date, stories, evidence, budget, model, note=""):
         fallbacks="default",
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=system_prompt(),
-        messages=[{"role": "user", "content": request_text(date, stories, evidence, budget) + note}],
+        messages=[{"role": "user", "content": request_text(date, stories, evidence, budget) + aired.note(date) + note}],
     )
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Claude declined ({getattr(response.stop_details, 'category', None)})")
