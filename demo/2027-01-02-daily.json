@@ -6,11 +6,11 @@
   "model": "eleven_v3",
   "voice": "TEyBWD5tAHAWqAGEv6yI",
   "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
-  "duration_sec": 292.5,
-  "asr_mean_cer": 0.032,
+  "duration_sec": 272.66,
+  "asr_mean_cer": 0.022,
   "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
   "description": "Щоденний випуск BRIEF. Новин у випуску: 11. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
-  "script_sha256": "5f06274c55b63347db689c4d90be92ce4170d8ccc83fa11997897299a02d5aea",
+  "script_sha256": "94ab2e82baf9964cb2df03d559a0e43390105a8ef8d1311828a4f8584dcddcee",
   "sonic": {
     "intro": "audio/intro.mp3",
     "outro": "audio/outro.mp3"
@@ -22,9 +22,9 @@
       "block": "intro",
       "title": null,
       "audio": "demo/2027-01-02-daily/intro.mp3",
-      "duration_sec": 20.65,
+      "duration_sec": 16.06,
       "text": [
-        "Це BRIEF. Головне за добу станом на ранок суботи другого січня. Тема дня — новорічне перемир'я, яке Росія порушувала. А ще у випуску: удар по багатоповерхівці в Сумах, допомога Норвегії на оборону України та заборона російського скрапленого газу в ЄС."
+        "Це BRIEF. Головне за добу станом на ранок суботи другого січня. Тема дня — новорічне перемир'я, яке Росія порушувала. А ще у випуску: удар по багатоповерхівці в Сумах та допомога Норвегії на оборону України."
       ],
       "sources": []
     },
@@ -34,7 +34,7 @@
       "block": "national",
       "title": null,
       "audio": "demo/2027-01-02-daily/section-theme.mp3",
-      "duration_sec": 1.65,
+      "duration_sec": 1.44,
       "text": [
         "Тема дня."
       ],
@@ -46,21 +46,16 @@
       "block": "national",
       "title": "Порушене перемир'я",
       "audio": "demo/2027-01-02-daily/story-1.mp3",
-      "duration_sec": 64.6,
+      "duration_sec": 48.5,
       "topics": [
         "Війна та безпека",
         "Міжнародне",
         "Політика"
       ],
       "regions": [
-        "kharkiv",
         "donetsk"
       ],
       "text": [
-        "16-річний Ігор Гадяцький загинув у Харкові 31 грудня, під час новорічного перемир'я.",
-        "Російська атака влучила в автомобіль, де він був.",
-        "Ще двоє хлопців у тій самій машині поранені, одному з них 17 років.",
-        "Батько Ігоря служить у Збройних силах України.",
         "За даними Генштабу, від початку другого етапу припинення вогню і станом на ранок 1 січня Росія порушила його 5726 разів.",
         "Серед порушень — 4681 удар безпілотниками, 990 обстрілів і 55 штурмових дій.",
         "Унаслідок цього загинули 6 цивільних, ще 15 людей постраждали.",
@@ -69,50 +64,6 @@
         "У командуванні вважають, що це припинення вогню допомагає зміцнити довіру перед наступним перемир'ям 6–7 січня."
       ],
       "sources": [
-        {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2027/01/01/novorichne-pripinennya-vognyu-ne-spratsyuvalo-vchora-v-harkovi-zaginuv-pidlitok"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260714.html"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-regions/4200856-u-harkovi-za-dobu-vnaslidok-rosijskih-udariv-zaginuv-pidlitok-se-dvoe-ludej-postrazdali.html"
-        },
-        {
-          "name": "Район.in.ua",
-          "url": "https://rayon.in.ua/news/1127562-u-xarkovi-vnaslidok-vorozogo-udaru-zaginuv-16-ricnii-xlopec-shhe-dvoje-liudei-postrazdali"
-        },
-        {
-          "name": "Слобідський край",
-          "url": "https://slk.kh.ua/oblast-online/harkiv/u-harkovi-31-grudna-zaginuv-pidlitok-vid-udaru-drona.html"
-        },
-        {
-          "name": "Громадське радіо",
-          "url": "https://hromadske.radio/news/2027/01/01/za-dobu-v-kharkovi-odna-liudyna-zahynula-ta-2-poraneni"
-        },
-        {
-          "name": "Харків Times",
-          "url": "https://times.kharkiv.ua/2027/01/02/2-sichnya-u-harkivskij-oblasti-diyatymut-grafiky-pogodynnyh-vidklyuchen-elektroenergiyi"
-        },
-        {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2027/01/01/silnij-viter-mokrij-snig-prognoz-pogodi-na-2-sichnya-u-harkovi-j-oblasti"
-        },
-        {
-          "name": "Рубрика",
-          "url": "https://rubryka.com/2027/01/01/zagyblyj-u-harkovi-pidlitok-buv-synom-vijskovogo"
-        },
-        {
-          "name": "Об'єктив Новини",
-          "url": "https://objectiv.tv/uk/objectively/2027/01/01/yak-2-sichnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/kharkiv/1422909-na-harkivsini-30-diatimut-pogodinni-vidklucenna-svitla-grafik"
-        },
         {
           "name": "LB.ua",
           "url": "https://lb.ua/society/2027/01/01/792432_genshtab_chas_peremirya_rosiya.html"
@@ -351,7 +302,7 @@
       "block": "national",
       "title": "Пожежа в Києві",
       "audio": "demo/2027-01-02-daily/story-3.mp3",
-      "duration_sec": 20.46,
+      "duration_sec": 20.78,
       "topics": [
         "Суспільство",
         "Війна та безпека"
@@ -362,7 +313,7 @@
       "text": [
         "У Дарницькому районі Києва під час пожежі в 28-поверховому будинку загинули 3 людини, серед них 2 дітей.",
         "За даними ДСНС, уранці 1 січня загорілася квартира на 26-му поверсі.",
-        "Ще 4 людини травмовані, а 72 мешканці, серед них 22 дитини, врятували."
+        "Ще 4 людини травмовані, а 72 мешканців, серед них 22 дитини, врятували."
       ],
       "sources": [
         {
@@ -900,7 +851,7 @@
       "block": "outro",
       "title": null,
       "audio": "demo/2027-01-02-daily/outro.mp3",
-      "duration_sec": 17.56,
+      "duration_sec": 18.28,
       "text": [
         "Це був BRIEF станом на ранок суботи другого січня. Посилання на першоджерела — на сайті BRIEF. Випуск підготовлено й озвучено за допомогою штучного інтелекту. Його готує громадська організація «ПроМедіа», учасниця програми ElevenLabs Impact."
       ],
