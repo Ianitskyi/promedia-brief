@@ -6,11 +6,11 @@
   "model": "eleven_v3",
   "voice": "TEyBWD5tAHAWqAGEv6yI",
   "service_voice": "0ZQZuw8Sn4cU0rN1Tm2K",
-  "duration_sec": 272.66,
-  "asr_mean_cer": 0.022,
+  "duration_sec": 323.54,
+  "asr_mean_cer": 0.024,
   "approved_by": "Автоматичний випуск: кожне число й назва звірені з першоджерелами",
-  "description": "Щоденний випуск BRIEF. Новин у випуску: 11. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
-  "script_sha256": "94ab2e82baf9964cb2df03d559a0e43390105a8ef8d1311828a4f8584dcddcee",
+  "description": "Щоденний випуск BRIEF. Новин у випуску: 13. Кожне число, назва й цитата звірені з публікаціями. Посилання на першоджерела — під кожною новиною.",
+  "script_sha256": "665135a794ad3c0a94712b2bb98869ff1774e84aaaf07ab9df33cba1940dc5d1",
   "sonic": {
     "intro": "audio/intro.mp3",
     "outro": "audio/outro.mp3"
@@ -22,9 +22,9 @@
       "block": "intro",
       "title": null,
       "audio": "demo/2027-01-02-daily/intro.mp3",
-      "duration_sec": 16.06,
+      "duration_sec": 20.39,
       "text": [
-        "Це BRIEF. Головне за добу станом на ранок суботи другого січня. Тема дня — новорічне перемир'я, яке Росія порушувала. А ще у випуску: удар по багатоповерхівці в Сумах та допомога Норвегії на оборону України."
+        "Це BRIEF. Головне за добу станом на ранок суботи другого січня. Тема дня — новорічне перемир'я, яке Росія порушувала. А ще у випуску: удар по багатоповерхівці в Сумах, удари США та Ізраїлю по Ірану та заборона російського скрапленого газу в ЄС."
       ],
       "sources": []
     },
@@ -485,53 +485,32 @@
       "id": "story-6",
       "kind": "story",
       "block": "national",
-      "title": "Допомога Норвегії",
+      "title": "Удари по Ірану",
       "audio": "demo/2027-01-02-daily/story-6.mp3",
-      "duration_sec": 6.92,
+      "duration_sec": 31.99,
       "topics": [
         "Війна та безпека",
         "Міжнародне"
       ],
       "regions": [],
       "text": [
-        "За словами Зеленського, Норвегія виділить на оборону України 7 мільярдів євро."
+        "У ніч проти 2 січня США та Ізраїль відновили удари по Ірану.",
+        "За даними ізраїльської армії, авіація била по військових об'єктах у центрі та на заході країни.",
+        "Іран у відповідь запустив ракети по Ізраїлю, тривогу оголосили в Тель-Авіві, Єрусалимі та Хайфі.",
+        "Як пише Axios, Ізраїль повідомив США, що вважає загиблим верховного лідера Ірану Моджтабу Хаменеї. Остаточного підтвердження немає."
       ],
       "sources": [
         {
-          "name": "LB.ua",
-          "url": "https://lb.ua/news/2027/01/01/792486_tramp_zayaviv_scho_ataka_ssha.html"
-        },
-        {
-          "name": "Слово і Діло",
-          "url": "https://slovoidilo.ua/2027/01/02/novyna/svit/operacziya-ssha-ta-izrayilyu-proty-iranu-yaki-czili-atakuvaly-ta-zayavyv-tramp"
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472682-ssa-ta-izrail-vdarili-po-iranu-u-es-zapracuvala-povna-zaborona-na-rosijskij-skraplenij-gaz-novini-ranku-2-sicna"
         },
         {
           "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-world/4201060-izrail-atakue-predstavnikiv-visogo-kerivnictva-iranu-cnn.html"
+          "url": "https://ukrinform.ua/rubric-world/4201058-ssa-ta-izrail-zavdali-masstabnih-udariv-po-iranu.html"
         },
         {
           "name": "Інтерфакс-Україна",
           "url": "https://interfax.com.ua/news/general/1260974.html"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260976.html"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/geopolitics/izrajil-ta-ssha-zavdali-udariv-po-iranu-spilna-viyskova-operaciya-trivaye-50672564.html"
-        },
-        {
-          "name": "Українська правда",
-          "url": "https://pravda.com.ua/news/2027/01/02/8070405"
-        },
-        {
-          "name": "NV",
-          "url": "https://nv.ua/ukr/world/geopolitics/operaciya-yavna-peremoga-iran-zavdav-raketnih-i-dronovih-udariv-po-ssha-ta-izrajilyu-50672567.html"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-world/4201069-tramp-anonsuvav-preskonferenciu-sodo-vijskovoi-operacii-proti-iranu.html"
         },
         {
           "name": "Українська правда",
@@ -546,36 +525,8 @@
           "url": "https://hromadske.ua/svit/276865-ssha-ta-izrayil-ponovyly-udary-proty-iranu"
         },
         {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472682-ssa-ta-izrail-vdarili-po-iranu-u-es-zapracuvala-povna-zaborona-na-rosijskij-skraplenij-gaz-novini-ranku-2-sicna"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-world/4201049-britania-timcasovo-vidklikae-svoih-diplomativ-z-iranu.html"
-        },
-        {
-          "name": "ZN.UA",
-          "url": "https://zn.ua/ukr/usa/tramp-pidtverdiv-masshtabni-udari-ssha-po-iranu-teheran-obitsjaje-nishchivnu-vidpovid.html"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-world/4201062-tramp-poasniv-comu-stati-zavdali-udaru-po-iranu.html"
-        },
-        {
-          "name": "Укрінформ",
-          "url": "https://ukrinform.ua/rubric-world/4201058-ssa-ta-izrail-zavdali-masstabnih-udariv-po-iranu.html"
-        },
-        {
-          "name": "Інтерфакс-Україна",
-          "url": "https://interfax.com.ua/news/general/1260966.html"
-        },
-        {
           "name": "NV",
-          "url": "https://nv.ua/ukr/world/geopolitics/vibuhi-v-tegerani-ta-mistah-iranu-ppo-aktivovana-pislya-seriji-incidentiv-50672561.html"
-        },
-        {
-          "name": "Суспільне Новини",
-          "url": "https://suspilne.media/1472666-iranski-media-povidomili-pro-tri-vibuhi-v-misti-meshedi"
+          "url": "https://nv.ua/ukr/world/geopolitics/verhovniy-lider-iranu-hameneji-ymovirno-zaginuv-v-rezultati-atak-izrajilskoji-armiji-axios-50672577.html"
         }
       ]
     },
@@ -583,8 +534,61 @@
       "id": "story-7",
       "kind": "story",
       "block": "national",
-      "title": "Винищувачі",
+      "title": "Заборона газу",
       "audio": "demo/2027-01-02-daily/story-7.mp3",
+      "duration_sec": 14.57,
+      "topics": [
+        "Міжнародне",
+        "Економіка"
+      ],
+      "regions": [],
+      "text": [
+        "З 1 січня в ЄС діє повна заборона на імпорт російського скрапленого газу, а від трубопровідного планують відмовитися до вересня.",
+        "Україна привітала рішення й заявила, що готова допомогти Європі урізноманітнити постачання."
+      ],
+      "sources": [
+        {
+          "name": "NV",
+          "url": "https://biz.nv.ua/ukr/markets/yes-zaboroniv-import-rosiyskogo-spg-truboprovidniy-gaz-pripinyat-do-veresnya-2027-50672563.html"
+        },
+        {
+          "name": "МикВісті",
+          "url": "https://nikvesti.com/news/business/328827-yevrosoiuz-1-sichnia-povnistiu-zaboronyv-import-rosiiskoho-skraplenoho"
+        },
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472663-u-evrosouzi-pocala-diati-povna-zaborona-na-import-rosijskogo-skraplenogo-gazu"
+        }
+      ]
+    },
+    {
+      "id": "story-8",
+      "kind": "story",
+      "block": "national",
+      "title": "Допомога Норвегії",
+      "audio": "demo/2027-01-02-daily/story-8.mp3",
+      "duration_sec": 6.92,
+      "topics": [
+        "Війна та безпека",
+        "Міжнародне"
+      ],
+      "regions": [],
+      "text": [
+        "За словами Зеленського, Норвегія виділить на оборону України 7 мільярдів євро."
+      ],
+      "sources": [
+        {
+          "name": "Суспільне Новини",
+          "url": "https://suspilne.media/1472682-ssa-ta-izrail-vdarili-po-iranu-u-es-zapracuvala-povna-zaborona-na-rosijskij-skraplenij-gaz-novini-ranku-2-sicna"
+        }
+      ]
+    },
+    {
+      "id": "story-9",
+      "kind": "story",
+      "block": "national",
+      "title": "Винищувачі",
+      "audio": "demo/2027-01-02-daily/story-9.mp3",
       "duration_sec": 14.36,
       "topics": [
         "Політика",
@@ -611,11 +615,11 @@
       ]
     },
     {
-      "id": "story-8",
+      "id": "story-10",
       "kind": "story",
       "block": "national",
       "title": "Головування Литви",
-      "audio": "demo/2027-01-02-daily/story-8.mp3",
+      "audio": "demo/2027-01-02-daily/story-10.mp3",
       "duration_sec": 18.27,
       "topics": [
         "Міжнародне",
@@ -660,11 +664,11 @@
       ]
     },
     {
-      "id": "story-9",
+      "id": "story-11",
       "kind": "story",
       "block": "national",
       "title": "Підтримка Балтії",
-      "audio": "demo/2027-01-02-daily/story-9.mp3",
+      "audio": "demo/2027-01-02-daily/story-11.mp3",
       "duration_sec": 10.83,
       "topics": [
         "Міжнародне",
@@ -709,11 +713,11 @@
       ]
     },
     {
-      "id": "story-10",
+      "id": "story-12",
       "kind": "story",
       "block": "national",
       "title": "Нота Польщі",
-      "audio": "demo/2027-01-02-daily/story-10.mp3",
+      "audio": "demo/2027-01-02-daily/story-12.mp3",
       "duration_sec": 17.14,
       "topics": [
         "Війна та безпека",
@@ -772,11 +776,11 @@
       ]
     },
     {
-      "id": "story-11",
+      "id": "story-13",
       "kind": "story",
       "block": "national",
       "title": "Чорне море",
-      "audio": "demo/2027-01-02-daily/story-11.mp3",
+      "audio": "demo/2027-01-02-daily/story-13.mp3",
       "duration_sec": 15.92,
       "topics": [
         "Війна та безпека",
